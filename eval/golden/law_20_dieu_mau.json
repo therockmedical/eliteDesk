@@ -1,0 +1,239 @@
+{
+ "mo_ta": "20 Điều mẫu cho hạng mục 0.5/0.6 (plan v1.2). Nhãn đã soát tay với file nguồn law-wiki @9fff129. bat_dau/ket_thuc kiểm ranh giới Điều/khoản.",
+ "law_wiki_commit": "9fff129",
+ "dieu": [
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "2",
+   "khoan": null,
+   "ly_do_chon": "định nghĩa thuật ngữ",
+   "tieu_de": "Giải thích từ ngữ",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1.Chào giá trực tuyến là một quá trình lặp lại nhiều lần việc nhà thầu sử dụng p",
+   "ket_thuc": "ã trúng thầu gói thầu cung cấp hàng hóa, dịch vụ đó thông qua mua sắm tập trung."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "6",
+   "khoan": null,
+   "ly_do_chon": "ưu đãi hàng xuất xứ VN",
+   "tieu_de": "Ưu đãi đối với hàng hóa có xuất xứ Việt Nam",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Ưu đãi đối với hàng hóa có xuất xứ Việt Nam có tỷ lệ chi phí sản xuất trong n",
+   "ket_thuc": "được hưởng ưu đãi thực hiện theo quy định của pháp luật quản lý ngành, lĩnh vực."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "18",
+   "khoan": "2",
+   "ly_do_chon": "khoản bị NĐ 349 Điều 1 sửa (điểm d)",
+   "tieu_de": "Giá gói thầu và thời gian tổ chức lựa chọn nhà thầu",
+   "trang_thai": "amended",
+   "sua_doi_boi": [
+    "nd-349-2026:1"
+   ],
+   "bat_dau": "2. Căn cứ xác định giá gói thầu:",
+   "ket_thuc": ") Giá kê khai do cơ quan, đơn vị có chức năng, thẩm quyền công bố hoặc cung cấp."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "21",
+   "khoan": null,
+   "ly_do_chon": "Điều bị sửa; có callout law-wiki phải loại",
+   "tieu_de": "Điều kiện năng lực, kinh nghiệm đối với tổ chuyên gia, tổ thẩm định",
+   "trang_thai": "amended",
+   "sua_doi_boi": [
+    "nd-349-2026:2"
+   ],
+   "bat_dau": "1. Thành viên tổ chuyên gia, tổ thẩm định phải đáp ứng yêu cầu sau đây:",
+   "ket_thuc": "là cạnh tranh, công bằng, minh bạch, hiệu quả kinh tế và trách nhiệm giải trình."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "26",
+   "khoan": "9",
+   "ly_do_chon": "nhãn hiệu, xuất xứ, \"hoặc tương đương\"",
+   "tieu_de": "Lập hồ sơ mời thầu",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "9. Quy định về nhãn hiệu, xuất xứ của hàng hóa:",
+   "ket_thuc": "sử dụng, thiết kế công nghệ, tiêu chuẩn công nghệ và các nội dung khác (nếu có)."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "26",
+   "khoan": "12",
+   "ly_do_chon": "giấy phép bán hàng",
+   "tieu_de": "Lập hồ sơ mời thầu",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "12. Hồ sơ mời thầu không được đưa ra yêu cầu về cung cấp giấy phép bán hàng, giấ",
+   "ket_thuc": "ầu, chủ đầu tư phản ánh được phản hồi thông qua Hệ thống mạng đấu thầu quốc gia."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "29",
+   "khoan": null,
+   "ly_do_chon": "nguyên tắc đánh giá",
+   "tieu_de": "Nguyên tắc đánh giá hồ sơ dự thầu",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Việc đánh giá hồ sơ dự thầu phải căn cứ vào tiêu chuẩn đánh giá hồ sơ dự thầu",
+   "ket_thuc": "ác mà các dịch vụ tư vấn này có phần công việc liên quan trực tiếp tới gói thầu."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "31",
+   "khoan": null,
+   "ly_do_chon": "sửa lỗi, hiệu chỉnh sai lệch",
+   "tieu_de": "Sửa lỗi và hiệu chỉnh sai lệch",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Sửa lỗi là việc sửa lại những sai sót trong hồ sơ dự thầu bao gồm lỗi số học ",
+   "ket_thuc": "ửa lỗi, hiệu chỉnh sai lệch, áp đơn giá của chủ đầu tư không phù hợp, chính xác."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "78",
+   "khoan": null,
+   "ly_do_chon": "Điều bị sửa; có callout law-wiki phải loại",
+   "tieu_de": "Các trường hợp chỉ định thầu",
+   "trang_thai": "amended",
+   "sua_doi_boi": [
+    "nd-349-2026:4"
+   ],
+   "bat_dau": "1. Các gói thầu có yêu cầu cấp bách, khẩn cấp, gồm:",
+   "ket_thuc": "hì thực hiện theo Nghị quyết Quốc hội hoặc pháp luật quản lý ngành, lĩnh vực đó."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "79",
+   "khoan": "3",
+   "ly_do_chon": "Điều 79 đã sửa: khoản 3 bị thay",
+   "tieu_de": "Quy trình chỉ định thầu thông thường",
+   "trang_thai": "amended",
+   "sua_doi_boi": [
+    "nd-349-2026:5"
+   ],
+   "bat_dau": "3. Quy trình chỉ định thầu thông thường được thực hiện như sau:",
+   "ket_thuc": " hiện hợp đồng thực hiện theo quy định tại Điều 34 và Điều 35 của Nghị định này."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "79",
+   "khoan": "2",
+   "ly_do_chon": "khoản không bị sửa trong Điều đã sửa",
+   "tieu_de": "Quy trình chỉ định thầu thông thường",
+   "trang_thai": "active",
+   "sua_doi_boi": [
+    "nd-349-2026:5"
+   ],
+   "bat_dau": "2. Việc áp dụng chỉ định thầu đối với các trường hợp quy định tại khoản 1 Điều n",
+   "ket_thuc": "ới trường hợp pháp luật quản lý ngành, lĩnh vực có quy định về việc lập dự toán."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "84",
+   "khoan": null,
+   "ly_do_chon": "bị sửa bởi 2 Điều (7 và 19 thay cụm từ)",
+   "tieu_de": "Các gói thầu áp dụng hình thức lựa chọn nhà thầu trong trường hợp đặc biệt",
+   "trang_thai": "amended",
+   "sua_doi_boi": [
+    "nd-349-2026:7",
+    "nd-349-2026:19"
+   ],
+   "bat_dau": "1. Gói thầu thực hiện nhiệm vụ chính trị của quốc gia, lợi ích quốc gia theo chỉ",
+   "ket_thuc": "ại các điểm a, b, c, d, đ, e, g, h, i, k, l, m, n, o, p, q, r, s và t khoản này."
+  },
+  {
+   "van_ban": "nd-214-2025",
+   "dieu": "144",
+   "khoan": null,
+   "ly_do_chon": "chuyển tiếp NĐ 214",
+   "tieu_de": "Quy định chuyển tiếp",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Đối với gói thầu đã phê duyệt kế hoạch lựa chọn nhà thầu nhưng đến ngày Nghị ",
+   "ket_thuc": "khi hết thời gian cấm được ghi trong Quyết định cấm tham gia hoạt động đấu thầu."
+  },
+  {
+   "van_ban": "nd-349-2026",
+   "dieu": "5",
+   "khoan": null,
+   "ly_do_chon": "Điều sửa: sửa_cho Điều 79 NĐ 214",
+   "tieu_de": "Sửa đổi, bổ sung một số khoản của Điều 79",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Sửa đổi, bổ sung khoản 1 như sau:",
+   "ket_thuc": "u tư và nhà thầu mà không phải thực hiện trên Hệ thống mạng đấu thầu quốc gia.\"."
+  },
+  {
+   "van_ban": "nd-349-2026",
+   "dieu": "27",
+   "khoan": null,
+   "ly_do_chon": "chuyển tiếp NĐ 349, Điều cuối trước bảng chữ ký",
+   "tieu_de": "Điều khoản chuyển tiếp",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Đối với Nghị định số 32/2019/NĐ-CP:",
+   "ket_thuc": "ện việc thanh toán, định giá theo cơ chế quy định tại Điều 22 của Nghị định này."
+  },
+  {
+   "van_ban": "tt-79-2025",
+   "dieu": "5",
+   "khoan": null,
+   "ly_do_chon": "raw nguyên văn, bản wiki là tóm tắt",
+   "tieu_de": "Quy định về định dạng của tệp tin (file) đính kèm",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Tệp tin (file) đăng tải trên Hệ thống phải bảo đảm:",
+   "ket_thuc": " không thể mở hoặc không đọc được thì các file này không được xem xét, đánh giá."
+  },
+  {
+   "van_ban": "tt-79-2025",
+   "dieu": "18",
+   "khoan": null,
+   "ly_do_chon": "phát hành, làm rõ E-HSMT",
+   "tieu_de": "Phát hành, sửa đổi, làm rõ hồ sơ mời thầu, E-HSMT, điều khoản tham chiếu theo quy trình thông thường",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Phát hành hồ sơ mời thầu, E-HSMT, điều khoản tham chiếu:",
+   "ket_thuc": "ong thời hạn tối đa 02 ngày làm việc kể từ ngày kết thúc hội nghị tiền đấu thầu."
+  },
+  {
+   "van_ban": "tt-79-2025",
+   "dieu": "30",
+   "khoan": null,
+   "ly_do_chon": "đánh giá E-HSDT",
+   "tieu_de": "Đánh giá E-HSDT",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Quy trình đánh giá E-HSDT:",
+   "ket_thuc": " cáo đánh giá E-HSDT bằng giấy có chữ ký của các thành viên trong tổ chuyên gia."
+  },
+  {
+   "van_ban": "tt-134-2026",
+   "dieu": "6",
+   "khoan": null,
+   "ly_do_chon": "sửa Mẫu 04A/04B TT 79",
+   "tieu_de": "Hiệu lực thi hành",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Thông tư này có hiệu lực thi hành kể từ ngày 09 tháng 9 năm 2026.",
+   "ket_thuc": " tổ chức, cá nhân có liên quan gửi ý kiến về Bộ Tài chính để kịp thời hướng dẫn."
+  },
+  {
+   "van_ban": "tt-134-2026",
+   "dieu": "7",
+   "khoan": null,
+   "ly_do_chon": "Điều cuối; dừng trước bảng chữ ký",
+   "tieu_de": "Quy định chuyển tiếp",
+   "trang_thai": "active",
+   "sua_doi_boi": [],
+   "bat_dau": "1. Gói thầu đã phát hành hồ sơ mời thầu, hồ sơ yêu cầu, gửi dự thảo hợp đồng đối",
+   "ket_thuc": "m tra thực hiện theo Quyết định đó và quy định tại Thông tư số 80/2025/TT-BTC./."
+  }
+ ]
+}

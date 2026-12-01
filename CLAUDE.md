@@ -71,6 +71,7 @@ pytest -q                       # test
 ruff check .                    # lint
 bid init-db data/bid.sqlite3    # tạo CSDL theo schema
 python -m mcp_server.server     # MCP server sidecar-doc (stdio)
+bid law "NĐ 214/2025" 79 3     # tra nguyên văn + trạng thái (cần submodule law-wiki)
 bid msc status                  # kiểm phiên muasamcong; bid msc tbmt --code IB... --detail
 BID_MSC_LIVE=1 pytest -q tests/test_msc_live.py   # test thật msc, chỉ trên máy người dùng
 ```
