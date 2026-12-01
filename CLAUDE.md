@@ -71,6 +71,7 @@ pytest -q                       # test
 ruff check .                    # lint
 bid init-db data/bid.sqlite3    # tạo CSDL theo schema
 python -m mcp_server.server     # MCP server sidecar-doc (stdio)
+bid law "NĐ 214/2025" 79 3     # tra nguyên văn + trạng thái (cần submodule law-wiki)
 ```
 
 `eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT/` (không commit).

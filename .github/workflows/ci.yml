@@ -8,7 +8,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          submodules: false  # test không cần vendor; msc là repo riêng tư, CI không có quyền clone
+          submodules: false  # msc là repo riêng tư, CI không có quyền clone
+      - name: Lấy law-wiki (công khai) cho test tra luật
+        run: git submodule update --init vendor/law-wiki-bidding-v2
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
