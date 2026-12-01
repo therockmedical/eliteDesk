@@ -64,3 +64,4 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 - 01/12/2026: parser 1.1 xong (chạy thử 3 vòng trên 4 HSMT thật); sửa 2 `block_id` lệch trong golden nháp IB2600622367.
 - 01/12/2026: repo + CI; schema v0.2 theo quy chuẩn bóc tách; cấu hình chào dời lên GĐ1; quy tắc ưu tiên nguồn bằng chứng (pháp lý > hãng > NCC tự soạn); bản nháp cấu hình chào đầu tiên (lưu ở `data/`).
 - 01/12/2026: tách Điều + tra luật (0.5, 0.6) cho NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026; CI lấy submodule law-wiki (công khai) để chạy test. Người dùng chốt: không nạp NĐ 165/2026 và NĐ 170/2026 (cũng sửa NĐ 214 nhưng ít liên quan đấu thầu), không cảnh báo về hai văn bản này.
+- 01/12/2026: làm rõ theo thiết kế law-wiki: văn bản dưới luật không tách theo Điều trong wiki; eliteDesk chỉ tách lúc chạy, không ghi vào law-wiki, bỏ ý gửi phần tách ngược lên.

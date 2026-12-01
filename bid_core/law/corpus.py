@@ -1,5 +1,8 @@
 """Tách Điều/khoản/điểm cho nghị định, thông tư lấy từ law-wiki-bidding-v2 (hạng mục 0.5).
 
+Tách lúc chạy, chỉ trong bộ nhớ: law-wiki cố ý không tách văn bản dưới luật theo Điều, nên module này
+không ghi file nào vào law-wiki; nguồn trích dẫn luôn là file nguyên văn của wiki (đường dẫn + dòng).
+
 Nguồn đọc: chỉ dùng file **nguyên văn**. Kiểm 01/12/2026 ở commit `9fff129`:
 - NĐ 214/2025: `wiki/documents/nd-214-2025/chuong-*.md` là nguyên văn (law-wiki không có bản raw).
 - NĐ 349/2026, TT 79/2025, TT 134/2026: dùng `raw/*.md`. Bản trong `wiki/documents/` của TT 79 và

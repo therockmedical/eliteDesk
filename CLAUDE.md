@@ -31,6 +31,7 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 - **Nguồn ngoài** (submodule trong `vendor/`, ghim commit):
   - `phongsun01/msc`: tra TBMT/KHLCNT, giá, biên bản mở thầu, kết quả trên muasamcong (cần đăng nhập, dùng API nội bộ).
   - `phongsun01/law-wiki-bidding-v2`: nguồn luật có trạng thái hiệu lực (ghim commit `9fff129`).
+    Văn bản dưới luật trong law-wiki cố ý không tách theo Điều: `bid_core/law/` tách lúc chạy (chỉ mục trong eliteDesk), không ghi gì vào law-wiki, không gửi phần tách ngược lên.
   - Ghim: `vendor/msc` ở `3f695c2`, `vendor/law-wiki-bidding-v2` ở `9fff129`. Clone: `git clone --recurse-submodules`; cập nhật ghim là một commit riêng, kèm chạy lại golden set.
 - **Lưu trữ:** SQLite (gói thầu, kho năng lực, cấu hình, nhật ký đối chiếu).
 - **LightRAG:** chỉ cho tri thức nền, **hoãn đến giai đoạn 2** và chỉ dùng nếu phép thử truy xuất thắng FTS5 + embedding.
