@@ -1,0 +1,62 @@
+# Tiến độ — AI hỗ trợ đấu thầu thiết bị y tế
+
+Cập nhật: 01/12/2026. Theo plan v1.2 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
+
+Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa bắt đầu · ⏸ hoãn
+
+## Mốc
+
+| Giai đoạn | Thời gian | Cổng | Trạng thái |
+|---|---|---|---|
+| 0. Khung lõi | 30/11 – 20/12/2026 | Gọi được `msc_*`, `law_*`; 20/20 Điều mẫu; 3 HSMT gán nhãn; baseline làm tay | 🔄 |
+| 1a. MVP | 21/12/2026 – 24/01/2027 | 1 HSMT thật → bảng yêu cầu + `quote` + bảng đáp ứng nháp | ⬜ |
+| 1b. Hoàn thiện GĐ1 | 25/01 – 21/02/2027 | Cổng GĐ1 trên 10 HSMT | ⬜ |
+| 2. Cấu hình chào + rà soát | 22/02 – 18/04/2027 | Dùng thật trên 2 gói | ⬜ |
+| 3. Lập HSDT | 19/04 – 30/05/2027 | Giảm ≥ 50% thời gian so với baseline | ⬜ |
+| 5. App `eliteDesk` | Từ 31/05/2027, chỉ khi qua cổng 3 | — | ⏸ |
+
+## Giai đoạn 0
+
+| # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
+|---|---|---|---|
+| 0.1 | Repo, submodule, CI, `CLAUDE.md` | ✅ | PR #1–#3. CI không clone submodule (repo `msc` riêng tư) |
+| 0.2 | Lõi `bid_core` + MCP server mỏng + lớp gọi LLM (ghim model, log token) | 🔄 | Đã có khung `bid_core/db.py`, `cli.py`, `mcp_server/server.py`; chưa có lớp gọi LLM |
+| 0.3 | `msc_*` bọc `vendor/msc/lib/msc_mvp_router.py` | ⬜ | Cần 0.2 |
+| 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ⬜ | Việc nhỏ; patch tạm trong repo này |
+| 0.5 | Tách Điều NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 (20 Điều mẫu trước) | ⬜ | Đầu vào `vendor/law-wiki-bidding-v2` (ghim `9fff129`) |
+| 0.6 | `law_get_article`, `law_check_status` | ⬜ | Cần 0.5 |
+| 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | ⬜ | Cần 0.5 |
+| 0.8 | Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025 | ⬜ | |
+| 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
+| 0.10 | Golden set 3 HSMT | ⏳ | Nháp IB2600622367 ở `project-docs/golden/` chờ người dùng duyệt; cần thêm 2 HSMT gán nhãn |
+| 0.11 | Khảo sát tải HSMT (HAR) | ⏳ | Người dùng tải tay 1 bộ E-HSMT, ghi HAR |
+| 0.12 | Baseline làm tay | ⏳ | Người dùng làm tay IB2600622133, ghi thời gian |
+
+## Giai đoạn 1a / 1b
+
+| # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
+|---|---|---|---|
+| 1.1 | Parser: chuyển `split_ehsmt.py` vào `bid_core`, `block_id` ổn định | ⬜ | Đầu vào `project-docs/boc-tach-hsmt/`; đã chạy thử trên IB2600622367. Rủi ro: PyMuPDF là AGPL |
+| 1.2 | Trích yêu cầu bằng LLM | ⬜ | Cần 1.1, golden set |
+| 1.3 | Kiểm `quote` bằng code | ⬜ | |
+| 1.4 | Kiểm độ phủ tất định | ⬜ | |
+| 1.5 | Nhận diện phương pháp đánh giá | ⬜ | MVP chỉ kỹ thuật đạt/không đạt |
+| 1.6 | Trích bảng thông số, chuẩn hóa đơn vị | ⬜ | |
+| 1.7 | Cờ pháp lý / kiểm toán (nền: 8 bộ lọc của script) | ⬜ | 1b |
+| 1.8 | Bảng đáp ứng nháp (`TSKT_SO_SANH.xlsx`) | ⬜ | |
+| 1.9 | Kho năng lực tối thiểu (hồ sơ scan) | ⏳ | Người dùng gửi hồ sơ năng lực sau; 1b |
+| 1.10–1.16 | Rules engine, nhật ký, skill, đo cổng, HSMT sửa đổi, `msc_hsmt_download`, XLSX hai chiều | ⬜ | 1b |
+| 1.17 | Checklist nộp thầu 3 tầng | ⬜ | |
+| 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | 🔄 | Bản nháp làm tay ở `data/cau-hinh/` trên máy (không commit vì là nội dung HSDT). Có vài giả định tạm ghi trong file. Chờ người dùng duyệt rồi mới khóa; code dựng cây cấu hình chưa viết |
+| 1.19 | Thư viện cấu hình chuẩn hãng (3–5 model) | ⬜ | Catalogue ở `data/medical-data/` (không commit) |
+
+## Chờ người dùng
+
+- Duyệt bảng golden nháp IB2600622367 (0.10) và gán nhãn thêm 2 HSMT.
+- Làm baseline tay IB2600622133 (0.12); ghi HAR khi tải 1 bộ E-HSMT (0.11).
+- Chặn cổng 1234 trên Windows Firewall; tạo API key giới hạn 200 USD/tháng.
+- Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
+
+## Nhật ký
+
+- 01/12/2026: repo + CI; schema v0.2 theo quy chuẩn bóc tách; cấu hình chào dời lên GĐ1; quy tắc ưu tiên nguồn bằng chứng (pháp lý > hãng > NCC tự soạn); bản nháp cấu hình chào đầu tiên (lưu ở `data/`).
