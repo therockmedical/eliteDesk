@@ -6,7 +6,7 @@ import re
 import unicodedata
 
 _SPACE_RE = re.compile("[ \\t\\u00a0\\u2000-\\u200b\\u202f\\u205f\\u3000\\ufeff]+")
-_CTRL_RE = re.compile("[\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f\\u007f\\u00ad]")
+_CTRL_RE = re.compile("[\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f\\u007f\\u00ad\\ufffe\\uffff]")
 _NEWLINES = {"\r\n": "\n", "\r": "\n", chr(0x2028): "\n", chr(0x2029): "\n", chr(0x0B): "\n", chr(0x0C): "\n"}
 
 

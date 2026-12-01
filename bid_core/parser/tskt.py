@@ -30,7 +30,7 @@ _NUM_HEAD_RE = re.compile(r"^(?:\d{1,2}(?:\.\d{1,2}){0,3}\.?|[IVXLC]{1,6}\.|[A-Z
 _LOT_HEAD_RE = re.compile(r"^(?:Phần|Lô|PHẦN|LÔ)\s*(?:số\s*)?(?P<n>\d{1,3})\b\s*[:\.\-–—]?\s*(?P<name>.*)$")
 # "Phần 2. YÊU CẦU VỀ KỸ THUẬT", "Phần 1. Chỉ dẫn..." là phần của HSMT, không phải phần (lô)
 _HSMT_PART_RE = re.compile(r"(?:yêu cầu|chỉ dẫn|thủ tục|biểu mẫu|điều kiện|tiêu chuẩn|bảng dữ liệu)\b", re.IGNORECASE)
-_OP_RE = re.compile(r"≥|≤|>=|<=|>|<|±")
+_OP_RE = re.compile(r"≥|≤|>=|<=|(?<![-=])>|<(?![-=])|±")
 _GROUP_KEYS = (
     ("cau_hinh", re.compile(r"cấu hình", re.IGNORECASE)),
     ("dich_vu_bao_hanh", re.compile(r"bảo hành|bảo trì|dịch vụ|yêu cầu khác|điều kiện khác|giao hàng|đào tạo|thương mại", re.IGNORECASE)),
@@ -41,8 +41,10 @@ _GROUP_HEAD_RE = re.compile(
     r"^(?:các\s+)?(?:yêu cầu|thông số|đặc tính|tính năng|cấu hình|dịch vụ|điều kiện)\b[^:]{0,30}:?$", re.IGNORECASE
 )
 # Hàng tiêu đề bảng: có ít nhất một ô "nhãn cột" (STT, Nội dung...) và tổng ≥ 2 nhãn cột
-_TABLE_HEADER_STRONG = ("stt", "nội dung", "mã phần", "tên hàng hóa", "tên thiết bị", "danh mục", "số lượng", "đơn vị tính")
-_TABLE_HEADER_KEYS = _TABLE_HEADER_STRONG + ("yêu cầu kỹ thuật", "thông số kỹ thuật", "ghi chú", "đơn vị")
+_TABLE_HEADER_STRONG = ("stt", "nội dung", "mã phần", "mã hàng", "tên thương mại", "tên hàng hóa", "tên thiết bị", "danh mục", "số lượng", "đơn vị tính")
+_TABLE_HEADER_KEYS = _TABLE_HEADER_STRONG + (
+    "yêu cầu kỹ thuật", "thông số kỹ thuật", "ghi chú", "đơn vị", "đvt", "hãng", "xuất xứ", "quy cách", "yêu cầu về",
+)
 _CUSTOM_FORM_KEYS = (
     "tên nhà thầu", "tên và số ký hiệu hợp đồng", "đặc tính kỹ thuật trong e-hsdt", "nội dung e-hsdt",
     "người cam kết",
@@ -169,9 +171,9 @@ def parse_operator_and_value(text: str) -> tuple[str, str, str, str]:
         r"tối đa", val, re.IGNORECASE
     ):
         op = "<="
-    elif ">" in val:
+    elif re.search(r"(?<![-=])>", val):
         op = ">"
-    elif "<" in val:
+    elif re.search(r"<(?![-=])", val):
         op = "<"
     elif re.search(r"\d", val):
         op = "="
@@ -321,7 +323,12 @@ def extract_spec_rows(
     out: list[SpecRow] = []
     if doc.dinh_dang == "pdf":
         st = _State(doc.ten_file, lots)
-        for i, b in enumerate(doc.blocks):
+        # Phần trước hàng tiêu đề bảng thông số đầu tiên là giới thiệu/hướng dẫn mẫu: bỏ qua
+        start = next((i for i, b in enumerate(doc.blocks) if _is_table_header_row([b.van_ban])), -1) + 1
+        for i in range(start, len(doc.blocks)):
+            b = doc.blocks[i]
+            if _is_table_header_row([b.van_ban]):
+                continue
             nxt = doc.blocks[i + 1].van_ban if i + 1 < len(doc.blocks) else ""
             _emit(st, b, b.van_ban, doc, out, selected, nxt, loose=True)
         return out
@@ -331,12 +338,14 @@ def extract_spec_rows(
         for ti in sorted(spec_table_ids(doc)):
             rows = tables[ti]
             hr, spec_c, lot_c, name_c = _xlsx_header(rows)
+            code = "CHUNG"
             for ri in sorted(r for r in rows if r > hr):
                 cells = rows[ri]
+                m = LOT_CODE_RE.search(_cell_text(cells, lot_c))
+                if m:  # dòng phần (lô): các dòng mặt hàng bên dưới để trống mã phần → kế thừa
+                    code = m.group(0)
                 if spec_c not in cells:
                     continue
-                m = LOT_CODE_RE.search(_cell_text(cells, lot_c))
-                code = m.group(0) if m else "CHUNG"
                 if selected and code != "CHUNG" and code not in selected:
                     continue
                 b = cells[spec_c][0]
@@ -354,11 +363,15 @@ def extract_spec_rows(
         st = _State(doc.ten_file, lots)
         rows = tables[ti]
         ncols = max(max(r) for r in rows.values())
+        body_seq = [b for b in doc.blocks if b.bang == ti and (b.cot != 1 or ncols < 2)]
+        next_of = {b.block_id: body_seq[k + 1].van_ban for k, b in enumerate(body_seq[:-1])}
         for ri in sorted(rows):
             cells = rows[ri]
             texts = [" ".join(b.van_ban for b in cells[c]) for c in sorted(cells)]
             first_block = next(iter(cells[min(cells)]))
             if first_block.hang_tieu_de or _is_table_header_row(texts):
+                continue
+            if all(re.fullmatch(r"[\d\W]*", t) for t in texts):  # hàng đánh số cột "1 | 2 | 3"
                 continue
             nonempty = [t for t in texts if t]
             # Hàng gộp ngang / chỉ một ô có chữ trải cả hàng: tiêu đề (phần, nhóm, bộ phận)
@@ -386,9 +399,8 @@ def extract_spec_rows(
             body_cols = [c for c in sorted(cells) if c != 1] if ncols >= 2 else sorted(cells)
             if ncols == 2:
                 for c in body_cols:
-                    for k, b in enumerate(cells[c]):
-                        nxt = cells[c][k + 1].van_ban if k + 1 < len(cells[c]) else ""
-                        _emit(st, b, b.van_ban, doc, out, selected, nxt)
+                    for b in cells[c]:
+                        _emit(st, b, b.van_ban, doc, out, selected, next_of.get(b.block_id, ""))
             else:
                 body = [b for c in body_cols for b in cells[c]]
                 if not body:

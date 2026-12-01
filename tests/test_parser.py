@@ -373,3 +373,47 @@ def test_bo_chan_trang_co_so_trang_cung_dong():
 
     t = "Nội dung\nTài liệu được in từ Hệ thống e-GP tại địa chỉ https://muasamcong.mof.gov.vn 33"
     assert clean_page_text(t) == "Nội dung"
+
+
+def test_hoi_quy_lan_2(tmp_path):
+    import docx as _docx
+    import openpyxl as _ox
+
+    from bid_core.parser.models import Block, ParsedDocument
+
+    # "- X" ở một hàng, các dòng "+" con ở các hàng sau
+    d = _docx.Document()
+    lines = ["YÊU CẦU KỸ THUẬT", "- Bảng điều khiển và hiển thị", "+ Hiển thị: LED hoặc LCD", "+ Chức năng: kV, mAs",
+             "1 2 3", "- Cảnh báo ngưng thở"] + ["- Dòng: 1"] * 5
+    t = d.add_table(rows=len(lines), cols=2)
+    for i, ln in enumerate(lines):
+        t.rows[i].cells[0].text = str(i + 1)
+        t.rows[i].cells[1].text = ln
+    p = tmp_path / "cv.docx"
+    d.save(str(p))
+    rows = {r.nguyen_van: r for r in extract_spec_rows(parse_document(p, "CV"))}
+    assert "- Bảng điều khiển và hiển thị" not in rows and "1 2 3" not in rows
+    assert rows["+ Hiển thị: LED hoặc LCD"].bo_phan == "Bảng điều khiển và hiển thị"
+    assert rows["- Cảnh báo ngưng thở"].bo_phan == "Bảng điều khiển và hiển thị"  # "- X" không có "+" theo sau
+
+    # Excel: mã phần chỉ ghi ở dòng phần (lô), dòng mặt hàng kế thừa
+    wb = _ox.Workbook()
+    ws = wb.active
+    ws.append(["STT", "Mã hàng", "Tên hàng hóa", "Mã phần lô", "Yêu cầu kỹ thuật của E-HSMT"])
+    ws.append([1, "H5001", "Lô 1", "PP2600481358", None])
+    ws.append([None, "H5001.01", "Chất kiểm chứng mức 1", None, "≥ 1 tháng"])
+    ws.append([None, "H5001.02", "Chất kiểm chứng mức 2", None, "≥ 1 tháng"])
+    ws.append([2, "H5002", "Đầu côn", "PP2600481359", "Dung tích 200 µl"])
+    px = tmp_path / "pl.xlsx"
+    wb.save(str(px))
+    assert [r.lot_code for r in extract_spec_rows(parse_document(px, "CV2"))] == [
+        "PP2600481358", "PP2600481358", "PP2600481359"]
+
+    # PDF: bỏ phần trước hàng tiêu đề bảng; "->" không phải toán tử
+    doc = ParsedDocument(ma="CV", ten_file="cv.pdf", duong_dan="cv.pdf", sha256="x", dinh_dang="pdf", vai_tro="chuong_5")
+    texts = ["- Hình thức lựa chọn nhà thầu: Đấu thầu rộng rãi", "- Ví dụ: ≥ 1920x1080p Độ phân giải",
+             "STT Danh mục hàng hóa Yêu cầu về cấu hình Đơn vị tính", "- Chất liệu: thép", "- Ghi -> theo mẫu"]
+    doc.blocks = [Block(block_id=f"CV:1.{i}", loai="doan", van_ban=t, trang=1) for i, t in enumerate(texts, 1)]
+    got = extract_spec_rows(doc)
+    assert [r.nguyen_van for r in got] == ["- Chất liệu: thép", "- Ghi -> theo mẫu"]
+    assert got[1].toan_tu == "co"
