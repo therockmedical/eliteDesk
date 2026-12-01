@@ -33,3 +33,4 @@ extend-exclude = ["vendor", "project-docs"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
