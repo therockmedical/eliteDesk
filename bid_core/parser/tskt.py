@@ -30,6 +30,7 @@ _NUM_HEAD_RE = re.compile(r"^(?:\d{1,2}(?:\.\d{1,2}){0,3}\.?|[IVXLC]{1,6}\.|[A-Z
 _LOT_HEAD_RE = re.compile(r"^(?:Phần|Lô|PHẦN|LÔ)\s*(?:số\s*)?(?P<n>\d{1,3})\b\s*[:\.\-–—]?\s*(?P<name>.*)$")
 # "Phần 2. YÊU CẦU VỀ KỸ THUẬT", "Phần 1. Chỉ dẫn..." là phần của HSMT, không phải phần (lô)
 _HSMT_PART_RE = re.compile(r"(?:yêu cầu|chỉ dẫn|thủ tục|biểu mẫu|điều kiện|tiêu chuẩn|bảng dữ liệu)\b", re.IGNORECASE)
+_INLINE_BULLET_RE = re.compile(r"\s(?=[\-\+•]\s+[A-ZĐÀ-Ỹ])")
 _OP_RE = re.compile(r"≥|≤|>=|<=|(?<![-=])>|<(?![-=])|±")
 _GROUP_KEYS = (
     ("cau_hinh", re.compile(r"cấu hình", re.IGNORECASE)),
@@ -215,7 +216,7 @@ def _is_table_header_row(texts: list[str]) -> bool:
     cells = [t.lower().strip() for t in texts if t]
     strong = any(c == k or c.startswith(k + " ") for c in cells for k in _TABLE_HEADER_STRONG)
     hits = sum(1 for k in _TABLE_HEADER_KEYS if k in joined)
-    return strong and hits >= 2 and not _OP_RE.search(joined) and len(joined) < 200
+    return strong and hits >= 2 and not _OP_RE.search(joined) and len(joined) < 400
 
 
 def _tables(doc: ParsedDocument) -> dict[int, dict[int, dict[int, list[Block]]]]:
@@ -330,7 +331,10 @@ def extract_spec_rows(
             if _is_table_header_row([b.van_ban]):
                 continue
             nxt = doc.blocks[i + 1].van_ban if i + 1 < len(doc.blocks) else ""
-            _emit(st, b, b.van_ban, doc, out, selected, nxt, loose=True)
+            # ô bảng PDF bị dàn thành một dòng: "- A ... - B ..." → tách từng gạch đầu dòng
+            for piece in _INLINE_BULLET_RE.split(b.van_ban):
+                if piece.strip():
+                    _emit(st, b, piece.strip(), doc, out, selected, nxt, loose=True)
         return out
 
     tables = _tables(doc)

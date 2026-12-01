@@ -417,3 +417,13 @@ def test_hoi_quy_lan_2(tmp_path):
     got = extract_spec_rows(doc)
     assert [r.nguyen_van for r in got] == ["- Chất liệu: thép", "- Ghi -> theo mẫu"]
     assert got[1].toan_tu == "co"
+
+
+def test_pdf_tach_gach_dau_dong_trong_mot_khoi():
+    from bid_core.parser.models import Block, ParsedDocument
+
+    doc = ParsedDocument(ma="CV", ten_file="cv.pdf", duong_dan="cv.pdf", sha256="x", dinh_dang="pdf", vai_tro="chuong_5")
+    doc.blocks = [Block(block_id="CV:5.3", loai="doan", trang=5,
+                        van_ban="- Kết hợp với sò đánh bóng - Sợi cước y tế dẻo, đàn hồi - Đường kính 2-3 mm")]
+    got = [r.nguyen_van for r in extract_spec_rows(doc)]
+    assert got == ["- Kết hợp với sò đánh bóng", "- Sợi cước y tế dẻo, đàn hồi", "- Đường kính 2-3 mm"]
