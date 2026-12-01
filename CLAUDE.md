@@ -45,6 +45,7 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 6. **Thuật ngữ:** "chủ đầu tư" cho lựa chọn nhà thầu; "bên mời thầu" chỉ còn cho lựa chọn nhà đầu tư (Luật 90/2025).
 7. **Bằng chứng trống thì ghi "chưa có bằng chứng"**, không để LLM viết thay.
 8. **Cấu hình chào có phiên bản và được khóa bằng mã băm**; sửa sau khi khóa tạo phiên bản mới kèm bảng khác biệt.
+9. **Ưu tiên nguồn bằng chứng: pháp lý > hãng > nhà cung cấp tự soạn** (giấy lưu hành, CO/CQ, chứng chỉ > catalogue/HDSD hãng > báo giá, bảng tự soạn). Dòng chỉ có báo giá là bằng chứng chưa đủ; hai nguồn lệch nhau thì gắn cờ, không tự chọn. Tài liệu tải từ mạng ghi URL + ngày tải (spec 3.4.1.2).
 
 ## Dữ liệu và bảo mật
 

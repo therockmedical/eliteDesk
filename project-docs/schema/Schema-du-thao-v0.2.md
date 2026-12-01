@@ -23,6 +23,10 @@ Kèm theo: `hsmt_extract.schema.json` (JSON mà LLM phải trả về), `bid.sql
 - Nhật ký chỉ ghi thêm.
 - Cấu hình đã khóa không sửa được.
 
+## Nguồn bằng chứng (bổ sung 01/12/2026)
+
+Mỗi phần tử `bang_chung` có `loai_nguon`: `phap_ly` (giấy lưu hành, CO/CQ, chứng chỉ) > `hang` (catalogue, datasheet, HDSD) > `ncc_tu_soan` (báo giá, bảng tự soạn). Dòng chỉ có `ncc_tu_soan` thì trạng thái bằng chứng là chưa đủ. Nguồn tải từ mạng ghi `url` và `ngay_tai`. Hai nguồn lệch nhau thì gắn cờ cần xem (spec 3.4.1.2).
+
 ## Lớp dữ liệu (giữ như v0.1)
 
 Tài liệu và khối (`block_id`) → yêu cầu (có `quote`) → thông số → cờ pháp lý → dòng bảng đáp ứng; thêm checklist và cấu hình. LLM không điền trạng thái `quote`, trạng thái bằng chứng, kết quả đáp ứng.
