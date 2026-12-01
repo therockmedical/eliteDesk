@@ -1,0 +1,73 @@
+# CLAUDE.md — AI hỗ trợ đấu thầu thiết bị y tế
+
+Trả lời và viết tài liệu bằng **tiếng Việt**. Tên biến, hàm, file: tiếng Anh hoặc tiếng Việt không dấu (`snake_case`).
+
+## Dự án là gì
+
+Hệ thống AI giúp **nhà thầu thiết bị y tế** đọc HSMT, lập và rà soát HSDT cho gói **đấu thầu rộng rãi qua mạng, một giai đoạn một túi**. Mọi đầu ra là **bản dự thảo**; người duyệt và ký cuối cùng.
+
+Hiện trạng (01/12/2026): **chưa có mã**, mới có tài liệu. Đang ở giai đoạn 0 của plan.
+
+## Tài liệu (đọc trước khi làm)
+
+| File | Nội dung |
+|---|---|
+| `project-docs/y-tuong-ai-dau-thau-lightrag-v2.10.md` | Spec hiện hành (thiết kế, luồng 0–3, mô-đun thiết bị y tế, rủi ro) |
+| `project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md` | Plan hiện hành: 6 giai đoạn, hạng mục, cổng đo, golden set |
+| `project-docs/docs-reverse-egp-agent/` | Báo cáo về VNeGP Client Agent (ký số, tải/upload hồ sơ trên muasamcong); chỉ có ở máy người dùng, không commit |
+
+Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyết định thiết kế. Có quyết định mới thì sửa tài liệu, ghi vào lịch sử phiên bản.
+
+## Kiến trúc
+
+- **Lõi Python thuần** (`bid_core/`): parser, trích xuất, so sánh cấu hình, rules engine, exporter. Chạy được bằng CLI và pytest, không cần Claude Code.
+- **MCP server `sidecar-doc`** (`mcp_server/`): wrapper mỏng bọc lõi thành các nhóm công cụ `msc_*`, `law_*`, `hsmt_*`, `cap_*`, `med_*`, `rules_*`, `export_*`.
+- **Skill** `bid-assistant` (`SKILL.md` ngắn; chi tiết ở `references/`; việc tất định ở `scripts/`). Skill con: `hsmt-analyze`, `hsdt-review`, `hsdt-draft`, `tbyt-config`, `bid-pdca`.
+- **Nguồn ngoài** (submodule trong `vendor/`, ghim commit):
+  - `phongsun01/msc`: tra TBMT/KHLCNT, giá, biên bản mở thầu, kết quả trên muasamcong (cần đăng nhập, dùng API nội bộ).
+  - `phongsun01/law-wiki-bidding-v2`: nguồn luật có trạng thái hiệu lực (đã đối chiếu commit `9fff129`).
+- **Lưu trữ:** SQLite (gói thầu, kho năng lực, cấu hình, nhật ký đối chiếu).
+- **LightRAG:** chỉ cho tri thức nền, **hoãn đến giai đoạn 2** và chỉ dùng nếu phép thử truy xuất thắng FTS5 + embedding.
+- Sau lõi: artifact trực quan; sau cùng app Tauri `eliteDesk` (chỉ khi qua cổng 3).
+
+## Quy tắc bắt buộc
+
+1. **Không dùng RAG để đọc HSMT của gói đang làm.** LLM đọc toàn văn theo chương/mục.
+2. **Mọi dòng trích xuất có `block_id` + `quote`**; `quote` được kiểm bằng code (khớp mờ ≥ 0,95). Không khớp → `needs_review`, không bao giờ trình như đã kiểm.
+3. **LLM không tự tính số.** Đạt/không đạt năng lực, ngưỡng, ΔG, ưu đãi, bảo đảm dự thầu do rules engine quyết định.
+4. **Cờ pháp lý là cờ, không phải kết luận**; mỗi cờ có mức (chặn / cần xem / tham khảo) và trích dẫn Điều/khoản từ `law_*`.
+5. **Tra luật đi thẳng vào file Điều** (`law_get_article`, `law_check_status`), không qua RAG. Luôn kiểm trạng thái hiệu lực theo từng Điều (ví dụ NĐ 349/2026 sửa nhiều Điều NĐ 214/2025).
+6. **Thuật ngữ:** "chủ đầu tư" cho lựa chọn nhà thầu; "bên mời thầu" chỉ còn cho lựa chọn nhà đầu tư (Luật 90/2025).
+7. **Bằng chứng trống thì ghi "chưa có bằng chứng"**, không để LLM viết thay.
+8. **Cấu hình chào có phiên bản và được khóa bằng mã băm**; sửa sau khi khóa tạo phiên bản mới kèm bảng khác biệt.
+
+## Dữ liệu và bảo mật
+
+- `data/` (hồ sơ năng lực, HSDT, cấu hình nội bộ) **không commit, không đưa lên nơi chia sẻ**. HSMT là tài liệu công khai, dùng được cho golden set.
+- Chỉ gửi lên API LLM dữ liệu đã ẩn danh; hồ sơ nhân sự là dữ liệu cá nhân (Luật 91/2025/QH15). HSDT là thông tin mật trước mở thầu.
+- **Không ghi token, cookie, PIN vào log, file hay commit.** API key lưu ở Credential Manager hoặc biến môi trường.
+- Dịch vụ cục bộ chỉ nghe `127.0.0.1` (không `0.0.0.0`) hoặc có khóa truy cập; áp dụng cho `msc_token_service`.
+- **VNeGP Client Agent (cổng 1234):** không gọi API của agent bằng cách giả header `Origin`, không gọi các endpoint ký số, không giải mã hay vá phần mềm. Tải HSMT đi qua phiên trình duyệt/Playwright của người dùng; **đã chốt (01/12/2026): hệ thống không tự upload, không tự nộp HSDT và không tự ký số**: chỉ chuẩn bị gói nộp, người dùng tự upload, cắm token, nhập PIN và ký trên trang muasamcong.
+
+## Đo và kiểm thử
+
+- Golden set ở `eval/golden/` phải có trước khi viết bước trích xuất. `eval/run.py` so kết quả với nhãn và ghi điểm theo commit.
+- Chạy lại golden set mỗi lần sửa prompt, schema, luật, model, hoặc khi law-wiki có văn bản mới.
+- Ghim model và phiên bản prompt; log token và chi phí cho từng HSMT.
+- Cổng MVP (cuối 1b): xem bảng cổng trong plan v1.1. Mọi trường hợp sót yêu cầu bắt buộc đều phân tích nguyên nhân.
+
+## Lệnh
+
+```bash
+pip install -e ".[dev,mcp]"     # cài (Python ≥ 3.11)
+pytest -q                       # test
+ruff check .                    # lint
+bid init-db data/bid.sqlite3    # tạo CSDL theo schema
+python -m mcp_server.server     # MCP server sidecar-doc (stdio)
+```
+
+`eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT/` (không commit).
+
+## Câu hỏi còn mở (đừng tự giả định khác)
+
+Đã chốt (01/12/2026): **chế độ B (nhà thầu)** trước; 1 người phát triển 20–25 giờ/tuần, người dùng 4–6 giờ/tuần gán nhãn; ngân sách API 200 USD/tháng; MVP chỉ xử lý kỹ thuật đạt/không đạt (chấm điểm để sau cổng 3); HSMT đầu vào là DOCX hoặc PDF có lớp chữ (chưa làm OCR HSMT); không tự upload, không tự ký HSDT. HSMT mẫu ở `HSMT/<mã IB>/`; hồ sơ năng lực là bản scan (người dùng gửi sau, để ở `data/`). Gán nhãn golden set trên `project-docs/Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`. Chưa chốt: có được gửi PR vào repo `msc` và law-wiki không (nếu chưa, dùng patch tạm trong repo này).

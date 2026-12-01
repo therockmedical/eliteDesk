@@ -1,0 +1,30 @@
+[project]
+name = "bid-assistant"
+version = "0.0.1"
+description = "AI hỗ trợ đấu thầu thiết bị y tế: lõi Python + MCP server"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.9,<2"]
+dev = ["pytest>=8", "ruff>=0.6", "jsonschema>=4.22"]
+
+[project.scripts]
+bid = "bid_core.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["bid_core", "mcp_server"]
+
+[tool.setuptools.package-data]
+bid_core = ["schema.sql"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

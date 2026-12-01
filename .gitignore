@@ -1,0 +1,26 @@
+# Dữ liệu nội bộ: KHÔNG commit (hồ sơ năng lực, HSDT, cấu hình nội bộ)
+data/*
+!data/.gitkeep
+# HSMT tải về để ở thư mục riêng, không đưa vào repo
+HSMT/
+# Báo cáo agent eGP có thông tin máy và mã nhà thầu: chỉ để local
+project-docs/docs-reverse-egp-agent/
+# Bản gốc tài liệu cũ chỉ để local
+project-docs/Ban-sua-plan-*.md
+project-docs/Kế hoạch triển khai*.md
+project-docs/Mau-gan-nhan-golden-set-HSMT.xlsx
+# Bí mật
+.env
+*.key
+*.pem
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+*.sqlite3
+*.db
+~$*.xlsx
