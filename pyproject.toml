@@ -25,6 +25,7 @@ bid_core = ["schema.sql"]
 [tool.ruff]
 line-length = 110
 target-version = "py311"
+extend-exclude = ["vendor"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

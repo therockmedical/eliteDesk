@@ -1,0 +1,6 @@
+[submodule "vendor/msc"]
+	path = vendor/msc
+	url = https://github.com/phongsun01/msc
+[submodule "vendor/law-wiki-bidding-v2"]
+	path = vendor/law-wiki-bidding-v2
+	url = https://github.com/phongsun01/law-wiki-bidding-v2
