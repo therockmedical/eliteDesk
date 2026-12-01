@@ -2,6 +2,8 @@
 
 > Phiên bản: 2.10 (01/12/2026): bổ sung tải E-HSMT và chuẩn bị nộp E-HSDT dựa trên báo cáo VNeGP Client Agent; lịch sử các phiên bản trước ở Phụ lục cuối tài liệu.
 > Trạng thái: Ý tưởng / thiết kế sơ bộ, chưa triển khai
+> Bổ sung 01/12/2026 (vẫn bản 2.10): thứ tự ưu tiên nguồn bằng chứng pháp lý > hãng > nhà cung cấp tự soạn (mục 3.4.1.2).
+>
 > Ghi chú bản 2.10: (1) thêm mục 3.0.1 tải E-HSMT, đọc biên nhận nộp thầu, chuẩn bị gói nộp E-HSDT, ranh giới không tự upload/không tự ký, lưu ý bảo mật VNeGP Client Agent; (2) thêm `msc_hsmt_download`, `msc_hsdt_prepare` vào mục 9.1; (3) thêm 3 rủi ro ở mục 10; **đã chốt: hệ thống không tự upload, không tự ký E-HSDT**; (4) cập nhật câu hỏi 14 (mục 13); (5) lộ trình chi tiết chuyển sang plan v1.1 (`Ke-hoach-trien-khai-AI-dau-thau-v1.1.md`), mục 11 giữ làm tóm tắt.
 
 ---
@@ -202,6 +204,8 @@ Danh mục ví dụ cho một hệ thống nội soi (chỉ để minh họa; da
 | **Yêu cầu** | Chương kỹ thuật, bảng thông số, phụ lục của HSMT | Mỗi dòng ghi nguồn chương/mục/trang |
 | **Chào** | HSDT của nhà thầu | Phải ghi đúng model, hãng, nước sản xuất, số lượng; có `delta` so với cấu hình chuẩn hãng |
 | **Hợp đồng/bàn giao** | Hợp đồng ký, biên bản nghiệm thu | Là mốc để đối chiếu khi thay thế hàng hóa trong thực hiện hợp đồng |
+
+**Thứ tự ưu tiên nguồn bằng chứng (chốt 01/12/2026).** Khi các nguồn ghi khác nhau cho cùng một thông tin (số lưu hành, phân loại, model, xuất xứ, thông số), lấy theo thứ tự: (1) **tài liệu pháp lý** do cơ quan nhà nước hoặc tổ chức chứng nhận cấp (giấy chứng nhận đăng ký lưu hành, giấy phép nhập khẩu, kết quả phân loại, CO/CQ, chứng chỉ ISO/CE/FDA); (2) **tài liệu của hãng** (catalogue, datasheet, hướng dẫn sử dụng, thư xác nhận của hãng); (3) **tài liệu do nhà cung cấp/nhà thầu tự soạn** (báo giá, bảng thông tin hàng hóa, bảng so sánh). Nguồn bậc 3 chỉ dùng để gợi ý; dòng nào chỉ có nguồn bậc 3 thì trạng thái bằng chứng là "chưa đủ", không được trình như đã có bằng chứng. Khi hai nguồn lệch nhau, code ghi cờ "cần xem" kèm cả hai giá trị, không tự chọn giá trị có lợi. Tài liệu tải từ Internet ghi kèm URL và ngày tải.
 
 Khi nhà thầu đề nghị thay hàng hóa có phiên bản hoặc năm sản xuất mới hơn trong lúc thực hiện hợp đồng, khoản 27 Điều 140 NĐ 214/2025 cho chủ đầu tư chấp thuận nếu đủ các điều kiện: nhà thầu thông báo bằng văn bản; cùng hãng sản xuất và cùng xuất xứ; tính năng kỹ thuật, cấu hình, thông số và yêu cầu kỹ thuật khác tương đương hoặc tốt hơn; phù hợp nhu cầu sử dụng; đơn giá không vượt đơn giá trong hợp đồng. Mô-đun có thể kiểm tra từng điều kiện này theo bảng cấu hình hợp đồng và bảng cấu hình thay thế, kết quả vẫn do chủ đầu tư quyết định.
 

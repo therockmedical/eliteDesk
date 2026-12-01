@@ -89,7 +89,7 @@ CREATE TABLE dong_dap_ung (
   id TEXT PRIMARY KEY, yeu_cau_id TEXT NOT NULL UNIQUE REFERENCES yeu_cau,
   stt_hsmt TEXT, gia_tri_yeu_cau TEXT,
   gia_tri_chao TEXT, hang TEXT, model TEXT,
-  bang_chung TEXT,                  -- JSON [{file, trang, sha256}]
+  bang_chung TEXT,                  -- JSON [{file, trang, sha256, loai_nguon: phap_ly|hang|ncc_tu_soan, url?, ngay_tai?}]
   vi_tri_hsdt TEXT,
   ket_qua TEXT CHECK (ket_qua IN ('dap_ung','khong_dap_ung','chap_nhan_duoc','khong_ap_dung','can_lam_ro')),
   co TEXT, ghi_chu TEXT,
@@ -116,7 +116,7 @@ CREATE TABLE dong_cau_hinh (       -- spec 3.4.1.5; một cây cấu hình cho m
   tieu_chuan TEXT,                  -- JSON
   so_luu_hanh TEXT, phan_loai TEXT CHECK (phan_loai IN ('A','B','C','D') OR phan_loai IS NULL),
   uu_dai TEXT, cong_khai_gia TEXT,
-  bang_chung TEXT,                  -- JSON [{file, trang, sha256}]
+  bang_chung TEXT,                  -- JSON [{file, trang, sha256, loai_nguon: phap_ly|hang|ncc_tu_soan, url?, ngay_tai?}]
   nguon TEXT, delta TEXT,
   yeu_cau_id TEXT REFERENCES yeu_cau, -- dòng HSMT mà dòng cấu hình đáp ứng (giai đoạn 'chao')
   xac_nhan_boi TEXT, xac_nhan_luc TEXT,
