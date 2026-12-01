@@ -16,6 +16,8 @@ Hiện trạng (01/12/2026): mới có khung repo (hạng mục 0.1). Đang ở 
 |---|---|
 | `project-docs/y-tuong-ai-dau-thau-lightrag-v2.10.md` | Spec hiện hành (thiết kế, luồng 0–3, mô-đun thiết bị y tế, rủi ro) |
 | `project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md` | Plan hiện hành: 6 giai đoạn, hạng mục, cổng đo, golden set |
+| `project-docs/schema/Schema-du-thao-v0.2.md` | Schema dữ liệu đã chốt (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình) |
+| `project-docs/boc-tach-hsmt/` | Quy chuẩn chia 6 chunk E-HSMT + `split_ehsmt.py` (nền cho parser 1.1 và bộ cờ 1.7) |
 | `project-docs/docs-reverse-egp-agent/` | Báo cáo về VNeGP Client Agent (ký số, tải/upload hồ sơ trên muasamcong); chỉ có ở máy người dùng, không commit |
 
 Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyết định thiết kế. Có quyết định mới thì sửa tài liệu, ghi vào lịch sử phiên bản.
@@ -73,4 +75,4 @@ python -m mcp_server.server     # MCP server sidecar-doc (stdio)
 
 ## Câu hỏi còn mở (đừng tự giả định khác)
 
-Đã chốt (01/12/2026): **chế độ B (nhà thầu)** trước; 1 người phát triển 20–25 giờ/tuần, người dùng 4–6 giờ/tuần gán nhãn; ngân sách API 200 USD/tháng; MVP chỉ xử lý kỹ thuật đạt/không đạt (chấm điểm để sau cổng 3); HSMT đầu vào là DOCX hoặc PDF có lớp chữ (chưa làm OCR HSMT); không tự upload, không tự ký HSDT. HSMT mẫu ở `HSMT/<mã IB>/`; hồ sơ năng lực là bản scan (người dùng gửi sau, để ở `data/`). Gán nhãn golden set trên `project-docs/Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`. Chưa chốt: có được gửi PR vào repo `msc` và law-wiki không (nếu chưa, dùng patch tạm trong repo này).
+Đã chốt (01/12/2026): **chế độ B (nhà thầu)** trước; 1 người phát triển 20–25 giờ/tuần, người dùng 4–6 giờ/tuần gán nhãn; ngân sách API 200 USD/tháng; MVP chỉ xử lý kỹ thuật đạt/không đạt (chấm điểm để sau cổng 3); bảng cấu hình chào làm từ giai đoạn 1 (1.18); HSMT đầu vào là DOCX hoặc PDF có lớp chữ (chưa làm OCR HSMT); không tự upload, không tự ký HSDT. HSMT mẫu ở `HSMT/<mã IB>/`; hồ sơ năng lực là bản scan (người dùng gửi sau, để ở `data/`). Gán nhãn golden set trên `project-docs/Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`. Chưa chốt: có được gửi PR vào repo `msc` và law-wiki không (nếu chưa, dùng patch tạm trong repo này).

@@ -72,3 +72,21 @@ def test_json_schema_hop_le():
         ],
     }
     jsonschema.validate(ok, schema)
+
+
+def test_cau_hinh_da_khoa_khong_sua_duoc(db):
+    db.execute(
+        "INSERT INTO dong_cau_hinh(id, ma_tbmt, giai_doan, ten_goc, khoa_luc) "
+        "VALUES ('c1', 'IB2600622367', 'chao', 'Máy X-quang', datetime('now'))"
+    )
+    with pytest.raises(sqlite3.IntegrityError):
+        db.execute("UPDATE dong_cau_hinh SET model = 'X' WHERE id = 'c1'")
+
+
+def test_checklist_tang_hop_le(db):
+    db.execute(
+        "INSERT INTO checklist_nop_thau(id, ma_tbmt, tang, hang_muc) "
+        "VALUES ('k1', 'IB2600622367', 'C_loai_thang', 'Mẫu 10B ghi rõ ký mã hiệu, hãng, xuất xứ')"
+    )
+    with pytest.raises(sqlite3.IntegrityError):
+        db.execute("INSERT INTO checklist_nop_thau(id, ma_tbmt, tang, hang_muc) VALUES ('k2', 'IB2600622367', 'D', 'x')")
