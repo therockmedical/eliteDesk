@@ -6,7 +6,9 @@ Trả lời và viết tài liệu bằng **tiếng Việt**. Tên biến, hàm,
 
 Hệ thống AI giúp **nhà thầu thiết bị y tế** đọc HSMT, lập và rà soát HSDT cho gói **đấu thầu rộng rãi qua mạng, một giai đoạn một túi**. Mọi đầu ra là **bản dự thảo**; người duyệt và ký cuối cùng.
 
-Hiện trạng (01/12/2026): **chưa có mã**, mới có tài liệu. Đang ở giai đoạn 0 của plan.
+Repo GitHub: `therockmedical/eliteDesk` (private). Lõi Python tên gói `bid_core`, skill `bid-assistant`; app Tauri `eliteDesk` sau này đặt ở `app/` trong cùng repo.
+
+Hiện trạng (01/12/2026): mới có khung repo (hạng mục 0.1). Đang ở giai đoạn 0 của plan.
 
 ## Tài liệu (đọc trước khi làm)
 
