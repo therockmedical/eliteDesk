@@ -17,7 +17,7 @@ mcp = FastMCP("sidecar-doc")
 @mcp.tool()
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
-    return {"version": __version__, "tools": ["bid_status", "law_get_article", "law_check_status", "law_verify_quote"]}
+    return {"version": __version__, "tools": ["bid_status", "hsmt_parse", "law_get_article", "law_check_status", "law_verify_quote"]}
 
 
 @mcp.tool()
@@ -39,6 +39,21 @@ def law_check_status(van_ban: str, dieu: str, khoan: str | None = None, ngay: st
 def law_verify_quote(van_ban: str, dieu: str, quote: str, khoan: str | None = None, diem: str | None = None) -> dict:
     """Kiểm một trích dẫn có đúng nguyên văn Điều/khoản không (khớp mờ >= 0,95, xét cả nội dung sửa đổi)."""
     return tra_cuu.verify_quote(van_ban, dieu, quote, khoan, diem)
+
+
+
+@mcp.tool()
+def hsmt_parse(pkg_dir: str, lots: list[str] | None = None) -> dict:
+    """Đọc một bộ E-HSMT (PDF webform + File_IB*.zip): ghi khối có block_id, 6 chunk, TSKT thô vào
+    <pkg_dir>/_parsed và trả tóm tắt (bản đồ trang, phần/lô, tài liệu, cảnh báo, ví dụ "cần OCR")."""
+    from pathlib import Path
+
+    from bid_core.parser import parse_package, write_outputs
+
+    out = Path(pkg_dir) / "_parsed"
+    pkg = parse_package(Path(pkg_dir), out, lots or [])
+    write_outputs(pkg, out)
+    return {**pkg.summary(), "thu_muc_ket_qua": str(out)}
 
 
 def main() -> None:
