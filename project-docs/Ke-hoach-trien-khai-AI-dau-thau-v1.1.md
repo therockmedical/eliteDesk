@@ -2,6 +2,8 @@
 
 01/12/2026 · @KIEN DAO
 
+> v1.2 (01/12/2026, chiều): (1) parser và bộ cờ ban đầu dựa trên `project-docs/boc-tach-hsmt` (`split_ehsmt.py` + quy chuẩn chia 6 chunk, 8 bộ lọc kiểm toán, `TSKT_SO_SANH.xlsx`); (2) schema v0.2 khớp quy chuẩn đó; (3) **bảng cấu hình chào làm ngay từ giai đoạn 1** (1.18, 1.19), thư viện đầy đủ và so sánh tự động vẫn ở giai đoạn 2; (4) thêm checklist nộp thầu 3 tầng (1.17).
+>
 > v1.1 (01/12/2026): áp góp ý trong `Ban-sua-plan-AI-dau-thau-du-thao-2026-11-30.md` (xem mục cuối "Góp ý đã áp và chưa áp"); thêm hạng mục tải HSMT và chuẩn bị gói nộp HSDT dựa trên báo cáo VNeGP Client Agent (0.11, 1.15, 3.5). Cập nhật cùng ngày: **đã chốt** giới hạn không tự upload, không tự ký; dùng bảng tính gán nhãn `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`; chốt 5 câu đầu (chế độ B, nhân lực, HSMT, dữ liệu năng lực dạng scan, ngân sách API 200 USD/tháng); MVP chỉ xử lý kỹ thuật đạt/không đạt, chấm điểm kỹ thuật dời sau cổng 3; golden set không đòi bản scan. Bản v1.0 (30/11/2026) giữ nguyên ở file `Kế hoạch triển khai AI đấu thầu thiết bị y tế.md`.
 
 ## Tóm tắt
@@ -71,19 +73,19 @@ Hạng mục 0.4, 0.8, 0.9, 0.11, 0.12 không phụ thuộc nhau nên chạy son
 
 | Mã | Hạng mục | Phụ thuộc | Xong khi |
 | --- | --- | --- | --- |
-| 1.1 | Parser: Docling cho DOCX và PDF có lớp chữ (phần lớn HSMT hiện nay), chuẩn hóa NFC, chia chương/mục/bảng, gán `block_id` | 0.9 | Bảng thông số trên 3 HSMT golden giữ đúng hàng, cột, ô gộp; lỗi ký tự ≤ 1%. PDF không có lớp chữ thì báo \"cần OCR\" và dừng (OCR HSMT để sau, khi có bản scan) |
+| 1.1 | Parser: **chuyển `project-docs/boc-tach-hsmt/split_ehsmt.py` vào `bid_core`** (đã chạy thử trên IB2600622367: PDF 160 trang → 6 chunk, 9 cảnh báo, 132 dòng TSKT thô). Bổ sung: gán `block_id` ổn định, chuẩn hóa NFC, lưu offset cho bước kiểm `quote`, test hồi quy trên 4 HSMT; DOCX đọc bằng python-docx như script | 0.9 | 4 HSMT đã có chạy hết, đúng bản đồ trang và đủ file đính kèm (kể cả `.rar` của IB2600610309); bảng thông số giữ đúng hàng, cột. PDF không có lớp chữ thì báo "cần OCR" |
 | 1.2 | Trích yêu cầu bằng LLM đọc toàn văn từng phần → JSON theo schema; mỗi yêu cầu một dòng, có `block_id + quote`; prompt caching | 1.1 | Chạy được trên 3 HSMT golden |
 | 1.3 | Kiểm `quote` bằng code (chuẩn hóa, khớp mờ ≥ 0,95, lưu offset); dưới ngưỡng → `needs_review` | 1.2 | 100% dòng được kiểm; tỷ lệ `needs_review` được báo cáo |
-| 1.4 | Kiểm độ phủ tất định: câu có từ khóa bắt buộc hoặc toán tử số mà chưa gắn yêu cầu nào → hàng đợi duyệt | 1.2 | Trên golden set không yêu cầu bắt buộc nào lọt qua cả LLM lẫn bước này |
+| 1.4 | Kiểm độ phủ tất định: câu có từ khóa bắt buộc hoặc toán tử số mà chưa gắn yêu cầu nào → hàng đợi duyệt; **dùng thêm các dòng TSKT do regex của script bóc ra làm lưới đối chiếu** với kết quả LLM | 1.2 | Trên golden set không yêu cầu bắt buộc nào lọt qua cả LLM lẫn bước này |
 | 1.5 | Nhận diện hình thức, phương thức, phương pháp giá (giá thấp nhất / giá đánh giá) và cách đánh giá kỹ thuật; cờ nếu dùng phương pháp bị loại. **MVP chỉ xử lý kỹ thuật đạt/không đạt**: gặp HSMT chấm điểm kỹ thuật thì báo "ngoài phạm vi, làm tay phần chấm điểm" | 1.2 | Đúng trên 3/3 HSMT golden |
 | 1.6 | Trích bảng cấu hình và thông số `{tham số, toán tử, giá trị, đơn vị, điều kiện đo, loại tiêu chí}`; chuẩn hóa đơn vị bằng `pint` + bảng đơn vị y tế | 1.2 | Dòng thông số trích sai ≤ 5% |
-| 1.8 | Bảng đáp ứng nháp (yêu cầu, loại tiêu chí, nguồn); kiểm giới hạn 30% "chấp nhận được"; xuất XLSX theo mẫu HSMT nếu có | 1.5, 1.6 | Bạn dùng được bảng mà không phải nhập lại yêu cầu |
+| 1.8 | Bảng đáp ứng nháp: HSMT có mẫu (ví dụ Mẫu 21C) thì xuất đúng mẫu; không có thì xuất **`TSKT_SO_SANH.xlsx`** theo quy chuẩn (sheet Checklist_NopThau, Audit_LamRo_HSMT, TSKT_SoSanh 12 cột); kiểm giới hạn 30% "chấp nhận được" | 1.5, 1.6 | Bạn dùng được bảng mà không phải nhập lại yêu cầu |
 
 ## Giai đoạn 1b: hoàn thiện giai đoạn 1 (T9–T12)
 
 | Mã | Hạng mục | Phụ thuộc | Xong khi |
 | --- | --- | --- | --- |
-| 1.7 | Cờ pháp lý khi đọc HSMT, **mỗi cờ có mức: chặn / cần xem / tham khảo**: nhãn hiệu/xuất xứ cụ thể, "hoặc tương đương" thiếu nội hàm, giấy phép bán hàng, tùy chọn mua thêm thiếu số lượng tối đa; trích dẫn từ `law_*` và bước duyệt `related_articles`; kèm bộ ví dụ đúng/sai do bạn soạn để phân biệt nhãn hiệu cụ thể với thông số kỹ thuật chính đáng | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2 trên mỗi HSMT |
+| 1.7 | Cờ pháp lý và kiểm toán khi đọc HSMT, mỗi cờ có mức (chặn / cần xem / tham khảo) và nội dung dự kiến hỏi làm rõ. **Bộ luật ban đầu là 8 bộ lọc của quy chuẩn bóc tách** (bảo đảm dự thầu < 50 triệu vs E-BDL 10.8, Mẫu 04A theo TT 134/2026, hồ sơ ngoài webform, xuất xứ, Mẫu 01E vs báo giá ẩn, chi phí ẩn hợp đồng trọn gói, hạn chế cạnh tranh, lệch cấu trúc tiêu chuẩn) cộng nhãn hiệu cụ thể, "tương đương" thiếu nội hàm. Mỗi căn cứ mà script ghi phải được `law_*` đối chiếu nguyên văn trước khi hiện; kèm bộ ví dụ đúng/sai do bạn soạn | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2 trên mỗi HSMT; 100% căn cứ hiện ra đã qua `law_*` |
 | 1.9 | Kho năng lực tối thiểu (SQLite): pháp nhân, doanh thu 3 năm, hợp đồng tương tự, chứng chỉ, bảo lãnh. **Hồ sơ năng lực là bản scan (bạn gửi sau):** OCR (chọn giữa Tesseract `vie`, PaddleOCR và mô hình thị giác; đây là chỗ duy nhất cần OCR ở giai đoạn 1) + LLM trích vào mẫu Excel có kiểm định dạng, bạn xác nhận từng dòng; file gốc giữ ở `data/` kèm mã băm làm bằng chứng. Thông tin cá nhân trong scan được che trước khi gửi API | 0.9, 1.1 | Dữ liệu thật đã nhập và bạn xác nhận |
 | 1.10 | Rules engine (JSONLogic hoặc CEL) + lọc sơ bộ nên dự thầu | 1.2, 1.9 | Đạt/Không đạt/Thiếu dữ liệu khớp đánh giá tay trên 10 gói |
 | 1.11 | Nhật ký đối chiếu theo tiêu chí (chỉ ghi thêm), đánh dấu kiểm lại khi bằng chứng đổi | 1.8, 1.10 | Sửa một file bằng chứng thì kết luận liên quan chuyển "cần kiểm lại" |
@@ -95,15 +97,21 @@ Hạng mục 0.4, 0.8, 0.9, 0.11, 0.12 không phụ thuộc nhau nên chạy son
 
 LightRAG chưa cần ở giai đoạn 1: Luồng 1 không dùng RAG, tra luật đi thẳng vào file Điều.
 
+| 1.17 | **Mới — checklist nộp thầu 3 tầng** (A nộp trước đóng thầu, B đối chiếu và ký hợp đồng, C lỗi loại thẳng) sinh từ yêu cầu đã trích, theo quy chuẩn bóc tách; có người phụ trách, trạng thái, hạn | 1.2, 1.7 | Trên 3 HSMT golden, bạn không phải thêm mục nào thuộc tầng C |
+| 1.18 | **Mới — cấu hình chào tối thiểu (dời từ 2.5 lên theo chốt 01/12/2026):** dựng cây cấu hình chào cho một phần/lô từ catalogue bạn gửi (LLM đề xuất, bạn xác nhận từng dòng), liên kết từng dòng với yêu cầu HSMT, điền cột "Đề xuất chào" của TSKT_SoSanh, khóa phiên bản bằng mã băm; so sánh thông số lúc này do bạn chấm, code chỉ kiểm thiếu dòng và thiếu bằng chứng | 0.9, 1.6, 1.8 | Khóa được cấu hình chào thật cho 2 phần (X-quang di động, monitor 5 thông số của IB2600622367) |
+| 1.19 | **Mới — bắt đầu thư viện cấu hình chuẩn hãng** (một phần của 2.1): số hóa cấu hình của các model bạn hay chào cho các nhóm thiết bị trong 4 HSMT đã có | 1.18 | 3–5 model đạt trạng thái "đã xác nhận với catalogue hiện hành" |
+
+Rủi ro tiến độ: 1.17–1.19 làm 1b nặng thêm khoảng 2 tuần công. Nếu đến T11 chưa xong, 1.19 chuyển về giai đoạn 2; cổng giai đoạn 1 không đổi.
+
 ## Giai đoạn 2: cấu hình chào (chế độ B) và rà soát HSDT (T13–T20)
 
 | Mã | Hạng mục | Phụ thuộc | Xong khi |
 | --- | --- | --- | --- |
-| 2.1 | Số hóa 10–20 cấu hình chuẩn hãng vào `cau_hinh_chuan_hang` (LLM đề xuất, bạn xác nhận), kèm ngày cập nhật và phiên bản model | 1.6 | Các cấu hình "đã xác nhận với catalogue hiện hành" |
+| 2.1 | Số hóa đủ 10–20 cấu hình chuẩn hãng vào `dong_cau_hinh` giai đoạn `chuan_hang` (tiếp nối 1.19; LLM đề xuất, bạn xác nhận), kèm ngày cập nhật và phiên bản model | 1.19 | Các cấu hình "đã xác nhận với catalogue hiện hành" |
 | 2.2 | Thư viện đoạn catalogue tái sử dụng: mỗi đoạn có file, trang, model | 2.1 | Mỗi thông số ở 2.1 có đoạn bằng chứng hoặc "chưa có" |
 | 2.3 | Luật phụ thuộc thành phần `phu_kien_bat_buoc.yaml` | 2.1 | Bạn duyệt từng nhóm |
 | 2.4 | `compare_config`: so thông số theo toán tử và điều kiện đo | 1.6, 2.1 | Đúng 100% trên bộ ca kiểm thử của bạn |
-| 2.5 | `build_config` chế độ B: lọc cứng, dựng từ chuẩn hãng, `delta`, báo thiếu phụ kiện, khóa phiên bản bằng mã băm | 2.3, 2.4 | Khóa được một cấu hình thật |
+| 2.5 | `build_config` chế độ B đầy đủ (nâng cấp từ 1.18): lọc cứng ứng viên từ thư viện, dựng từ chuẩn hãng, `delta`, báo thiếu phụ kiện theo 2.3, đối chiếu danh mục với bảng giá | 2.3, 2.4, 1.18 | Dựng tự động được cấu hình chào cho một gói thật, bạn chỉ sửa ngoại lệ |
 | 2.6 | Bảng đáp ứng đầy đủ: giá trị chào và bằng chứng từ 2.2; không có thì "chưa có bằng chứng" | 2.2, 2.5 | Không còn ô bằng chứng trống mà không có trạng thái |
 | 2.7 | `check_registration`: phân loại A/B/C/D, số lưu hành đúng model, chủ sở hữu, hiệu lực theo ngày đóng thầu; cờ công khai giá. **Nếu 0.8 chưa xong thì chạy ngay ở chế độ "cờ cần kiểm tay"**, nâng dần khi có nguyên văn | 0.8 | Kiểm đúng trên các model ở 2.1 |
 | 2.8 | Luật ưu đãi (Điều 5–10 NĐ 214/2025); ΔG khi HSMT dùng giá đánh giá | 1.5 | Tính đúng trên 3 ví dụ của bạn |
@@ -174,6 +182,7 @@ Khoảng trống so với yêu cầu golden set: mới 2 bộ thiết bị thu�
 | Repo ngoài chậm merge PR | Cổng 0 kẹt | Patch tạm trong `bid-assistant` |
 | Phạm vi phình ra | Trễ MVP | Yêu cầu mới vào danh sách "sau MVP" |
 | Luật đổi giữa chừng | Trích dẫn sai hiệu lực | `law_check_status` theo Điều; ghim commit law-wiki khi đo; chạy lại golden set khi cập nhật |
+| `split_ehsmt.py` dùng PyMuPDF (giấy phép AGPL) | Dùng nội bộ không sao; khi đóng gói app `eliteDesk` để phát hành có thể phải công bố mã | Ghi nhận từ 1.1; trước giai đoạn 5 cân nhắc mua giấy phép thương mại hoặc đổi sang pypdfium2/pdfplumber |
 | Chi phí API không kiểm soát | Vượt ngân sách | Log chi phí từng HSMT (0.2); chốt ngân sách tháng |
 
 ## Cần bạn chốt
