@@ -28,15 +28,17 @@ from .models import Block, ParsedDocument
 _BULLET_RE = re.compile(r"^[\-\+\*•·●▪◦–—'’]+\s*")
 _NUM_HEAD_RE = re.compile(r"^(?:\d{1,2}(?:\.\d{1,2}){0,3}\.?|[IVXLC]{1,6}\.|[A-ZĐ]\.|[a-zđ]\))\s+(?P<rest>\S.*)$")
 _LOT_HEAD_RE = re.compile(r"^(?:Phần|Lô|PHẦN|LÔ)\s*(?:số\s*)?(?P<n>\d{1,3})\b\s*[:\.\-–—]?\s*(?P<name>.*)$")
+# "Phần 2. YÊU CẦU VỀ KỸ THUẬT", "Phần 1. Chỉ dẫn..." là phần của HSMT, không phải phần (lô)
+_HSMT_PART_RE = re.compile(r"(?:yêu cầu|chỉ dẫn|thủ tục|biểu mẫu|điều kiện|tiêu chuẩn|bảng dữ liệu)\b", re.IGNORECASE)
 _OP_RE = re.compile(r"≥|≤|>=|<=|>|<|±")
 _GROUP_KEYS = (
     ("cau_hinh", re.compile(r"cấu hình", re.IGNORECASE)),
-    ("dich_vu_bao_hanh", re.compile(r"bảo hành|bảo trì|dịch vụ|yêu cầu khác|các yêu cầu khác|giao hàng|đào tạo", re.IGNORECASE)),
+    ("dich_vu_bao_hanh", re.compile(r"bảo hành|bảo trì|dịch vụ|yêu cầu khác|điều kiện khác|giao hàng|đào tạo|thương mại", re.IGNORECASE)),
     ("ky_thuat", re.compile(r"kỹ thuật|thông số|tính năng|đặc tính", re.IGNORECASE)),
     ("yeu_cau_chung", re.compile(r"chung", re.IGNORECASE)),
 )
 _GROUP_HEAD_RE = re.compile(
-    r"^(?:các\s+)?(?:yêu cầu|thông số|đặc tính|tính năng|cấu hình|dịch vụ|điều kiện)\b[^:]{0,70}:?$", re.IGNORECASE
+    r"^(?:các\s+)?(?:yêu cầu|thông số|đặc tính|tính năng|cấu hình|dịch vụ|điều kiện)\b[^:]{0,30}:?$", re.IGNORECASE
 )
 # Hàng tiêu đề bảng: có ít nhất một ô "nhãn cột" (STT, Nội dung...) và tổng ≥ 2 nhãn cột
 _TABLE_HEADER_STRONG = ("stt", "nội dung", "mã phần", "tên hàng hóa", "tên thiết bị", "danh mục", "số lượng", "đơn vị tính")
@@ -48,13 +50,14 @@ _CUSTOM_FORM_KEYS = (
 _SPEC_TABLE_KEYS = ("mã phần", "thông số", "yêu cầu cấu hình", "tính năng", "đặc tính kỹ thuật", "yêu cầu kỹ thuật")
 
 UNIT_RE = re.compile(
-    r"(?<![A-Za-zÀ-ỹ])("
-    r"kW|MW|kVA|VA|kV|mV|V|mAs|mA|A|kHz|MHz|GHz|Hz|mmHg|cmH2O|mm|cm|µm|um|nm|m|kg|g|mg|ml|mL|L|lít"
+    r"\d\s*("
+    r"mm/giây|mm/s|kW|MW|kVA|VA|kV|mV|V|mAs|mA|A|kHz|MHz|GHz|Hz|mmHg|cmH2O|mm|cm|µm|um|nm|m|kg|g|mg|ml|mL|L|lít"
     r"|°C|độ C|%|W|dB|inchs|inches|inch|bit|pixels|pixel|px|fps|dpi|Mbps|Gbps|GB|TB|MB"
-    r"|nhịp/phút|lần/phút|mm/giây|mm/s|tháng|năm|ngày|giờ|phút|giây|bộ|cái|tấm|chiếc|hộp|test|lọ|chai|cuộn"
+    r"|nhịp/phút|lần/phút|điểm ảnh|tháng|năm|ngày|giờ|phút|giây|bộ|cái|tấm|chiếc|hộp|test|lọ|chai|cuộn"
     r")(?![A-Za-zÀ-ỹ0-9])"
 )
 _UNIT_CANON = {"inchs": "inch", "inches": "inch", "độ C": "°C", "pixels": "pixel", "um": "µm", "lít": "L"}
+_UNIT_LOWER = ("Bộ", "Cái", "Tấm", "Chiếc", "Hộp", "Lọ", "Chai", "Cuộn", "Tháng", "Năm", "Ngày", "Giờ", "Phút")
 
 
 @dataclass
@@ -102,9 +105,12 @@ def classify_line(text: str) -> tuple[str, str]:
         return "lo", s
     m = _LOT_HEAD_RE.match(s)
     if m and not _OP_RE.search(s):
+        if _HSMT_PART_RE.match(m.group("name")):
+            return "nhom", m.group("name").rstrip(":.").strip()
         return "lo", s
     core = _strip_bullet(s)
     has_bullet = core != s
+    star = s.lstrip().startswith("*")
     mh = _NUM_HEAD_RE.match(core)
     head_core = mh.group("rest") if mh else core
     _left, sep, right = head_core.partition(":")
@@ -117,6 +123,9 @@ def classify_line(text: str) -> tuple[str, str]:
     # Nhóm yêu cầu: viết hoa toàn bộ, hoặc cụm "Yêu cầu .../Thông số kỹ thuật..." không có giá trị
     if not has_bullet and len(label) < 90 and (_letters_upper(label) or _GROUP_HEAD_RE.match(label)):
         return "nhom", label
+    # Dòng "*Thông số điện tim ECG" (dấu sao, không giá trị) là bộ phận
+    if star and len(label) < 90:
+        return "bo_phan", label
     # Bộ phận: kết thúc bằng ":" (kể cả có gạch đầu dòng), hoặc tiêu đề đánh số, hoặc dòng ngắn
     # không gạch đầu dòng, không số
     if sep and not has_value:
@@ -126,6 +135,10 @@ def classify_line(text: str) -> tuple[str, str]:
     if not has_bullet and len(label) < 55 and not re.search(r"\d|%", label):
         return "bo_phan", label
     return "thong_so", s
+
+
+def _lower_units(val: str) -> str:
+    return re.sub(r"\b(" + "|".join(_UNIT_LOWER) + r")\b", lambda m: m.group(1).lower(), val)
 
 
 def parse_operator_and_value(text: str) -> tuple[str, str, str, str]:
@@ -164,7 +177,7 @@ def parse_operator_and_value(text: str) -> tuple[str, str, str, str]:
         op = "="
     else:
         op = "co"
-    mu = UNIT_RE.search(val)
+    mu = UNIT_RE.search(_lower_units(val))
     unit = _UNIT_CANON.get(mu.group(1), mu.group(1)) if mu else ""
     return name, op, val, unit
 
@@ -212,8 +225,27 @@ def _tables(doc: ParsedDocument) -> dict[int, dict[int, dict[int, list[Block]]]]
     return tables
 
 
+def _cell_text(cells: dict[int, list[Block]], c: int | None) -> str:
+    return " ".join(b.van_ban for b in cells.get(c, [])) if c else ""
+
+
+def _xlsx_header(rows: dict[int, dict[int, list[Block]]]) -> tuple[int, int, int | None, int | None] | None:
+    """Hàng tiêu đề của phụ lục kỹ thuật dạng Excel: (hàng, cột yêu cầu, cột mã phần, cột tên)."""
+    for ri in sorted(rows)[:30]:
+        cols = {c: " ".join(b.van_ban for b in bl).lower() for c, bl in rows[ri].items()}
+        spec = next((c for c, t in cols.items() if re.search(r"yêu cầu kỹ thuật|thông số kỹ thuật|cấu hình", t)), None)
+        if spec is None:
+            continue
+        lot = next((c for c, t in cols.items() if "mã phần" in t or "mã lô" in t), None)
+        name = next((c for c, t in cols.items() if c != spec and re.search(r"tên (hàng|thiết bị|mặt hàng|phần|lô)|danh mục", t)), None)
+        return ri, spec, lot, name
+    return None
+
+
 def spec_table_ids(doc: ParsedDocument) -> set[int]:
-    """Bảng nào là bảng thông số (heuristic như script gốc)."""
+    """Bảng nào là bảng thông số (heuristic như script gốc; Excel: sheet có cột "Yêu cầu kỹ thuật")."""
+    if doc.dinh_dang in ("xlsx", "xlsm"):
+        return {ti for ti, rows in _tables(doc).items() if _xlsx_header(rows)}
     ids = set()
     for ti, rows in _tables(doc).items():
         first = rows[min(rows)]
@@ -226,8 +258,28 @@ def spec_table_ids(doc: ParsedDocument) -> set[int]:
     return ids
 
 
-def _emit(st: _State, b: Block, text: str, doc: ParsedDocument, out: list[SpecRow], selected: list[str]) -> None:
+def _emit(
+    st: _State,
+    b: Block,
+    text: str,
+    doc: ParsedDocument,
+    out: list[SpecRow],
+    selected: list[str],
+    next_text: str = "",
+    loose: bool = False,
+) -> None:
+    """`loose`: văn bản không có cấu trúc bảng (PDF) → chỉ lấy dòng gạch đầu dòng hoặc có toán tử."""
     kind, label = classify_line(text)
+    core = _strip_bullet(text)
+    if kind == "thong_so":
+        _l, sep, right = core.partition(":")
+        no_value = not (sep and right.strip()) and not _OP_RE.search(core)
+        # "- Tấm cảm biến phẳng nhận ảnh" có các dòng "+" con theo sau → bộ phận
+        if text.lstrip().startswith("-") and no_value and next_text.lstrip().startswith("+"):
+            kind, label = "bo_phan", core.rstrip(":.").strip()
+        elif loose and (core == text.strip() and not _OP_RE.search(text) or len(text) > 400
+                        or _is_table_header_row([text])):
+            return
     if kind == "lo":
         st.set_lot(label)
         return
@@ -240,6 +292,8 @@ def _emit(st: _State, b: Block, text: str, doc: ParsedDocument, out: list[SpecRo
         st.bo_phan = label
         return
     name, op, val, unit = parse_operator_and_value(text)
+    if text.rstrip().endswith(":"):  # "Máy chính kèm phụ kiện: 01 bộ, phụ kiện tối thiểu bao gồm:"
+        st.bo_phan = name
     where = f"bảng {b.bang}, hàng {b.hang}" if b.bang is not None else (f"trang {b.trang}" if b.trang else "")
     out.append(
         SpecRow(
@@ -267,11 +321,35 @@ def extract_spec_rows(
     out: list[SpecRow] = []
     if doc.dinh_dang == "pdf":
         st = _State(doc.ten_file, lots)
-        for b in doc.blocks:
-            _emit(st, b, b.van_ban, doc, out, selected)
+        for i, b in enumerate(doc.blocks):
+            nxt = doc.blocks[i + 1].van_ban if i + 1 < len(doc.blocks) else ""
+            _emit(st, b, b.van_ban, doc, out, selected, nxt, loose=True)
         return out
 
     tables = _tables(doc)
+    if doc.dinh_dang in ("xlsx", "xlsm"):
+        for ti in sorted(spec_table_ids(doc)):
+            rows = tables[ti]
+            hr, spec_c, lot_c, name_c = _xlsx_header(rows)
+            for ri in sorted(r for r in rows if r > hr):
+                cells = rows[ri]
+                if spec_c not in cells:
+                    continue
+                m = LOT_CODE_RE.search(_cell_text(cells, lot_c))
+                code = m.group(0) if m else "CHUNG"
+                if selected and code != "CHUNG" and code not in selected:
+                    continue
+                b = cells[spec_c][0]
+                raw = " ".join(x.van_ban for x in cells[spec_c])
+                if raw.strip(". …") == "":
+                    continue
+                pname, op, val, unit = parse_operator_and_value(raw)
+                out.append(SpecRow(
+                    lot_code=code, lot_name=_cell_text(cells, name_c), nhom_yc="ky_thuat", nhom_nhan="Yêu cầu kỹ thuật",
+                    bo_phan=_cell_text(cells, name_c), tham_so=pname, toan_tu=op, gia_tri=val, don_vi=unit, nguyen_van=raw,
+                    block_id=b.block_id, nguon=f"{doc.ten_file} | sheet {ti}, hàng {ri}",
+                ))
+        return out
     for ti in sorted(spec_table_ids(doc)):
         st = _State(doc.ten_file, lots)
         rows = tables[ti]
@@ -284,7 +362,7 @@ def extract_spec_rows(
                 continue
             nonempty = [t for t in texts if t]
             # Hàng gộp ngang / chỉ một ô có chữ trải cả hàng: tiêu đề (phần, nhóm, bộ phận)
-            merged = len(set(nonempty)) == 1 and (len(nonempty) > 1 or (len(cells) == 1 and ncols > 1))
+            merged = len(set(nonempty)) == 1 and (len(nonempty) > 1 or (list(cells) == [1] and ncols > 1))
             if merged:
                 for b in cells[min(cells)]:
                     kind, label = classify_line(b.van_ban)
@@ -308,15 +386,17 @@ def extract_spec_rows(
             body_cols = [c for c in sorted(cells) if c != 1] if ncols >= 2 else sorted(cells)
             if ncols == 2:
                 for c in body_cols:
-                    for b in cells[c]:
-                        _emit(st, b, b.van_ban, doc, out, selected)
+                    for k, b in enumerate(cells[c]):
+                        nxt = cells[c][k + 1].van_ban if k + 1 < len(cells[c]) else ""
+                        _emit(st, b, b.van_ban, doc, out, selected, nxt)
             else:
                 body = [b for c in body_cols for b in cells[c]]
                 if not body:
                     continue
                 if len(body_cols) == 1:
-                    for b in body:
-                        _emit(st, b, b.van_ban, doc, out, selected)
+                    for k, b in enumerate(body):
+                        nxt = body[k + 1].van_ban if k + 1 < len(body) else ""
+                        _emit(st, b, b.van_ban, doc, out, selected, nxt)
                 else:
                     _emit(st, body[0], " | ".join(b.van_ban for b in body), doc, out, selected)
     return out

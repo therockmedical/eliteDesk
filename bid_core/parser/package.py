@@ -168,8 +168,14 @@ def parse_package(pkg_dir: Path, out_dir: Path | None = None, selected_lots: lis
             rows = extract_spec_rows(d, pkg.lots, pkg.selected_lots)
             pkg.spec_rows.extend(rows)
             row_ids = {r.block_id for r in rows}
-            tids = spec_table_ids(d) if d.dinh_dang == "docx" else set()
-            if d.dinh_dang == "docx":
+            tids = spec_table_ids(d) if d.dinh_dang in ("docx", "xlsx", "xlsm") else set()
+            if d.dinh_dang in ("xlsx", "xlsm"):
+                kept_rows = {(idx_b.bang, idx_b.hang) for idx_b in d.blocks if idx_b.block_id in row_ids}
+                in_spec = {
+                    b.block_id for b in d.blocks
+                    if b.bang in tids and (not pkg.selected_lots or (b.bang, b.hang) in kept_rows)
+                }
+            elif d.dinh_dang == "docx":
                 in_spec = {
                     b.block_id
                     for b in d.blocks

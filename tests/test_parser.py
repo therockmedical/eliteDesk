@@ -276,3 +276,100 @@ def test_parse_package(tmp_path):
     # chạy lại cho kết quả giống hệt (tất định)
     pkg2 = parse_package(pkg_dir, out)
     assert [b.block_id for d in pkg2.documents for b in d.blocks] == ids
+
+
+# ---------------------------------------------------------------- hồi quy từ lần chạy thử 4 HSMT thật (01/12/2026)
+
+
+@pytest.mark.parametrize(
+    "text,kind",
+    [
+        ("*Thông số điện tim ECG", "bo_phan"),
+        ("*Báo động:", "bo_phan"),
+        ("Phần 2. YÊU CẦU VỀ KỸ THUẬT", "nhom"),
+        ("Tính năng phần mềm xử lý máy trạm có tối thiểu các tính năng sau:", "bo_phan"),
+        ("CÁC ĐIỀU KIỆN KHÁC", "nhom"),
+    ],
+)
+def test_classify_line_hoi_quy(text, kind):
+    assert classify_line(text)[0] == kind
+
+
+@pytest.mark.parametrize(
+    "text,unit",
+    [("+ Bóng X-quang: 01 Cái", "cái"), ("+ Tấm: ≥ 01 Tấm", "tấm"), ("- Bóng loại V, công suất cao", ""),
+     ("- Độ phân giải: ≥ 2.500 x 3.000 điểm ảnh", "điểm ảnh"), ("- Tốc độ in: 25, 50 mm/giây", "mm/giây"),
+     ("- Hạn: trước ngày 31/12/2025", "")],
+)
+def test_don_vi_hoi_quy(text, unit):
+    assert parse_operator_and_value(text)[3] == unit
+
+
+def test_bo_phan_gach_ngang_co_dong_cong_theo_sau(tmp_path):
+    import docx as _docx
+
+    d = _docx.Document()
+    t = d.add_table(rows=10, cols=2)
+    t.rows[0].cells[1].text = "YÊU CẦU KỸ THUẬT"
+    c = t.rows[1].cells[1]
+    c.text = "- Tấm cảm biến phẳng nhận ảnh"
+    for ln in ("+ Ứng dụng: Chụp X-quang tổng quát", "+ Kích thước điểm ảnh: ≤ 140µm",
+               "- Máy chính kèm phụ kiện tiêu chuẩn: 01 bộ, phụ kiện tối thiểu bao gồm:", "+ Bộ sạc pin: 01 bộ"):
+        c.add_paragraph(ln)
+    p = tmp_path / "cv.docx"
+    d.save(str(p))
+    rows = {r.nguyen_van: r for r in extract_spec_rows(parse_document(p, "CV"))}
+    assert "- Tấm cảm biến phẳng nhận ảnh" not in rows
+    assert rows["+ Kích thước điểm ảnh: ≤ 140µm"].bo_phan == "Tấm cảm biến phẳng nhận ảnh"
+    assert rows["+ Bộ sạc pin: 01 bộ"].bo_phan == "Máy chính kèm phụ kiện tiêu chuẩn"
+
+
+def test_phu_luc_ky_thuat_xlsx(tmp_path):
+    import openpyxl as _ox
+
+    wb = _ox.Workbook()
+    ws = wb.active
+    ws.append(["STT", "Tên hàng hóa", "ĐVT", "Mã phần lô", "Ghi chú", "Yêu cầu kỹ thuật của E-HSMT"])
+    ws.append([1, "Hóa chất ALT", "Hộp", "PP2600481358", "", "Thể tích ≥ 50 ml"])
+    ws.append([2, "Hóa chất AST", "Hộp", "PP2600481359", "", "Dải đo: 3-1000 U/L"])
+    p = tmp_path / "PLKT.xlsx"
+    wb.save(str(p))
+    d = parse_document(p, "CV2", "chuong_5")
+    rows = extract_spec_rows(d)
+    assert [(r.lot_code, r.bo_phan, r.toan_tu) for r in rows] == [
+        ("PP2600481358", "Hóa chất ALT", ">="), ("PP2600481359", "Hóa chất AST", "bao_phu")]
+    assert [r.lot_code for r in extract_spec_rows(d, selected_lots=["PP2600481359"])] == ["PP2600481359"]
+
+
+def test_chuong_v_pdf_khong_bien_moi_khoi_thanh_thong_so(tmp_path):
+    from bid_core.parser.models import Block, ParsedDocument
+
+    d = ParsedDocument(ma="CV", ten_file="cv.pdf", duong_dan="cv.pdf", sha256="x", dinh_dang="pdf", vai_tro="chuong_5")
+    texts = ["Phần 2. YÊU CẦU VỀ KỸ THUẬT", "Tên dự toán mua sắm: Mua vật tư 2026",
+             "STT Danh mục hàng hóa Yêu cầu về cấu hình Đơn vị tính", "- Chất liệu: thép không gỉ", "Độ dày ≥ 2 mm"]
+    d.blocks = [Block(block_id=f"CV:1.{i}", loai="doan", van_ban=t, trang=1) for i, t in enumerate(texts, 1)]
+    rows = extract_spec_rows(d)
+    assert [r.nguyen_van for r in rows] == ["- Chất liệu: thép không gỉ", "Độ dày ≥ 2 mm"]
+    assert {r.lot_code for r in rows} == {"CHUNG"}
+
+
+def test_meta_va_phan_lo_tren_cung_dong():
+    page0 = ("Số hiệu gói thầu và số E-TBMT IB2600622367-00 Tên gói thầu Mua sắm thiết bị y tế "
+             "Phát hành ngày 30/11/2026 Ban hành kèm theo quyết định 3619/QĐ\nMỤC LỤC")
+    m = parse_cover_metadata(page0)
+    assert m["ma_tbmt"] == "IB2600622367" and m["ten_goi_thau"] == "Mua sắm thiết bị y tế"
+    assert m["ngay_phat_hanh"] == "30/11/2026" and m["quyet_dinh"] == "3619/QĐ"
+    pages = [(
+        "E-CDNT 18.2\nSTT Mã phần Tên phần Giá trị\n1 PP2600507468 Máy X-quang di động 12.000.000\n"
+        "Hóa chất dùng cho máy\nPP2600507469 phân tích sinh hóa AU680\n3.000.000\nE-CDNT 18.4"
+    )]
+    lots = extract_lots(pages, (0, 0))
+    assert [(x["name"], x["bid_security_vnd"]) for x in lots] == [
+        ("Máy X-quang di động", "12.000.000"), ("Hóa chất dùng cho máy phân tích sinh hóa AU680", "3.000.000")]
+
+
+def test_bo_chan_trang_co_so_trang_cung_dong():
+    from bid_core.parser.pdf_reader import clean_page_text
+
+    t = "Nội dung\nTài liệu được in từ Hệ thống e-GP tại địa chỉ https://muasamcong.mof.gov.vn 33"
+    assert clean_page_text(t) == "Nội dung"

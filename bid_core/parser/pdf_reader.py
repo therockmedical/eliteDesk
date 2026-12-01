@@ -15,7 +15,7 @@ from .models import Block
 from .text import normalize
 
 EGP_FOOTER_RE = re.compile(
-    r"(?m)^\s*Tài liệu được in từ Hệ thống e-GP tại địa chỉ https?://muasamcong\.mof\.gov\.vn\s*$"
+    r"(?m)^\s*Tài liệu được in từ Hệ thống e-GP tại địa chỉ https?://muasamcong\.mof\.gov\.vn/?(?:\s+\d{1,4})?\s*$"
 )
 
 # Ngưỡng nhận biết lớp chữ: trang có ít hơn MIN_CHARS ký tự chữ/số coi như không có chữ.

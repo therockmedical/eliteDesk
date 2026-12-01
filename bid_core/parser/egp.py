@@ -11,6 +11,7 @@ import re
 from .pdf_reader import clean_page_text
 
 LOT_CODE_RE = re.compile(r"\bPP\d{8,12}\b")
+_LOT_TABLE_HEAD_RE = re.compile(r"mã phần|tên phần|giá trị|số tiền|stt|số tt|E-CDNT|đồng|VND", re.IGNORECASE)
 
 # Các trang đầu là bìa + mục lục: bỏ qua khi dò mốc chương (như script gốc).
 TOC_PAGES = 6
@@ -35,20 +36,18 @@ CHUNKS = (
 
 
 def parse_cover_metadata(page0: str) -> dict[str, str]:
+    """Siêu dữ liệu trang bìa. Không giả định mỗi nhãn một dòng (pypdfium2 có thể gộp nhãn và giá trị)."""
+    text = " ".join(ln.strip() for ln in clean_page_text(page0).split("\n") if ln.strip())
+    for stop in ("MỤC LỤC", "Chương I. CHỈ DẪN NHÀ THẦU"):
+        k = text.find(stop)
+        if k >= 0:
+            text = text[:k]
+    found = sorted((text.find(lbl), lbl) for lbl in COVER_LABELS if text.find(lbl) >= 0)
     meta = {v: "" for v in COVER_LABELS.values()}
-    cur = None
-    for line in clean_page_text(page0).split("\n"):
-        line = line.strip()
-        if not line:
-            continue
-        if line in ("MỤC LỤC", "Chương I. CHỈ DẪN NHÀ THẦU"):
-            break
-        if line in COVER_LABELS:
-            cur = COVER_LABELS[line]
-            continue
-        if cur:
-            meta[cur] = (meta[cur] + " " + line).strip()
-    m = re.search(r"IB\d{10}", meta["etbmt"])
+    for i, (pos, lbl) in enumerate(found):
+        end = found[i + 1][0] if i + 1 < len(found) else len(text)
+        meta[COVER_LABELS[lbl]] = text[pos + len(lbl):end].strip(" :")
+    m = re.search(r"IB\d{10}", meta["etbmt"]) or re.search(r"IB\d{10}", text)
     meta["ma_tbmt"] = m.group(0) if m else ""
     return meta
 
@@ -135,6 +134,7 @@ def extract_lots(pages: list[str], c2_range: tuple[int, int]) -> list[dict[str, 
     lines = [ln.strip() for ln in block.split("\n") if ln.strip()]
     lots: list[dict[str, str]] = []
     seen: set[str] = set()
+    prev_end = 0
     i = 0
     while i < len(lines):
         mm = LOT_CODE_RE.search(lines[i])
@@ -146,9 +146,27 @@ def extract_lots(pages: list[str], c2_range: tuple[int, int]) -> list[dict[str, 
             i += 1
             continue
         seen.add(code)
-        name_parts: list[str] = []
+        # Ô tên dài căn giữa theo chiều dọc: đầu tên nằm ở các dòng ngay trước dòng mã phần
+        before: list[str] = []
+        for k in range(i - 1, max(prev_end, i - 6) - 1, -1):
+            ln = lines[k]
+            if re.fullmatch(r"\d{1,3}", ln) or re.fullmatch(r"[\d\.]{5,18}", ln) or _LOT_TABLE_HEAD_RE.search(ln):
+                break
+            before.insert(0, ln)
+        name_parts: list[str] = before
         bid_sec = ""
+        # Phần còn lại trên cùng dòng (pypdfium2 hay để cả hàng bảng trên một dòng)
+        rest = lines[i][mm.end():].strip(" -–:|")
+        mt = re.search(r"(?:^|\s)(\d{1,3}(?:\.\d{3}){1,5})$", rest)
+        if mt:
+            bid_sec, rest = mt.group(1), rest[: mt.start()].strip()
+        if rest:
+            name_parts.append(rest)
         j = i + 1
+        if bid_sec:
+            lots.append({"code": code, "name": " ".join(name_parts), "bid_security_vnd": bid_sec})
+            i = prev_end = j
+            continue
         while j < len(lines) and j < i + 12:
             ln = lines[j]
             if LOT_CODE_RE.search(ln) or ln.startswith("Đối với nhà thầu có tên"):
@@ -161,5 +179,5 @@ def extract_lots(pages: list[str], c2_range: tuple[int, int]) -> list[dict[str, 
                 name_parts.append(ln)
             j += 1
         lots.append({"code": code, "name": " ".join(name_parts).strip(), "bid_security_vnd": bid_sec})
-        i = j
+        i = prev_end = j
     return lots
