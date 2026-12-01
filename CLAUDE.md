@@ -8,12 +8,13 @@ Hệ thống AI giúp **nhà thầu thiết bị y tế** đọc HSMT, lập và
 
 Repo GitHub: `therockmedical/eliteDesk` (private). Lõi Python tên gói `bid_core`, skill `bid-assistant`; app Tauri `eliteDesk` sau này đặt ở `app/` trong cùng repo.
 
-Hiện trạng (01/12/2026): mới có khung repo (hạng mục 0.1). Đang ở giai đoạn 0 của plan.
+Hiện trạng: xem **`PROGRESS.md`** (theo dõi từng hạng mục plan; cập nhật trong cùng PR khi bắt đầu/xong một hạng mục).
 
 ## Tài liệu (đọc trước khi làm)
 
 | File | Nội dung |
 |---|---|
+| `PROGRESS.md` | Tiến độ theo hạng mục plan, việc chờ người dùng, nhật ký |
 | `project-docs/y-tuong-ai-dau-thau-lightrag-v2.10.md` | Spec hiện hành (thiết kế, luồng 0–3, mô-đun thiết bị y tế, rủi ro) |
 | `project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md` | Plan hiện hành: 6 giai đoạn, hạng mục, cổng đo, golden set |
 | `project-docs/schema/Schema-du-thao-v0.2.md` | Schema dữ liệu đã chốt (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình) |
