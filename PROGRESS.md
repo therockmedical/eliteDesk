@@ -36,7 +36,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 | # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
 |---|---|---|---|
-| 1.1 | Parser: chuyển `split_ehsmt.py` vào `bid_core`, `block_id` ổn định | ⬜ | Đầu vào `project-docs/boc-tach-hsmt/`; đã chạy thử trên IB2600622367. Rủi ro: PyMuPDF là AGPL |
+| 1.1 | Parser: chuyển `split_ehsmt.py` vào `bid_core`, `block_id` ổn định | ✅ | `bid_core/parser/`, lệnh `bid parse`, MCP `hsmt_parse`. DOCX + PDF có lớp chữ (pypdfium2, bỏ PyMuPDF AGPL) + phụ lục XLSX; PDF scan báo "cần OCR". `block_id`: `CV:n` (DOCX), `WF:trang.n` (PDF), `CV2:sheet!ô` (XLSX); NFC + offset. Chạy thật 4 HSMT: đủ bản đồ trang, meta, 202 lô + bảo đảm dự thầu, giải nén .rar lồng; golden IB2600622367 khớp 188/188. Còn để 1.6: Chương V PDF chưa tách ranh giới mặt hàng (IB2600617857), một dòng hai thông số, toán tử cho danh sách. 8 bộ lọc kiểm toán và Excel TSKT_SO_SANH vẫn ở script gốc (1.7, 1.8) |
 | 1.2 | Trích yêu cầu bằng LLM | ⬜ | Cần 1.1, golden set |
 | 1.3 | Kiểm `quote` bằng code | ⬜ | |
 | 1.4 | Kiểm độ phủ tất định | ⬜ | |
@@ -61,4 +61,5 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 ## Nhật ký
 
 - 01/12/2026: 0.4 xong (dịch vụ token chỉ loopback + khóa); 0.3 có lớp bọc `msc_*` + test giả lập, chờ test thật. Ghi nhận lỗi phía `msc` (không sửa): token nằm trong URL/tham số `curl` (lộ qua danh sách tiến trình), `dispatcher.py` gọi `msc_pl_lookup.py` thiếu `--pl`, `msc_exp_unified.py` luôn ghi vào `vendor/msc/reports`, login dùng `muasamcong.mpi.gov.vn` còn API dùng `muasamcong.mof.gov.vn`.
+- 01/12/2026: parser 1.1 xong (chạy thử 3 vòng trên 4 HSMT thật); sửa 2 `block_id` lệch trong golden nháp IB2600622367.
 - 01/12/2026: repo + CI; schema v0.2 theo quy chuẩn bóc tách; cấu hình chào dời lên GĐ1; quy tắc ưu tiên nguồn bằng chứng (pháp lý > hãng > NCC tự soạn); bản nháp cấu hình chào đầu tiên (lưu ở `data/`).
