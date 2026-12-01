@@ -1,7 +1,7 @@
 """MCP server `sidecar-doc`: wrapper mỏng bọc bid_core. Không chứa logic nghiệp vụ.
 
 Chạy: python -m mcp_server.server   (stdio)
-Các nhóm công cụ msc_*, law_*, hsmt_*... thêm dần theo plan (0.3, 0.6, 1.x).
+Các nhóm công cụ law_*, hsmt_*... thêm dần theo plan (0.6, 1.x).
 """
 
 from __future__ import annotations
@@ -9,6 +9,7 @@ from __future__ import annotations
 from mcp.server.fastmcp import FastMCP
 
 from bid_core import __version__
+from bid_core import msc as core_msc
 
 mcp = FastMCP("sidecar-doc")
 
@@ -16,7 +17,50 @@ mcp = FastMCP("sidecar-doc")
 @mcp.tool()
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
-    return {"version": __version__, "tools": ["bid_status"]}
+    return {"version": __version__, "tools": ["bid_status", *core_msc.TOOLS]}
+
+
+@mcp.tool()
+def msc_status() -> dict:
+    """Kiểm phiên muasamcong (token/cookie, thăm dò API). Gọi trước mỗi lượt tra cứu msc_*."""
+    return core_msc.msc_status().to_dict()
+
+
+@mcp.tool()
+def msc_tbmt(code: str = "", unit: str = "", n: int = 5, detail: bool = False) -> dict:
+    """TBMT trên muasamcong. `code` = mã IB… (detail=True lấy thêm chi tiết, biên bản mở thầu, kết quả LCNT);
+    hoặc `unit` = tên chủ đầu tư để lấy n TBMT mới nhất."""
+    return core_msc.msc_tbmt(code or None, unit or None, n, detail).to_dict()
+
+
+@mcp.tool()
+def msc_khlcnt(
+    code: str = "", unit: str = "", n: int = 5, date_from: str = "", date_to: str = "", detail: bool = False
+) -> dict:
+    """KHLCNT trên muasamcong. `code` = mã PL…; hoặc `unit` + n (lọc ngày YYYY-MM-DD tùy chọn)."""
+    return core_msc.msc_khlcnt(
+        code or None, unit or None, n, date_from or None, date_to or None, detail
+    ).to_dict()
+
+
+@mcp.tool()
+def msc_price(
+    keyword: str, tab: str = "thiet_bi_vat_tu_y_te", keyword_not: str = "", page_size: int = 20, page: int = 0
+) -> dict:
+    """Tra giá trúng thầu theo từ khóa (ky_ma_hieu, hãng, xuất xứ, đơn giá, chủ đầu tư)."""
+    return core_msc.msc_price(keyword, tab, keyword_not or None, page_size, page).to_dict()
+
+
+@mcp.tool()
+def msc_watchlist(action: str = "list", unit_id: str = "", name: str = "") -> dict:
+    """Danh sách đơn vị theo dõi: list / add / remove."""
+    return core_msc.msc_watchlist(action, unit_id or None, name or None).to_dict()
+
+
+@mcp.tool()
+def msc_export(code: str) -> dict:
+    """Xuất báo cáo một mã IB/PL ra file trong data/msc/exports (không commit)."""
+    return core_msc.msc_export(code).to_dict()
 
 
 def main() -> None:

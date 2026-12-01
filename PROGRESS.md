@@ -21,8 +21,8 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 |---|---|---|---|
 | 0.1 | Repo, submodule, CI, `CLAUDE.md` | ✅ | PR #1–#3. CI không clone submodule (repo `msc` riêng tư) |
 | 0.2 | Lõi `bid_core` + MCP server mỏng + lớp gọi LLM (ghim model, log token) | 🔄 | Đã có khung `bid_core/db.py`, `cli.py`, `mcp_server/server.py`; chưa có lớp gọi LLM |
-| 0.3 | `msc_*` bọc `vendor/msc/lib/msc_mvp_router.py` | ⬜ | Cần 0.2 |
-| 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ⬜ | Việc nhỏ; patch tạm trong repo này |
+| 0.3 | `msc_*` bọc script của `vendor/msc` | 🔄 | `bid_core/msc.py` + MCP + `bid msc ...`: `msc_status`, `msc_tbmt`, `msc_khlcnt`, `msc_price`, `msc_watchlist`, `msc_export`. Gọi thẳng script con (không qua router), lỗi phiên quy về `login_error`, che token/cookie, submodule luôn sạch (cwd, watchlist, file xuất ở `data/`). Test giả lập đạt; **còn test thật** `tests/test_msc_live.py` trên máy (cần đăng nhập muasamcong). Hạn chế: biên bản mở thầu của `msc` chỉ có danh sách nhà thầu, chưa có giá dự thầu |
+| 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ✅ | `bid_core/msc_token_guard.py`, chạy `bid msc-token-service`: từ chối host không phải loopback, bắt khóa `X-Bid-Key` (`MSC_TOKEN_SERVICE_KEY`). Không sửa repo `msc`. Lớp bọc 0.3 không cần dịch vụ này. Upstream: tài liệu `msc` vẫn ghi `--host 0.0.0.0` (chờ quyết định PR vào `msc`) |
 | 0.5 | Tách Điều NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 (20 Điều mẫu trước) | ⬜ | Đầu vào `vendor/law-wiki-bidding-v2` (ghim `9fff129`) |
 | 0.6 | `law_get_article`, `law_check_status` | ⬜ | Cần 0.5 |
 | 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | ⬜ | Cần 0.5 |
@@ -54,9 +54,11 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 - Duyệt bảng golden nháp IB2600622367 (0.10) và gán nhãn thêm 2 HSMT.
 - Làm baseline tay IB2600622133 (0.12); ghi HAR khi tải 1 bộ E-HSMT (0.11).
+- Đăng nhập muasamcong cho `msc` (`vendor/msc/scripts/msc_login_setup.py`, rồi đặt `MSC_SESSION_TOKEN`, `MSC_COOKIE` trong `.env`) để chạy test thật 0.3.
 - Chặn cổng 1234 trên Windows Firewall; tạo API key giới hạn 200 USD/tháng.
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 01/12/2026: 0.4 xong (dịch vụ token chỉ loopback + khóa); 0.3 có lớp bọc `msc_*` + test giả lập, chờ test thật. Ghi nhận lỗi phía `msc` (không sửa): token nằm trong URL/tham số `curl` (lộ qua danh sách tiến trình), `dispatcher.py` gọi `msc_pl_lookup.py` thiếu `--pl`, `msc_exp_unified.py` luôn ghi vào `vendor/msc/reports`, login dùng `muasamcong.mpi.gov.vn` còn API dùng `muasamcong.mof.gov.vn`.
 - 01/12/2026: repo + CI; schema v0.2 theo quy chuẩn bóc tách; cấu hình chào dời lên GĐ1; quy tắc ưu tiên nguồn bằng chứng (pháp lý > hãng > NCC tự soạn); bản nháp cấu hình chào đầu tiên (lưu ở `data/`).
