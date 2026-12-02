@@ -2,6 +2,8 @@
 
 01/12/2026 · @KIEN DAO
 
+> v1.3 (02/12/2026): **tạm chưa dùng API key**. Việc cần LLM (đọc HSMT, trích yêu cầu, rà soát) chạy trong phiên Claude Code/Desktop theo gói đăng ký của người dùng, dưới dạng skill gọi công cụ MCP `sidecar-doc`; lõi Python chỉ làm việc tất định. Lớp gọi API (`bid_core/llm.py`) và log chi phí theo HSMT hoãn đến khi build ứng dụng chạy độc lập (giai đoạn 5) hoặc khi cần chạy golden set tự động hàng loạt. Golden set tạm chạy bằng skill trong phiên Claude Code, ghi model và phiên bản prompt vào kết quả.
+>
 > v1.2 (01/12/2026, chiều): (1) parser và bộ cờ ban đầu dựa trên `project-docs/boc-tach-hsmt` (`split_ehsmt.py` + quy chuẩn chia 6 chunk, 8 bộ lọc kiểm toán, `TSKT_SO_SANH.xlsx`); (2) schema v0.2 khớp quy chuẩn đó; (3) **bảng cấu hình chào làm ngay từ giai đoạn 1** (1.18, 1.19), thư viện đầy đủ và so sánh tự động vẫn ở giai đoạn 2; (4) thêm checklist nộp thầu 3 tầng (1.17).
 >
 > v1.1 (01/12/2026): áp góp ý trong `Ban-sua-plan-AI-dau-thau-du-thao-2026-11-30.md` (xem mục cuối "Góp ý đã áp và chưa áp"); thêm hạng mục tải HSMT và chuẩn bị gói nộp HSDT dựa trên báo cáo VNeGP Client Agent (0.11, 1.15, 3.5). Cập nhật cùng ngày: **đã chốt** giới hạn không tự upload, không tự ký; dùng bảng tính gán nhãn `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`; chốt 5 câu đầu (chế độ B, nhân lực, HSMT, dữ liệu năng lực dạng scan, ngân sách API 200 USD/tháng); MVP chỉ xử lý kỹ thuật đạt/không đạt, chấm điểm kỹ thuật dời sau cổng 3; golden set không đòi bản scan. Bản v1.0 (30/11/2026) giữ nguyên ở file `Kế hoạch triển khai AI đấu thầu thiết bị y tế.md`.
@@ -17,7 +19,7 @@ Căn cứ: spec v2.10 và các đối chiếu đã làm với law-wiki-bidding-v
 1. Làm **chế độ B (nhà thầu)** trước; chế độ A và C để sau giai đoạn 3. **Đã chốt 01/12/2026.**
 2. Gói thầu: thiết bị y tế, đấu thầu rộng rãi qua mạng, một giai đoạn một túi.
 3. Nhân lực: một người phát triển làm cùng Claude Code khoảng 20–25 giờ/tuần, cộng bạn khoảng 4–6 giờ/tuần để gán nhãn và duyệt. **Đã chốt theo đề xuất 01/12/2026**; thời lượng từng hạng mục vẫn là ước lượng.
-4. Chạy cục bộ, gọi Claude API bằng API Key; chỉ dữ liệu đã ẩn danh mới gửi lên API. **Ngân sách API: 200 USD/tháng** (chốt 01/12/2026); đọc sâu, hỏi đáp tương tác dùng Claude Code/Desktop theo gói sẵn có, còn các lượt chạy ngầm và chạy golden set lặp lại đi qua API.
+4. Chạy cục bộ. **Từ v1.3: tạm chưa dùng API key**, mọi việc cần LLM chạy trong phiên Claude Code theo gói đăng ký (skill + MCP); phần dưới đây áp dụng khi bật lại API. Gọi Claude API bằng API Key; chỉ dữ liệu đã ẩn danh mới gửi lên API. **Ngân sách API: 200 USD/tháng** (chốt 01/12/2026); đọc sâu, hỏi đáp tương tác dùng Claude Code/Desktop theo gói sẵn có, còn các lượt chạy ngầm và chạy golden set lặp lại đi qua API.
 5. Đến hết 1a, file HSMT do bạn đưa vào. Tự tải HSMT qua phiên đăng nhập của bạn làm ở 1b (1.15) nếu khảo sát 0.11 cho thấy khả thi. **Đã chốt (01/12/2026): hệ thống không tự upload, không tự nộp và không tự ký HSDT** ở bất kỳ giai đoạn nào; người dùng tự upload, cắm token, nhập PIN và ký trên cổng.
 
 **Ngoài phạm vi MVP:** chấm điểm kỹ thuật, OCR HSMT bản scan, soạn trọn bộ HSDT, chế độ A và C, ứng dụng desktop, wiki bài học, GraphRAG, upload HSDT lên cổng.
@@ -55,7 +57,7 @@ Hai dòng có ngưỡng 0 là bất biến, không hạ: hệ thống được p
 | Mã | Hạng mục | Phụ thuộc | Đầu ra | Xong khi |
 | --- | --- | --- | --- | --- |
 | 0.1 | Dựng repo `bid-assistant` theo mục 12.1 spec; submodule `phongsun01/msc` và `law-wiki-bidding-v2`, ghim commit; `CLAUDE.md` | — | Repo, `SKILL.md` khung, CI chạy lint và test | Clone mới chạy được test rỗng |
-| 0.2 | **Lõi Python thuần** `bid_core/` (chạy bằng CLI và pytest, không cần Claude Code) + **MCP server mỏng** bọc lõi; lớp gọi LLM mỏng: ghim model và phiên bản prompt, log token và chi phí theo HSMT; log không ghi token | 0.1 | `bid_core/`, `mcp/server.py`, `bid_core/llm.py` | Claude Code liệt kê được công cụ; cùng hàm chạy được bằng CLI |
+| 0.2 | **Lõi Python thuần** `bid_core/` (chạy bằng CLI và pytest, không cần Claude Code) + **MCP server mỏng** bọc lõi; lớp gọi LLM mỏng (**hoãn từ v1.3**: LLM chạy trong phiên Claude Code; khi bật API thì ghim model và phiên bản prompt, log token và chi phí theo HSMT; log không ghi token) | 0.1 | `bid_core/`, `mcp/server.py` (`bid_core/llm.py` hoãn) | Claude Code liệt kê được công cụ; cùng hàm chạy được bằng CLI |
 | 0.3 | Nhóm `msc_*` bọc `lib/msc_mvp_router.py`: `msc_tbmt`, `msc_khlcnt`, `msc_price`, `msc_watchlist`, `msc_export`, `msc_status` | 0.2 | Công cụ MCP + test trên 5 mã IB/PL mẫu | Trả đúng thông tin gói, biên bản mở thầu, kết quả; báo rõ khi phiên hết hạn |
 | 0.4 | Sửa an toàn token: `msc_token_service` chạy `127.0.0.1` hoặc có khóa. **Dùng patch tạm trong `bid-assistant` ngay**; PR vào repo `msc` chỉ để upstream | — | Patch + PR | Không còn endpoint token mở ra mạng trên máy chạy hệ thống |
 | 0.5 | Tách Điều cho NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026; **làm thử 20 Điều mẫu trước rồi mới tách hết**; sinh anchor Điều/khoản; quan hệ "NĐ 349 sửa Điều X NĐ 214" | 0.1 | Chỉ mục `{văn bản, Điều, khoản} → vị trí, status` | 20 Điều mẫu tra đúng (gồm Điều 79 đã sửa, Điều 26 chưa sửa), sau đó tách hết |
