@@ -1,6 +1,6 @@
 # Tiến độ — AI hỗ trợ đấu thầu thiết bị y tế
 
-Cập nhật: 01/12/2026. Theo plan v1.2 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
+Cập nhật: 02/12/2026. Theo plan v1.2 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
 
 Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa bắt đầu · ⏸ hoãn
 
@@ -25,7 +25,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ⏸ | Không còn cần: hệ thống không chạy dịch vụ token của `msc` (đã gỡ `bid msc-token-service` cùng lớp bọc 0.3) |
 | 0.5 | Tách Điều NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 (20 Điều mẫu trước) | ✅ | `bid_core/law/corpus.py`. Tách hết 216 Điều (146 + 28 + 35 + 7), anchor tới khoản/điểm, quan hệ "NĐ 349 sửa Điều X NĐ 214" theo khoản. 20/20 Điều mẫu đạt (`eval/golden/law_20_dieu_mau.json`, gồm Điều 79 đã sửa, Điều 26 chưa sửa). TT 79, TT 134, NĐ 349 đọc từ `raw/` vì bản trong `wiki/` là tóm tắt |
 | 0.6 | `law_get_article`, `law_check_status` | ✅ | `bid_core/law/tra_cuu.py` + MCP + CLI `bid law`. Trả nguyên văn gốc, nguyên văn phần sửa đổi (chưa hợp nhất), trạng thái theo Điều/khoản, cảnh báo chuyển tiếp theo `ngay`. Thêm `law_verify_quote` (khớp mờ ≥ 0,95) cho cờ 1.7 |
-| 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | 🔄 | Lỗi (2) superseded NĐ 24 và (3) trạng thái theo Điều NĐ 214 đã xử lý trong lớp tra luật. Còn lỗi (1) Điều 4 Luật. Thấy thêm: `wiki/documents` của TT 79, TT 134 là tóm tắt; file chương NĐ 214 có callout `> [!NOTE]` do wiki thêm (đã loại khi trích) |
+| 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | 🔄 | Lỗi (2) superseded NĐ 24 và (3) trạng thái theo Điều NĐ 214 đã xử lý trong lớp tra luật. Còn lỗi (1) Điều 4 Luật (law-wiki v2.4.0 khôi phục toàn văn Điều 4 **TT 79**, không phải Điều 4 Luật). Thấy thêm: `wiki/documents` của TT 79, TT 134 là tóm tắt; file chương NĐ 214 có callout `> [!NOTE]` do wiki thêm (đã loại khi trích) |
 | 0.8 | Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025 | ⬜ | |
 | 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
 | 0.10 | Golden set 3 HSMT | ⏳ | Nháp IB2600622367 ở `project-docs/golden/` chờ người dùng duyệt; cần thêm 2 HSMT gán nhãn |
@@ -60,6 +60,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 02/12/2026: cập nhật ghim law-wiki `9fff129` → `815241c` (v2.4.0–v2.4.2: anchor Điều/Mục cho NĐ 214, NĐ 349, TT 79, TT 134; bộ mẫu TT 79 gồm 4A E-HSMT hàng hóa, 12C chào giá trực tuyến rút gọn, 14A/14B; mẫu thẩm định TT 134). Nguyên văn và khoản/điểm 216 Điều không đổi, 20/20 Điều mẫu và toàn bộ test đạt. Ghi chỉ dẫn mẫu ở `references/mau-ho-so-tt79.md` (đầu vào cho 1.1 loại chào giá rút gọn, 1.7, 1.17). Xem repo `phongsun01/xlvp` (bộ công cụ văn phòng: bóc tách PDF có OCR, soạn/soát DOCX theo NĐ 30, làm sạch Excel; chưa có giấy phép cho phần mã của tác giả): không thay parser HSMT; để dành làm ứng viên OCR hồ sơ năng lực scan (1.9) và kiểm định dạng văn bản HSDT xuất ra (GĐ3).
 - 02/12/2026: thử thật tra cứu + tải IB2600619054 trên Chrome người dùng (không đăng nhập): đạt; parser chưa hỗ trợ gói chào giá trực tuyến rút gọn.
 - 02/12/2026: gỡ lớp bọc API ẩn `msc_*` và dịch vụ token (lách chặn bot của cổng); tra cứu và tải chuyển sang trình duyệt trên trang công khai, không cần đăng nhập.
 - 02/12/2026: tích hợp quy trình tải E-HSMT (`references/tai-hsmt.md`) + `msc_hsmt_import`; 0.11 xong không cần HAR.

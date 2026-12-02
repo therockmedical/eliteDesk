@@ -30,9 +30,9 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 - **Skill** `bid-assistant` (`SKILL.md` ngắn; chi tiết ở `references/`; việc tất định ở `scripts/`). Skill con: `hsmt-analyze`, `hsdt-review`, `hsdt-draft`, `tbyt-config`, `bid-pdca`.
 - **Nguồn ngoài** (submodule trong `vendor/`, ghim commit):
   - `phongsun01/msc`: chỉ để tham khảo, **không chạy** (02/12/2026): script tra cứu/lấy token của nó lách chặn bot của cổng. Tra cứu muasamcong đi qua trình duyệt trên trang công khai (`references/tra-cuu-muasamcong.md`).
-  - `phongsun01/law-wiki-bidding-v2`: nguồn luật có trạng thái hiệu lực (ghim commit `9fff129`).
+  - `phongsun01/law-wiki-bidding-v2`: nguồn luật có trạng thái hiệu lực (ghim commit `815241c`, v2.4.2).
     Văn bản dưới luật trong law-wiki cố ý không tách theo Điều: `bid_core/law/` tách lúc chạy (chỉ mục trong eliteDesk), không ghi gì vào law-wiki, không gửi phần tách ngược lên.
-  - Ghim: `vendor/msc` ở `3f695c2`, `vendor/law-wiki-bidding-v2` ở `9fff129`. Clone: `git clone --recurse-submodules`; cập nhật ghim là một commit riêng, kèm chạy lại golden set.
+  - Ghim: `vendor/msc` ở `3f695c2`, `vendor/law-wiki-bidding-v2` ở `815241c`. Clone: `git clone --recurse-submodules`; cập nhật ghim là một commit riêng, kèm chạy lại golden set.
 - **Lưu trữ:** SQLite (gói thầu, kho năng lực, cấu hình, nhật ký đối chiếu).
 - **LightRAG:** chỉ cho tri thức nền, **hoãn đến giai đoạn 2** và chỉ dùng nếu phép thử truy xuất thắng FTS5 + embedding.
 - Sau lõi: artifact trực quan; sau cùng app Tauri `eliteDesk` (chỉ khi qua cổng 3).
