@@ -165,7 +165,15 @@ def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
     # xuất: TSKT_SO_SANH + mẫu 21C của HSMT
     assert r["mau_hsmt"] == "Mẫu số 21C"
     wb = openpyxl.load_workbook(pkg / "_parsed/extract/TSKT_SO_SANH.xlsx")
-    assert wb.sheetnames[:3] == ["Checklist_NopThau", "Audit_LamRo_HSMT", "TSKT_SoSanh"]
+    assert wb.sheetnames[:4] == ["Can_xem", "Checklist_NopThau", "Audit_LamRo_HSMT", "TSKT_SoSanh"]
+    # sheet đầu chỉ gồm việc người duyệt phải xem: yêu cầu needs_review, cờ chặn/cần xem, hàng đợi cao/trung bình
+    cx = [row for row in wb["Can_xem"].iter_rows(min_row=2, values_only=True) if isinstance(row[0], int)]
+    loai_bid = {(row[1], row[5].rsplit("[", 1)[-1].rstrip("]")) for row in cx}
+    assert ("Yêu cầu cần duyệt", "CV:5") in loai_bid
+    assert ("Cờ pháp lý", "CV:3") in loai_bid and ("Cờ pháp lý", "CV:4") in loai_bid
+    assert ("Cờ pháp lý", "CV:5") not in loai_bid  # tham khảo: chỉ ở Audit_LamRo_HSMT
+    assert ("Khối chưa gắn yêu cầu", "CV:6") in loai_bid
+    assert all(row[2] != "thấp" for row in cx)
     ts = wb["TSKT_SoSanh"]
     assert ts.cell(row=1, column=10).value == "Yêu cầu nguyên văn (E-HSMT)"
     assert any(row[5] == "Công suất" for row in ts.iter_rows(min_row=2, values_only=True))

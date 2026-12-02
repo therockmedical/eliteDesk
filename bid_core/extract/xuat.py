@@ -2,6 +2,8 @@
 
 - Luôn xuất `TSKT_SO_SANH.xlsx` theo quy chuẩn bóc tách: Checklist_NopThau, Audit_LamRo_HSMT, TSKT_SoSanh
   (12 cột chuẩn + cột kiểm), thêm Can_xem_lai và Yeu_cau.
+- Sheet đầu `Can_xem` gom riêng việc người duyệt phải xem: yêu cầu `needs_review` (quote lệch, tin cậy thấp...),
+  cờ chặn/cần xem, khối chưa gắn yêu cầu ưu tiên cao/trung bình. Dòng còn lại đã qua kiểm của code.
 - HSMT có mẫu bảng đáp ứng riêng (ví dụ Mẫu số 21C) thì xuất thêm mỗi phần một file đúng bố cục mẫu đó.
 Cột "Đề xuất chào" và "Đánh giá" để trống cho nhà thầu điền; code không tự kết luận đạt/không đạt.
 """
@@ -98,13 +100,58 @@ def _dong_tskt(goi: GoiDaParse, kq: dict) -> list[dict]:
     return rows
 
 
+_UU_TIEN = {"cao": "cao", "trung_binh": "trung bình", "thap": "thấp"}
+
+
+def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict]) -> None:
+    """Sheet đầu: chỉ những dòng cần người duyệt quyết định, kèm hướng dẫn ngắn ở đầu sheet."""
+    ws = wb.active
+    ws.title = "Can_xem"
+    rows = []
+    for yc in kq["yeu_cau"]:
+        if yc["needs_review"]:
+            rows.append(["Yêu cầu cần duyệt", "cao", yc["noi_dung"], yc["quote"],
+                         f"{yc.get('nguon', '')} [{yc['block_id']}]", "; ".join(yc["ly_do_xem_lai"]),
+                         f"Kiểm lại nội dung, phân loại và nguyên văn ở sheet Yeu_cau ({yc['id']})", "review"])
+    for c in co:
+        if c["muc"] == "tham_khao":
+            continue
+        ly_do = c["giai_thich"] + ("" if c["can_cu_da_kiem"] else " (căn cứ pháp lý chưa đối chiếu được)")
+        rows.append(["Cờ pháp lý", MUC_MO_TA[c["muc"]], LOAI_CO.get(c["loai_co"], c["loai_co"]), c["quote"][:600],
+                     f"{c['nguon']} [{c['block_id']}]", ly_do, c["de_xuat_lam_ro"], c["muc"]])
+    for h in kq["hang_doi_duyet"]:
+        if h["uu_tien"] in ("cao", "trung_binh"):
+            rows.append(["Khối chưa gắn yêu cầu", _UU_TIEN[h["uu_tien"]], "Câu có dấu hiệu yêu cầu nhưng chưa trích", h["van_ban"], f"{h['nguon']} [{h['block_id']}]", h["ly_do"],
+                         "Nếu là yêu cầu thật: thêm vào bảng; nếu không: ghi \"không phải yêu cầu\"", "can_xem"])
+    ws.append([f"CẦN XEM: {len(rows)} dòng. Chỉ cần duyệt các dòng dưới đây và ghi quyết định ở cột cuối."])
+    ws.append([("Các sheet khác là bảng đầy đủ để tra cứu: mọi dòng ở đó đã khớp nguyên văn HSMT, trừ dòng tô "
+                "màu cam. Khối ưu tiên thấp nằm ở sheet Can_xem_lai, xem khi có thời gian.")])
+    ws["A1"].font = Font(bold=True, size=13)
+    header = ["STT", "Loại việc", "Mức / Ưu tiên", "Nội dung cần xem", "Nguyên văn E-HSMT", "Nguồn [block_id]",
+              "Vì sao cần xem", "Gợi ý xử lý / câu hỏi làm rõ", "Quyết định của người duyệt"]
+    ws.append(header)
+    for i, w in enumerate([6, 18, 12, 36, 56, 28, 44, 44, 30], 1):
+        c = ws.cell(row=3, column=i)
+        c.fill, c.font = _HDR_FILL, _HDR_FONT
+        c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+        ws.column_dimensions[get_column_letter(i)].width = w
+    for i, r in enumerate(rows, 1):
+        ws.append([i, *r[:-1], ""])
+        for c in ws[ws.max_row]:
+            c.alignment = _WRAP
+            c.fill = PatternFill("solid", fgColor=_FILL[r[-1]])
+    ws.freeze_panes = "A4"
+    ws.auto_filter.ref = f"A3:I{max(ws.max_row, 3)}"
+
+
 def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> Path:
     wb = Workbook()
+    _sheet_can_xem(wb, kq, co)
     # 1. Checklist
     ws = _sheet(wb, "Checklist_NopThau",
                 ["Tầng", "Hạng mục hồ sơ / yêu cầu", "Hình thức nộp", "Nguồn (E-HSMT)", "Yêu cầu nguyên văn",
                  "Tài liệu cần có", "Phụ trách", "Trạng thái", "Hạn", "Mã YC", "Cần xem lại"],
-                [24, 44, 18, 30, 52, 30, 14, 12, 12, 10, 10], first=True)
+                [24, 44, 18, 30, 52, 30, 14, 12, 12, 10, 10])
     tang_order = list(TANG)
     for yc in sorted((y for y in kq["yeu_cau"] if y.get("tang_checklist")),
                      key=lambda y: tang_order.index(y["tang_checklist"])):
@@ -143,6 +190,12 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
         ws.add_data_validation(dv)
         dv.add(f"M2:M{ws.max_row}")
     _finish(ws)
+    review = {r["block_id"] for r in _dong_tskt(goi, kq) if r["yc"]["needs_review"] or r["kiem"] == "khong_khop"}
+    for row in ws.iter_rows(min_row=2):
+        if row[13].value in review:
+            for c in row:
+                c.fill = PatternFill("solid", fgColor=_FILL["review"])
+    ws.column_dimensions.group("N", "O", hidden=True)  # cột kiểm của code: thu gọn, bấm "+" để mở
     # 4. Can_xem_lai
     ws = _sheet(wb, "Can_xem_lai", ["Loại", "Ưu tiên", "block_id", "Nguồn", "Nội dung / quote", "Lý do", "Mã YC",
                                     "Quyết định của người duyệt"],
@@ -164,6 +217,9 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
                    yc["diem_khop"], yc.get("nguon"), yc.get("do_tin_cay"), "Có" if yc["needs_review"] else ""])
     _finish(ws)
     path.parent.mkdir(parents=True, exist_ok=True)
+    for w in wb.worksheets[1:]:
+        if w.max_row > 1:
+            w.auto_filter.ref = f"A1:{get_column_letter(w.max_column)}{w.max_row}"
     wb.save(path)
     return path
 
