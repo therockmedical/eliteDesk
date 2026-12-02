@@ -129,6 +129,11 @@ def main(argv: list[str] | None = None) -> int:
     idx = sub.add_parser("law-index", help="Xuất chỉ mục {văn bản, Điều, khoản, điểm} -> vị trí (JSON)")
     idx.add_argument("--out", help="File JSON; bỏ trống thì in ra màn hình")
     _add_msc(sub)
+    hi = sub.add_parser("hsmt-import", help="Nhận E-HSMT vừa tải vào HSMT/<IB>/ (kiểm mã IB, sha256, manifest)")
+    hi.add_argument("code", help="Mã IB")
+    hi.add_argument("--src", help="Thư mục tải về hoặc file PDF (mặc định ~/Downloads)")
+    hi.add_argument("--url", default="", help="URL trang chi tiết TBMT")
+    hi.add_argument("--max-age-h", type=float, default=24)
     ts = sub.add_parser(
         "msc-token-service", help="Chạy msc_token_service chỉ trên 127.0.0.1, bắt khóa X-Bid-Key (hạng mục 0.4)"
     )
@@ -171,6 +176,12 @@ def main(argv: list[str] | None = None) -> int:
         return _cmd_parse(args)
     if args.cmd == "parse-file":
         return _cmd_parse_file(args)
+    if args.cmd == "hsmt-import":
+        from bid_core.hsmt_import import hsmt_import
+
+        r = hsmt_import(args.code, args.src, args.url, args.max_age_h)
+        print(json.dumps(r.to_dict(), ensure_ascii=False, indent=2))
+        return 0 if r.ok else 1
     if args.cmd == "msc":
         return _run_msc(args)
     if args.cmd == "msc-token-service":

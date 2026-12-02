@@ -52,7 +52,7 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 ## Dữ liệu và bảo mật
 
 - `data/` (hồ sơ năng lực, HSDT, cấu hình nội bộ) **không commit, không đưa lên nơi chia sẻ**. HSMT là tài liệu công khai, dùng được cho golden set.
-- Chỉ gửi lên API LLM dữ liệu đã ẩn danh; hồ sơ nhân sự là dữ liệu cá nhân (Luật 91/2025/QH15). HSDT là thông tin mật trước mở thầu.
+- Chỉ gửi lên LLM (API hay phiên Claude Code đều vậy) dữ liệu đã ẩn danh; hồ sơ nhân sự là dữ liệu cá nhân (Luật 91/2025/QH15). HSDT là thông tin mật trước mở thầu.
 - **Không ghi token, cookie, PIN vào log, file hay commit.** API key lưu ở Credential Manager hoặc biến môi trường.
 - Dịch vụ cục bộ chỉ nghe `127.0.0.1` (không `0.0.0.0`) hoặc có khóa truy cập; áp dụng cho `msc_token_service`.
 - **VNeGP Client Agent (cổng 1234):** không gọi API của agent bằng cách giả header `Origin`, không gọi các endpoint ký số, không giải mã hay vá phần mềm. Tải HSMT đi qua phiên trình duyệt/Playwright của người dùng; **đã chốt (01/12/2026): hệ thống không tự upload, không tự nộp HSDT và không tự ký số**: chỉ chuẩn bị gói nộp, người dùng tự upload, cắm token, nhập PIN và ký trên trang muasamcong.
@@ -81,4 +81,4 @@ BID_MSC_LIVE=1 pytest -q tests/test_msc_live.py   # test thật msc, chỉ trên
 
 ## Câu hỏi còn mở (đừng tự giả định khác)
 
-Đã chốt (01/12/2026): **chế độ B (nhà thầu)** trước; 1 người phát triển 20–25 giờ/tuần, người dùng 4–6 giờ/tuần gán nhãn; ngân sách API 200 USD/tháng; MVP chỉ xử lý kỹ thuật đạt/không đạt (chấm điểm để sau cổng 3); bảng cấu hình chào làm từ giai đoạn 1 (1.18); HSMT đầu vào là DOCX hoặc PDF có lớp chữ (chưa làm OCR HSMT); không tự upload, không tự ký HSDT. HSMT mẫu ở `HSMT/<mã IB>/`; hồ sơ năng lực là bản scan (người dùng gửi sau, để ở `data/`). Gán nhãn golden set trên `project-docs/Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`. Chưa chốt: có được gửi PR vào repo `msc` và law-wiki không (nếu chưa, dùng patch tạm trong repo này).
+Đã chốt (01/12/2026): **chế độ B (nhà thầu)** trước; 1 người phát triển 20–25 giờ/tuần, người dùng 4–6 giờ/tuần gán nhãn; ngân sách API 200 USD/tháng; MVP chỉ xử lý kỹ thuật đạt/không đạt (chấm điểm để sau cổng 3); bảng cấu hình chào làm từ giai đoạn 1 (1.18); HSMT đầu vào là DOCX hoặc PDF có lớp chữ (chưa làm OCR HSMT); không tự upload, không tự ký HSDT. Đã chốt (02/12/2026): **tạm chưa dùng API key**; việc cần LLM chạy trong phiên Claude Code theo gói đăng ký (skill gọi MCP `sidecar-doc`), lõi Python chỉ làm việc tất định; lớp gọi API để khi build ứng dụng. HSMT mẫu ở `HSMT/<mã IB>/`; hồ sơ năng lực là bản scan (người dùng gửi sau, để ở `data/`). Gán nhãn golden set trên `project-docs/Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`. Chưa chốt: có được gửi PR vào repo `msc` và law-wiki không (nếu chưa, dùng patch tạm trong repo này).

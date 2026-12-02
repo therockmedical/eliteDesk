@@ -20,7 +20,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
 |---|---|---|---|
 | 0.1 | Repo, submodule, CI, `CLAUDE.md` | ✅ | PR #1–#3. CI không clone submodule (repo `msc` riêng tư) |
-| 0.2 | Lõi `bid_core` + MCP server mỏng + lớp gọi LLM (ghim model, log token) | 🔄 | Đã có khung `bid_core/db.py`, `cli.py`, `mcp_server/server.py`; chưa có lớp gọi LLM |
+| 0.2 | Lõi `bid_core` + MCP server mỏng + lớp gọi LLM (ghim model, log token) | ✅ | Lõi + MCP đã chạy (`msc_*`, `law_*`, `hsmt_parse`). Lớp gọi API ⏸ hoãn (02/12/2026): LLM chạy trong phiên Claude Code theo gói đăng ký, chưa dùng API key |
 | 0.3 | `msc_*` bọc script của `vendor/msc` | 🔄 | `bid_core/msc.py` + MCP + `bid msc ...`: `msc_status`, `msc_tbmt`, `msc_khlcnt`, `msc_price`, `msc_watchlist`, `msc_export`. Gọi thẳng script con (không qua router), lỗi phiên quy về `login_error`, che token/cookie, submodule luôn sạch (cwd, watchlist, file xuất ở `data/`). Test giả lập đạt; **còn test thật** `tests/test_msc_live.py` trên máy (cần đăng nhập muasamcong). Hạn chế: biên bản mở thầu của `msc` chỉ có danh sách nhà thầu, chưa có giá dự thầu |
 | 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ✅ | `bid_core/msc_token_guard.py`, chạy `bid msc-token-service`: từ chối host không phải loopback, bắt khóa `X-Bid-Key` (`MSC_TOKEN_SERVICE_KEY`). Không sửa repo `msc`. Lớp bọc 0.3 không cần dịch vụ này. Upstream: tài liệu `msc` vẫn ghi `--host 0.0.0.0` (chờ quyết định PR vào `msc`) |
 | 0.5 | Tách Điều NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 (20 Điều mẫu trước) | ✅ | `bid_core/law/corpus.py`. Tách hết 216 Điều (146 + 28 + 35 + 7), anchor tới khoản/điểm, quan hệ "NĐ 349 sửa Điều X NĐ 214" theo khoản. 20/20 Điều mẫu đạt (`eval/golden/law_20_dieu_mau.json`, gồm Điều 79 đã sửa, Điều 26 chưa sửa). TT 79, TT 134, NĐ 349 đọc từ `raw/` vì bản trong `wiki/` là tóm tắt |
@@ -29,7 +29,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 0.8 | Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025 | ⬜ | |
 | 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
 | 0.10 | Golden set 3 HSMT | ⏳ | Nháp IB2600622367 ở `project-docs/golden/` chờ người dùng duyệt; cần thêm 2 HSMT gán nhãn |
-| 0.11 | Khảo sát tải HSMT (HAR) | ⏳ | Người dùng tải tay 1 bộ E-HSMT, ghi HAR |
+| 0.11 | Khảo sát tải HSMT | ✅ | Không cần HAR: theo skill `tai-hsmt` của người dùng (kiểm chứng 01/12/2026), E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trình duyệt sau khi người dùng tự đăng nhập. Quy trình: `references/tai-hsmt.md` |
 | 0.12 | Baseline làm tay | ⏳ | Người dùng làm tay IB2600622133, ghi thời gian |
 
 ## Giai đoạn 1a / 1b
@@ -45,7 +45,8 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 1.7 | Cờ pháp lý / kiểm toán (nền: 8 bộ lọc của script) | ⬜ | 1b |
 | 1.8 | Bảng đáp ứng nháp (`TSKT_SO_SANH.xlsx`) | ⬜ | |
 | 1.9 | Kho năng lực tối thiểu (hồ sơ scan) | ⏳ | Người dùng gửi hồ sơ năng lực sau; 1b |
-| 1.10–1.16 | Rules engine, nhật ký, skill, đo cổng, HSMT sửa đổi, `msc_hsmt_download`, XLSX hai chiều | ⬜ | 1b |
+| 1.15 | Tải HSMT | 🔄 | Làm sớm: `msc_hsmt_import` / `bid hsmt-import` nhận file vừa tải vào `HSMT/<IB>/` (PDF phải đúng mã IB, sha256, `manifest.json` có URL + thời điểm tải, không ghi đè). Việc bấm tải do agent điều khiển trình duyệt; còn chạy thử trên 5 mã IB |
+| 1.10–1.16 (còn lại) | Rules engine, nhật ký, skill, đo cổng, HSMT sửa đổi, XLSX hai chiều | ⬜ | 1b |
 | 1.17 | Checklist nộp thầu 3 tầng | ⬜ | |
 | 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | 🔄 | Bản nháp làm tay ở `data/cau-hinh/` trên máy (không commit vì là nội dung HSDT). Có vài giả định tạm ghi trong file. Chờ người dùng duyệt rồi mới khóa; code dựng cây cấu hình chưa viết |
 | 1.19 | Thư viện cấu hình chuẩn hãng (3–5 model) | ⬜ | Catalogue ở `data/medical-data/` (không commit) |
@@ -53,13 +54,15 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 ## Chờ người dùng
 
 - Duyệt bảng golden nháp IB2600622367 (0.10) và gán nhãn thêm 2 HSMT.
-- Làm baseline tay IB2600622133 (0.12); ghi HAR khi tải 1 bộ E-HSMT (0.11).
+- Làm baseline tay IB2600622133 (0.12).
 - Đăng nhập muasamcong cho `msc` (`vendor/msc/scripts/msc_login_setup.py`, rồi đặt `MSC_SESSION_TOKEN`, `MSC_COOKIE` trong `.env`) để chạy test thật 0.3.
-- Chặn cổng 1234 trên Windows Firewall; tạo API key giới hạn 200 USD/tháng.
+- Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 02/12/2026: tích hợp quy trình tải E-HSMT (`references/tai-hsmt.md`) + `msc_hsmt_import`; 0.11 xong không cần HAR.
+- 02/12/2026: chốt tạm chưa dùng API key; LLM chạy trong phiên Claude Code (skill + MCP), `bid_core/llm.py` hoãn (plan v1.3).
 - 01/12/2026: 0.4 xong (dịch vụ token chỉ loopback + khóa); 0.3 có lớp bọc `msc_*` + test giả lập, chờ test thật. Ghi nhận lỗi phía `msc` (không sửa): token nằm trong URL/tham số `curl` (lộ qua danh sách tiến trình), `dispatcher.py` gọi `msc_pl_lookup.py` thiếu `--pl`, `msc_exp_unified.py` luôn ghi vào `vendor/msc/reports`, login dùng `muasamcong.mpi.gov.vn` còn API dùng `muasamcong.mof.gov.vn`.
 - 01/12/2026: parser 1.1 xong (chạy thử 3 vòng trên 4 HSMT thật); sửa 2 `block_id` lệch trong golden nháp IB2600622367.
 - 01/12/2026: repo + CI; schema v0.2 theo quy chuẩn bóc tách; cấu hình chào dời lên GĐ1; quy tắc ưu tiên nguồn bằng chứng (pháp lý > hãng > NCC tự soạn); bản nháp cấu hình chào đầu tiên (lưu ở `data/`).
