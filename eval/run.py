@@ -1,6 +1,6 @@
 """Chấm kết quả trích yêu cầu của một HSMT với golden set, ghi điểm theo commit.
 
-    python eval/run.py HSMT/IB2600622367 --golden project-docs/golden/IB2600622367-gan-nhan-nhap.xlsx
+    python eval/run.py HSMT/IB2600622367 --golden project-docs/golden/IB2600622367-gan-nhan.xlsx
 
 Cần chạy trước: bid parse → bid extract-prepare → (LLM trích từng lô) → bid extract-check.
 """

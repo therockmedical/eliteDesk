@@ -28,7 +28,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | 🔄 | Lỗi (2) superseded NĐ 24 và (3) trạng thái theo Điều NĐ 214 đã xử lý trong lớp tra luật. Còn lỗi (1) Điều 4 Luật (law-wiki v2.4.0 khôi phục toàn văn Điều 4 **TT 79**, không phải Điều 4 Luật). Thấy thêm: `wiki/documents` của TT 79, TT 134 là tóm tắt; file chương NĐ 214 có callout `> [!NOTE]` do wiki thêm (đã loại khi trích) |
 | 0.8 | Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025 | ⬜ | |
 | 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
-| 0.10 | Golden set 3 HSMT | ⏳ | Nháp IB2600622367 ở `project-docs/golden/` chờ người dùng duyệt; cần thêm 2 HSMT gán nhãn. Giữ nguyên sheet `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (chốt 02/12/2026) |
+| 0.10 | Golden set 3 HSMT | ⏳ | IB2600622367 người dùng duyệt 02/12/2026 (`project-docs/golden/IB2600622367-gan-nhan.xlsx`, bỏ hậu tố `-nhap`); cần thêm 2 HSMT gán nhãn. Giữ nguyên sheet `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (chốt 02/12/2026) |
 | 0.11 | Khảo sát tải HSMT | ✅ | Không cần HAR: theo skill `tai-hsmt` của người dùng (kiểm chứng 01/12/2026), E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trình duyệt sau khi người dùng tự đăng nhập. Quy trình: `references/tai-hsmt.md` |
 | 0.12 | Baseline làm tay | ⏳ | Người dùng làm tay IB2600622133, ghi thời gian |
 
@@ -37,7 +37,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
 |---|---|---|---|
 | 1.1 | Parser: chuyển `split_ehsmt.py` vào `bid_core`, `block_id` ổn định | ✅ | `bid_core/parser/`, lệnh `bid parse`, MCP `hsmt_parse`. DOCX + PDF có lớp chữ (pypdfium2, bỏ PyMuPDF AGPL) + phụ lục XLSX; PDF scan báo "cần OCR". `block_id`: `CV:n` (DOCX), `WF:trang.n` (PDF), `CV2:sheet!ô` (XLSX); NFC + offset. Chạy thật 4 HSMT: đủ bản đồ trang, meta, 202 lô + bảo đảm dự thầu, giải nén .rar lồng; golden IB2600622367 khớp 188/188. Còn để 1.6: Chương V PDF chưa tách ranh giới mặt hàng (IB2600617857), một dòng hai thông số, toán tử cho danh sách. 8 bộ lọc kiểm toán và Excel TSKT_SO_SANH vẫn ở script gốc (1.7, 1.8) |
-| 1.2 | Trích yêu cầu (skill trong phiên Claude Code) | 🔄 | `references/trich-yeu-cau.md` (prompt `trich-yeu-cau/v1`), `bid extract-prepare/-save/-check`, MCP `hsmt_extract_*`, schema v0.3. IB2600622367: 310 yêu cầu, 136 thông số; recall golden nháp 142/142 (loại trừ 2/2, cốt lõi 21/21), thông số sai 2/40 (5%). Golden nháp do Claude soạn nên điểm còn lạc quan; còn chạy 2 HSMT golden khác |
+| 1.2 | Trích yêu cầu (skill trong phiên Claude Code) | 🔄 | `references/trich-yeu-cau.md` (prompt `trich-yeu-cau/v1`), `bid extract-prepare/-save/-check`, MCP `hsmt_extract_*`, schema v0.3. IB2600622367: 310 yêu cầu, 136 thông số; recall golden 142/142 (loại trừ 2/2, cốt lõi 21/21), thông số sai 2/40 (5%). Golden do Claude soạn, người dùng đã duyệt; còn chạy 2 HSMT golden khác. `TSKT_SO_SANH.xlsx` có sheet đầu `Can_xem` (IB2600622367: 38 dòng) để người duyệt chỉ xem dòng cần quyết định |
 | 1.3 | Kiểm `quote` bằng code | ✅ | `bid_core/extract/quote.py`: NFC, khớp đúng hoặc mờ ≥ 0,95, kéo sang tối đa 4 khối sau, lưu offset; không khớp → `needs_review`, `check` dừng nếu còn quote sai mà không `needs_review`. IB2600622367: 446/446 quote khớp |
 | 1.4 | Kiểm độ phủ tất định | ✅ | `kiem_do_phu`: khối có từ khóa bắt buộc/toán tử và dòng TSKT regex chưa gắn yêu cầu → hàng đợi duyệt (cao/trung bình/thấp). Golden nháp: không yêu cầu nào lọt cả hai bước |
 | 1.5 | Nhận diện phương pháp đánh giá | ⬜ | MVP chỉ kỹ thuật đạt/không đạt |
@@ -53,13 +53,14 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Chờ người dùng
 
-- Duyệt bảng golden nháp IB2600622367 (0.10) và gán nhãn thêm 2 HSMT.
+- Gán nhãn thêm 2 HSMT cho golden set (0.10).
 - Làm baseline tay IB2600622133 (0.12).
 - Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 02/12/2026: người dùng duyệt golden IB2600622367; `TSKT_SO_SANH.xlsx` thêm sheet đầu `Can_xem` gom yêu cầu cần duyệt, cờ chặn/cần xem và khối chưa trích ưu tiên cao/trung bình; cột kiểm của code thu gọn, mọi sheet có bộ lọc.
 - 02/12/2026: trích yêu cầu HSMT (1.2–1.4, phần đầu 1.7, 1.8) chạy thật trên IB2600622367 trong phiên Claude Code; `eval/run.py` chấm với golden nháp (khớp theo `block_id`). Lệch còn lại: "5 giờ 30 phút" và "5,5" cần chuẩn hóa đơn vị (1.6); toán tử `co`/`thuoc_danh_sach` ở CV:170. F1 không đuôi file chưa đọc được.
 - 02/12/2026: plan lên v1.4 (đổi tên file `-v1.1.md` → `-v1.4.md`): thêm mục Hiện trạng, cột trạng thái, mục Repo phụ trợ (law-wiki v2.4.2; xlvp chỉ cho OCR hồ sơ năng lực scan và soát định dạng Word HSDT, không chuyển HSMT sang Markdown; msc chỉ tham khảo), danh sách sau MVP (parser chào giá rút gọn Mẫu 12C, chấm điểm kỹ thuật, OCR HSMT). `CLAUDE.md` thêm 4 nguyên tắc viết code rút từ `multica-ai/andrej-karpathy-skills` (không cài plugin).
 - 02/12/2026: cập nhật ghim law-wiki `9fff129` → `815241c` (v2.4.0–v2.4.2: anchor Điều/Mục cho NĐ 214, NĐ 349, TT 79, TT 134; bộ mẫu TT 79 gồm 4A E-HSMT hàng hóa, 12C chào giá trực tuyến rút gọn, 14A/14B; mẫu thẩm định TT 134). Nguyên văn và khoản/điểm 216 Điều không đổi, 20/20 Điều mẫu và toàn bộ test đạt. Ghi chỉ dẫn mẫu ở `references/mau-ho-so-tt79.md` (đầu vào cho 1.1 loại chào giá rút gọn, 1.7, 1.17). Xem repo `phongsun01/xlvp` (bộ công cụ văn phòng: bóc tách PDF có OCR, soạn/soát DOCX theo NĐ 30, làm sạch Excel; chưa có giấy phép cho phần mã của tác giả): không thay parser HSMT; để dành làm ứng viên OCR hồ sơ năng lực scan (1.9) và kiểm định dạng văn bản HSDT xuất ra (GĐ3).
