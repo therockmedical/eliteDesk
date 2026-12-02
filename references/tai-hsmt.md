@@ -1,18 +1,18 @@
 # Tải E-HSMT từ muasamcong (quy trình cho skill)
 
-Dựa trên skill `tai-hsmt` của người dùng (đã kiểm chứng 01/12/2026 trên một gói thật). Dùng trong phiên Claude Code có công cụ trình duyệt (Claude in Chrome) trên máy người dùng.
+Dựa trên skill `tai-hsmt` của người dùng (đã kiểm chứng 01/12/2026 trên một gói thật). Dùng trong phiên Claude Code có công cụ trình duyệt (Claude in Chrome) trên máy người dùng. Tra cứu chung: `references/tra-cuu-muasamcong.md`.
 
 ## Nguyên tắc
 
-- **Người dùng tự đăng nhập** muasamcong.mof.gov.vn (kể cả 2FA). Agent không nhập, không lưu mật khẩu, mã 2FA, token hay cookie.
+- Tải E-HSMT **không cần đăng nhập** (trang công khai). Nếu cổng đòi đăng nhập hoặc reCAPTCHA thì dừng, nhờ người dùng tự làm; agent không nhập, không lưu mật khẩu, mã 2FA, token hay cookie.
 - Agent chỉ bấm: **Tải TBMT**, **Tải về**, **Xuất Excel**, **Đóng**. Không đăng ký, không nộp, không ký (đã chốt 01/12/2026).
 - Không gọi VNeGP Client Agent (cổng 1234), không gọi API bằng tay: agent không có endpoint tải E-HSMT.
 - Tên file tải về không hiện trong xác nhận của trình duyệt: không đoán tên, để `msc_hsmt_import` tự tìm và kiểm.
 
 ## Các bước
 
-1. `msc_tbmt(code="IB…")` để lấy tên gói, chủ đầu tư, thời điểm đóng thầu (nếu phiên msc còn hạn; không bắt buộc).
-2. Mở https://muasamcong.mof.gov.vn. Nếu chưa đăng nhập: dừng, nhờ người dùng đăng nhập, chờ họ báo xong.
+1. (Tùy chọn) Đọc tab Thông báo mời thầu theo `references/tra-cuu-muasamcong.md`.
+2. Mở https://muasamcong.mof.gov.vn.
 3. Tìm mã IB ở ô tìm kiếm lựa chọn nhà thầu, mở trang chi tiết TBMT. Ghi lại URL trang này.
 4. Bấm **Tải TBMT**: mở trình xem `/egp/bidonlinefe/viewer`. Nếu hiện popup "400 Bad Request" thì bấm **Đóng**, trình xem vẫn dùng được.
 5. Bấm **Tải về**: tải một file PDF do hệ thống sinh (toàn bộ E-HSMT, Mẫu 01–10).
@@ -32,4 +32,4 @@ Dựa trên skill `tai-hsmt` của người dùng (đã kiểm chứng 01/12/202
 | `pdf_missing` | Không có PDF tải trong 24 giờ qua | Kiểm thư mục tải (`--src`), tải lại |
 | `pdf_wrong_ib` | Chỉ có PDF của gói khác | Tải đúng gói |
 | `pdf_invalid` | File hỏng hoặc PDF scan không có mã IB | Tải lại; PDF scan chưa hỗ trợ (chưa làm OCR) |
-| Trang chuyển về đăng nhập | Phiên hết hạn | Nhờ người dùng đăng nhập lại |
+| Trang đòi đăng nhập hoặc reCAPTCHA | Cổng chặn | Dừng, nhờ người dùng tự xử lý trên trình duyệt |

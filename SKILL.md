@@ -9,5 +9,6 @@ Quy tắc bắt buộc: xem `CLAUDE.md` ở gốc repo. Mọi đầu ra là bả
 
 Việc cần LLM (đọc HSMT, trích yêu cầu) chạy ngay trong phiên Claude Code; công cụ MCP `sidecar-doc` làm phần tất định.
 
-- Tải E-HSMT từ muasamcong: `references/tai-hsmt.md` (người dùng tự đăng nhập; `msc_hsmt_import` nhận file).
+- Tra cứu TBMT, biên bản mở thầu, kết quả, giá trên muasamcong: `references/tra-cuu-muasamcong.md` (trình duyệt, trang công khai; `msc_luu_tra_cuu` lưu kèm URL + thời điểm).
+- Tải E-HSMT: `references/tai-hsmt.md` (`msc_hsmt_import` nhận file).
 - Quy trình `hsmt-analyze` sẽ được viết ở hạng mục 1.12 của plan.

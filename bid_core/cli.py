@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid msc ...`, `bid msc-token-service`, `bid law`, `bid law-index`."""
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid msc-watchlist`, `bid hsmt-import`, `bid law`, `bid law-index`."""
 
 from __future__ import annotations
 
@@ -8,56 +8,15 @@ import sys
 from pathlib import Path
 
 from bid_core import __version__
-from bid_core import msc as core_msc
+from bid_core import muasamcong as core_msc
 from bid_core.db import connect
 
 
 def _add_msc(sub) -> None:
-    m = sub.add_parser("msc", help="Tra cứu muasamcong qua vendor/msc (in JSON)")
-    ms = m.add_subparsers(dest="tool", required=True)
-    ms.add_parser("status", help="Kiểm phiên đăng nhập")
-    t = ms.add_parser("tbmt", help="TBMT theo mã IB hoặc đơn vị")
-    t.add_argument("--code")
-    t.add_argument("--unit")
-    t.add_argument("-n", type=int, default=5)
-    t.add_argument("--detail", action="store_true", help="Kèm biên bản mở thầu, kết quả")
-    k = ms.add_parser("khlcnt", help="KHLCNT theo mã PL hoặc đơn vị")
-    k.add_argument("--code")
-    k.add_argument("--unit")
-    k.add_argument("-n", type=int, default=5)
-    k.add_argument("--date-from")
-    k.add_argument("--date-to")
-    k.add_argument("--detail", action="store_true")
-    p = ms.add_parser("price", help="Tra giá trúng thầu")
-    p.add_argument("keyword")
-    p.add_argument("--tab", default="thiet_bi_vat_tu_y_te", choices=core_msc.PRICE_TABS)
-    p.add_argument("--keyword-not")
-    p.add_argument("--page-size", type=int, default=20)
-    p.add_argument("--page", type=int, default=0)
-    w = ms.add_parser("watchlist", help="Danh sách đơn vị theo dõi")
+    w = sub.add_parser("msc-watchlist", help="Danh sách chủ đầu tư theo dõi (SQLite bid_core)")
     w.add_argument("action", choices=core_msc.WATCHLIST_ACTIONS, nargs="?", default="list")
     w.add_argument("--id", dest="unit_id")
     w.add_argument("--name")
-    e = ms.add_parser("export", help="Xuất báo cáo mã IB/PL")
-    e.add_argument("code")
-    e.add_argument("--out-root")
-
-
-def _run_msc(a) -> int:
-    if a.tool == "status":
-        r = core_msc.msc_status()
-    elif a.tool == "tbmt":
-        r = core_msc.msc_tbmt(a.code, a.unit, a.n, a.detail)
-    elif a.tool == "khlcnt":
-        r = core_msc.msc_khlcnt(a.code, a.unit, a.n, a.date_from, a.date_to, a.detail)
-    elif a.tool == "price":
-        r = core_msc.msc_price(a.keyword, a.tab, a.keyword_not, a.page_size, a.page)
-    elif a.tool == "watchlist":
-        r = core_msc.msc_watchlist(a.action, a.unit_id, a.name)
-    else:
-        r = core_msc.msc_export(a.code, a.out_root)
-    print(json.dumps(r.to_dict(), ensure_ascii=False, indent=2))
-    return 0 if r.ok else 1
 
 
 def _cmd_parse(args) -> int:
@@ -134,11 +93,6 @@ def main(argv: list[str] | None = None) -> int:
     hi.add_argument("--src", help="Thư mục tải về hoặc file PDF (mặc định ~/Downloads)")
     hi.add_argument("--url", default="", help="URL trang chi tiết TBMT")
     hi.add_argument("--max-age-h", type=float, default=24)
-    ts = sub.add_parser(
-        "msc-token-service", help="Chạy msc_token_service chỉ trên 127.0.0.1, bắt khóa X-Bid-Key (hạng mục 0.4)"
-    )
-    ts.add_argument("--host", default="127.0.0.1")
-    ts.add_argument("--port", type=int, default=8789)
 
     ps = sub.add_parser("parse", help="Đọc một bộ E-HSMT (PDF webform + File_IB*.zip)")
     ps.add_argument("target", help="Thư mục gói, ví dụ HSMT/IB2600622367 (hoặc thư mục cha khi dùng --all)")
@@ -182,12 +136,10 @@ def main(argv: list[str] | None = None) -> int:
         r = hsmt_import(args.code, args.src, args.url, args.max_age_h)
         print(json.dumps(r.to_dict(), ensure_ascii=False, indent=2))
         return 0 if r.ok else 1
-    if args.cmd == "msc":
-        return _run_msc(args)
-    if args.cmd == "msc-token-service":
-        from bid_core.msc_token_guard import serve
-
-        serve(args.host, args.port)
+    if args.cmd == "msc-watchlist":
+        r = core_msc.msc_watchlist(args.action, args.unit_id, args.name)
+        print(json.dumps(r.to_dict(), ensure_ascii=False, indent=2))
+        return 0 if r.ok else 1
     return 0
 
 
