@@ -19,7 +19,7 @@ mcp = FastMCP("sidecar-doc")
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
     return {"version": __version__, "tools": [
-        "bid_status", "hsmt_parse", "law_get_article", "law_check_status", "law_verify_quote", *core_msc.TOOLS,
+        "bid_status", "hsmt_parse", "law_get_article", "law_check_status", "law_verify_quote", *core_msc.TOOLS, "msc_hsmt_import",
     ]}
 
 
@@ -99,6 +99,16 @@ def hsmt_parse(pkg_dir: str, lots: list[str] | None = None) -> dict:
     pkg = parse_package(Path(pkg_dir), out, lots or [])
     write_outputs(pkg, out)
     return {**pkg.summary(), "thu_muc_ket_qua": str(out)}
+
+
+@mcp.tool()
+def msc_hsmt_import(code: str, src: str = "", url: str = "", max_age_h: float = 24) -> dict:
+    """Nhận E-HSMT (PDF + Excel phạm vi cung cấp) vừa tải trên trình duyệt vào HSMT/<IB>/: kiểm PDF đúng
+    mã IB, sha256, manifest kèm URL + thời điểm tải. `src` = thư mục tải về (mặc định ~/Downloads).
+    Quy trình tải: references/tai-hsmt.md. Không tải hay đăng nhập thay người dùng."""
+    from bid_core.hsmt_import import hsmt_import
+
+    return hsmt_import(code, src or None, url, max_age_h).to_dict()
 
 
 def main() -> None:

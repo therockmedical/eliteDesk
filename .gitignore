@@ -24,3 +24,6 @@ venv/
 *.sqlite3
 *.db
 ~$*.xlsx
+# Bản zip / skill gốc người dùng để tham khảo, không commit (msc chưa có license)
+project-docs/*.zip
+project-docs/tai-hsmt-skill/
