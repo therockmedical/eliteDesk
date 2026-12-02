@@ -1,6 +1,6 @@
 # Tiến độ — AI hỗ trợ đấu thầu thiết bị y tế
 
-Cập nhật: 02/12/2026. Theo plan v1.2 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
+Cập nhật: 02/12/2026. Theo plan v1.4 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.4.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
 
 Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa bắt đầu · ⏸ hoãn
 
@@ -19,7 +19,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 | # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
 |---|---|---|---|
-| 0.1 | Repo, submodule, CI, `CLAUDE.md` | ✅ | PR #1–#3. CI không clone submodule (repo `msc` riêng tư) |
+| 0.1 | Repo, submodule, CI, `CLAUDE.md` | ✅ | PR #1–#3; thêm 4 nguyên tắc viết code (02/12/2026). CI không clone submodule (repo `msc` riêng tư) |
 | 0.2 | Lõi `bid_core` + MCP server mỏng + lớp gọi LLM (ghim model, log token) | ✅ | Lõi + MCP đã chạy (`law_*`, `hsmt_parse`, `msc_luu_tra_cuu`, `msc_hsmt_import`). Lớp gọi API ⏸ hoãn (02/12/2026): LLM chạy trong phiên Claude Code theo gói đăng ký, chưa dùng API key |
 | 0.3 | Tra cứu muasamcong (`msc_*`) | 🔄 | **Đổi hướng 02/12/2026**: gỡ lớp bọc API ẩn của `vendor/msc` (PR #5) vì `msc` lách chặn bot của cổng (Chrome ẩn giả UA, dùng lại token reCAPTCHA). Thay bằng tra cứu trên trang công khai qua trình duyệt (không cần đăng nhập): `references/tra-cuu-muasamcong.md`; `msc_luu_tra_cuu` lưu kết quả kèm URL + thời điểm, `msc_watchlist` ở SQLite bid_core. Còn thử trên 5 mã IB/PL mẫu |
 | 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ⏸ | Không còn cần: hệ thống không chạy dịch vụ token của `msc` (đã gỡ `bid msc-token-service` cùng lớp bọc 0.3) |
@@ -28,7 +28,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | 🔄 | Lỗi (2) superseded NĐ 24 và (3) trạng thái theo Điều NĐ 214 đã xử lý trong lớp tra luật. Còn lỗi (1) Điều 4 Luật (law-wiki v2.4.0 khôi phục toàn văn Điều 4 **TT 79**, không phải Điều 4 Luật). Thấy thêm: `wiki/documents` của TT 79, TT 134 là tóm tắt; file chương NĐ 214 có callout `> [!NOTE]` do wiki thêm (đã loại khi trích) |
 | 0.8 | Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025 | ⬜ | |
 | 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
-| 0.10 | Golden set 3 HSMT | ⏳ | Nháp IB2600622367 ở `project-docs/golden/` chờ người dùng duyệt; cần thêm 2 HSMT gán nhãn |
+| 0.10 | Golden set 3 HSMT | ⏳ | Nháp IB2600622367 ở `project-docs/golden/` chờ người dùng duyệt; cần thêm 2 HSMT gán nhãn. Giữ nguyên sheet `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (chốt 02/12/2026) |
 | 0.11 | Khảo sát tải HSMT | ✅ | Không cần HAR: theo skill `tai-hsmt` của người dùng (kiểm chứng 01/12/2026), E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trình duyệt sau khi người dùng tự đăng nhập. Quy trình: `references/tai-hsmt.md` |
 | 0.12 | Baseline làm tay | ⏳ | Người dùng làm tay IB2600622133, ghi thời gian |
 
@@ -37,7 +37,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
 |---|---|---|---|
 | 1.1 | Parser: chuyển `split_ehsmt.py` vào `bid_core`, `block_id` ổn định | ✅ | `bid_core/parser/`, lệnh `bid parse`, MCP `hsmt_parse`. DOCX + PDF có lớp chữ (pypdfium2, bỏ PyMuPDF AGPL) + phụ lục XLSX; PDF scan báo "cần OCR". `block_id`: `CV:n` (DOCX), `WF:trang.n` (PDF), `CV2:sheet!ô` (XLSX); NFC + offset. Chạy thật 4 HSMT: đủ bản đồ trang, meta, 202 lô + bảo đảm dự thầu, giải nén .rar lồng; golden IB2600622367 khớp 188/188. Còn để 1.6: Chương V PDF chưa tách ranh giới mặt hàng (IB2600617857), một dòng hai thông số, toán tử cho danh sách. 8 bộ lọc kiểm toán và Excel TSKT_SO_SANH vẫn ở script gốc (1.7, 1.8) |
-| 1.2 | Trích yêu cầu bằng LLM | ⬜ | Cần 1.1, golden set |
+| 1.2 | Trích yêu cầu (skill trong phiên Claude Code) | 🔄 | Bắt đầu 02/12/2026 trên IB2600622367, so với golden nháp |
 | 1.3 | Kiểm `quote` bằng code | ⬜ | |
 | 1.4 | Kiểm độ phủ tất định | ⬜ | |
 | 1.5 | Nhận diện phương pháp đánh giá | ⬜ | MVP chỉ kỹ thuật đạt/không đạt |
@@ -48,7 +48,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 1.15 | Tải HSMT | 🔄 | Làm sớm: `msc_hsmt_import` / `bid hsmt-import` nhận file vừa tải vào `HSMT/<IB>/` (PDF phải đúng mã IB, sha256, `manifest.json` có URL + thời điểm tải, không ghi đè). Việc bấm tải do agent điều khiển trình duyệt. Chạy thật 02/12/2026 trên IB2600619054 (CGTTRG, 16 phần): tra cứu + tải + nhận file đạt, không cần đăng nhập; `hsmt_parse` chưa tách được loại chào giá rút gọn (chỉ có Mẫu 01–10). Còn thử thêm 4 mã |
 | 1.10–1.16 (còn lại) | Rules engine, nhật ký, skill, đo cổng, HSMT sửa đổi, XLSX hai chiều | ⬜ | 1b |
 | 1.17 | Checklist nộp thầu 3 tầng | ⬜ | |
-| 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | 🔄 | Bản nháp làm tay ở `data/cau-hinh/` trên máy (không commit vì là nội dung HSDT). Có vài giả định tạm ghi trong file. Chờ người dùng duyệt rồi mới khóa; code dựng cây cấu hình chưa viết |
+| 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | 🔄 | Bản nháp làm tay ở `data/cau-hinh/` trên máy (không commit vì là nội dung HSDT). Các giả định tạm đã được người dùng chốt; bằng chứng xếp theo pháp lý > hãng > báo giá. Chờ người dùng duyệt rồi mới khóa; code dựng cây cấu hình chưa viết |
 | 1.19 | Thư viện cấu hình chuẩn hãng (3–5 model) | ⬜ | Catalogue ở `data/medical-data/` (không commit) |
 
 ## Chờ người dùng
@@ -60,6 +60,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 02/12/2026: plan lên v1.4 (đổi tên file `-v1.1.md` → `-v1.4.md`): thêm mục Hiện trạng, cột trạng thái, mục Repo phụ trợ (law-wiki v2.4.2; xlvp chỉ cho OCR hồ sơ năng lực scan và soát định dạng Word HSDT, không chuyển HSMT sang Markdown; msc chỉ tham khảo), danh sách sau MVP (parser chào giá rút gọn Mẫu 12C, chấm điểm kỹ thuật, OCR HSMT). `CLAUDE.md` thêm 4 nguyên tắc viết code rút từ `multica-ai/andrej-karpathy-skills` (không cài plugin).
 - 02/12/2026: cập nhật ghim law-wiki `9fff129` → `815241c` (v2.4.0–v2.4.2: anchor Điều/Mục cho NĐ 214, NĐ 349, TT 79, TT 134; bộ mẫu TT 79 gồm 4A E-HSMT hàng hóa, 12C chào giá trực tuyến rút gọn, 14A/14B; mẫu thẩm định TT 134). Nguyên văn và khoản/điểm 216 Điều không đổi, 20/20 Điều mẫu và toàn bộ test đạt. Ghi chỉ dẫn mẫu ở `references/mau-ho-so-tt79.md` (đầu vào cho 1.1 loại chào giá rút gọn, 1.7, 1.17). Xem repo `phongsun01/xlvp` (bộ công cụ văn phòng: bóc tách PDF có OCR, soạn/soát DOCX theo NĐ 30, làm sạch Excel; chưa có giấy phép cho phần mã của tác giả): không thay parser HSMT; để dành làm ứng viên OCR hồ sơ năng lực scan (1.9) và kiểm định dạng văn bản HSDT xuất ra (GĐ3).
 - 02/12/2026: thử thật tra cứu + tải IB2600619054 trên Chrome người dùng (không đăng nhập): đạt; parser chưa hỗ trợ gói chào giá trực tuyến rút gọn.
 - 02/12/2026: gỡ lớp bọc API ẩn `msc_*` và dịch vụ token (lách chặn bot của cổng); tra cứu và tải chuyển sang trình duyệt trên trang công khai, không cần đăng nhập.

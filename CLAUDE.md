@@ -16,7 +16,7 @@ Hiện trạng: xem **`PROGRESS.md`** (theo dõi từng hạng mục plan; cập
 |---|---|
 | `PROGRESS.md` | Tiến độ theo hạng mục plan, việc chờ người dùng, nhật ký |
 | `project-docs/y-tuong-ai-dau-thau-lightrag-v2.10.md` | Spec hiện hành (thiết kế, luồng 0–3, mô-đun thiết bị y tế, rủi ro) |
-| `project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.1.md` | Plan hiện hành: 6 giai đoạn, hạng mục, cổng đo, golden set |
+| `project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.4.md` | Plan hiện hành (v1.4): 6 giai đoạn, hạng mục + trạng thái, cổng đo, golden set, repo phụ trợ |
 | `project-docs/schema/Schema-du-thao-v0.2.md` | Schema dữ liệu đã chốt (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình) |
 | `project-docs/boc-tach-hsmt/` | Quy chuẩn chia 6 chunk E-HSMT + `split_ehsmt.py` (nền cho parser 1.1 và bộ cờ 1.7) |
 | `project-docs/docs-reverse-egp-agent/` | Báo cáo về VNeGP Client Agent (ký số, tải/upload hồ sơ trên muasamcong); chỉ có ở máy người dùng, không commit |
@@ -36,6 +36,15 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 - **Lưu trữ:** SQLite (gói thầu, kho năng lực, cấu hình, nhật ký đối chiếu).
 - **LightRAG:** chỉ cho tri thức nền, **hoãn đến giai đoạn 2** và chỉ dùng nếu phép thử truy xuất thắng FTS5 + embedding.
 - Sau lõi: artifact trực quan; sau cùng app Tauri `eliteDesk` (chỉ khi qua cổng 3).
+
+## Cách làm việc khi viết code
+
+Rút từ 4 nguyên tắc của `multica-ai/andrej-karpathy-skills` (chỉ chép nguyên tắc, không cài plugin):
+
+1. **Nghĩ trước khi viết.** Nêu giả định ra; yêu cầu mơ hồ thì nêu các cách hiểu, chọn cách hợp lý nhất và nói rõ. Chỗ ảnh hưởng thiết kế hoặc thuộc "Câu hỏi còn mở" thì hỏi, không tự giả định. Có cách đơn giản hơn thì nói.
+2. **Đơn giản trước.** Viết ít code nhất giải được việc được giao. Không thêm tính năng, cấu hình, lớp trừu tượng "để sau này dùng"; việc ngoài phạm vi ghi vào danh sách "sau MVP" của plan.
+3. **Sửa đúng chỗ.** Chỉ đụng phần cần cho yêu cầu; theo đúng phong cách sẵn có; không tiện tay refactor, đổi tên, định dạng lại code bên cạnh. Chỉ dọn phần thừa do chính thay đổi của mình tạo ra; thấy lỗi khác thì ghi lại, không tự sửa lẫn vào PR.
+4. **Làm theo đích kiểm được.** Trước khi làm, đặt tiêu chí xong đo được (test, golden set, cột "Xong khi" của plan); với lỗi thì viết test tái hiện trước. Lặp đến khi `pytest -q`, `ruff check .` và golden set liên quan đạt; chưa kiểm được thì nói rõ, không báo là xong.
 
 ## Quy tắc bắt buộc
 
