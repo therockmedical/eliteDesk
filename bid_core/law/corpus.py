@@ -8,6 +8,10 @@ Nguồn đọc: chỉ dùng file **nguyên văn**. Kiểm 01/12/2026 ở commit 
 - NĐ 349/2026, TT 79/2025, TT 134/2026: dùng `raw/*.md`. Bản trong `wiki/documents/` của TT 79 và
   TT 134 là **tóm tắt** (diễn giải, có dấu "→"), không được dùng để trích dẫn.
 
+Kiểm lại 02/12/2026 ở commit `815241c` (law-wiki v2.4.2): wiki thêm anchor `{#dieu-X}`/`{#muc-Y}` và mục lục đầu
+chương vào file chương NĐ 214; `clean()` đã bỏ anchor, nguyên văn và khoản/điểm của cả 216 Điều không đổi
+(chỉ số dòng dịch đi).
+
 Không có LLM ở đây: tách bằng quy tắc tất định trên dòng tiêu đề `Điều N.`.
 """
 
