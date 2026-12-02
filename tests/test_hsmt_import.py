@@ -102,3 +102,13 @@ def test_cli(dl, tmp_path, monkeypatch, capsys):
     _pdf(dl / "a.pdf", IB)
     assert cli_main(["hsmt-import", IB, "--src", str(dl)]) == 0
     assert json.loads(capsys.readouterr().out)["thu_muc"] == str(tmp_path / "H" / IB)
+
+
+def test_excel_theo_ten_co_ma_ib(dl, tmp_path):
+    _pdf(dl / "Phạm vi cung cấp.pdf", f"So TBMT {IB}")
+    _xlsx(dl / "Mẫu số 02B_IB2600000001.xlsx")
+    _xlsx(dl / f"Mẫu số 02B. PHẠM VI CUNG CẤP_{IB}.xlsx")
+    r = hsmt_import(IB, dl, out_root=tmp_path)
+    assert r.code == "ok" and not r.canh_bao
+    x = next(f for f in r.files if f["loai"] == "pham_vi_xlsx")
+    assert x["nguon"].endswith(f"_{IB}.xlsx")

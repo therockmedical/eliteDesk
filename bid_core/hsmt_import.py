@@ -188,6 +188,13 @@ def hsmt_import(
         p for p in _candidates(src_path if src_path.is_dir() else pdf.parent, {".xlsx", ".xls"}, max_age_h)
         if abs(p.stat().st_mtime - pdf_mtime) <= 1800
     ]
+    # Cổng đặt tên file Excel kèm mã IB ("Mẫu số 02B. ..._IB….xlsx"): ưu tiên file có đúng mã, bỏ file của gói khác.
+    def _ib_in_name(p: Path) -> str:
+        m = re.search(r"IB\d{8,}", p.name.upper())
+        return m.group(0) if m else ""
+
+    xls = [p for p in xls if _ib_in_name(p) in ("", ib)]
+    xls.sort(key=lambda p: _ib_in_name(p) != ib)
     needs_review = False
     if xls:
         x = xls[0]
@@ -196,12 +203,13 @@ def hsmt_import(
             d, s, e = _store(x, dest_dir, f"Pham_vi_cung_cap_{ib}.{kind}")
             files.append({"loai": "pham_vi_xlsx", "ten": d.name, "nguon": x.name, "bytes": x.stat().st_size,
                           "sha256": s, "da_co": e})
-            warns.append("Excel phạm vi cung cấp được ghép theo thời điểm tải, chưa kiểm mã IB bên trong: cần xem")
-            needs_review = True
+            if _ib_in_name(x) != ib:
+                warns.append("Excel phạm vi cung cấp được ghép theo thời điểm tải, tên file không có mã IB: cần xem")
+                needs_review = True
         else:
             warns.append(f"Bỏ qua {x.name}: không phải Excel hợp lệ")
-        if len(xls) > 1:
-            warns.append(f"Có {len(xls)} file Excel tải cùng lúc; đã chọn file mới nhất {x.name}")
+        if len(xls) > 1 and _ib_in_name(x) != ib:
+            warns.append(f"Có {len(xls)} file Excel tải cùng lúc; đã chọn {x.name}")
     else:
         warns.append("Chưa có Excel phạm vi cung cấp (nút 'Xuất Excel')")
 

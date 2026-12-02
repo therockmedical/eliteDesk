@@ -45,7 +45,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 1.7 | Cờ pháp lý / kiểm toán (nền: 8 bộ lọc của script) | ⬜ | 1b |
 | 1.8 | Bảng đáp ứng nháp (`TSKT_SO_SANH.xlsx`) | ⬜ | |
 | 1.9 | Kho năng lực tối thiểu (hồ sơ scan) | ⏳ | Người dùng gửi hồ sơ năng lực sau; 1b |
-| 1.15 | Tải HSMT | 🔄 | Làm sớm: `msc_hsmt_import` / `bid hsmt-import` nhận file vừa tải vào `HSMT/<IB>/` (PDF phải đúng mã IB, sha256, `manifest.json` có URL + thời điểm tải, không ghi đè). Việc bấm tải do agent điều khiển trình duyệt; còn chạy thử trên 5 mã IB |
+| 1.15 | Tải HSMT | 🔄 | Làm sớm: `msc_hsmt_import` / `bid hsmt-import` nhận file vừa tải vào `HSMT/<IB>/` (PDF phải đúng mã IB, sha256, `manifest.json` có URL + thời điểm tải, không ghi đè). Việc bấm tải do agent điều khiển trình duyệt. Chạy thật 02/12/2026 trên IB2600619054 (CGTTRG, 16 phần): tra cứu + tải + nhận file đạt, không cần đăng nhập; `hsmt_parse` chưa tách được loại chào giá rút gọn (chỉ có Mẫu 01–10). Còn thử thêm 4 mã |
 | 1.10–1.16 (còn lại) | Rules engine, nhật ký, skill, đo cổng, HSMT sửa đổi, XLSX hai chiều | ⬜ | 1b |
 | 1.17 | Checklist nộp thầu 3 tầng | ⬜ | |
 | 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | 🔄 | Bản nháp làm tay ở `data/cau-hinh/` trên máy (không commit vì là nội dung HSDT). Có vài giả định tạm ghi trong file. Chờ người dùng duyệt rồi mới khóa; code dựng cây cấu hình chưa viết |
@@ -60,6 +60,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 02/12/2026: thử thật tra cứu + tải IB2600619054 trên Chrome người dùng (không đăng nhập): đạt; parser chưa hỗ trợ gói chào giá trực tuyến rút gọn.
 - 02/12/2026: gỡ lớp bọc API ẩn `msc_*` và dịch vụ token (lách chặn bot của cổng); tra cứu và tải chuyển sang trình duyệt trên trang công khai, không cần đăng nhập.
 - 02/12/2026: tích hợp quy trình tải E-HSMT (`references/tai-hsmt.md`) + `msc_hsmt_import`; 0.11 xong không cần HAR.
 - 02/12/2026: chốt tạm chưa dùng API key; LLM chạy trong phiên Claude Code (skill + MCP), `bid_core/llm.py` hoãn (plan v1.3).
