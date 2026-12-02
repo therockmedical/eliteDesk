@@ -1,0 +1,212 @@
+"""Trích yêu cầu (1.2–1.4, phần đầu 1.7, 1.8): dữ liệu `_parsed/` giả lập, không dùng HSMT thật."""
+
+import json
+import unicodedata
+from pathlib import Path
+
+import openpyxl
+import pytest
+
+from bid_core import extract
+from bid_core.extract.cham import _so, cham
+from bid_core.extract.co import tra_can_cu
+from bid_core.extract.goi import load_goi
+from bid_core.extract.quote import KHONG_KHOP, KHOP, KHOP_MO, match_text, verify_quote
+
+ROOT = Path(__file__).resolve().parents[1]
+P1 = "PP2600507468"
+
+BLOCKS = [
+    # (block_id, tai_lieu, văn bản, trang, bang, hang, cot)
+    ("WF:35.12", "WF", "Nhà thầu phải nộp cùng với E-HSDT các tài liệu sau đây: bảo lãnh dự thầu.", 35, None, None, None),
+    ("WF:35.13", "WF", "Thời hạn hiệu lực của E-HSDT là: ≥ 150 ngày, kể từ ngày có", 35, None, None, None),
+    ("WF:35.14", "WF", "thời điểm đóng thầu.", 35, None, None, None),
+    ("CV:1", "CV", "Chương V. YÊU CẦU VỀ KỸ THUẬT", None, None, None, None),
+    ("CV:2", "CV", "- Công suất máy phát tia tối đa: ≥ 5 kW", None, 1, 2, 2),
+    ("CV:3", "CV", "- Yêu cầu Xuất xứ (Máy chính): các nước thuộc nhóm G7", None, 1, 3, 2),
+    ("CV:4", "CV", "- Có khả năng nâng cấp: cung lượng tim liên tục (Picco)", None, 1, 4, 2),
+    ("CV:5", "CV", "- CPU: intel Core i5 hoặc tương đương", None, 1, 5, 2),
+    ("CV:6", "CV", "- Bảo hành tối thiểu: 12 tháng kể từ ngày nghiệm thu", None, 1, 6, 2),
+    ("CV:7", "CV", "Mẫu số 21C (File excel và Scan đính kèm)", None, None, None, None),
+    ("CV:8", "CV", "BẢNG DỮ LIỆU DỰ THẦU VỀ MẶT KỸ THUẬT", None, None, None, None),
+    ("CV:9", "CV", "STT", None, 2, 1, 1), ("CV:10", "CV", "Nội dung", None, 2, 1, 2),
+    ("CV:11", "CV", "1", None, 2, 2, 1), ("CV:12", "CV", "Tên hàng hóa theo E-HSMT", None, 2, 2, 2),
+    ("CV:13", "CV", "STT", None, 3, 1, 1), ("CV:14", "CV", "Yêu cầu đặc tính kỹ thuật Trong E-HSMT", None, 3, 1, 2),
+    ("CV:15", "CV", "Đặc tính kỹ thuật trong E-HSDT", None, 3, 1, 3),
+    ("CV:16", "CV", "Tài liệu tham chiếu trong E-HSDT", None, 3, 1, 4),
+]
+CHUNKS = {
+    "01_e_bdl": ["WF:35.12", "WF:35.13", "WF:35.14"], "02_nang_luc_kinh_nghiem": [], "03_pham_vi_va_tieu_chuan": [],
+    "04_chuong_v_yeu_cau_chung": ["CV:1", "CV:7", "CV:8", "CV:9", "CV:10", "CV:11", "CV:12", "CV:13", "CV:14",
+                                  "CV:15", "CV:16"],
+    "05_chuong_v_tskt": ["CV:2", "CV:3", "CV:4", "CV:5", "CV:6"], "06_e_dkct": [],
+}
+
+
+def _make_parsed(tmp_path: Path) -> Path:
+    pkg = tmp_path / "IB2600622367"
+    d = pkg / "_parsed"
+    d.mkdir(parents=True)
+    with open(d / "blocks.jsonl", "w", encoding="utf-8") as f:
+        for bid, tl, txt, trang, bang, hang, cot in BLOCKS:
+            row = {"tai_lieu": tl, "file": "Hồ sơ mời thầu.pdf" if tl == "WF" else "Chương V.docx", "block_id": bid,
+                   "loai": "o_bang" if bang else "doan", "van_ban": txt}
+            for k, v in (("trang", trang), ("bang", bang), ("hang", hang), ("cot", cot)):
+                if v is not None:
+                    row[k] = v
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    (d / "chunks.json").write_text(json.dumps(CHUNKS), encoding="utf-8")
+    summary = {"parser_version": "1.1.0", "goi": "IB2600622367", "meta": {"ma_tbmt": "IB2600622367"},
+               "phan_lo": [{"code": P1, "name": "Phần 1: Máy X-quang di động"}]}
+    (d / "package.json").write_text(json.dumps(summary, ensure_ascii=False), encoding="utf-8")
+    (d / "tskt_tho.csv").write_text("block_id,tham_so\nCV:2,Công suất\nCV:6,Bảo hành\n", encoding="utf-8-sig")
+    return pkg
+
+
+def _yc(bid, quote, nhom="ky_thuat", **kw):
+    return {"block_id": bid, "quote": quote, "noi_dung": quote[:40], "nhom": nhom, "loai": "ky_thuat_cot_loi", **kw}
+
+
+# ---------------------------------------------------------------- kiểm quote
+
+
+def test_match_chinh_xac_va_chuan_hoa():
+    st, sc, _a, _b = match_text("Công suất máy phát tia", "- Công suất  máy phát tia tối đa")
+    assert st == KHOP and sc == 1.0
+    assert match_text(unicodedata.normalize("NFD", "tối đa"), "tối đa: ≥ 5")[0] == KHOP
+    assert match_text("“tương đương”", '"tương đương" hoặc')[0] == KHOP
+
+
+def test_match_mo_va_khong_khop():
+    src = "Cam kết cung cấp vật tư tiêu hao, phụ kiện thay thế trong thời gian ≥ 8 năm sau bán hàng."
+    assert match_text("Cam kết cung cấp vật tư tiêu hao, phụ kiện thay thế trong thời gian ≥ 8 năm sau bán hang.",
+                      src)[0] == KHOP_MO
+    assert match_text("Cam kết cung cấp vật tư trong 10 năm", src)[0] == KHONG_KHOP
+
+
+def test_quote_keo_sang_khoi_sau(tmp_path):
+    goi = load_goi(_make_parsed(tmp_path))
+    r = verify_quote("≥ 150 ngày, kể từ ngày có thời điểm đóng thầu", "WF:35.13", goi.theo_tai_lieu["WF"], goi.vi_tri)
+    assert r.khop and r.block_id_cuoi == "WF:35.14"
+    r = verify_quote("- Bảo hành tối thiểu: 12 tháng", "CV:2", goi.theo_tai_lieu["CV"], goi.vi_tri)
+    assert r.trang_thai == KHONG_KHOP and r.block_id_goi_y == "CV:6"
+
+
+# ---------------------------------------------------------------- chia lô, lưu, gộp
+
+
+def test_prepare_chia_lo(tmp_path):
+    pkg = _make_parsed(tmp_path)
+    r = extract.prepare(pkg)
+    ids = [x["id"] for x in r["lo"]]
+    assert "05_chuong_v_tskt__1" in ids and not any(i.startswith("06_") for i in ids)
+    md = Path(next(x["file"] for x in r["lo"] if x["id"] == "05_chuong_v_tskt__1")).read_text(encoding="utf-8")
+    assert "[CV:2] - Công suất máy phát tia tối đa: ≥ 5 kW" in md
+    r2 = extract.lo.chia_lo(load_goi(pkg), ngan_sach=60)
+    assert len([x for x in r2 if x["chunk"] == "05_chuong_v_tskt"]) > 1
+
+
+def test_save_lo_schema_loi_khong_luu(tmp_path):
+    pkg = _make_parsed(tmp_path)
+    extract.prepare(pkg)
+    r = extract.save_lo(pkg, "05_chuong_v_tskt__1", {"khoi_da_doc": [], "yeu_cau": [{"block_id": "CV:2"}]})
+    assert not r["ok"] and r["loi"]
+    assert not (pkg / "_parsed/extract/llm/05_chuong_v_tskt__1.json").exists()
+
+
+def _luu_tskt(pkg, sai_quote=False):
+    data = {
+        "model": "test", "khoi_da_doc": CHUNKS["05_chuong_v_tskt"],
+        "yeu_cau": [
+            _yc("CV:2", "- Công suất máy phát tia tối đa: ≥ 5 kW", phan_lo=P1,
+                thong_so=[{"tham_so": "Công suất", "toan_tu": ">=", "gia_tri": "5", "don_vi": "kW",
+                           "quote": "Công suất máy phát tia tối đa: ≥ 5 kW", "nhom_yc": "ky_thuat"}],
+                trang_thai_quote="khop", needs_review=False),  # trường code: phải bị bỏ
+            _yc("CV:3", "Xuất xứ (Máy chính): các nước thuộc nhóm G7", nhom="yeu_cau_chung", phan_lo=P1),
+            _yc("CV:5", "CPU: intel Core i5 hoặc tương đương" if not sai_quote else "CPU: AMD Ryzen 5", phan_lo=P1),
+        ],
+        "co_phap_ly": [{"block_id": "CV:4", "loai_co": "nhan_hieu_cu_the", "quote": "(Picco)"}],
+        "khong_phai_yeu_cau": [],
+    }
+    return extract.save_lo(pkg, "05_chuong_v_tskt__1", data)
+
+
+def test_save_lo_bo_truong_code_va_bao_quote_sai(tmp_path):
+    pkg = _make_parsed(tmp_path)
+    extract.prepare(pkg)
+    r = _luu_tskt(pkg, sai_quote=True)
+    assert r["ok"] and r["so_quote_khong_khop"] == 1
+    assert set(r["truong_code_da_bo"]) == {"trang_thai_quote", "needs_review"}
+    assert r["so_khoi_chua_xac_nhan_doc"] == 0
+
+
+def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
+    pkg = _make_parsed(tmp_path)
+    extract.prepare(pkg)
+    _luu_tskt(pkg, sai_quote=True)
+    r = extract.check(pkg)
+    kq = json.loads((pkg / "_parsed/extract/ket_qua.json").read_text(encoding="utf-8"))
+    by = {y["block_id"]: y for y in kq["yeu_cau"]}
+    # bất biến: quote không khớp → needs_review
+    assert by["CV:5"]["trang_thai_quote"] == KHONG_KHOP and by["CV:5"]["needs_review"]
+    assert by["CV:2"]["trang_thai_quote"] == KHOP and not by["CV:2"]["needs_review"]
+    assert by["CV:2"]["chunk"] == "05_chuong_v_tskt" and by["CV:2"]["id"].startswith("YC-")
+    assert r["thong_ke"]["quote_khong_khop_ma_khong_needs_review"] == 0
+    # độ phủ: dòng TSKT CV:6 chưa có yêu cầu → ưu tiên cao; lô chưa có kết quả được báo
+    hang_doi = {h["block_id"]: h for h in kq["hang_doi_duyet"]}
+    assert hang_doi["CV:6"]["uu_tien"] == "cao"
+    assert "01_e_bdl__1" in r["thong_ke"]["lo_chua_co_ket_qua"]
+    assert "WF:35.12" in hang_doi  # khối có "phải nộp" của lô chưa trích vẫn vào hàng đợi
+    # cờ: G7, Picco (không "tương đương") cần xem; Intel có "tương đương" chỉ tham khảo
+    co = {(c["block_id"], c["loai_co"]): c for c in kq["co"]}
+    assert co[("CV:3", "xuat_xu_cu_the")]["muc"] == "can_xem"
+    assert co[("CV:4", "nhan_hieu_cu_the")]["muc"] == "can_xem"
+    assert co[("CV:5", "nhan_hieu_cu_the")]["muc"] == "tham_khao"
+    # xuất: TSKT_SO_SANH + mẫu 21C của HSMT
+    assert r["mau_hsmt"] == "Mẫu số 21C"
+    wb = openpyxl.load_workbook(pkg / "_parsed/extract/TSKT_SO_SANH.xlsx")
+    assert wb.sheetnames[:3] == ["Checklist_NopThau", "Audit_LamRo_HSMT", "TSKT_SoSanh"]
+    ts = wb["TSKT_SoSanh"]
+    assert ts.cell(row=1, column=10).value == "Yêu cầu nguyên văn (E-HSMT)"
+    assert any(row[5] == "Công suất" for row in ts.iter_rows(min_row=2, values_only=True))
+    m = openpyxl.load_workbook(pkg / f"_parsed/extract/Mau21C_{P1}.xlsx").active
+    vals = [c for row in m.iter_rows(values_only=True) for c in row if c]
+    assert "Yêu cầu đặc tính kỹ thuật Trong E-HSMT" in vals and "Tên hàng hóa theo E-HSMT" in vals
+    assert "- Công suất máy phát tia tối đa: ≥ 5 kW" in vals
+
+
+def test_can_cu_tra_law_wiki():
+    if not (ROOT / "vendor/law-wiki-bidding-v2/wiki").is_dir():
+        pytest.skip("chưa có submodule law-wiki")
+    cc = tra_can_cu("nhan_hieu")
+    assert cc and all(x["da_doi_chieu"] for x in cc)
+    assert "hoặc tương đương" in cc[0]["nguyen_van"] and "Điều 26 NĐ 214/2025" in cc[0]["trich_dan"]
+    assert tra_can_cu("giay_phep_ban_hang")[0]["trang_thai"] in ("active", "amended")
+
+
+# ---------------------------------------------------------------- chấm golden
+
+
+def test_so_viet_nam():
+    assert _so("2.500 x 3.000") == [2500.0, 3000.0]
+    assert _so("5,5") == [5.5] and _so("16.500.000") == [16500000.0]
+
+
+def test_cham_golden():
+    kq = {"yeu_cau": [
+        {"block_id": "CV:2", "noi_dung": "x", "thong_so": [{"tham_so": "a", "toan_tu": ">=", "gia_tri": "5"}]},
+        {"block_id": "CV:9", "noi_dung": "y", "thong_so": [{"tham_so": "b", "toan_tu": "<=", "gia_tri": "140"}]},
+    ], "hang_doi_duyet": [{"block_id": "CV:7"}], "co": [{"block_id": "CV:3"}], "thong_ke": {}}
+    golden = {
+        "yeu_cau": [{"block_id": "CV:2", "loai": "ky_thuat_cot_loi"}, {"block_id": "CV:7", "loai": "bat_buoc"},
+                    {"block_id": "CV:8", "loai": "bat_buoc"}],
+        "thong_so": [{"block_id": "CV:2", "toan_tu": ">=", "gia_tri": "5"},
+                     {"block_id": "CV:9", "toan_tu": ">=", "gia_tri": "140"}],
+        "co": [{"block_id": "CV:3"}, {"block_id": "CV:4"}],
+    }
+    r = cham(kq, golden)
+    assert r["recall_yeu_cau_llm"] == round(1 / 3, 4)
+    assert r["recall_yeu_cau_sau_hang_doi"] == round(2 / 3, 4)
+    assert r["recall_loai_tru_va_cot_loi_llm"] == 1.0
+    assert r["thong_so"] == {"golden": 2, "bat_duoc": 2, "sai": 1, "ty_le_sai": 0.5}
+    assert r["co"] == {"golden": 2, "bat_duoc": 1}

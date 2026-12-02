@@ -231,6 +231,10 @@ def write_outputs(pkg: ParsedPackage, out_dir: Path) -> list[Path]:
                 f.write(json.dumps(row, ensure_ascii=False) + "\n")
     written.append(p)
 
+    p = out_dir / "chunks.json"  # chunk → block_id, cho bước trích yêu cầu (bid_core.extract)
+    p.write_text(json.dumps(pkg.chunks, ensure_ascii=False, indent=0), encoding="utf-8")
+    written.append(p)
+
     idx = pkg.block_index()
     chunk_dir = out_dir / "chunks"
     chunk_dir.mkdir(exist_ok=True)

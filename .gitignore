@@ -27,3 +27,5 @@ venv/
 # Bản zip / skill gốc người dùng để tham khảo, không commit (msc chưa có license)
 project-docs/*.zip
 project-docs/tai-hsmt-skill/
+# Kết quả chấm golden set: chỉ để local (có tên model của phiên chạy)
+eval/results/*.json
