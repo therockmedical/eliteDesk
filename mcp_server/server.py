@@ -1,7 +1,7 @@
 """MCP server `sidecar-doc`: wrapper mỏng bọc bid_core. Không chứa logic nghiệp vụ.
 
 Chạy: python -m mcp_server.server   (stdio)
-Đã có law_* (0.6), msc_* (0.3), hsmt_parse (1.1). Các nhóm khác thêm dần theo plan.
+Đã có law_* (0.6), msc_* (tra cứu qua trình duyệt, lưu kết quả), hsmt_parse (1.1). Các nhóm khác thêm dần theo plan.
 """
 
 from __future__ import annotations
@@ -9,7 +9,7 @@ from __future__ import annotations
 from mcp.server.fastmcp import FastMCP
 
 from bid_core import __version__
-from bid_core import msc as core_msc
+from bid_core import muasamcong as core_msc
 from bid_core.law import tra_cuu
 
 mcp = FastMCP("sidecar-doc")
@@ -19,7 +19,7 @@ mcp = FastMCP("sidecar-doc")
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
     return {"version": __version__, "tools": [
-        "bid_status", "hsmt_parse", "law_get_article", "law_check_status", "law_verify_quote", *core_msc.TOOLS, "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "law_get_article", "law_check_status", "law_verify_quote", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -45,46 +45,17 @@ def law_verify_quote(van_ban: str, dieu: str, quote: str, khoan: str | None = No
 
 
 @mcp.tool()
-def msc_status() -> dict:
-    """Kiểm phiên muasamcong (token/cookie, thăm dò API). Gọi trước mỗi lượt tra cứu msc_*."""
-    return core_msc.msc_status().to_dict()
-
-
-@mcp.tool()
-def msc_tbmt(code: str = "", unit: str = "", n: int = 5, detail: bool = False) -> dict:
-    """TBMT trên muasamcong. `code` = mã IB… (detail=True lấy thêm chi tiết, biên bản mở thầu, kết quả LCNT);
-    hoặc `unit` = tên chủ đầu tư để lấy n TBMT mới nhất."""
-    return core_msc.msc_tbmt(code or None, unit or None, n, detail).to_dict()
-
-
-@mcp.tool()
-def msc_khlcnt(
-    code: str = "", unit: str = "", n: int = 5, date_from: str = "", date_to: str = "", detail: bool = False
-) -> dict:
-    """KHLCNT trên muasamcong. `code` = mã PL…; hoặc `unit` + n (lọc ngày YYYY-MM-DD tùy chọn)."""
-    return core_msc.msc_khlcnt(
-        code or None, unit or None, n, date_from or None, date_to or None, detail
-    ).to_dict()
-
-
-@mcp.tool()
-def msc_price(
-    keyword: str, tab: str = "thiet_bi_vat_tu_y_te", keyword_not: str = "", page_size: int = 20, page: int = 0
-) -> dict:
-    """Tra giá trúng thầu theo từ khóa (ky_ma_hieu, hãng, xuất xứ, đơn giá, chủ đầu tư)."""
-    return core_msc.msc_price(keyword, tab, keyword_not or None, page_size, page).to_dict()
+def msc_luu_tra_cuu(loai: str, ma: str, du_lieu: dict, url: str) -> dict:
+    """Lưu kết quả vừa đọc trên trang muasamcong (qua trình duyệt người dùng đã đăng nhập) kèm URL + thời điểm.
+    loai: tbmt | bien_ban_mo_thau | kqlcnt (ma = IB…), khlcnt (ma = PL…), gia (ma = từ khóa).
+    Chỉ ghi đúng những gì đọc được trên trang; ô trống ghi "chưa có". Quy trình: references/tra-cuu-muasamcong.md."""
+    return core_msc.msc_luu_tra_cuu(loai, ma, du_lieu, url).to_dict()
 
 
 @mcp.tool()
 def msc_watchlist(action: str = "list", unit_id: str = "", name: str = "") -> dict:
-    """Danh sách đơn vị theo dõi: list / add / remove."""
+    """Danh sách chủ đầu tư theo dõi: list / add / remove."""
     return core_msc.msc_watchlist(action, unit_id or None, name or None).to_dict()
-
-
-@mcp.tool()
-def msc_export(code: str) -> dict:
-    """Xuất báo cáo một mã IB/PL ra file trong data/msc/exports (không commit)."""
-    return core_msc.msc_export(code).to_dict()
 
 
 @mcp.tool()

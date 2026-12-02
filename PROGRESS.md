@@ -8,7 +8,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 | Giai đoạn | Thời gian | Cổng | Trạng thái |
 |---|---|---|---|
-| 0. Khung lõi | 30/11 – 20/12/2026 | Gọi được `msc_*`, `law_*`; 20/20 Điều mẫu; 3 HSMT gán nhãn; baseline làm tay | 🔄 |
+| 0. Khung lõi | 30/11 – 20/12/2026 | Tra cứu muasamcong qua trình duyệt, gọi được `law_*`; 20/20 Điều mẫu; 3 HSMT gán nhãn; baseline làm tay | 🔄 |
 | 1a. MVP | 21/12/2026 – 24/01/2027 | 1 HSMT thật → bảng yêu cầu + `quote` + bảng đáp ứng nháp | ⬜ |
 | 1b. Hoàn thiện GĐ1 | 25/01 – 21/02/2027 | Cổng GĐ1 trên 10 HSMT | ⬜ |
 | 2. Cấu hình chào + rà soát | 22/02 – 18/04/2027 | Dùng thật trên 2 gói | ⬜ |
@@ -20,9 +20,9 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | # | Hạng mục | Trạng thái | Ghi chú / đầu vào |
 |---|---|---|---|
 | 0.1 | Repo, submodule, CI, `CLAUDE.md` | ✅ | PR #1–#3. CI không clone submodule (repo `msc` riêng tư) |
-| 0.2 | Lõi `bid_core` + MCP server mỏng + lớp gọi LLM (ghim model, log token) | ✅ | Lõi + MCP đã chạy (`msc_*`, `law_*`, `hsmt_parse`). Lớp gọi API ⏸ hoãn (02/12/2026): LLM chạy trong phiên Claude Code theo gói đăng ký, chưa dùng API key |
-| 0.3 | `msc_*` bọc script của `vendor/msc` | 🔄 | `bid_core/msc.py` + MCP + `bid msc ...`: `msc_status`, `msc_tbmt`, `msc_khlcnt`, `msc_price`, `msc_watchlist`, `msc_export`. Gọi thẳng script con (không qua router), lỗi phiên quy về `login_error`, che token/cookie, submodule luôn sạch (cwd, watchlist, file xuất ở `data/`). Test giả lập đạt; **còn test thật** `tests/test_msc_live.py` trên máy (cần đăng nhập muasamcong). Hạn chế: biên bản mở thầu của `msc` chỉ có danh sách nhà thầu, chưa có giá dự thầu |
-| 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ✅ | `bid_core/msc_token_guard.py`, chạy `bid msc-token-service`: từ chối host không phải loopback, bắt khóa `X-Bid-Key` (`MSC_TOKEN_SERVICE_KEY`). Không sửa repo `msc`. Lớp bọc 0.3 không cần dịch vụ này. Upstream: tài liệu `msc` vẫn ghi `--host 0.0.0.0` (chờ quyết định PR vào `msc`) |
+| 0.2 | Lõi `bid_core` + MCP server mỏng + lớp gọi LLM (ghim model, log token) | ✅ | Lõi + MCP đã chạy (`law_*`, `hsmt_parse`, `msc_luu_tra_cuu`, `msc_hsmt_import`). Lớp gọi API ⏸ hoãn (02/12/2026): LLM chạy trong phiên Claude Code theo gói đăng ký, chưa dùng API key |
+| 0.3 | Tra cứu muasamcong (`msc_*`) | 🔄 | **Đổi hướng 02/12/2026**: gỡ lớp bọc API ẩn của `vendor/msc` (PR #5) vì `msc` lách chặn bot của cổng (Chrome ẩn giả UA, dùng lại token reCAPTCHA). Thay bằng tra cứu trên trang công khai qua trình duyệt (không cần đăng nhập): `references/tra-cuu-muasamcong.md`; `msc_luu_tra_cuu` lưu kết quả kèm URL + thời điểm, `msc_watchlist` ở SQLite bid_core. Còn thử trên 5 mã IB/PL mẫu |
+| 0.4 | Patch `msc_token_service` chỉ nghe `127.0.0.1` | ⏸ | Không còn cần: hệ thống không chạy dịch vụ token của `msc` (đã gỡ `bid msc-token-service` cùng lớp bọc 0.3) |
 | 0.5 | Tách Điều NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 (20 Điều mẫu trước) | ✅ | `bid_core/law/corpus.py`. Tách hết 216 Điều (146 + 28 + 35 + 7), anchor tới khoản/điểm, quan hệ "NĐ 349 sửa Điều X NĐ 214" theo khoản. 20/20 Điều mẫu đạt (`eval/golden/law_20_dieu_mau.json`, gồm Điều 79 đã sửa, Điều 26 chưa sửa). TT 79, TT 134, NĐ 349 đọc từ `raw/` vì bản trong `wiki/` là tóm tắt |
 | 0.6 | `law_get_article`, `law_check_status` | ✅ | `bid_core/law/tra_cuu.py` + MCP + CLI `bid law`. Trả nguyên văn gốc, nguyên văn phần sửa đổi (chưa hợp nhất), trạng thái theo Điều/khoản, cảnh báo chuyển tiếp theo `ngay`. Thêm `law_verify_quote` (khớp mờ ≥ 0,95) cho cờ 1.7 |
 | 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | 🔄 | Lỗi (2) superseded NĐ 24 và (3) trạng thái theo Điều NĐ 214 đã xử lý trong lớp tra luật. Còn lỗi (1) Điều 4 Luật. Thấy thêm: `wiki/documents` của TT 79, TT 134 là tóm tắt; file chương NĐ 214 có callout `> [!NOTE]` do wiki thêm (đã loại khi trích) |
@@ -55,12 +55,12 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 - Duyệt bảng golden nháp IB2600622367 (0.10) và gán nhãn thêm 2 HSMT.
 - Làm baseline tay IB2600622133 (0.12).
-- Đăng nhập muasamcong cho `msc` (`vendor/msc/scripts/msc_login_setup.py`, rồi đặt `MSC_SESSION_TOKEN`, `MSC_COOKIE` trong `.env`) để chạy test thật 0.3.
 - Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 02/12/2026: gỡ lớp bọc API ẩn `msc_*` và dịch vụ token (lách chặn bot của cổng); tra cứu và tải chuyển sang trình duyệt trên trang công khai, không cần đăng nhập.
 - 02/12/2026: tích hợp quy trình tải E-HSMT (`references/tai-hsmt.md`) + `msc_hsmt_import`; 0.11 xong không cần HAR.
 - 02/12/2026: chốt tạm chưa dùng API key; LLM chạy trong phiên Claude Code (skill + MCP), `bid_core/llm.py` hoãn (plan v1.3).
 - 01/12/2026: 0.4 xong (dịch vụ token chỉ loopback + khóa); 0.3 có lớp bọc `msc_*` + test giả lập, chờ test thật. Ghi nhận lỗi phía `msc` (không sửa): token nằm trong URL/tham số `curl` (lộ qua danh sách tiến trình), `dispatcher.py` gọi `msc_pl_lookup.py` thiếu `--pl`, `msc_exp_unified.py` luôn ghi vào `vendor/msc/reports`, login dùng `muasamcong.mpi.gov.vn` còn API dùng `muasamcong.mof.gov.vn`.

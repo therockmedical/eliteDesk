@@ -29,7 +29,7 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 - **MCP server `sidecar-doc`** (`mcp_server/`): wrapper mỏng bọc lõi thành các nhóm công cụ `msc_*`, `law_*`, `hsmt_*`, `cap_*`, `med_*`, `rules_*`, `export_*`.
 - **Skill** `bid-assistant` (`SKILL.md` ngắn; chi tiết ở `references/`; việc tất định ở `scripts/`). Skill con: `hsmt-analyze`, `hsdt-review`, `hsdt-draft`, `tbyt-config`, `bid-pdca`.
 - **Nguồn ngoài** (submodule trong `vendor/`, ghim commit):
-  - `phongsun01/msc`: tra TBMT/KHLCNT, giá, biên bản mở thầu, kết quả trên muasamcong (cần đăng nhập, dùng API nội bộ).
+  - `phongsun01/msc`: chỉ để tham khảo, **không chạy** (02/12/2026): script tra cứu/lấy token của nó lách chặn bot của cổng. Tra cứu muasamcong đi qua trình duyệt trên trang công khai (`references/tra-cuu-muasamcong.md`).
   - `phongsun01/law-wiki-bidding-v2`: nguồn luật có trạng thái hiệu lực (ghim commit `9fff129`).
     Văn bản dưới luật trong law-wiki cố ý không tách theo Điều: `bid_core/law/` tách lúc chạy (chỉ mục trong eliteDesk), không ghi gì vào law-wiki, không gửi phần tách ngược lên.
   - Ghim: `vendor/msc` ở `3f695c2`, `vendor/law-wiki-bidding-v2` ở `9fff129`. Clone: `git clone --recurse-submodules`; cập nhật ghim là một commit riêng, kèm chạy lại golden set.
@@ -54,7 +54,8 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 - `data/` (hồ sơ năng lực, HSDT, cấu hình nội bộ) **không commit, không đưa lên nơi chia sẻ**. HSMT là tài liệu công khai, dùng được cho golden set.
 - Chỉ gửi lên LLM (API hay phiên Claude Code đều vậy) dữ liệu đã ẩn danh; hồ sơ nhân sự là dữ liệu cá nhân (Luật 91/2025/QH15). HSDT là thông tin mật trước mở thầu.
 - **Không ghi token, cookie, PIN vào log, file hay commit.** API key lưu ở Credential Manager hoặc biến môi trường.
-- Dịch vụ cục bộ chỉ nghe `127.0.0.1` (không `0.0.0.0`) hoặc có khóa truy cập; áp dụng cho `msc_token_service`.
+- Dịch vụ cục bộ chỉ nghe `127.0.0.1` (không `0.0.0.0`) hoặc có khóa truy cập.
+- **Muasamcong:** chỉ đọc trang công khai qua trình duyệt thật, nhịp người dùng. Không gọi API nội bộ của cổng, không dùng lại token reCAPTCHA, không chạy Chrome ẩn/giả User-Agent, không quét hàng loạt; gặp reCAPTCHA thì để người dùng tự xử lý.
 - **VNeGP Client Agent (cổng 1234):** không gọi API của agent bằng cách giả header `Origin`, không gọi các endpoint ký số, không giải mã hay vá phần mềm. Tải HSMT đi qua phiên trình duyệt/Playwright của người dùng; **đã chốt (01/12/2026): hệ thống không tự upload, không tự nộp HSDT và không tự ký số**: chỉ chuẩn bị gói nộp, người dùng tự upload, cắm token, nhập PIN và ký trên trang muasamcong.
 
 ## Đo và kiểm thử
@@ -73,8 +74,8 @@ ruff check .                    # lint
 bid init-db data/bid.sqlite3    # tạo CSDL theo schema
 python -m mcp_server.server     # MCP server sidecar-doc (stdio)
 bid law "NĐ 214/2025" 79 3     # tra nguyên văn + trạng thái (cần submodule law-wiki)
-bid msc status                  # kiểm phiên muasamcong; bid msc tbmt --code IB... --detail
-BID_MSC_LIVE=1 pytest -q tests/test_msc_live.py   # test thật msc, chỉ trên máy người dùng
+bid hsmt-import IB... --url ... # nhận E-HSMT vừa tải trên trình duyệt vào HSMT/<IB>/
+bid msc-watchlist list          # chủ đầu tư theo dõi
 ```
 
 `eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT/` (không commit).
