@@ -19,7 +19,7 @@ mcp = FastMCP("sidecar-doc")
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
     return {"version": __version__, "tools": [
-        "bid_status", "hsmt_parse", "law_get_article", "law_check_status", "law_verify_quote", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "law_get_article", "law_check_status", "law_verify_quote", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -70,6 +70,33 @@ def hsmt_parse(pkg_dir: str, lots: list[str] | None = None) -> dict:
     pkg = parse_package(Path(pkg_dir), out, lots or [])
     write_outputs(pkg, out)
     return {**pkg.summary(), "thu_muc_ket_qua": str(out)}
+
+
+@mcp.tool()
+def hsmt_extract_prepare(pkg_dir: str) -> dict:
+    """Chia các chunk đã parse của một gói thành lô khối cho bước trích yêu cầu (đọc toàn văn, không RAG).
+    Trả danh sách lô (file .md có [block_id]); đọc hướng dẫn references/trich-yeu-cau.md rồi trích từng lô."""
+    from bid_core import extract
+
+    return extract.prepare(pkg_dir)
+
+
+@mcp.tool()
+def hsmt_extract_save(pkg_dir: str, lo: str, data: dict) -> dict:
+    """Lưu kết quả trích của một lô (JSON theo references/hsmt_extract.schema.json). Kiểm schema (lỗi thì không
+    lưu), kiểm từng quote với nguyên văn khối và báo quote không khớp, khối chưa xác nhận đã đọc để sửa ngay."""
+    from bid_core import extract
+
+    return extract.save_lo(pkg_dir, lo, data)
+
+
+@mcp.tool()
+def hsmt_extract_check(pkg_dir: str) -> dict:
+    """Gộp mọi lô: kiểm quote (khớp mờ >= 0,95, không khớp thì needs_review), kiểm độ phủ tất định, lập cờ bất
+    thường kèm căn cứ đã tra law-wiki, xuất TSKT_SO_SANH.xlsx và bảng theo mẫu của HSMT (nếu có)."""
+    from bid_core import extract
+
+    return extract.check(pkg_dir)
 
 
 @mcp.tool()

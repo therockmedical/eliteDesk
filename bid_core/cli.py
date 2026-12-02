@@ -1,4 +1,5 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid msc-watchlist`, `bid hsmt-import`, `bid law`, `bid law-index`."""
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`,
+`bid law`, `bid law-index`."""
 
 from __future__ import annotations
 
@@ -68,6 +69,19 @@ def _cmd_parse_file(args) -> int:
     return 0 if d.trang_thai == OK else 2
 
 
+def _cmd_extract(args) -> int:
+    from bid_core import extract
+
+    if args.cmd == "extract-prepare":
+        r = extract.prepare(args.target)
+    elif args.cmd == "extract-save":
+        r = extract.save_lo(args.target, args.lo, Path(args.json_file).read_text(encoding="utf-8"))
+    else:
+        r = extract.check(args.target)
+    print(json.dumps(r, ensure_ascii=False, indent=1))
+    return 0 if r.get("ok", True) else 1
+
+
 def main(argv: list[str] | None = None) -> int:
     for stream in (sys.stdout, sys.stderr):  # Windows console mặc định cp1252
         try:
@@ -106,7 +120,18 @@ def main(argv: list[str] | None = None) -> int:
     pf.add_argument("--ma", default="F1", help="Tiền tố block_id (mặc định F1)")
     pf.add_argument("--json", action="store_true", help="In từng khối dạng JSON lines")
 
+    ep = sub.add_parser("extract-prepare", help="Chia chunk đã parse thành lô cho LLM đọc (trích yêu cầu)")
+    ep.add_argument("target", help="Thư mục gói (có _parsed/)")
+    es = sub.add_parser("extract-save", help="Kiểm schema + quote và lưu kết quả LLM của một lô")
+    es.add_argument("target")
+    es.add_argument("lo", help="Mã lô, ví dụ 05_chuong_v_tskt__1")
+    es.add_argument("json_file", help="File JSON theo references/hsmt_extract.schema.json")
+    ec = sub.add_parser("extract-check", help="Gộp các lô, kiểm quote, độ phủ, cờ + căn cứ, xuất bảng đáp ứng")
+    ec.add_argument("target")
+
     args = p.parse_args(argv)
+    if args.cmd.startswith("extract-"):
+        return _cmd_extract(args)
     if args.cmd == "law":
         from bid_core.law.tra_cuu import get_article
 

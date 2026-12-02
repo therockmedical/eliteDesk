@@ -272,7 +272,7 @@ def test_parse_package(tmp_path):
     lines = (out / "blocks.jsonl").read_text(encoding="utf-8").splitlines()
     ids = [json.loads(x)["block_id"] for x in lines]
     assert len(ids) == len(set(ids))  # block_id duy nhất trong gói
-    assert len(files) == 9
+    assert len(files) == 10
     # chạy lại cho kết quả giống hệt (tất định)
     pkg2 = parse_package(pkg_dir, out)
     assert [b.block_id for d in pkg2.documents for b in d.blocks] == ids

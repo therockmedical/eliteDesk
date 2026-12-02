@@ -11,4 +11,5 @@ Việc cần LLM (đọc HSMT, trích yêu cầu) chạy ngay trong phiên Claud
 
 - Tra cứu TBMT, biên bản mở thầu, kết quả, giá trên muasamcong: `references/tra-cuu-muasamcong.md` (trình duyệt, trang công khai; `msc_luu_tra_cuu` lưu kèm URL + thời điểm).
 - Tải E-HSMT: `references/tai-hsmt.md` (`msc_hsmt_import` nhận file).
-- Quy trình `hsmt-analyze` sẽ được viết ở hạng mục 1.12 của plan.
+- Trích yêu cầu HSMT thành checklist, bảng thông số, cờ và bảng đáp ứng nháp: `references/trich-yeu-cau.md` (`hsmt_parse` → `hsmt_extract_prepare` → đọc từng lô, `hsmt_extract_save` → `hsmt_extract_check`).
+- Quy trình `hsmt-analyze` trọn luồng sẽ được viết ở hạng mục 1.12 của plan.

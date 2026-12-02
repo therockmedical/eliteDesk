@@ -2,7 +2,7 @@
 
 01/12/2026 · đã chốt 3 câu hỏi của v0.1
 
-Kèm theo: `hsmt_extract.schema.json` (JSON mà LLM phải trả về), `bid.sql` (bảng SQLite, cũng là `bid_core/schema.sql`).
+Kèm theo: `hsmt_extract.schema.json` (JSON mà LLM phải trả về; 02/12/2026 lên v0.3: thêm `lo`, `phien_ban_prompt`, `model` ở gốc, `yeu_cau.hinh_thuc_nop`, `thong_so.block_id` cho bước trích theo lô 1.2), `bid.sql` (bảng SQLite, cũng là `bid_core/schema.sql`).
 
 ## Đã chốt (01/12/2026)
 

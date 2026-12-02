@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "bid-assistant/hsmt_extract/v0.2",
+  "$id": "bid-assistant/hsmt_extract/v0.3",
   "title": "Kết quả LLM trích từ một cụm khối HSMT",
-  "description": "Chỉ chứa trường LLM điền. Trường trạng thái (trang_thai_quote, trang_thai_bang_chung, ket_qua, needs_review) do code điền sau.",
+  "description": "Chỉ chứa trường LLM điền. Trường trạng thái (trang_thai_quote, trang_thai_bang_chung, ket_qua, needs_review) do code điền sau. v0.3 (02/12/2026): thêm lo, phien_ban_prompt, model; yeu_cau.hinh_thuc_nop; thong_so.block_id.",
   "type": "object",
   "required": [
     "ma_tbmt",
@@ -14,6 +14,18 @@
     "ma_tbmt": {
       "type": "string",
       "pattern": "^IB\\d{10}$"
+    },
+    "lo": {
+      "type": "string",
+      "description": "Mã lô khối (batch) do extract-prepare sinh, ví dụ 05_chuong_v_tskt__1"
+    },
+    "phien_ban_prompt": {
+      "type": "string",
+      "description": "Phiên bản hướng dẫn trích, ví dụ trich-yeu-cau/v1"
+    },
+    "model": {
+      "type": "string",
+      "description": "Model chạy bước trích (ghi để chấm golden set)"
     },
     "khoi_da_doc": {
       "type": "array",
@@ -159,6 +171,16 @@
             "null"
           ],
           "description": "Bộ phận/nhóm phụ, ví dụ Nguồn phát tia, Tấm nhận ảnh"
+        },
+        "hinh_thuc_nop": {
+          "enum": [
+            "webform",
+            "scan",
+            "doi_chieu",
+            "cam_ket",
+            "khong_nop"
+          ],
+          "description": "Cách đáp ứng: điền webform, scan đính kèm, đối chiếu bản gốc, cam kết, hoặc không phải nộp (yêu cầu với hàng hóa)"
         }
       }
     },
@@ -222,6 +244,10 @@
             "string",
             "null"
           ]
+        },
+        "block_id": {
+          "type": "string",
+          "description": "Khối chứa quote của thông số nếu khác khối của yêu cầu"
         }
       }
     },
