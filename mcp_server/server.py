@@ -101,7 +101,7 @@ def hsmt_extract_check(pkg_dir: str) -> dict:
 
 @mcp.tool()
 def msc_hsmt_import(code: str, src: str = "", url: str = "", max_age_h: float = 24) -> dict:
-    """Nhận E-HSMT (PDF + Excel phạm vi cung cấp) vừa tải trên trình duyệt vào HSMT/<IB>/: kiểm PDF đúng
+    """Nhận E-HSMT (PDF + Excel phạm vi cung cấp) vừa tải trên trình duyệt vào HSMT-HSDT/<IB>/: kiểm PDF đúng
     mã IB, sha256, manifest kèm URL + thời điểm tải. `src` = thư mục tải về (mặc định ~/Downloads).
     Quy trình tải: references/tai-hsmt.md. Không tải hay đăng nhập thay người dùng."""
     from bid_core.hsmt_import import hsmt_import

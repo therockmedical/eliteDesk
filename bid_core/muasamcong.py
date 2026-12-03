@@ -62,7 +62,7 @@ def _bad(tool: str, msg: str) -> Result:
 
 
 def _hsmt_root() -> Path:
-    return Path(os.environ.get(HSMT_ENV) or REPO_ROOT / "HSMT")
+    return Path(os.environ.get(HSMT_ENV) or REPO_ROOT / "HSMT-HSDT")
 
 
 def _data_root() -> Path:
@@ -78,7 +78,7 @@ def _slug(s: str) -> str:
 def msc_luu_tra_cuu(loai: str, ma: str, du_lieu: dict | list, url: str) -> Result:
     """Lưu kết quả đọc từ một trang muasamcong (agent đọc bằng trình duyệt) kèm URL + thời điểm.
 
-    - loai `tbmt` | `bien_ban_mo_thau` | `kqlcnt`: `ma` = IB…, lưu vào `HSMT/<IB>/tra_cuu.json`.
+    - loai `tbmt` | `bien_ban_mo_thau` | `kqlcnt`: `ma` = IB…, lưu vào `HSMT-HSDT/<IB>/tra_cuu.json`.
     - loai `khlcnt`: `ma` = PL…, lưu vào `data/tra_cuu/khlcnt/<PL>.json`.
     - loai `gia`: `ma` = từ khóa tra giá, lưu vào `data/tra_cuu/gia/<ngày>_<từ khóa>.json`.
     Mỗi lần lưu là một bản ghi mới (chỉ ghi thêm), để thấy được thay đổi giữa các lần đọc.

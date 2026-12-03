@@ -21,7 +21,7 @@
    → `loai="kqlcnt"`
 5. Cần E-HSMT: làm tiếp theo `references/tai-hsmt.md`.
 
-Kết quả lưu ở `HSMT/<IB>/tra_cuu.json` (không commit), mỗi lần đọc thêm một bản ghi có `url` và `doc_luc`.
+Kết quả lưu ở `HSMT-HSDT/<IB>/tra_cuu.json` (không commit), mỗi lần đọc thêm một bản ghi có `url` và `doc_luc`.
 
 ## KHLCNT theo mã PL
 

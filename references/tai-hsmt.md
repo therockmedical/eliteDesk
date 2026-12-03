@@ -19,12 +19,12 @@ Dựa trên skill `tai-hsmt` của người dùng (đã kiểm chứng 01/12/202
 6. Quay lại trang chi tiết, bấm **Xuất Excel**: bảng phạm vi cung cấp.
 7. Gọi `msc_hsmt_import(code="IB…", url="<URL bước 3>")` (CLI: `bid hsmt-import IB… --url …`). Công cụ:
    - chỉ nhận PDF có đúng mã IB ở trang đầu (bỏ qua PDF của gói khác);
-   - chép vào `HSMT/<IB>/E-HSMT_<IB>.pdf` và `Pham_vi_cung_cap_<IB>.xlsx`, tính sha256;
-   - ghi `HSMT/<IB>/manifest.json` (URL, thời điểm tải, sha256 từng file);
+   - chép vào `HSMT-HSDT/<IB>/E-HSMT_<IB>.pdf` và `Pham_vi_cung_cap_<IB>.xlsx`, tính sha256;
+   - ghi `HSMT-HSDT/<IB>/manifest.json` (URL, thời điểm tải, sha256 từng file);
    - không ghi đè: bản khác nội dung (ví dụ HSMT sửa đổi) lưu thêm với hậu tố mã băm và báo cảnh báo.
 8. PDF tải về có thể mang tên gây nhầm (ví dụ "Phạm vi cung cấp.pdf") nhưng là toàn bộ E-HSMT: công cụ nhận theo mã IB ở trang đầu, không theo tên. Excel có mã IB trong tên ("Mẫu số 02B. …_IB….xlsx") được nhận thẳng; Excel không có mã trong tên thì ghép theo thời điểm tải và trả `needs_review`.
 9. Gói chào giá trực tuyến rút gọn (CGTTRG) chỉ gồm các Mẫu 01–10, không có các Chương như E-HSMT đấu thầu rộng rãi: `hsmt_parse` hiện chưa tách phần/lô và TSKT cho loại này (kiểm thử 02/12/2026 trên IB2600619054).
-10. Sau đó chạy `hsmt_parse` trên `HSMT/<IB>/`.
+10. Sau đó chạy `hsmt_parse` trên `HSMT-HSDT/<IB>/`.
 
 ## Lỗi thường gặp
 
