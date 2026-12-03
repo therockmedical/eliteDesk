@@ -10,14 +10,16 @@ import re
 from functools import lru_cache
 from pathlib import Path
 
+from .chuan_hoa import chuan_hoa
 from .goi import GoiDaParse, load_goi
 from .lo import extract_dir, load_manifest
+from .mat_hang import gan_mat_hang, ranh_gioi
 from .quote import KHONG_KHOP, verify_quote
 
 SCHEMA_PATH = Path(__file__).resolve().parents[2] / "references" / "hsmt_extract.schema.json"
 NGUONG_TIN_CAY = 0.8
 # Trường do code điền: LLM điền thì bỏ, không tin
-TRUONG_CODE = ("trang_thai_quote", "diem_khop", "needs_review", "ket_qua", "trang_thai_bang_chung")
+TRUONG_CODE = ("trang_thai_quote", "diem_khop", "needs_review", "ket_qua", "trang_thai_bang_chung", "mat_hang")
 
 # câu có dấu hiệu yêu cầu hoặc toán tử số (kiểm độ phủ)
 _TU_KHOA_MANH = re.compile(
@@ -97,6 +99,10 @@ def kiem_yeu_cau(goi: GoiDaParse, yc: dict, khoi_lo: set[str] | None = None) -> 
         t.update(r)
         if r["trang_thai_quote"] == KHONG_KHOP:
             ly_do.append(f"quote thông số '{ts['tham_so'][:40]}' không khớp")
+        c = chuan_hoa(ts["toan_tu"], ts["gia_tri"], ts.get("don_vi"), ts["tham_so"])
+        t["chuan_hoa"] = c
+        if c["trang_thai"] == "can_tach":
+            ly_do.append(f"thông số '{ts['tham_so'][:40]}': {c['ghi_chu'][0]}")
         ts_out.append(t)
     if ts_out:
         out["thong_so"] = ts_out
@@ -204,6 +210,15 @@ def kiem_do_phu(goi: GoiDaParse, yeu_cau: list[dict], khong_phai: set[str], da_d
     return hang_doi
 
 
+def _dem_chuan_hoa(yeu_cau: list[dict]) -> dict[str, int]:
+    dem: dict[str, int] = {}
+    for y in yeu_cau:
+        for t in y.get("thong_so", []):
+            k = t["chuan_hoa"]["trang_thai"]
+            dem[k] = dem.get(k, 0) + 1
+    return dem
+
+
 def gop_ket_qua(pkg_dir: str | Path) -> dict:
     """Gộp mọi lô đã có kết quả: kiểm lại quote, đánh số yêu cầu, lập hàng đợi duyệt và thống kê."""
     goi = load_goi(pkg_dir)
@@ -236,6 +251,11 @@ def gop_ket_qua(pkg_dir: str | Path) -> dict:
         da_doc.update(data.get("khoi_da_doc", []) or [])
     order = {b: i for i, b in enumerate(goi.khoi)}
     yeu_cau.sort(key=lambda y: order.get(y["block_id"], 10**9))
+    rg = ranh_gioi(goi)
+    for yc in yeu_cau:
+        mh = gan_mat_hang(goi, rg, yc["block_id"], yc["quote"])
+        if mh:
+            yc["mat_hang"] = mh  # theo ranh giới mặt hàng của code, không theo LLM
     for i, yc in enumerate(yeu_cau, 1):
         yc["id"] = f"YC-{i:04d}"
     hang_doi = kiem_do_phu(goi, yeu_cau, khong_phai, da_doc, khoi_da_giao)
@@ -249,6 +269,8 @@ def gop_ket_qua(pkg_dir: str | Path) -> dict:
         "so_lo": len(man["lo"]), "lo_chua_co_ket_qua": thieu_lo,
         "so_yeu_cau": len(yeu_cau),
         "so_thong_so": sum(len(y.get("thong_so", [])) for y in yeu_cau),
+        "chuan_hoa_thong_so": _dem_chuan_hoa(yeu_cau),
+        "so_mat_hang_chuong_v_pdf": len(rg),
         "so_quote": tong_quote, "so_quote_khop": khop,
         "ty_le_quote_khop": round(khop / tong_quote, 4) if tong_quote else None,
         "so_needs_review": sum(y["needs_review"] for y in yeu_cau),

@@ -9,6 +9,9 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from .chuan_hoa import chuan_hoa
+from .phuong_phap import _ky_thuat_cua, _tai_chinh_cua
+
 LOAI_GOLDEN = {"Bắt buộc": "bat_buoc", "Điều kiện loại trừ": "dieu_kien_loai_tru",
                "Kỹ thuật cốt lõi": "ky_thuat_cot_loi", "Không bắt buộc": "khong_bat_buoc"}
 TOAN_TU_GOLDEN = {">=": ">=", "<=": "<=", ">": ">", "<": "<", "=": "=", "bao phủ": "bao_phu",
@@ -32,6 +35,7 @@ def doc_golden(path: str | Path, ma_tbmt: str) -> dict:
         "thong_so": [{"block_id": str(r[1]).strip(), "tham_so": r[2] or "", "toan_tu": TOAN_TU_GOLDEN.get(r[3], r[3]),
                       "gia_tri": str(r[4] or ""), "don_vi": r[5] or ""} for r in rows("Thong-so")],
         "co": [{"block_id": str(r[1]).strip(), "co": r[3] or "", "muc": r[4] or ""} for r in rows("Co-phap-ly")],
+        "phuong_phap": next((str(r[3] or "") for r in rows("Danh-sach-HSMT")), ""),
     }
     wb.close()
     return out
@@ -45,6 +49,39 @@ def _so(s: str) -> list[float]:
             x = x.replace(".", "")
         out.append(float(x.replace(",", ".")))
     return sorted(out)
+
+
+def _khop_chuan_hoa(trich: dict, g: dict) -> bool | None:
+    """So thông số trích với golden sau chuẩn hóa ("5 giờ 30 phút" = "5,5 giờ"). None nếu không so được."""
+    a = trich.get("chuan_hoa") or chuan_hoa(trich["toan_tu"], trich["gia_tri"], trich.get("don_vi"),
+                                            trich.get("tham_so", ""))
+    b = chuan_hoa(g["toan_tu"], g["gia_tri"], g.get("don_vi") or None, g.get("tham_so", "").split("—")[-1].strip())
+    so_duoc = {"so", "danh_sach", "kich_thuoc"}
+    if a["trang_thai"] not in so_duoc or b["trang_thai"] not in so_duoc:
+        return None
+    if a["don_vi"] and b["don_vi"] and a["don_vi"] != b["don_vi"]:
+        return False
+    gan = lambda x, y: x == y or (x is not None and y is not None and abs(x - y) <= 1e-6 * max(1, abs(y)))
+    ds = lambda c: sorted(c["danh_sach"]) if c["danh_sach"] else None
+    return (a["toan_tu"] == b["toan_tu"] and gan(a["min"], b["min"]) and gan(a["max"], b["max"])
+            and ds(a) == ds(b))
+
+
+def _khop_thong_so(c: dict, g: dict) -> bool:
+    k = _khop_chuan_hoa(c, g)
+    if k is not None:
+        return k
+    return c["toan_tu"] == g["toan_tu"] and _so(c["gia_tri"]) == _so(g["gia_tri"])
+
+
+def cham_phuong_phap(kq: dict, golden: dict) -> dict | None:
+    """So phương pháp đánh giá code nhận diện với cột "Phương pháp đánh giá" của sheet Danh-sach-HSMT."""
+    pp, gtext = kq.get("phuong_phap_danh_gia"), golden.get("phuong_phap")
+    if not pp or not gtext:
+        return None
+    g = {"ky_thuat": _ky_thuat_cua(gtext), "tai_chinh": _tai_chinh_cua(gtext)}
+    m = {k: pp[k]["gia_tri"] for k in g}
+    return {"golden": gtext, "may": pp["mo_ta"], "dung": all(g[k] is None or g[k] == m[k] for k in g)}
 
 
 def _ty_le(a: int, b: int) -> float | None:
@@ -87,7 +124,7 @@ def cham(kq: dict, golden: dict) -> dict:
             ts_sot.append(g)
             continue
         ts_hit += 1
-        ok = any(c["toan_tu"] == g["toan_tu"] and _so(c["gia_tri"]) == _so(g["gia_tri"]) for c in cands)
+        ok = any(_khop_thong_so(c, g) for c in cands)
         if not ok:
             ts_sai.append({**g, "trich": [{k: c.get(k) for k in ("tham_so", "toan_tu", "gia_tri", "don_vi")}
                                            for c in cands]})
@@ -113,6 +150,7 @@ def cham(kq: dict, golden: dict) -> dict:
         "ty_le_quote_khop": tk.get("ty_le_quote_khop"),
         "quote_khong_khop_ma_khong_needs_review": tk.get("quote_khong_khop_ma_khong_needs_review"),
         "co": {"golden": len(golden["co"]), "bat_duoc": len(golden["co"]) - len(co_sot)},
+        "phuong_phap_danh_gia": cham_phuong_phap(kq, golden),
         "so_yeu_cau_trich": len(kq["yeu_cau"]),
         "chi_tiet": {"yeu_cau_sot": sot, "yeu_cau_sot_sau_hang_doi": sot_sau, "thong_so_sot": ts_sot,
                      "thong_so_sai": ts_sai, "co_sot": co_sot, "trich_them_ngoai_golden": thua},

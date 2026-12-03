@@ -152,6 +152,10 @@ def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
     assert by["CV:2"]["trang_thai_quote"] == KHOP and not by["CV:2"]["needs_review"]
     assert by["CV:2"]["chunk"] == "05_chuong_v_tskt" and by["CV:2"]["id"].startswith("YC-")
     assert r["thong_ke"]["quote_khong_khop_ma_khong_needs_review"] == 0
+    # 1.6: thông số có chuẩn hóa; 1.5: phương pháp đánh giá có trong kết quả (gói giả không có E-BDL → không rõ)
+    ch = by["CV:2"]["thong_so"][0]["chuan_hoa"]
+    assert (ch["trang_thai"], ch["min"], ch["don_vi"]) == ("so", 5000, "W")
+    assert kq["phuong_phap_danh_gia"]["pham_vi_mvp"] == "khong_ro" and r["phuong_phap_danh_gia"]
     # độ phủ: dòng TSKT CV:6 chưa có yêu cầu → ưu tiên cao; lô chưa có kết quả được báo
     hang_doi = {h["block_id"]: h for h in kq["hang_doi_duyet"]}
     assert hang_doi["CV:6"]["uu_tien"] == "cao"
@@ -173,6 +177,7 @@ def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
     assert ("Cờ pháp lý", "CV:3") in loai_bid and ("Cờ pháp lý", "CV:4") in loai_bid
     assert ("Cờ pháp lý", "CV:5") not in loai_bid  # tham khảo: chỉ ở Audit_LamRo_HSMT
     assert ("Khối chưa gắn yêu cầu", "CV:6") in loai_bid
+    assert ("Phương pháp đánh giá", "") in {(row[1], "") for row in cx}  # không rõ phương pháp → cần xem
     assert all(row[2] != "thấp" for row in cx)
     ts = wb["TSKT_SoSanh"]
     assert ts.cell(row=1, column=10).value == "Yêu cầu nguyên văn (E-HSMT)"
@@ -246,3 +251,18 @@ def test_cham_golden():
     assert r["recall_loai_tru_va_cot_loi_llm"] == 1.0
     assert r["thong_so"] == {"golden": 2, "bat_duoc": 2, "sai": 1, "ty_le_sai": 0.5}
     assert r["co"] == {"golden": 2, "bat_duoc": 1}
+
+
+def test_cham_thong_so_sau_chuan_hoa():
+    """Golden CV:76 ghi 5,5 giờ, LLM trích nguyên văn '5 giờ 30 phút': không còn tính là sai (1.6)."""
+    kq = {"yeu_cau": [{"block_id": "CV:76", "noi_dung": "x", "thong_so": [
+        {"tham_so": "Thời gian hoạt động pin", "toan_tu": ">=", "gia_tri": "5 giờ 30 phút", "don_vi": "giờ"}]}],
+        "hang_doi_duyet": [], "co": [], "thong_ke": {},
+        "phuong_phap_danh_gia": {"ky_thuat": {"gia_tri": "dat_khong_dat"}, "tai_chinh": {"gia_tri": "gia_thap_nhat"},
+                                 "mo_ta": "Kỹ thuật: Đạt/không đạt; Tài chính: Giá thấp nhất"}}
+    golden = {"yeu_cau": [], "co": [], "phuong_phap": "Giá thấp nhất; kỹ thuật đạt/không đạt",
+              "thong_so": [{"block_id": "CV:76", "tham_so": "P1 — Thời gian hoạt động pin", "toan_tu": ">=",
+                            "gia_tri": "5,5", "don_vi": "giờ"}]}
+    r = cham(kq, golden)
+    assert r["thong_so"]["sai"] == 0
+    assert r["phuong_phap_danh_gia"]["dung"]

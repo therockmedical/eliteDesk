@@ -1,18 +1,23 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v1`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v2`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
 lại golden set.
 
+v2 (03/12/2026): dòng "### Mặt hàng n" do code chèn (ranh giới mặt hàng Chương V PDF); toán tử cho danh sách;
+giá trị ghép đơn vị giữ nguyên văn (code chuẩn hóa, 1.6); dải đo dùng `bao_phu`.
+
 ## Luồng
 
 1. `bid parse HSMT/<IB>` (hoặc MCP `hsmt_parse`).
-2. `hsmt_extract_prepare(pkg_dir)` → danh sách lô `_parsed/extract/lo/<lô>.md`.
+2. `hsmt_extract_prepare(pkg_dir)` → danh sách lô `_parsed/extract/lo/<lô>.md`, kèm phương pháp đánh giá code
+   đọc từ E-BDL (1.5). `pham_vi_mvp` = `ngoai_pham_vi` (kỹ thuật chấm điểm, hoặc không phải một giai đoạn một túi)
+   thì báo người dùng trước khi trích: MVP chỉ xử lý kỹ thuật đạt/không đạt.
 3. Với từng lô: đọc **trọn** file lô, trích theo mục dưới, gọi `hsmt_extract_save(pkg_dir, lo, data)`.
    Công cụ trả quote không khớp và khối chưa xác nhận đã đọc: sửa quote cho đúng nguyên văn rồi lưu lại.
    Không có MCP thì ghi JSON ra file và chạy `bid extract-save HSMT/<IB> <lô> <file.json>`.
-4. `hsmt_extract_check(pkg_dir)` (hoặc `bid extract-check`) → `ket_qua.json`, `TSKT_SO_SANH.xlsx`, bảng theo
-   mẫu HSMT (nếu có). Có golden set thì `python eval/run.py HSMT/<IB> --golden <file gán nhãn>`.
+4. `hsmt_extract_check(pkg_dir)` (hoặc `bid extract-check`) → `ket_qua.json` (có `phuong_phap_danh_gia` và
+   `chuan_hoa` của từng thông số), `TSKT_SO_SANH.xlsx`, bảng theo mẫu HSMT (nếu có). Có golden set thì `python eval/run.py HSMT/<IB> --golden <file gán nhãn>`.
 
 ## Quy tắc bắt buộc
 
@@ -36,7 +41,7 @@ lại golden set.
 | `loai` | `dieu_kien_loai_tru` (HSMT nói rõ không đáp ứng thì loại/không đạt), `ky_thuat_cot_loi` (thông số kỹ thuật chính của hàng hóa), `bat_buoc` (phải đáp ứng/nộp), `khong_bat_buoc` (khuyến khích, "nếu có") |
 | `loai_tieu_chi` | `co_ban` / `khong_co_ban` theo Mục 3 Chương III nếu HSMT phân loại; không rõ thì `khong_ro` |
 | `phan_lo` | Mã phần `PP…` khi yêu cầu chỉ thuộc một phần; yêu cầu chung cả gói để `null` |
-| `hang_muc` | Tên hàng hóa/phần (ví dụ "Máy X-quang di động") |
+| `hang_muc` | Tên hàng hóa/phần (ví dụ "Máy X-quang di động"). Lô có dòng `### Mặt hàng n: <tên>` (code chèn theo Biểu phạm vi cung cấp) thì dùng đúng tên đó cho các khối sau dòng ấy; khối ghi "bắt đầu giữa khối" chứa đuôi mặt hàng trước và đầu mặt hàng sau |
 | `nhom_phu` | Bộ phận trong Chương V: "Bóng X-quang", "Tấm nhận ảnh", "Thông số SpO2"… |
 | `tai_lieu_yeu_cau` | Tài liệu chứng minh HSMT đòi (catalô, ISO 13485, CO/CQ, giấy lưu hành…) |
 | `hinh_thuc_nop` | `webform`, `scan`, `doi_chieu` (bản gốc khi đối chiếu), `cam_ket`, `khong_nop` (đáp ứng bằng hàng hóa) |
@@ -52,10 +57,16 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
 
 - `tham_so`: tên thông số như HSMT ("Công suất máy phát tia tối đa").
 - `toan_tu`: `>=` (≥, tối thiểu, ít nhất), `<=` (≤, tối đa, không quá), `=`, `>`, `<`,
-  `bao_phu` (dải phải bao phủ: "≤ 40 đến ≥ 110 kV"), `trong_khoang` (giá trị nằm trong khoảng),
-  `co` (phải có tính năng/bộ phận), `khong` (không được có), `thuoc_danh_sach` (một trong các lựa chọn).
-- `gia_tri`: nguyên văn phần giá trị ("40-110", "≥ 5", "Halogen hoặc LED"); code tách min/max.
-- `don_vi`: đơn vị như HSMT; không có thì `null`. `dieu_kien_do`: chỉ khi HSMT ghi, không đoán.
+  `bao_phu` (dải phải bao phủ: "≤ 40 đến ≥ 110 kV"; mọi "Dải đo", "Dải tần", "Dải điều chỉnh" là `bao_phu`),
+  `trong_khoang` (giá trị chào phải nằm trong khoảng, ví dụ "Nhiệt độ hoạt động 10–40 °C"),
+  `co` (phải có tính năng/bộ phận), `khong` (không được có).
+- Danh sách giá trị: phải có **đủ** các giá trị liệt kê ("Tốc độ in tối thiểu có 2 mức: 25, 50 mm/giây",
+  "Kích cỡ kim 27G, 30G") → `co`, `gia_tri` "25, 50"; chọn **một trong** các lựa chọn ("Halogen hoặc LED")
+  → `thuoc_danh_sach`. Hai ngưỡng thay thế nhau trong một thông số ("≤ 2 nhịp/phút hoặc 1%") giữ một thông số.
+- `gia_tri`: nguyên văn phần giá trị ("40-110", "≥ 5", "5 giờ 30 phút", "Halogen hoặc LED"); không tự đổi đơn vị
+  hay cộng số: code chuẩn hóa (`chuan_hoa`: 5 giờ 30 phút = 5,5 h, 1 năm = 12 tháng, 17 inch → mm).
+- `don_vi`: đơn vị như HSMT; không có thì `null`. Dòng có hai đại lượng ("220V, 50Hz") là hai thông số, mỗi
+  thông số một đơn vị. `dieu_kien_do`: chỉ khi HSMT ghi ("Điều kiện: thời gian chu kỳ 90s"), không đoán.
 - `quote`: dòng nguyên văn chứa thông số. `nhom_yc`, `bo_phan` theo nhóm và bộ phận của bảng.
 - Dòng cấu hình "Bóng X-quang: 01 cái" → `tham_so` "Bóng X-quang (số lượng)", `toan_tu` `>=`, `gia_tri` "01".
 - Dòng tính năng không có số ("Có chức năng in báo cáo") → `toan_tu` `co`, `gia_tri` nguyên văn tính năng.
