@@ -35,6 +35,7 @@ TOAN_TU = {"co": "Bắt buộc", "khong": "Không được", "bao_phu": "Min-Max
            "thuoc_danh_sach": "Thuộc danh sách"}
 NHAN_21C = {"yeu_cau_chung": "Yêu cầu chung", "cau_hinh": "Yêu cầu cấu hình", "ky_thuat": "Yêu cầu kỹ thuật",
             "dich_vu_bao_hanh": "Các điều kiện khác (dịch vụ, bảo hành)"}
+QUYET_DINH = ["Đúng", "Sai", "Sửa: ", "Hỏi CĐT: "]  # gợi ý cột quyết định ở Can_xem; vẫn gõ tự do được
 DANH_GIA = ["Đạt", "Chấp nhận được", "Không đạt", "Cần làm rõ", "Không áp dụng (ghi lý do)"]
 LOAI_CO = {
     "nhan_hieu_cu_the": "Nhãn hiệu cụ thể", "xuat_xu_cu_the": "Xuất xứ cụ thể / nhóm nước",
@@ -140,7 +141,8 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict]) -> None:
         tieu_de += f" Phương pháp đánh giá (code đọc từ E-BDL): {pp['mo_ta']}."
     ws.append([tieu_de])
     ws.append([("Các sheet khác là bảng đầy đủ để tra cứu: mọi dòng ở đó đã khớp nguyên văn HSMT, trừ dòng tô "
-                "màu cam. Khối ưu tiên thấp nằm ở sheet Can_xem_lai, xem khi có thời gian.")])
+                "màu cam. Khối ưu tiên thấp nằm ở sheet Can_xem_lai, xem khi có thời gian. Cột cuối ghi: Đúng / Sai / "
+                "\"Sửa: ...\" / \"Hỏi CĐT: ...\"; chưa chắc thì để trống.")])
     ws["A1"].font = Font(bold=True, size=13)
     header = ["STT", "Loại việc", "Mức / Ưu tiên", "Nội dung cần xem", "Nguyên văn E-HSMT", "Nguồn [block_id]",
               "Vì sao cần xem", "Gợi ý xử lý / câu hỏi làm rõ", "Quyết định của người duyệt"]
@@ -155,6 +157,12 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict]) -> None:
         for c in ws[ws.max_row]:
             c.alignment = _WRAP
             c.fill = PatternFill("solid", fgColor=_FILL[r[-1]])
+    if rows:
+        dv = DataValidation(type="list", formula1='"' + ",".join(QUYET_DINH) + '"', allow_blank=True,
+                            showErrorMessage=False, promptTitle="Quyết định",
+                            prompt="Đúng / Sai / Sửa: <nội dung đúng> / Hỏi CĐT: <câu hỏi làm rõ>. Chưa chắc thì để trống.")
+        ws.add_data_validation(dv)
+        dv.add(f"I4:I{ws.max_row}")
     ws.freeze_panes = "A4"
     ws.auto_filter.ref = f"A3:I{max(ws.max_row, 3)}"
 
