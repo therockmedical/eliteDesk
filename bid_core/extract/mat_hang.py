@@ -15,6 +15,8 @@ from .goi import GoiDaParse
 
 _DVT_KL = re.compile(r"\s+\S+\s+[\d.,]+\s*$")  # "... Cái 5.100" ở cuối tên
 _NHIN_TRUOC = 4
+# mục sau bảng TSKT ("1.3. Các yêu cầu khác", "Mục 2. Bản vẽ"): mặt hàng cuối dừng trước đó
+_HET_BANG = re.compile(r"^\s*(?:1\.[3-9]\.?\s|Mục\s+[2-9]\b)")
 
 
 def _nfc(s: str) -> str:
@@ -73,6 +75,11 @@ def ranh_gioi(goi: GoiDaParse, tai_lieu: str = "CV") -> list[dict]:
     ids = [k.block_id for k in khoi]
     tskt = [b for b in goi.chunks.get("05_chuong_v_tskt", []) if b in set(ids)]
     het = tskt[-1] if tskt else ids[-1]  # mặt hàng cuối dừng ở cuối chunk TSKT, không ôm phần ghi chú sau bảng
+    if out:
+        sau = ids[ids.index(out[-1]["block_dau"]) + 1:ids.index(het) + 1]
+        dau_muc = next((b for b in sau if _HET_BANG.match(goi.khoi[b].van_ban)), None)
+        if dau_muc:
+            het = ids[ids.index(dau_muc) - 1]
     for a, b in zip(out, out[1:] + [None]):
         if b is None:
             a["block_cuoi"] = het if ids.index(het) >= ids.index(a["block_dau"]) else ids[-1]
