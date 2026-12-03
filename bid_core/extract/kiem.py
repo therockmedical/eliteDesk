@@ -188,7 +188,7 @@ def kiem_do_phu(goi: GoiDaParse, yeu_cau: list[dict], khong_phai: set[str], da_d
             ly_do.append("dòng TSKT do regex bóc ra nhưng chưa có yêu cầu/thông số nào")
         if bid in khong_phai:
             ly_do.append("LLM xếp là không phải yêu cầu")
-            muc = "thap" if bid not in tskt else muc
+            muc = "trung_binh" if bid in tskt else "thap"  # tiêu đề nhóm TSKT: vẫn xem, nhưng sau dòng bị sót
         elif bid not in da_doc:
             ly_do.append("LLM chưa xác nhận đã đọc khối này")
             muc = "cao"

@@ -43,12 +43,12 @@ CHUNKS = {
 }
 
 
-def _make_parsed(tmp_path: Path) -> Path:
+def _make_parsed(tmp_path: Path, blocks: list | None = None) -> Path:
     pkg = tmp_path / "IB2600622367"
     d = pkg / "_parsed"
     d.mkdir(parents=True)
     with open(d / "blocks.jsonl", "w", encoding="utf-8") as f:
-        for bid, tl, txt, trang, bang, hang, cot in BLOCKS:
+        for bid, tl, txt, trang, bang, hang, cot in blocks or BLOCKS:
             row = {"tai_lieu": tl, "file": "Hồ sơ mời thầu.pdf" if tl == "WF" else "Chương V.docx", "block_id": bid,
                    "loai": "o_bang" if bang else "doan", "van_ban": txt}
             for k, v in (("trang", trang), ("bang", bang), ("hang", hang), ("cot", cot)):
@@ -181,6 +181,34 @@ def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
     vals = [c for row in m.iter_rows(values_only=True) for c in row if c]
     assert "Yêu cầu đặc tính kỹ thuật Trong E-HSMT" in vals and "Tên hàng hóa theo E-HSMT" in vals
     assert "- Công suất máy phát tia tối đa: ≥ 5 kW" in vals
+    assert vals.count("- Bảo hành tối thiểu: 12 tháng kể từ ngày nghiệm thu") <= 1  # một dòng HSMT một dòng mẫu
+
+
+def test_mau_dap_ung_khong_co_so_mau(tmp_path):
+    """HSMT tự đưa bảng chào đáp ứng mà không đặt "Mẫu số" (IB2600622133): nhận theo tiêu đề bảng; không lấy
+    nhầm bảng đứng trước tiêu đề làm "thông tin chung"."""
+    from bid_core.extract.xuat import tim_mau_dap_ung
+
+    blocks = [b for b in BLOCKS if b[4] != 2]
+    blocks = [("CV:7", "CV", "BẢNG CHÀO ĐÁP ỨNG THÔNG SỐ KỸ THUẬT", None, None, None, None) if b[0] == "CV:7" else b
+              for b in blocks if b[0] != "CV:8"]
+    blocks.insert(blocks.index(next(b for b in blocks if b[0] == "CV:7")),
+                  ("CV:6a", "CV", "Số kênh: ≥ 7.400.000 kênh", None, 9, 1, 1))  # bảng KCL đứng trước tiêu đề
+    mau = tim_mau_dap_ung(load_goi(_make_parsed(tmp_path, blocks)))
+    assert mau and mau["ten_mau"] == "Bảng chào đáp ứng thông số kỹ thuật"
+    assert mau["thong_tin_chung"] == []
+    assert mau["cot"][1] == "Yêu cầu đặc tính kỹ thuật Trong E-HSMT"
+
+
+def test_do_phu_dong_tskt_llm_xep_khong_phai_yeu_cau(tmp_path):
+    """Dòng TSKT regex mà LLM xếp "không phải yêu cầu" (tiêu đề nhóm "...: tối thiểu có") vẫn vào hàng đợi,
+    nhưng ưu tiên trung bình, không lẫn với dòng TSKT bị bỏ sót (cao)."""
+    from bid_core.extract.kiem import kiem_do_phu
+
+    goi = load_goi(_make_parsed(tmp_path))
+    hd = {h["block_id"]: h for h in kiem_do_phu(goi, [], {"CV:2"}, {"CV:2", "CV:6"}, {"CV:2", "CV:6"})}
+    assert hd["CV:2"]["uu_tien"] == "trung_binh" and "không phải yêu cầu" in hd["CV:2"]["ly_do"]
+    assert hd["CV:6"]["uu_tien"] == "cao"
 
 
 def test_can_cu_tra_law_wiki():
