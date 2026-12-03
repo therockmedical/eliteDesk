@@ -50,11 +50,19 @@ _BANG: dict[str, tuple[str, dict[str, float]]] = {
     "lieu_chieu": ("mGy", {"µgy": 1e-3, "ugy": 1e-3, "mgy": 1, "gy": 1e3}),
     "do_cap": ("độ", {"°": 1}),
     "tu_truong": ("T", {"t": 1, "tesla": 1, "mt": 1e-3}),
+    # vật tư tiêu hao (IB2600617857)
+    "luc": ("N", {"n": 1, "kn": 1e3}),
+    "ung_suat": ("MPa", {"mpa": 1, "gpa": 1e3}),
+    "do_cung": ("HV", {"hv": 1, "vpn": 1}),
+    "nong_do_mol": ("mmol/L", {"mmol/l": 1}),
+    "dinh_luong": ("g/m2", {"g/m2": 1, "g/m²": 1, "gsm": 1}),
+    "mat_do_be_mat": ("mg/dm2", {"mg/dm2": 1, "mg/dm²": 1, "µg/dm2": 1e-3, "µg/dm²": 1e-3}),
+    "ty_le_ngam": ("g/g", {"g/g": 1}),
 }
 # đơn vị đếm: giữ nguyên, không quy đổi chéo (cái ≠ bộ)
 _DEM = {"cái", "chiếc", "bộ", "tấm", "cuộn", "lọ", "hộp", "túi", "vỉ", "ống", "chai", "can", "kênh", "cổng",
         "màn hình", "đầu dò", "khay", "test", "lần", "người", "máy", "góc", "bước", "mức", "loại", "chế độ",
-        "kiểu", "ngôn ngữ", "miếng"}
+        "kiểu", "ngôn ngữ", "miếng", "sợi", "đôi", "tờ", "bản in", "kết quả", "ngày làm việc"}
 
 _ALIAS: dict[str, tuple[str, float]] = {}
 for _dl, (_chuan, _m) in _BANG.items():
@@ -64,6 +72,7 @@ for _dl, (_chuan, _m) in _BANG.items():
 
 def _khoa(s: str) -> str:
     s = unicodedata.normalize("NFC", s).lower().replace(" ", "").replace("μ", "µ")
+    s = re.sub(r"\((?:w/w|v/v|w/v|kl/kl|tt/tt)\)", "", s)  # "% (w/w)" là phần trăm khối lượng
     return s.strip(".,;:()")
 
 

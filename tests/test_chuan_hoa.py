@@ -118,3 +118,24 @@ def test_ranh_gioi_va_gan_mat_hang():
 def test_ranh_gioi_bo_qua_docx():
     g = goi_gia(_PHAM_VI + [(b, t) for b, t, _ in _CV], _SUMMARY)
     assert ranh_gioi(g) == []
+
+
+def test_don_vi_vat_tu_tieu_hao():
+    """Đơn vị của bảng vật tư (IB2600617857): % (w/w), g/g, g/m2, MPa, N, mmol/L, mg/dm2."""
+    assert chuan_hoa("=", "10", "% (w/w)")["don_vi"] == "%"
+    assert chuan_hoa(">=", "5", "g/g")["trang_thai"] == "so"
+    c = chuan_hoa("trong_khoang", "400-420", "g/m2")
+    assert (c["min"], c["max"], c["don_vi"]) == (400, 420, "g/m2")
+    assert chuan_hoa(">=", "600", "VPN")["don_vi"] == "HV"
+    assert chuan_hoa(">=", "12,5", "N")["min"] == 12.5
+    assert chuan_hoa("bao_phu", "1.1 - 33.3", "mmol/L")["max"] == 33.3
+    assert chuan_hoa("<=", "3", "ngày làm việc")["trang_thai"] == "so"
+
+
+def test_mat_hang_cuoi_dung_truoc_muc_yeu_cau_khac():
+    """Mặt hàng cuối không ôm mục "1.3. Các yêu cầu khác" dù chunk TSKT kéo tới đó (IB2600617857)."""
+    cv = _CV + [("CV:5.4", "1.3. Các yêu cầu khác", 5), ("CV:5.5", "* Nhà thầu phải nộp cùng với E-HSDT", 5)]
+    g = goi_gia(_PHAM_VI + cv, _SUMMARY, {"05_chuong_v_tskt": [b for b, _, _ in cv]})
+    rg = ranh_gioi(g)
+    assert rg[-1]["block_cuoi"] == "CV:5.3"
+    assert gan_mat_hang(g, rg, "CV:5.5", "Nhà thầu phải nộp") is None
