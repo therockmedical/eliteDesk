@@ -227,6 +227,7 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
 # ---------------------------------------------------------------- mẫu bảng đáp ứng của HSMT
 
 _MAU_RE = re.compile(r"^\s*Mẫu\s+số\s+([0-9]+[A-ZĐ]?)", re.IGNORECASE)
+_TIEU_DE_BANG_RE = re.compile(r"^\s*BẢNG\b.*ĐÁP\s+ỨNG", re.IGNORECASE)  # bảng tự đặt, không có "Mẫu số"
 
 
 def _cells(goi: GoiDaParse, tai_lieu: str, bang: int) -> dict[tuple[int, int], str]:
@@ -255,10 +256,15 @@ def tim_mau_dap_ung(goi: GoiDaParse) -> dict | None:
                 k = ds[j]
                 if k.bang is not None and k.bang != b and bang_tt is None:
                     bang_tt = k.bang
+                if k.bang is not None:
+                    continue
                 m = _MAU_RE.match(k.van_ban)
-                if m and k.bang is None:
+                if m:
                     ten_mau = f"Mẫu số {m.group(1).upper()}"
                     tieu_de = ds[j + 1].van_ban if j + 1 < len(ds) else ""
+                    break
+                if _TIEU_DE_BANG_RE.match(k.van_ban) and len(k.van_ban) < 120:
+                    ten_mau = tieu_de = k.van_ban.strip().capitalize()
                     break
             if not ten_mau:
                 continue
@@ -277,7 +283,8 @@ def xuat_mau_hsmt(goi: GoiDaParse, kq: dict, mau: dict, out_dir: Path) -> list[P
     ten = _ten_phan(goi)
     phans = [x.get("code") for x in goi.phan_lo] or [""]
     paths = []
-    slug = re.sub(r"\W+", "", mau["ten_mau"].replace("Mẫu số", "Mau"))
+    slug = (re.sub(r"\W+", "", mau["ten_mau"].replace("Mẫu số", "Mau")) if mau["ten_mau"].startswith("Mẫu số")
+            else "Bang_dap_ung")
     for ma in phans:
         yc_phan = [y for y in kq["yeu_cau"] if y["nhom"] in NHOM_KY_THUAT
                    and (not ma or y.get("phan_lo") == ma)
@@ -290,38 +297,48 @@ def xuat_mau_hsmt(goi: GoiDaParse, kq: dict, mau: dict, out_dir: Path) -> list[P
         ws.append([f"{mau['ten_mau']} — bản nháp do bid-assistant sinh, nhà thầu kiểm lại trước khi nộp"])
         ws.append([mau["tieu_de"]])
         ws.append(["Tên Nhà thầu: ..........................................................."])
-        ws.append([f"Phần/lô: {ma} {ten.get(ma, '')}".strip()])
+        if ma:
+            ws.append([f"Phần/lô: {ma} {ten.get(ma, '')}".strip()])
         ws.append([])
-        ws.append(["1. Thông tin chung về kỹ thuật:"])
-        ws.append(["STT", "Nội dung", "Thông tin chi tiết"])
-        hdr_rows = [ws.max_row]
-        for stt, nd in mau["thong_tin_chung"]:
-            ws.append([stt, nd, ten.get(ma, "") if "tên hàng hóa" in nd.lower() else ""])
-        ws.append([])
-        ws.append(["2. Đáp ứng tiêu chuẩn kĩ thuật chi tiết"])
+        hdr_rows = []
+        if mau["thong_tin_chung"]:
+            ws.append(["1. Thông tin chung về kỹ thuật:"])
+            ws.append(["STT", "Nội dung", "Thông tin chi tiết"])
+            hdr_rows.append(ws.max_row)
+            for stt, nd in mau["thong_tin_chung"]:
+                ws.append([stt, nd, ten.get(ma, "") if "tên hàng hóa" in nd.lower() else ""])
+            ws.append([])
+            ws.append(["2. Đáp ứng tiêu chuẩn kĩ thuật chi tiết"])
         ws.append(mau["cot"])
         hdr_rows.append(ws.max_row)
         stt = 0
         for nhom in NHOM_KY_THUAT:
-            nhom_rows = [y for y in yc_phan if y["nhom"] == nhom]
-            if not nhom_rows:
+            # Mỗi dòng HSMT (block_id) một dòng mẫu, ghi nguyên văn cả dòng; các yêu cầu nguyên tử tách từ cùng
+            # một dòng gộp lại trong ghi chú.
+            theo_khoi: dict[str, list[dict]] = {}
+            for y in yc_phan:
+                if y["nhom"] == nhom:
+                    theo_khoi.setdefault(y["block_id"], []).append(y)
+            if not theo_khoi:
                 continue
             ws.append(["", NHAN_21C[nhom]])
             ws.cell(row=ws.max_row, column=2).font = Font(bold=True)
-            for y in nhom_rows:
+            for bid, ys in theo_khoi.items():
                 stt += 1
-                ws.append([stt, y["quote"], "", ""])
+                k = goi.khoi.get(bid)
+                ws.append([stt, k.van_ban if k else ys[0]["quote"], "", ""])
                 c = ws.cell(row=ws.max_row, column=2)
-                c.comment = Comment(f"{y['id']} | {y['block_id']} | {y.get('nguon', '')}"
-                                    + (" | CẦN XEM LẠI" if y["needs_review"] else ""), "bid-assistant")
-                if y["needs_review"]:
+                review = any(y["needs_review"] for y in ys)
+                c.comment = Comment(f"{', '.join(y['id'] for y in ys)} | {bid} | {ys[0].get('nguon', '')}"
+                                    + (" | CẦN XEM LẠI" if review else ""), "bid-assistant")
+                if review:
                     c.fill = PatternFill("solid", fgColor=_FILL["review"])
         for r in hdr_rows:
             for c in ws[r]:
                 c.fill, c.font = _HDR_FILL, _HDR_FONT
         for col, w in zip("ABCD", (8, 60, 40, 30)):
             ws.column_dimensions[col].width = w
-        for row in ws.iter_rows(min_row=7):
+        for row in ws.iter_rows(min_row=hdr_rows[0]):
             for c in row:
                 c.alignment = _WRAP
         p = out_dir / f"{slug}_{ma or 'goi'}.xlsx"
