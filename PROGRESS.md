@@ -8,11 +8,11 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 | Giai đoạn | Thời gian | Cổng | Trạng thái |
 |---|---|---|---|
-| 0. Khung lõi | 30/11 – 20/12/2026 | Tra cứu muasamcong qua trình duyệt, gọi được `law_*`; 20/20 Điều mẫu; 3 HSMT gán nhãn; baseline làm tay | 🔄 |
+| 0. Khung lõi | 30/11 – 20/12/2026 | Tra cứu muasamcong qua trình duyệt, gọi được `law_*`; 20/20 Điều mẫu; 3 HSMT gán nhãn | 🔄 |
 | 1a. MVP | 21/12/2026 – 24/01/2027 | 1 HSMT thật → bảng yêu cầu + `quote` + bảng đáp ứng nháp | ⬜ |
 | 1b. Hoàn thiện GĐ1 | 25/01 – 21/02/2027 | Cổng GĐ1 trên 10 HSMT | ⬜ |
 | 2. Cấu hình chào + rà soát | 22/02 – 18/04/2027 | Dùng thật trên 2 gói | ⬜ |
-| 3. Lập HSDT | 19/04 – 30/05/2027 | Giảm ≥ 50% thời gian so với baseline | ⬜ |
+| 3. Lập HSDT | 19/04 – 30/05/2027 | Giảm ≥ 50% so với mốc 3–5 ngày/gói (đọc HSMT + làm HSDT) | ⬜ |
 | 5. App `eliteDesk` | Từ 31/05/2027, chỉ khi qua cổng 3 | — | ⏸ |
 
 ## Giai đoạn 0
@@ -30,7 +30,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
 | 0.10 | Golden set 3 HSMT | ⏳ | IB2600622367 người dùng duyệt 02/12/2026 (`project-docs/golden/IB2600622367-gan-nhan.xlsx`, bỏ hậu tố `-nhap`); cần thêm 2 HSMT gán nhãn. Giữ nguyên sheet `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (chốt 02/12/2026) |
 | 0.11 | Khảo sát tải HSMT | ✅ | Không cần HAR: theo skill `tai-hsmt` của người dùng (kiểm chứng 01/12/2026), E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trình duyệt sau khi người dùng tự đăng nhập. Quy trình: `references/tai-hsmt.md` |
-| 0.12 | Baseline làm tay | ⏳ | Người dùng làm tay một HSMT máy chưa chạy, ghi thời gian. Đổi từ IB2600622133 sang gói khác (dự kiến IB2600617857) ngày 03/12/2026 vì người dùng đã xem kết quả máy của IB2600622133 |
+| 0.12 | Baseline làm tay | ⏸ | Bỏ (03/12/2026, người dùng quyết định): không bấm giờ làm tay. Mốc so sánh do người dùng đưa: mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày |
 
 ## Giai đoạn 1a / 1b
 
@@ -54,12 +54,12 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 ## Chờ người dùng
 
 - Gán nhãn thêm 2 HSMT cho golden set (0.10).
-- Làm baseline tay một HSMT máy chưa chạy, dự kiến IB2600617857 (0.12). Đừng chạy trích yêu cầu trên gói này trước khi người dùng làm tay xong.
 - Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 03/12/2026: người dùng bỏ bước baseline làm tay có bấm giờ (0.12); mốc cổng giai đoạn 3 là mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày. IB2600617857 không còn phải giữ chưa chạy máy.
 - 03/12/2026: plan v1.4 thêm mục **Checklist tiến độ** (thay mục Hiện trạng) và cập nhật trạng thái theo PR #14–#17.
 - 03/12/2026: người dùng chọn xem ngay kết quả máy của IB2600622133; baseline tay (0.12) chuyển sang gói khác, dự kiến IB2600617857.
 - 03/12/2026: chạy trích yêu cầu trên IB2600622133. Sửa lõi: nhận bảng chào đáp ứng không có "Mẫu số" (theo tiêu đề "BẢNG ... ĐÁP ỨNG"), mẫu xuất gộp yêu cầu nguyên tử cùng dòng HSMT, dòng TSKT mà LLM xếp "không phải yêu cầu" (tiêu đề nhóm) hạ từ ưu tiên cao xuống trung bình. Golden IB2600622367 không đổi.

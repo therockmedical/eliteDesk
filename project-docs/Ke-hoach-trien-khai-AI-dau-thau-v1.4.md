@@ -2,7 +2,7 @@
 
 02/12/2026 · @KIEN DAO
 
-> v1.4, cập nhật 03/12/2026: thay mục "Hiện trạng" bằng **Checklist tiến độ** (theo giai đoạn, đánh dấu đã xong / đang làm / chờ bạn / chưa làm); cập nhật trạng thái sau PR #14–#17: trích yêu cầu chạy thật trên 2 HSMT (IB2600622367, IB2600622133), golden IB2600622367 đã duyệt, baseline làm tay chuyển sang IB2600617857.
+> v1.4, cập nhật 03/12/2026: thay mục "Hiện trạng" bằng **Checklist tiến độ** (theo giai đoạn, đánh dấu đã xong / đang làm / chờ bạn / chưa làm); cập nhật trạng thái sau PR #14–#17: trích yêu cầu chạy thật trên 2 HSMT (IB2600622367, IB2600622133), golden IB2600622367 đã duyệt. **Bỏ bước baseline làm tay có bấm giờ (0.12)**: mốc so sánh dùng số bạn đưa, mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày (giai đoạn 3 cần giảm ≥ 50%, tức còn khoảng 1,5–2,5 ngày).
 >
 > v1.4 (02/12/2026, chiều): cập nhật theo việc đã làm (PR #1–#12) và các quyết định đã chốt. (a) Thêm mục **Hiện trạng** và cột trạng thái cho giai đoạn 0–1; xong 0.1, 0.2 (trừ lớp gọi API), 0.5, 0.6, 0.9, 0.11, **1.1 parser HSMT (golden IB2600622367 khớp 188/188)**. (b) **Tra luật:** `bid law` / `law_*` tách Điều lúc tra, chỉ mục nằm trong eliteDesk; văn bản dưới luật trong law-wiki cố ý không tách theo Điều, eliteDesk không ghi gì vào law-wiki và không gửi phần tách ngược lên. Ghim law-wiki lên `815241c` (v2.4.2). Không nạp NĐ 165/2026, NĐ 170/2026. (c) **Muasamcong:** bỏ hẳn công cụ của `msc` (gọi API ẩn, dùng lại token reCAPTCHA, Chrome ẩn giả User-Agent); tra cứu và tải E-HSMT qua trang công khai trên Chrome thật, không cần đăng nhập, đã chạy thật với IB2600619054; `bid hsmt-import` / `msc_hsmt_import` nhận file vào `HSMT/<IB>/`. 1.15 làm sớm từ giai đoạn 0. (d) **Không dùng API key** (giữ từ v1.3): bước LLM chạy dạng skill trong phiên Claude Code. (e) **Parser gói chào giá trực tuyến rút gọn** (Mẫu 12C TT 79, chỉ Mẫu 01–10) để sau MVP. (f) Bảng cấu hình chào (1.18) đang làm, các giả định tạm đã được chốt. (g) Thêm mục **Repo phụ trợ**: law-wiki-bidding-v2, xlvp, msc. (h) Đổi tên file từ `-v1.1.md` (tên cũ giữ qua v1.2, v1.3) thành `-v1.4.md`; bỏ mục "Việc tuần đầu tiên", thay bằng "Việc tiếp theo".
 >
@@ -50,7 +50,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [~] 0.10 Golden set 3 HSMT: **IB2600622367 đã duyệt** (1/3)
 - [!] 0.10 Gán nhãn thêm 2 HSMT, trong đó 1 bộ gán nhãn độc lập (trước khi xem kết quả máy)
 - [x] 0.11 Cách tải E-HSMT (không cần HAR)
-- [!] 0.12 Baseline làm tay trên **IB2600617857** (máy chưa chạy gói này; đổi từ IB2600622133 ngày 03/12/2026)
+- [-] 0.12 Baseline làm tay có bấm giờ (bỏ 03/12/2026; mốc: mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày)
 
 **Giai đoạn 1a: MVP (21/12/2026 – 24/01/2027)**
 
@@ -98,11 +98,11 @@ Giai đoạn 1b có Tết Nguyên đán (06/02/2027). Giai đoạn 4 chạy song
 
 | Giai đoạn | Tuần (dự kiến) | Mục tiêu | Cổng để sang giai đoạn sau |
 | --- | --- | --- | --- |
-| 0. Khung lõi và nguồn sẵn có | T1–T3 (30/11 – 20/12/2026) | Repo, lõi Python + MCP, gắn law-wiki, tách Điều, schema, golden set ban đầu, baseline làm tay, tra cứu và tải HSMT qua trình duyệt | Tra cứu muasamcong qua trình duyệt đúng trên 5 mã mẫu; gọi được `law_*` từ Claude Code và CLI; trích đúng 20/20 Điều mẫu (**đạt**); có 3 HSMT đã gán nhãn; có baseline thời gian làm tay |
+| 0. Khung lõi và nguồn sẵn có | T1–T3 (30/11 – 20/12/2026) | Repo, lõi Python + MCP, gắn law-wiki, tách Điều, schema, golden set ban đầu, tra cứu và tải HSMT qua trình duyệt | Tra cứu muasamcong qua trình duyệt đúng trên 5 mã mẫu; gọi được `law_*` từ Claude Code và CLI; trích đúng 20/20 Điều mẫu (**đạt**); có 3 HSMT đã gán nhãn |
 | 1a. MVP dùng được | T4–T8 (21/12/2026 – 24/01/2027) | Trích yêu cầu (skill trong phiên Claude Code), kiểm `quote`, kiểm độ phủ, phương pháp đánh giá, bảng thông số, bảng đáp ứng nháp (parser 1.1 đã xong sớm) | Đưa 1 HSMT thật vào, nhận bảng yêu cầu + `quote` + bảng đáp ứng nháp mà không phải nhập lại yêu cầu |
 | 1b. Hoàn thiện giai đoạn 1 | T9–T12 (25/01 – 21/02/2027) | Cờ pháp lý có mức độ, kho năng lực tối thiểu, lọc sơ bộ, nhật ký đối chiếu, HSMT sửa đổi, duyệt qua XLSX, checklist nộp thầu, cấu hình chào tối thiểu | Cổng giai đoạn 1 (bảng dưới) trên 10 HSMT |
 | 2. Cấu hình chào và rà soát | T13–T20 (22/2 – 18/4/2027) | Thư viện 10–20 cấu hình chuẩn, chế độ B đầy đủ, kiểm số lưu hành, rà soát HSDT (Luồng 3) | Dùng thật trên 2 gói nộp thật; recall bắt buộc ≥ 99%; không lỗi loại nào mà hệ thống bỏ qua |
-| 3. Lập HSDT | T21–T26 (19/4 – 30/5/2027) | Kho năng lực đầy đủ, ánh xạ yêu cầu → bằng chứng, dữ liệu nhập webform, gói nộp đã kiểm | Thời gian lập bảng đáp ứng và hồ sơ kỹ thuật giảm ≥ 50% so với baseline trên 2 gói |
+| 3. Lập HSDT | T21–T26 (19/4 – 30/5/2027) | Kho năng lực đầy đủ, ánh xạ yêu cầu → bằng chứng, dữ liệu nhập webform, gói nộp đã kiểm | Thời gian lập bảng đáp ứng và hồ sơ kỹ thuật giảm ≥ 50% so với mốc mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày (tức ≤ khoảng 1,5–2,5 ngày), đo trên 2 gói |
 | 4. Vòng học (PDCA) | Song song từ T8 | Nhật ký đối chiếu, nạp biên bản mở thầu và kết quả (đọc qua trình duyệt), mở rộng golden set | Chạy lại golden set mỗi lần sửa prompt, luật hoặc khi có văn bản mới |
 | 5. Ứng dụng `eliteDesk` | Từ T27 (31/5/2027), chỉ khi qua cổng 3 | Giao diện mỏng: duyệt bảng đáp ứng, khóa cấu hình, hồ sơ năng lực, hàng đợi gói; bật lớp gọi API | Có người dùng thật cần thao tác trên giao diện |
 
@@ -139,7 +139,7 @@ Ký hiệu trạng thái: ✅ xong · 🔄 đang làm · ⏳ chờ bạn · ⬜ 
 | 0.9 | Schema v0.2 theo quy chuẩn bóc tách (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình, `loai_nguon` bằng chứng) | — | `bid_core/schema.sql`, `references/hsmt_extract.schema.json` | Bạn duyệt schema | ✅ |
 | 0.10 | Golden set ban đầu: 3 HSMT thật, đa dạng (khác nhóm thiết bị, có giá đánh giá); sheet gán nhãn giữ nguyên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` | 0.9 | `eval/golden/` | Mỗi HSMT có danh sách yêu cầu bắt buộc đã duyệt | 🔄 IB2600622367 đã duyệt (02/12/2026); cần 2 HSMT nữa ⏳ |
 | 0.11 | Khảo sát tải HSMT | — | `references/tai-hsmt.md` | Biết đường tải | ✅ không cần HAR: E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trang công khai |
-| 0.12 | Baseline làm tay: bạn làm tay 1 HSMT, ghi thời gian từng bước | — | Sheet `Do-thoi-gian-lam-tay` | Có số để đo cổng giai đoạn 3 | ⏳ IB2600617857 (đổi 03/12/2026: bạn đã xem kết quả máy của IB2600622133) |
+| 0.12 | ~~Baseline làm tay có bấm giờ~~ | — | — | — | ⏸ bỏ (03/12/2026). Mốc cho cổng giai đoạn 3: mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày |
 
 ## Giai đoạn 1a: MVP dùng được (T4–T8)
 
@@ -205,7 +205,7 @@ Rủi ro tiến độ: 1.17–1.19 làm 1b nặng thêm khoảng 2 tuần công;
 **Giai đoạn 4: vòng học (song song từ T8)**
 
 1. Nạp biên bản mở thầu và kết quả (đọc qua trình duyệt, `msc_luu_tra_cuu`) cho mọi gói đã chạy.
-2. Bảng chỉ số: recall, tỷ lệ AI bị sửa, thời gian so với baseline 0.12, lỗi bắt được trước khi nộp. Nguồn phản hồi là nhật ký từ 1.16.
+2. Bảng chỉ số: recall, tỷ lệ AI bị sửa, thời gian so với mốc 3–5 ngày/gói, lỗi bắt được trước khi nộp. Nguồn phản hồi là nhật ký từ 1.16.
 3. Chạy lại golden set khi sửa prompt, luật, hoặc khi law-wiki có văn bản mới (bằng skill trong phiên cho đến khi có API).
 
 **Sau MVP / sau cổng 3**
@@ -236,7 +236,7 @@ Chỉ bắt đầu khi qua cổng 3 và có người dùng thật cần giao di�
 | --- | --- | --- | --- | --- | --- |
 | IB2600622133 | Sư đoàn 320 / Quân đoàn 34 | Máy siêu âm xách tay màu, hai đầu dò; hợp đồng trọn gói | **Giá đánh giá**; kỹ thuật đạt/không đạt | PDF webform 148 trang + 3 DOCX | Đã chạy trích yêu cầu 03/12/2026 (259 yêu cầu); chưa có golden; bạn đã xem kết quả máy nên không dùng làm bộ gán nhãn độc lập |
 | IB2600622367 | BV Bưu Điện | 2 phần: máy X-quang di động; monitor 5 thông số | Giá thấp nhất; đạt/không đạt | PDF 160 trang + 2 DOCX | Golden set #1, **đã duyệt** 02/12/2026; HSMT mẫu cho 1.18 |
-| IB2600617857 | BV Phùng Chí Kiên | Vật tư xét nghiệm, thiết bị y tế | Giá thấp nhất; đạt/không đạt | PDF 165 trang + 2 PDF đính kèm | Baseline làm tay (0.12): **không chạy máy trước khi bạn làm tay xong**; sau đó có thể làm golden |
+| IB2600617857 | BV Phùng Chí Kiên | Vật tư xét nghiệm, thiết bị y tế | Giá thấp nhất; đạt/không đạt | PDF 165 trang + 2 PDF đính kèm | Ứng viên golden #2 hoặc #3, ưu tiên phần thiết bị; hợp làm bộ gán nhãn độc lập vì máy chưa chạy gói này |
 | IB2600610309 | BV Ung bướu Nghệ An | Hóa chất, vật tư cho máy AU680, khoảng 200 phần | Giá thấp nhất; đạt/không đạt | PDF 842 trang + Chương V `.rar` (parser đã giải nén) + DOCX | Thử cờ nhãn hiệu cụ thể; quá lớn để gán nhãn trọn |
 | IB2600619054 | (tải thử 02/12/2026) | Chào giá trực tuyến rút gọn, 16 phần | — | PDF + Excel | Dùng cho parser Mẫu 12C sau MVP; không vào golden set MVP |
 
@@ -289,7 +289,6 @@ Phía phát triển:
 Phía bạn:
 
 - [x] Duyệt golden IB2600622367 (02/12/2026).
-- [ ] Làm baseline tay IB2600617857 (0.12), ghi thời gian từng bước.
 - [ ] Chọn và gán nhãn thêm 2 HSMT (0.10), 1 bộ gán nhãn độc lập.
 - [ ] Duyệt bảng cấu hình chào nháp (1.18).
 - [ ] Chặn cổng 1234 từ ngoài máy bằng Windows Firewall (spec mục 3.0.1).
