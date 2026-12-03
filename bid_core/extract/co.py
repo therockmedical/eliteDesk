@@ -21,10 +21,12 @@ CAN_CU = {
     "giay_phep_ban_hang": [("NĐ 214/2025", "26", "12", None)],
     "han_che_canh_tranh": [("NĐ 214/2025", "26", "2", None), ("TT 79/2025", "26", "5", None)],
     "ngoai_webform": [("TT 79/2025", "26", "3", None)],
+    "mau_04a_tt134": [("TT 134/2026", "6", "3", "a")],
 }
 CAN_CU_THEO_LOAI_CO = {
     "nhan_hieu_cu_the": "nhan_hieu", "tuong_duong_thieu_noi_ham": "nhan_hieu", "xuat_xu_cu_the": "xuat_xu",
     "giay_phep_ban_hang": "giay_phep_ban_hang", "ho_so_ngoai_webform": "ngoai_webform",
+    "mau_04_thieu_tt134": "mau_04a_tt134",
 }
 
 # Nhãn hiệu hay gặp trong HSMT thiết bị y tế và CNTT kèm theo. Danh sách mồi: LLM bổ sung cờ ngoài danh sách.
@@ -54,6 +56,24 @@ _DIA_BAN = re.compile(r"(trên|tại) địa bàn|có (văn phòng|chi nhánh|tr
                       re.IGNORECASE)
 _MAU_RIENG_NANG_LUC = re.compile(r"(mẫu|biểu mẫu)\s*(số\s*)?21[AB]\b|báo cáo tài chính|đăng ký kinh doanh",
                                  re.IGNORECASE)
+
+# Bộ lọc kiểm toán chuyển từ `project-docs/boc-tach-hsmt/split_ehsmt.py` (run_automated_audit), mức theo script:
+# HIGH/MEDIUM → cần xem, INFO → tham khảo. Căn cứ nằm trong mẫu E-HSMT (Mẫu 4A TT 79) chưa tra được qua `law_*`
+# thì để trống `nhom_can_cu` → cờ ghi "chưa kiểm được căn cứ".
+NGUONG_BDDT = 50_000_000  # E-CDNT 18.8 Mẫu 4A TT 79: dưới mức này nhà thầu cam kết trong đơn dự thầu
+_SO_TIEN = re.compile(r"\d{1,3}(?:\.\d{3})+")
+_BDDT_GIA_TRI = re.compile(r"Giá trị bảo đảm dự thầu:\s*(\d{1,3}(?:\.\d{3})+)", re.IGNORECASE)
+_BAO_LANH = re.compile(r"04A|04B|bảo lãnh dự thầu|chứng nhận bảo hiểm bảo lãnh", re.IGNORECASE)
+_E_CDNT = re.compile(r"^E-CDNT\s+\d")
+_01E_KHONG = re.compile(r"Có yêu cầu cụ thể về vật tư, phụ tùng thay thế:\s*Không", re.IGNORECASE)
+_BAO_GIA_AN = re.compile(r"báo giá (chi tiết )?(các )?(phụ kiện|vật tư)|báo giá chi phí bảo trì", re.IGNORECASE)
+_DIEU_CHINH_GIA = re.compile(r"thương lượng[^.]{0,40}điều chỉnh[^.]{0,10}giá|xem xét điều chỉnh (lại )?giá",
+                             re.IGNORECASE)
+_KIEM_DINH = re.compile(r"kiểm định|an toàn bức xạ", re.IGNORECASE)
+_NGHIA_VU = re.compile(r"nhà thầu|phải|cam kết", re.IGNORECASE)
+_PHU_DINH = re.compile(r"không có cam kết|không đáp ứng", re.IGNORECASE)
+_QUY_CACH = re.compile(r"highlight|sub-?folder|tách riêng (từng )?(file|mặt hàng)", re.IGNORECASE)
+_01D_DINH_TINH = re.compile(r"cho đến khi thiết bị đưa vào sử dụng", re.IGNORECASE)
 
 CHUNK_KY_THUAT = {"03_pham_vi_va_tieu_chuan", "04_chuong_v_yeu_cau_chung", "05_chuong_v_tskt"}
 
@@ -136,6 +156,129 @@ def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
                            "nên nộp kèm để tránh bị đánh giá nhầm.",
                            "Đề nghị làm rõ: nếu file đính kèm lệch webform thì lấy webform làm căn cứ.",
                            "ngoai_webform"))
+    out += _co_kiem_toan(goi)
+    return out
+
+
+def _khoi_trang(goi: GoiDaParse, ten: str) -> list:
+    """Khối PDF hệ thống thuộc một vùng trang của `ban_do_trang` (Mẫu 04A, Mẫu 01... nằm ngoài 6 chunk)."""
+    r = (goi.summary.get("ban_do_trang") or {}).get(ten)
+    if not r:
+        return []
+    return [k for k in goi.khoi.values() if k.trang and r["tu"] <= k.trang <= r["den"]]
+
+
+def _gia_tri_bddt(goi: GoiDaParse) -> list[int]:
+    """Giá trị bảo đảm dự thầu từng phần (VND): từ danh sách phần/lô, gói một phần thì từ dòng E-BDL."""
+    so = [int(p["bid_security_vnd"].replace(".", "")) for p in goi.phan_lo
+          if _SO_TIEN.fullmatch(p.get("bid_security_vnd") or "")]
+    if so:
+        return so
+    for bid in goi.chunks.get("01_e_bdl", []):
+        m = _BDDT_GIA_TRI.search(goi.khoi[bid].van_ban)
+        if m:
+            return [int(m.group(1).replace(".", ""))]
+    return []
+
+
+def _muc_10_8(goi: GoiDaParse) -> list[str]:
+    """Các khối của E-BDL mục E-CDNT 10.8 (tài liệu nộp cùng E-HSDT), tới tiêu đề E-CDNT kế tiếp."""
+    ids = goi.chunks.get("01_e_bdl", [])
+    out: list[str] = []
+    for i, bid in enumerate(ids):
+        if goi.khoi[bid].van_ban.strip().startswith("E-CDNT 10.8"):
+            for b in ids[i + 1:]:
+                if _E_CDNT.match(goi.khoi[b].van_ban.strip()):
+                    break
+                out.append(b)
+            break
+    return out
+
+
+def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
+    out: list[dict] = []
+    bddt = _gia_tri_bddt(goi)
+    deu_nho = bool(bddt) and all(x < NGUONG_BDDT for x in bddt)
+    ds_bddt = ", ".join(f"{x:,}".replace(",", ".") for x in bddt)
+
+    # 1. Bảo đảm dự thầu < 50 triệu nhưng E-BDL 10.8 vẫn đòi thư bảo lãnh / Mẫu 04A
+    if deu_nho:
+        for bid in _muc_10_8(goi):
+            t = goi.khoi[bid].van_ban
+            if _BAO_LANH.search(t):
+                out.append(_co("bao_dam_du_thau_mau_thuan", CAN_XEM, goi, bid, t,
+                               f"Giá trị bảo đảm dự thầu ({ds_bddt} đồng) dưới 50 triệu: theo E-CDNT 18.8 Mẫu 4A "
+                               "(TT 79/2025) nhà thầu chỉ cam kết trong đơn dự thầu, nhưng E-BDL 10.8 vẫn liệt kê "
+                               "thư bảo lãnh / Mẫu 04A.",
+                               "Đề nghị chủ đầu tư xác nhận nhà thầu không thuộc diện vi phạm (nộp gấp 3 lần) thì "
+                               "không phải nộp thư bảo lãnh dự thầu Mẫu 04A/04B.", None))
+                break
+
+    # 2. Mẫu 04A trong E-HSMT chưa theo TT 134/2026 (thiếu cam kết số 5 về thương thảo hợp đồng)
+    m04 = _khoi_trang(goi, "mau_04a")
+    if m04:
+        t = " ".join(k.van_ban for k in m04).lower()
+        thieu = [x for x, ok in (("chứng nhận bảo hiểm bảo lãnh", "chứng nhận bảo hiểm bảo lãnh" in t),
+                                 ("cam kết khi từ chối thương thảo hợp đồng (mục 5)", "thương thảo hợp đồng" in t))
+                 if not ok]
+        if thieu:
+            out.append(_co("mau_04_thieu_tt134", THAM_KHAO if deu_nho else CAN_XEM, goi, m04[0].block_id,
+                           m04[0].van_ban,
+                           f"Mẫu số 04A trong E-HSMT chưa cập nhật theo TT 134/2026, thiếu: {'; '.join(thieu)}."
+                           + (" Bảo đảm dự thầu dưới 50 triệu nên thường không phải nộp thư bảo lãnh." if deu_nho
+                              else ""),
+                           "Nếu phải nộp thư bảo lãnh, đề nghị dùng mẫu 04A theo TT 134/2026 và báo ngân hàng "
+                           "phát hành đủ các cam kết.", "mau_04a_tt134"))
+
+    ky_thuat = [b for c in sorted(CHUNK_KY_THUAT) for b in goi.chunks.get(c, [])]
+
+    # 3. Mẫu 01E "Không" nhưng Chương V đòi báo giá phụ kiện / bảo trì
+    m01e = next((k for k in _khoi_trang(goi, "chuong_4_mau_01") if _01E_KHONG.search(k.van_ban)), None)
+    if m01e:
+        truoc: tuple[str, int] | None = None  # hai dòng báo giá liền nhau (phụ kiện + bảo trì) gộp một cờ
+        for bid in ky_thuat:
+            t = goi.khoi[bid].van_ban
+            if _BAO_GIA_AN.search(t):
+                k, i = goi.khoi[bid], goi.vi_tri[bid]
+                lien_ke = truoc is not None and truoc[0] == k.tai_lieu and 0 <= i - truoc[1] <= 3
+                truoc = (k.tai_lieu, i)
+                if lien_ke:
+                    continue
+                out.append(_co("phu_tung_bao_gia_an", CAN_XEM, goi, bid, t,
+                               f"Mẫu 01E ghi không yêu cầu vật tư, phụ tùng thay thế [{m01e.block_id}] nhưng Chương V "
+                               "đòi kèm bảng báo giá phụ kiện / chi phí bảo trì.",
+                               "Đề nghị làm rõ bảng báo giá này nộp trong E-HSDT (ở mục nào) hay chỉ cam kết khi "
+                               "thương thảo, và không cộng vào giá dự thầu.", None))
+
+    # 4. Chi phí ẩn và điều khoản điều chỉnh giá trái hợp đồng trọn gói
+    for bid in ky_thuat:
+        t = goi.khoi[bid].van_ban
+        if _DIEU_CHINH_GIA.search(t):
+            out.append(_co("chi_phi_an_tron_goi", CAN_XEM, goi, bid, t,
+                           "Điều khoản thương lượng điều chỉnh lại giá: hợp đồng trọn gói có giá cố định trong suốt "
+                           "thời gian thực hiện.",
+                           "Đề nghị làm rõ loại hợp đồng và căn cứ điều chỉnh giá.", None))
+        elif _KIEM_DINH.search(t) and _NGHIA_VU.search(t) and not _PHU_DINH.search(t):
+            out.append(_co("chi_phi_an_tron_goi", THAM_KHAO, goi, bid, t,
+                           "Nghĩa vụ kiểm định / an toàn bức xạ do nhà thầu chịu: tính đủ chi phí vào giá chào.",
+                           "", None))
+
+    # 5. Quy cách trình bày hồ sơ kỹ thuật (tách thư mục, highlight catalogue)
+    for bid in goi.chunks.get("03_pham_vi_va_tieu_chuan", []) + goi.chunks.get("04_chuong_v_yeu_cau_chung", []):
+        t = goi.khoi[bid].van_ban
+        if _QUY_CACH.search(t):
+            out.append(_co("khac", THAM_KHAO, goi, bid, t,
+                           "Yêu cầu quy cách trình bày hồ sơ kỹ thuật (tách thư mục/file theo mặt hàng, đánh dấu "
+                           "highlight trên catalogue): đưa vào việc kiểm trước khi nộp.", "", None))
+
+    # 6. Ngày hoàn thành dịch vụ ở Mẫu 01D ghi định tính
+    for k in _khoi_trang(goi, "chuong_4_mau_01"):
+        if _01D_DINH_TINH.search(k.van_ban):
+            out.append(_co("tien_do_dich_vu_dinh_tinh", THAM_KHAO, goi, k.block_id, k.van_ban,
+                           "Ngày hoàn thành dịch vụ ở Mẫu 01D ghi định tính, chưa có số ngày cụ thể.",
+                           "Đề nghị làm rõ lắp đặt, chạy thử, đào tạo nằm trong tổng thời gian thực hiện gói thầu "
+                           "hay tính thêm sau ngày giao hàng.", None))
+            break
     return out
 
 
