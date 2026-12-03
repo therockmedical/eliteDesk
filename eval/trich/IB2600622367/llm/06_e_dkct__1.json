@@ -323,7 +323,15 @@
    ]
   }
  ],
- "co_phap_ly": [],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:147.12",
+   "loai_co": "khac",
+   "quote": "Thời hạn sửa chữa, thay thế là: 02 ngày",
+   "giai_thich": "E-ĐKCT ghi sửa chữa, thay thế trong 02 ngày, trong khi Mục 3 Chương III ghi có mặt trong 12-48 giờ: hai mốc lệch nhau.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư thống nhất thời hạn có mặt và thời hạn sửa chữa, thay thế."
+  }
+ ],
  "khong_phai_yeu_cau": [
   "WF:142.11",
   "WF:143.4",

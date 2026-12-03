@@ -524,11 +524,25 @@
  ],
  "co_phap_ly": [
   {
-   "block_id": "WF:37.10",
+   "block_id": "WF:35.13",
+   "loai_co": "bao_dam_du_thau_mau_thuan",
+   "quote": "Thư mục chứa file scan Bảo lãnh dự thầu Mẫu số 04A hoặc 04B",
+   "giai_thich": "Đòi scan Bảo lãnh dự thầu Mẫu 04A/04B trong khi giá trị bảo đảm dự thầu dưới ngưỡng phải nộp thư bảo lãnh: cần xem có mâu thuẫn với quy định bảo đảm dự thầu.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ hình thức bảo đảm dự thầu áp dụng và có bắt buộc scan Mẫu 04A/04B không."
+  },
+  {
+   "block_id": "WF:35.15",
+   "loai_co": "ho_so_ngoai_webform",
+   "quote": "Thư mục các giấy tờ (file scan) về Giấy phép kinh doanh hoặc Giấy chứng nhận đầu tư",
+   "giai_thich": "Đòi scan giấy phép kinh doanh, báo cáo tài chính, thuế, hợp đồng tương tự ngoài webform.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận các tài liệu đã có trên webform/Hệ thống có cần nộp thêm bản scan không."
+  },
+  {
+   "block_id": "WF:38.3",
    "loai_co": "giay_phep_ban_hang",
-   "quote": "Có yêu cầu giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất hoặc của đại lý phân phối",
-   "giai_thich": "E-BDL yêu cầu Giấy phép bán hàng; HSMT cho phép không đính kèm trong E-HSDT nhưng phải xuất trình trước ký hợp đồng (WF:38.2).",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận hàng hóa của gói thuộc loại đặc thù, phức tạp cần Giấy phép bán hàng và thời điểm phải xuất trình."
+   "quote": "Trường hợp nhà thầu đã được xét duyệt trúng thầu nhưng nhà sản xuất, đại lý, nhà phân phối không cung cấp Giấy phép bán hàng",
+   "giai_thich": "Cả 2 phần yêu cầu Giấy phép bán hàng; không phải lý do loại, phải xuất trình trước ký hợp đồng.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận từng phần có yêu cầu Giấy phép bán hàng và thời điểm xuất trình."
   }
  ],
  "khong_phai_yeu_cau": [
