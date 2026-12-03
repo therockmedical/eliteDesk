@@ -59,7 +59,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
-- 03/12/2026: người dùng bỏ bước baseline làm tay có bấm giờ (0.12); mốc cổng giai đoạn 3 là mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày. IB2600617857 không còn phải giữ chưa chạy máy.
+- 03/12/2026: bỏ bước baseline làm tay (0.12); dùng ước lượng của người dùng 3–5 ngày/gói (đọc HSMT + làm HSDT) làm mốc so cho cổng giai đoạn 3. Không còn giữ HSMT nào chưa chạy máy.
 - 03/12/2026: plan v1.4 thêm mục **Checklist tiến độ** (thay mục Hiện trạng) và cập nhật trạng thái theo PR #14–#17.
 - 03/12/2026: người dùng chọn xem ngay kết quả máy của IB2600622133; baseline tay (0.12) chuyển sang gói khác, dự kiến IB2600617857.
 - 03/12/2026: chạy trích yêu cầu trên IB2600622133. Sửa lõi: nhận bảng chào đáp ứng không có "Mẫu số" (theo tiêu đề "BẢNG ... ĐÁP ỨNG"), mẫu xuất gộp yêu cầu nguyên tử cùng dòng HSMT, dòng TSKT mà LLM xếp "không phải yêu cầu" (tiêu đề nhóm) hạ từ ưu tiên cao xuống trung bình. Golden IB2600622367 không đổi.
