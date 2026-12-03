@@ -549,6 +549,13 @@
    "quote": "nhà thầu có mặt trong vòng 12-48 giờ",
    "giai_thich": "Thời gian có mặt sửa chữa ghi dạng khoảng \"12-48 giờ\": không rõ ngưỡng đánh giá đạt là 12 hay 48 giờ.",
    "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ thời gian có mặt tối đa dùng để đánh giá đạt (12 giờ hay 48 giờ, có phân biệt nội thành/ngoại thành không)."
+  },
+  {
+   "block_id": "WF:79.3",
+   "loai_co": "tien_do_dich_vu_dinh_tinh",
+   "quote": "Cho đến khi thiết bị đưa vào sử dụng",
+   "giai_thich": "Ngày hoàn thành dịch vụ liên quan không có mốc thời gian cụ thể.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư nêu số ngày hoàn thành dịch vụ lắp đặt, hướng dẫn sử dụng."
   }
  ],
  "khong_phai_yeu_cau": [

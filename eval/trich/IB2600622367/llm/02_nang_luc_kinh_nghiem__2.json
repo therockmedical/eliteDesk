@@ -250,7 +250,15 @@
    "do_tin_cay": 0.85
   }
  ],
- "co_phap_ly": [],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:72.2",
+   "loai_co": "khac",
+   "quote": "Nhân sự được đào tạo và có chứng nhận từ hãng đối với Máy X-quang di động",
+   "giai_thich": "Yêu cầu nhân sự có chứng nhận đào tạo của hãng: có thể hạn chế nhà thầu không phải đại lý của hãng.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư chấp nhận chứng nhận đào tạo tương đương, không chỉ của hãng."
+  }
+ ],
  "khong_phai_yeu_cau": [
   "WF:58.4",
   "WF:58.5",
