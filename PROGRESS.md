@@ -28,7 +28,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 0.7 | Sửa 3 lỗi dữ liệu law-wiki (patch tạm) | 🔄 | Lỗi (2) superseded NĐ 24 và (3) trạng thái theo Điều NĐ 214 đã xử lý trong lớp tra luật. Còn lỗi (1) Điều 4 Luật (law-wiki v2.4.0 khôi phục toàn văn Điều 4 **TT 79**, không phải Điều 4 Luật). Thấy thêm: `wiki/documents` của TT 79, TT 134 là tóm tắt; file chương NĐ 214 có callout `> [!NOTE]` do wiki thêm (đã loại khi trích) |
 | 0.8 | Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025 | ⬜ | |
 | 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
-| 0.10 | Golden set 3 HSMT | ⏳ | IB2600622367 người dùng duyệt 02/12/2026 (`project-docs/golden/IB2600622367-gan-nhan.xlsx`, bỏ hậu tố `-nhap`); nháp 2 HSMT nữa (03/12/2026, Claude đọc thẳng toàn văn, chờ người dùng soát dòng tô vàng): `IB2600622133-gan-nhan-nhap.xlsx` (siêu âm, giá đánh giá; 97 yêu cầu, 21 thông số, 11 dòng cần duyệt) và `IB2600617857-gan-nhan-nhap.xlsx` (vật tư, PDF; yêu cầu chung + mặt hàng 1–20/73 + Mục 3; 113 yêu cầu, 24 thông số, 33 dòng cần duyệt). Cả ba golden cùng họ model với hệ thống: chưa có golden gán nhãn độc lập. Giữ nguyên sheet `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (chốt 02/12/2026) |
+| 0.10 | Golden set 3 HSMT | ✅ | Cả 3 đã duyệt: IB2600622367 (02/12/2026); IB2600622133 (siêu âm, giá đánh giá; 97 yêu cầu, 21 thông số) và IB2600617857 (vật tư, PDF; yêu cầu chung + mặt hàng 1–20/73 + Mục 3; 113 yêu cầu, 24 thông số) người dùng chấp nhận nguyên bản nháp 03/12/2026, coi các dòng tô vàng là đúng (không xóa dòng nào để tránh sót); bỏ hậu tố `-nhap`. File ở `project-docs/golden/<IB>-gan-nhan.xlsx`. Cả ba golden cùng họ model với hệ thống: chưa có golden gán nhãn độc lập (việc phía người dùng ở plan). Giữ nguyên sheet `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (chốt 02/12/2026) |
 | 0.11 | Khảo sát tải HSMT | ✅ | Không cần HAR: theo skill `tai-hsmt` của người dùng (kiểm chứng 01/12/2026), E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trình duyệt sau khi người dùng tự đăng nhập. Quy trình: `references/tai-hsmt.md` |
 | 0.12 | Baseline làm tay | ⏸ | Bỏ (03/12/2026, người dùng quyết định): không bấm giờ làm tay. Mốc so sánh do người dùng đưa: mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày |
 
@@ -47,18 +47,18 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 1.9 | Kho năng lực tối thiểu (hồ sơ scan) | ⏳ | Người dùng gửi hồ sơ năng lực sau; 1b |
 | 1.15 | Tải HSMT | 🔄 | Làm sớm: `msc_hsmt_import` / `bid hsmt-import` nhận file vừa tải vào `HSMT-HSDT/<IB>/` (PDF phải đúng mã IB, sha256, `manifest.json` có URL + thời điểm tải, không ghi đè). Việc bấm tải do agent điều khiển trình duyệt. Chạy thật 02/12/2026 trên IB2600619054 (CGTTRG, 16 phần): tra cứu + tải + nhận file đạt, không cần đăng nhập; `hsmt_parse` chưa tách được loại chào giá rút gọn (chỉ có Mẫu 01–10). Còn thử thêm 4 mã |
 | 1.10–1.16 (còn lại) | Rules engine, nhật ký, skill, đo cổng, HSMT sửa đổi, XLSX hai chiều | ⬜ | 1b |
-| 1.17 | Checklist nộp thầu 3 tầng | ⏳ | `bid_core/extract/checklist.py`, sheet `Checklist_NopThau` thêm cột "Nguồn dòng". Tầng do LLM gán, code sửa: điều kiện loại trừ luôn ở C, yêu cầu không bắt buộc không vào C, bảo đảm dự thầu chưa gán tầng vào C. Code thêm 5 khoản Mục 1 Chương III (tính hợp lệ E-HSDT, phần webform LLM không đọc) vào tầng C. Tầng A/B/C: IB2600622367 47/17/43, IB2600622133 67/23/35, IB2600617857 14/27/37. Chờ người dùng soát tầng C trên 3 gói ("Xong khi": không phải thêm mục nào) |
+| 1.17 | Checklist nộp thầu 3 tầng | ✅ | `bid_core/extract/checklist.py`, sheet `Checklist_NopThau` thêm cột "Nguồn dòng". Tầng do LLM gán, code sửa: điều kiện loại trừ luôn ở C, yêu cầu không bắt buộc không vào C, bảo đảm dự thầu chưa gán tầng vào C. Code thêm 5 khoản Mục 1 Chương III (tính hợp lệ E-HSDT, phần webform LLM không đọc) vào tầng C. Tầng A/B/C: IB2600622367 47/17/43, IB2600622133 67/23/35, IB2600617857 14/27/37. Người dùng chấp nhận tầng C trên 3 gói 03/12/2026, không thêm mục nào |
 | 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | 🔄 | Bản nháp làm tay ở `data/cau-hinh/` trên máy (không commit vì là nội dung HSDT). Các giả định tạm đã được người dùng chốt; bằng chứng xếp theo pháp lý > hãng > báo giá. Chờ người dùng duyệt rồi mới khóa; code dựng cây cấu hình chưa viết |
 | 1.19 | Thư viện cấu hình chuẩn hãng (3–5 model) | ⬜ | Catalogue ở `data/medical-data/` (không commit) |
 
 ## Chờ người dùng
 
-- Soát 2 golden nháp (chỉ dòng tô vàng "Cần duyệt? = Có"): `project-docs/golden/IB2600622133-gan-nhan-nhap.xlsx`, `IB2600617857-gan-nhan-nhap.xlsx` (0.10).
 - Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 03/12/2026: người dùng chấp nhận các dòng cần xem còn lại (golden nháp IB2600622133, IB2600617857; tầng C checklist; `Can_xem`) là đúng, không xóa dòng nào để tránh sót. 0.10 và 1.17 xong. Chuyển sang 1.7 (chuyển nốt 8 bộ lọc kiểm toán).
 - 03/12/2026: đổi tên thư mục hồ sơ gói `HSMT/` → `HSMT-HSDT/` (người dùng yêu cầu): mỗi mã IB một thư mục chứa HSMT, kết quả trích (`_parsed/extract/`) và về sau HSDT của gói. Thư mục này không commit.
 - 03/12/2026: xong 1.5 (phương pháp đánh giá, bằng code) và 1.6 (chuẩn hóa thông số, đơn vị; ranh giới mặt hàng Chương V PDF), prompt lên `trich-yeu-cau/v2`. Kết quả LLM lần trước của IB2600622367, IB2600622133 không còn (máy cloud cũ); dựng lại từ `TSKT_SO_SANH.xlsx` đã xuất để chạy lại, chunk TSKT của IB2600622367 trích lại bằng v2. IB2600610309: chưa giải nén được `Chương V2511.rar` trong máy cloud (thiếu công cụ rar).
 - 03/12/2026: bỏ bước baseline làm tay (0.12); dùng ước lượng của người dùng 3–5 ngày/gói (đọc HSMT + làm HSDT) làm mốc so cho cổng giai đoạn 3. Không còn giữ HSMT nào chưa chạy máy.
