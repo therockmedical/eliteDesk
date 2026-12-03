@@ -9,6 +9,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from . import checklist
 from .co import lap_co
 from .goi import load_goi
 from .kiem import gop_ket_qua, save_lo
@@ -28,6 +29,8 @@ def check(pkg_dir: str | Path) -> dict:
     kq["phuong_phap_danh_gia"] = pp = nhan_dien(goi)
     kq["thong_ke"]["pham_vi_mvp"] = pp["pham_vi_mvp"]
     kq["thong_ke"]["so_co"] = {m: sum(c["muc"] == m for c in co) for m in ("chan", "can_xem", "tham_khao")}
+    cl = checklist.lap(goi, kq)
+    kq["thong_ke"]["checklist"] = {t: sum(r["tang"] == t for r in cl) for t in checklist.TANG}
     kq["thong_ke"]["co_chua_kiem_can_cu"] = sum(not c["can_cu_da_kiem"] for c in co)
     ed = extract_dir(goi)
     (ed / "ket_qua.json").write_text(json.dumps(kq, ensure_ascii=False, indent=1), encoding="utf-8")
