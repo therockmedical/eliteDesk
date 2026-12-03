@@ -12,8 +12,10 @@ from pathlib import Path
 from bid_core.parser.package import CHUNK_TITLES
 
 from .goi import GoiDaParse, load_goi
+from .mat_hang import ranh_gioi
+from .phuong_phap import nhan_dien
 
-PHIEN_BAN_PROMPT = "trich-yeu-cau/v1"
+PHIEN_BAN_PROMPT = "trich-yeu-cau/v2"
 HUONG_DAN = "references/trich-yeu-cau.md"
 NGAN_SACH_KY_TU = 30_000  # ~10k token tiếng Việt mỗi lô
 
@@ -45,7 +47,7 @@ def chia_lo(goi: GoiDaParse, ngan_sach: int = NGAN_SACH_KY_TU) -> list[dict]:
     return los
 
 
-def _lo_markdown(goi: GoiDaParse, lo: dict, tong: int) -> str:
+def _lo_markdown(goi: GoiDaParse, lo: dict, tong: int, mat_hang: list[dict] | None = None) -> str:
     lots = "; ".join(f"{x.get('code')} – {x.get('name', '')[:80]}" for x in goi.phan_lo) or "không chia phần"
     out = [
         f"# Lô trích `{lo['id']}` — {goi.ma_tbmt}",
@@ -59,6 +61,15 @@ def _lo_markdown(goi: GoiDaParse, lo: dict, tong: int) -> str:
         "> Mỗi dòng mở đầu bằng `[block_id]`. `quote` phải chép nguyên văn từ đúng khối đó.",
         "",
     ]
+    bat_dau: dict[str, list[dict]] = {}
+    for mh in mat_hang or []:
+        bat_dau.setdefault(mh["block_dau"], []).append(mh)
+    dau = lo["block_ids"][0]
+    for mh in mat_hang or []:  # lô bắt đầu giữa một mặt hàng: nhắc tên mặt hàng đang dở
+        k_dau, k_mh = goi.khoi[dau], goi.khoi.get(mh["block_dau"])
+        if k_mh and k_mh.tai_lieu == k_dau.tai_lieu and \
+                goi.vi_tri[mh["block_dau"]] < goi.vi_tri[dau] <= goi.vi_tri[mh["block_cuoi"]]:
+            out.append(f"### (tiếp) Mặt hàng {mh['stt']}: {mh['ten']}")
     cur_doc = cur_page = None
     for bid in lo["block_ids"]:
         k = goi.khoi[bid]
@@ -68,6 +79,8 @@ def _lo_markdown(goi: GoiDaParse, lo: dict, tong: int) -> str:
         if k.trang is not None and k.trang != cur_page:
             out.append(f"<!-- trang {k.trang} -->")
             cur_page = k.trang
+        for mh in bat_dau.get(bid, []):
+            out.append(f"### Mặt hàng {mh['stt']}: {mh['ten']}" + (" (bắt đầu giữa khối dưới)" if mh["giua_khoi"] else ""))
         out.append(f"[{bid}] {k.van_ban}")
     return "\n".join(out) + "\n"
 
@@ -79,12 +92,15 @@ def prepare(pkg_dir: str | Path, ngan_sach: int = NGAN_SACH_KY_TU) -> dict:
     (ed / "lo").mkdir(parents=True, exist_ok=True)
     (ed / "llm").mkdir(exist_ok=True)
     los = chia_lo(goi, ngan_sach)
+    mat_hang = ranh_gioi(goi)
+    (ed / "mat_hang.json").write_text(json.dumps(mat_hang, ensure_ascii=False, indent=1), encoding="utf-8")
+    pp = nhan_dien(goi)
     dem: dict[str, int] = {}
     for lo in los:
         dem[lo["chunk"]] = dem.get(lo["chunk"], 0) + 1
     for lo in los:
         p = ed / "lo" / f"{lo['id']}.md"
-        p.write_text(_lo_markdown(goi, lo, dem[lo["chunk"]]), encoding="utf-8")
+        p.write_text(_lo_markdown(goi, lo, dem[lo["chunk"]], mat_hang), encoding="utf-8")
         lo["file"] = str(p)
         lo["da_co_ket_qua"] = (ed / "llm" / f"{lo['id']}.json").exists()
     manifest = {
@@ -95,6 +111,8 @@ def prepare(pkg_dir: str | Path, ngan_sach: int = NGAN_SACH_KY_TU) -> dict:
     return {
         "ma_tbmt": goi.ma_tbmt, "phien_ban_prompt": PHIEN_BAN_PROMPT, "huong_dan": HUONG_DAN,
         "thu_muc": str(ed),
+        "phuong_phap_danh_gia": pp["mo_ta"], "pham_vi_mvp": pp["pham_vi_mvp"],
+        "so_mat_hang_chuong_v_pdf": len(mat_hang),
         "lo": [{k: lo[k] for k in ("id", "chunk", "file", "so_ky_tu", "da_co_ket_qua")} | {"so_khoi": len(lo["block_ids"])}
                for lo in los],
     }

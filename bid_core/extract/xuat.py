@@ -19,6 +19,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
+from .chuan_hoa import hien_thi
 from .co import MUC_MO_TA
 from .goi import GoiDaParse
 
@@ -83,20 +84,24 @@ def _dong_tskt(goi: GoiDaParse, kq: dict) -> list[dict]:
         ts_list = yc.get("thong_so") or []
         if not nhom_yc:  # ngưỡng ngoài kỹ thuật (bảo đảm dự thầu, doanh thu...) không vào bảng so sánh hàng hóa
             continue
+        mh = yc.get("mat_hang")
+        ten_hh = f"{mh['stt']}. {mh['ten']}" if mh else yc.get("hang_muc") or ""
         base = {
-            "ma_phan": yc.get("phan_lo") or "", "ten_phan": ten.get(yc.get("phan_lo") or "", yc.get("hang_muc") or ""),
+            "ma_phan": yc.get("phan_lo") or "", "ten_phan": ten.get(yc.get("phan_lo") or "", ten_hh),
             "nguon": f"{yc.get('nguon', '')} [{yc['block_id']}]", "yc": yc,
         }
         if not ts_list:
             rows.append({**base, "nhom": NHOM_YC.get(nhom_yc, ""), "nhom_phu": yc.get("nhom_phu") or "",
                          "tham_so": yc["noi_dung"], "toan_tu": "Bắt buộc", "gia_tri": "", "don_vi": "",
-                         "nguyen_van": yc["quote"], "block_id": yc["block_id"], "kiem": yc["trang_thai_quote"]})
+                         "nguyen_van": yc["quote"], "block_id": yc["block_id"], "kiem": yc["trang_thai_quote"],
+                         "chuan_hoa": ""})
         for ts in ts_list:
             rows.append({**base, "nhom": NHOM_YC.get(ts.get("nhom_yc") or nhom_yc or "", ""),
                          "nhom_phu": ts.get("bo_phan") or yc.get("nhom_phu") or "", "tham_so": ts["tham_so"],
                          "toan_tu": TOAN_TU.get(ts["toan_tu"], ts["toan_tu"]), "gia_tri": ts["gia_tri"],
                          "don_vi": ts.get("don_vi") or "", "nguyen_van": ts["quote"],
-                         "block_id": ts.get("block_id") or yc["block_id"], "kiem": ts["trang_thai_quote"]})
+                         "block_id": ts.get("block_id") or yc["block_id"], "kiem": ts["trang_thai_quote"],
+                         "chuan_hoa": hien_thi(ts["chuan_hoa"]) if ts.get("chuan_hoa") else ""})
     return rows
 
 
@@ -119,11 +124,20 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict]) -> None:
         ly_do = c["giai_thich"] + ("" if c["can_cu_da_kiem"] else " (căn cứ pháp lý chưa đối chiếu được)")
         rows.append(["Cờ pháp lý", MUC_MO_TA[c["muc"]], LOAI_CO.get(c["loai_co"], c["loai_co"]), c["quote"][:600],
                      f"{c['nguon']} [{c['block_id']}]", ly_do, c["de_xuat_lam_ro"], c["muc"]])
+    pp = kq.get("phuong_phap_danh_gia")
+    if pp and pp["needs_review"]:
+        bc = (pp["ky_thuat"]["bang_chung"] or [{}])[0]
+        rows.insert(0, ["Phương pháp đánh giá", "cao", pp["mo_ta"], bc.get("quote", "")[:600],
+                        f"{bc.get('vi_tri', '')} [{bc.get('block_id', '')}]", "; ".join(pp["ly_do_xem_lai"]),
+                        "Đọc E-BDL (Mục 29.1 E-CDNT) và Mục 3, 4 Chương III để chốt phương pháp", "chan"])
     for h in kq["hang_doi_duyet"]:
         if h["uu_tien"] in ("cao", "trung_binh"):
             rows.append(["Khối chưa gắn yêu cầu", _UU_TIEN[h["uu_tien"]], "Câu có dấu hiệu yêu cầu nhưng chưa trích", h["van_ban"], f"{h['nguon']} [{h['block_id']}]", h["ly_do"],
                          "Nếu là yêu cầu thật: thêm vào bảng; nếu không: ghi \"không phải yêu cầu\"", "can_xem"])
-    ws.append([f"CẦN XEM: {len(rows)} dòng. Chỉ cần duyệt các dòng dưới đây và ghi quyết định ở cột cuối."])
+    tieu_de = f"CẦN XEM: {len(rows)} dòng. Chỉ cần duyệt các dòng dưới đây và ghi quyết định ở cột cuối."
+    if pp:
+        tieu_de += f" Phương pháp đánh giá (code đọc từ E-BDL): {pp['mo_ta']}."
+    ws.append([tieu_de])
     ws.append([("Các sheet khác là bảng đầy đủ để tra cứu: mọi dòng ở đó đã khớp nguyên văn HSMT, trừ dòng tô "
                 "màu cam. Khối ưu tiên thấp nằm ở sheet Can_xem_lai, xem khi có thời gian.")])
     ws["A1"].font = Font(bold=True, size=13)
@@ -180,11 +194,13 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
                 ["STT", "Mã phần (lô)", "Tên phần (lô) / Hàng hóa", "Nhóm yêu cầu", "Nhóm phụ / Bộ phận",
                  "Tên thông số", "Toán tử", "Giá trị / Ngưỡng E-HSMT", "Đơn vị", "Yêu cầu nguyên văn (E-HSMT)",
                  "Nguồn tham chiếu", "Đề xuất chào thầu (Model + Giá trị + Trang Catalô)",
-                 "Đánh giá (Đạt / Chấp nhận được / Không đạt) & Ghi chú", "block_id", "Kiểm quote"],
-                [6, 15, 26, 16, 20, 30, 10, 22, 9, 46, 30, 34, 26, 10, 11])
+                 "Đánh giá (Đạt / Chấp nhận được / Không đạt) & Ghi chú", "block_id", "Kiểm quote",
+                 "Giá trị chuẩn hóa (code)"],
+                [6, 15, 26, 16, 20, 30, 10, 22, 9, 46, 30, 34, 26, 10, 11, 20])
     for i, r in enumerate(_dong_tskt(goi, kq), 1):
         ws.append([i, r["ma_phan"], r["ten_phan"], r["nhom"], r["nhom_phu"], r["tham_so"], r["toan_tu"],
-                   r["gia_tri"], r["don_vi"], r["nguyen_van"], r["nguon"], "", "", r["block_id"], r["kiem"]])
+                   r["gia_tri"], r["don_vi"], r["nguyen_van"], r["nguon"], "", "", r["block_id"], r["kiem"],
+                   r["chuan_hoa"]])
     if ws.max_row > 1:
         dv = DataValidation(type="list", formula1='"' + ",".join(DANH_GIA) + '"', allow_blank=True)
         ws.add_data_validation(dv)
@@ -195,7 +211,7 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
         if row[13].value in review:
             for c in row:
                 c.fill = PatternFill("solid", fgColor=_FILL["review"])
-    ws.column_dimensions.group("N", "O", hidden=True)  # cột kiểm của code: thu gọn, bấm "+" để mở
+    ws.column_dimensions.group("N", "P", hidden=True)  # cột kiểm của code: thu gọn, bấm "+" để mở
     # 4. Can_xem_lai
     ws = _sheet(wb, "Can_xem_lai", ["Loại", "Ưu tiên", "block_id", "Nguồn", "Nội dung / quote", "Lý do", "Mã YC",
                                     "Quyết định của người duyệt"],
