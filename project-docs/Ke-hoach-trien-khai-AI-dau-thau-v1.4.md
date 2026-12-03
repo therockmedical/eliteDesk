@@ -2,6 +2,8 @@
 
 02/12/2026 · @KIEN DAO
 
+> v1.4, cập nhật 03/12/2026: thay mục "Hiện trạng" bằng **Checklist tiến độ** (theo giai đoạn, đánh dấu đã xong / đang làm / chờ bạn / chưa làm); cập nhật trạng thái sau PR #14–#17: trích yêu cầu chạy thật trên 2 HSMT (IB2600622367, IB2600622133), golden IB2600622367 đã duyệt, baseline làm tay chuyển sang IB2600617857.
+>
 > v1.4 (02/12/2026, chiều): cập nhật theo việc đã làm (PR #1–#12) và các quyết định đã chốt. (a) Thêm mục **Hiện trạng** và cột trạng thái cho giai đoạn 0–1; xong 0.1, 0.2 (trừ lớp gọi API), 0.5, 0.6, 0.9, 0.11, **1.1 parser HSMT (golden IB2600622367 khớp 188/188)**. (b) **Tra luật:** `bid law` / `law_*` tách Điều lúc tra, chỉ mục nằm trong eliteDesk; văn bản dưới luật trong law-wiki cố ý không tách theo Điều, eliteDesk không ghi gì vào law-wiki và không gửi phần tách ngược lên. Ghim law-wiki lên `815241c` (v2.4.2). Không nạp NĐ 165/2026, NĐ 170/2026. (c) **Muasamcong:** bỏ hẳn công cụ của `msc` (gọi API ẩn, dùng lại token reCAPTCHA, Chrome ẩn giả User-Agent); tra cứu và tải E-HSMT qua trang công khai trên Chrome thật, không cần đăng nhập, đã chạy thật với IB2600619054; `bid hsmt-import` / `msc_hsmt_import` nhận file vào `HSMT/<IB>/`. 1.15 làm sớm từ giai đoạn 0. (d) **Không dùng API key** (giữ từ v1.3): bước LLM chạy dạng skill trong phiên Claude Code. (e) **Parser gói chào giá trực tuyến rút gọn** (Mẫu 12C TT 79, chỉ Mẫu 01–10) để sau MVP. (f) Bảng cấu hình chào (1.18) đang làm, các giả định tạm đã được chốt. (g) Thêm mục **Repo phụ trợ**: law-wiki-bidding-v2, xlvp, msc. (h) Đổi tên file từ `-v1.1.md` (tên cũ giữ qua v1.2, v1.3) thành `-v1.4.md`; bỏ mục "Việc tuần đầu tiên", thay bằng "Việc tiếp theo".
 >
 > v1.3 (02/12/2026): (a) **tra cứu và tải trên muasamcong đi qua trình duyệt, trang công khai, không cần đăng nhập**; bỏ lớp bọc API ẩn của `msc` (0.3) và dịch vụ token (0.4) vì `msc` lách chặn bot của cổng (Chrome ẩn giả User-Agent, dùng lại token reCAPTCHA); 0.11 xong không cần HAR (E-HSMT là 1 PDF + Excel phạm vi cung cấp). (b) **Tạm chưa dùng API key**. Việc cần LLM (đọc HSMT, trích yêu cầu, rà soát) chạy trong phiên Claude Code/Desktop theo gói đăng ký của người dùng, dưới dạng skill gọi công cụ MCP `sidecar-doc`; lõi Python chỉ làm việc tất định. Lớp gọi API (`bid_core/llm.py`) và log chi phí theo HSMT hoãn đến khi build ứng dụng chạy độc lập (giai đoạn 5) hoặc khi cần chạy golden set tự động hàng loạt. Golden set tạm chạy bằng skill trong phiên Claude Code, ghi model và phiên bản prompt vào kết quả.
@@ -27,14 +29,59 @@ Căn cứ: spec v2.10, law-wiki-bidding-v2 (ghim `815241c`, v2.4.2), quy chuẩn
 
 **Ngoài phạm vi MVP:** chấm điểm kỹ thuật, OCR HSMT bản scan, parser gói chào giá trực tuyến rút gọn, soạn trọn bộ HSDT, chế độ A và C, lớp gọi API, ứng dụng desktop, wiki bài học, GraphRAG, upload HSDT lên cổng.
 
-## Hiện trạng (02/12/2026)
+## Checklist tiến độ (cập nhật 03/12/2026)
 
-Đã merge 12 PR. Chi tiết theo hạng mục và việc chờ bạn ở `PROGRESS.md`.
+Đã merge 17 PR. **Đang ở cuối giai đoạn 0, phần lõi của MVP (1a) đã chạy được sớm**: đưa một HSMT thật vào, máy trích bảng yêu cầu có `quote` đã kiểm và xuất bảng đáp ứng nháp (đã chạy trên 2 gói). Còn thiếu để chốt MVP: nhận diện phương pháp đánh giá (1.5), chuẩn hóa thông số và đơn vị (1.6). Chi tiết từng hạng mục và nhật ký ở `PROGRESS.md`.
 
-- **Xong:** repo, CI, submodule (0.1); lõi `bid_core` + MCP `sidecar-doc` (0.2, trừ lớp gọi API đã hoãn); schema v0.2 (0.9); tách 216 Điều NĐ 214, NĐ 349, TT 79, TT 134 lúc tra, 20/20 Điều mẫu đạt (0.5); `law_get_article`, `law_check_status`, `law_verify_quote` (0.6); cách tải E-HSMT, không cần HAR (0.11); **parser HSMT** DOCX + PDF có lớp chữ + phụ lục XLSX, `block_id` ổn định, golden IB2600622367 khớp 188/188 (1.1).
-- **Đang làm:** tra cứu muasamcong qua trình duyệt (0.3, còn thử 4 mã); nhận E-HSMT vào `HSMT/<IB>/` (1.15, đã chạy thật IB2600619054); lỗi dữ liệu law-wiki còn lại (0.7); bản nháp cấu hình chào 2 phần của IB2600622367 (1.18).
-- **Chờ bạn:** duyệt golden nháp IB2600622367 và gán nhãn thêm 2 HSMT (0.10); baseline làm tay IB2600622133 (0.12); duyệt cấu hình chào nháp (1.18).
-- **Bỏ / hoãn:** 0.4 (không còn chạy dịch vụ token của `msc`); lớp gọi API (đến giai đoạn 5).
+Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [-] bỏ/hoãn.
+
+**Giai đoạn 0: khung lõi (30/11 – 20/12/2026)**
+
+- [x] 0.1 Repo, CI, submodule, `CLAUDE.md` (có 4 nguyên tắc viết code)
+- [x] 0.2 Lõi `bid_core` + MCP `sidecar-doc`
+- [-] 0.2 Lớp gọi API (hoãn đến giai đoạn 5; LLM chạy trong phiên Claude Code)
+- [~] 0.3 Tra cứu muasamcong qua trình duyệt, trang công khai (1/5 mã mẫu: IB2600619054)
+- [-] 0.4 Dịch vụ token của `msc` (bỏ)
+- [x] 0.5 Tách 216 Điều NĐ 214, NĐ 349, TT 79, TT 134 lúc tra; 20/20 Điều mẫu đạt
+- [x] 0.6 `law_get_article`, `law_check_status`, `law_verify_quote`, CLI `bid law`
+- [~] 0.7 Lỗi dữ liệu law-wiki (còn lỗi Điều 4 Luật)
+- [ ] 0.8 Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025
+- [x] 0.9 Schema (v0.2, phần trích yêu cầu lên v0.3)
+- [~] 0.10 Golden set 3 HSMT: **IB2600622367 đã duyệt** (1/3)
+- [!] 0.10 Gán nhãn thêm 2 HSMT, trong đó 1 bộ gán nhãn độc lập (trước khi xem kết quả máy)
+- [x] 0.11 Cách tải E-HSMT (không cần HAR)
+- [!] 0.12 Baseline làm tay trên **IB2600617857** (máy chưa chạy gói này; đổi từ IB2600622133 ngày 03/12/2026)
+
+**Giai đoạn 1a: MVP (21/12/2026 – 24/01/2027)**
+
+- [x] 1.1 Parser HSMT (DOCX, PDF có lớp chữ, XLSX; `block_id` ổn định; golden 188/188)
+- [~] 1.2 Trích yêu cầu bằng skill trong phiên: IB2600622367 (310 yêu cầu, recall golden 142/142), IB2600622133 (259 yêu cầu, 357/357 quote khớp); còn chạy trên HSMT golden thứ 2, 3
+- [x] 1.3 Kiểm `quote` bằng code (khớp mờ ≥ 0,95; không khớp → `needs_review`)
+- [x] 1.4 Kiểm độ phủ tất định (IB2600622133: bắt 13 dòng LLM bỏ sót)
+- [ ] 1.5 Nhận diện phương pháp đánh giá (MVP chỉ kỹ thuật đạt/không đạt)
+- [ ] 1.6 Trích thông số, chuẩn hóa đơn vị (vd "5 giờ 30 phút" và "5,5"); ranh giới mặt hàng Chương V PDF
+- [~] 1.8 Bảng đáp ứng nháp `TSKT_SO_SANH.xlsx` (có sheet `Can_xem`) và mẫu đáp ứng của HSMT; còn kiểm giới hạn 30% "chấp nhận được" (cần 1.5)
+
+**Giai đoạn 1b: hoàn thiện (25/01 – 21/02/2027)**
+
+- [~] 1.7 Cờ pháp lý: luật tất định đầu tiên (nhãn hiệu, xuất xứ, giấy phép bán hàng, địa bàn, hồ sơ ngoài webform); golden 5/6 cờ; còn chuyển hết 8 bộ lọc
+- [!] 1.9 Kho năng lực tối thiểu (chờ hồ sơ năng lực scan)
+- [ ] 1.10 Rules engine + lọc sơ bộ nên dự thầu
+- [ ] 1.11 Nhật ký đối chiếu
+- [ ] 1.12 Skill `hsmt-analyze` trọn luồng một lệnh
+- [ ] 1.13 Golden set 10 HSMT, đo cổng 1
+- [ ] 1.14 HSMT sửa đổi, văn bản làm rõ
+- [~] 1.15 Tải HSMT vào `HSMT/<IB>/` (1/5 mã mẫu)
+- [ ] 1.16 Duyệt qua XLSX hai chiều
+- [ ] 1.17 Checklist nộp thầu 3 tầng
+- [~] 1.18 Cấu hình chào 2 phần IB2600622367: bản nháp làm tay ở `data/`
+- [!] 1.18 Duyệt bản nháp cấu hình chào để khóa
+- [ ] 1.19 Thư viện cấu hình chuẩn hãng (3–5 model)
+
+**Sau MVP**
+
+- [-] Parser gói chào giá trực tuyến rút gọn (Mẫu 12C)
+- [-] Chấm điểm kỹ thuật; OCR HSMT scan
 
 ## Repo phụ trợ
 
@@ -90,9 +137,9 @@ Ký hiệu trạng thái: ✅ xong · 🔄 đang làm · ⏳ chờ bạn · ⬜ 
 | 0.7 | Lỗi dữ liệu law-wiki: xử lý trong lớp tra luật của eliteDesk (không sửa law-wiki) | 0.5 | Xử lý trong `bid_core/law/` | Cả 3 lỗi được xử lý hoặc ghi rõ | 🔄 còn lỗi (1) Điều 4 Luật |
 | 0.8 | Nguyên văn NĐ 98/2021 và văn bản sửa (NĐ 07/2023, NĐ 04/2025), TT 14/2023/TT-BYT, Luật 91/2025 | — | Nguồn chuyên ngành, đọc như law-wiki | Điều 4, 21 NĐ 98 và điều khoản công khai giá có nguyên văn và trạng thái | ⬜ |
 | 0.9 | Schema v0.2 theo quy chuẩn bóc tách (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình, `loai_nguon` bằng chứng) | — | `bid_core/schema.sql`, `references/hsmt_extract.schema.json` | Bạn duyệt schema | ✅ |
-| 0.10 | Golden set ban đầu: 3 HSMT thật, đa dạng (khác nhóm thiết bị, có giá đánh giá); sheet gán nhãn giữ nguyên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` | 0.9 | `eval/golden/` | Mỗi HSMT có danh sách yêu cầu bắt buộc đã duyệt | ⏳ nháp IB2600622367 chờ duyệt; cần 2 HSMT nữa |
+| 0.10 | Golden set ban đầu: 3 HSMT thật, đa dạng (khác nhóm thiết bị, có giá đánh giá); sheet gán nhãn giữ nguyên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` | 0.9 | `eval/golden/` | Mỗi HSMT có danh sách yêu cầu bắt buộc đã duyệt | 🔄 IB2600622367 đã duyệt (02/12/2026); cần 2 HSMT nữa ⏳ |
 | 0.11 | Khảo sát tải HSMT | — | `references/tai-hsmt.md` | Biết đường tải | ✅ không cần HAR: E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trang công khai |
-| 0.12 | Baseline làm tay: bạn làm tay 1 HSMT, ghi thời gian từng bước | — | Sheet `Do-thoi-gian-lam-tay` | Có số để đo cổng giai đoạn 3 | ⏳ IB2600622133 |
+| 0.12 | Baseline làm tay: bạn làm tay 1 HSMT, ghi thời gian từng bước | — | Sheet `Do-thoi-gian-lam-tay` | Có số để đo cổng giai đoạn 3 | ⏳ IB2600617857 (đổi 03/12/2026: bạn đã xem kết quả máy của IB2600622133) |
 
 ## Giai đoạn 1a: MVP dùng được (T4–T8)
 
@@ -101,18 +148,18 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | Mã | Hạng mục | Phụ thuộc | Xong khi | Trạng thái |
 | --- | --- | --- | --- | --- |
 | 1.1 | Parser: chuyển `split_ehsmt.py` vào `bid_core`; `block_id` ổn định (`CV:n` DOCX, `WF:trang.n` PDF, `CV2:sheet!ô` XLSX), NFC, offset; PDF có lớp chữ bằng pypdfium2 (bỏ PyMuPDF AGPL); PDF scan báo "cần OCR"; giải nén `.rar` lồng | 0.9 | 4 HSMT chạy hết, đúng bản đồ trang, đủ file đính kèm; golden khớp | ✅ golden IB2600622367 188/188. Chuyển sang 1.6: ranh giới mặt hàng Chương V PDF (IB2600617857), một dòng hai thông số |
-| 1.2 | Trích yêu cầu: Claude đọc toàn văn từng phần trong phiên → JSON theo schema; mỗi yêu cầu một dòng, có `block_id + quote` | 1.1, 0.10 | Chạy được trên 3 HSMT golden | ⬜ việc kế tiếp |
-| 1.3 | Kiểm `quote` bằng code (chuẩn hóa, khớp mờ ≥ 0,95, lưu offset); dưới ngưỡng → `needs_review` | 1.2 | 100% dòng được kiểm; tỷ lệ `needs_review` được báo cáo | ⬜ (dùng lại `law_verify_quote`) |
-| 1.4 | Kiểm độ phủ tất định: câu có từ khóa bắt buộc hoặc toán tử số mà chưa gắn yêu cầu nào → hàng đợi duyệt; dùng các dòng TSKT do regex của parser bóc ra làm lưới đối chiếu | 1.2 | Trên golden set không yêu cầu bắt buộc nào lọt qua cả LLM lẫn bước này | ⬜ |
+| 1.2 | Trích yêu cầu: Claude đọc toàn văn từng phần trong phiên → JSON theo schema; mỗi yêu cầu một dòng, có `block_id + quote` | 1.1, 0.10 | Chạy được trên 3 HSMT golden | 🔄 IB2600622367 (recall golden 142/142), IB2600622133 (259 yêu cầu); PR #14, #16 |
+| 1.3 | Kiểm `quote` bằng code (chuẩn hóa, khớp mờ ≥ 0,95, lưu offset); dưới ngưỡng → `needs_review` | 1.2 | 100% dòng được kiểm; tỷ lệ `needs_review` được báo cáo | ✅ IB2600622367 446/446, IB2600622133 357/357 |
+| 1.4 | Kiểm độ phủ tất định: câu có từ khóa bắt buộc hoặc toán tử số mà chưa gắn yêu cầu nào → hàng đợi duyệt; dùng các dòng TSKT do regex của parser bóc ra làm lưới đối chiếu | 1.2 | Trên golden set không yêu cầu bắt buộc nào lọt qua cả LLM lẫn bước này | ✅ (golden IB2600622367) |
 | 1.5 | Nhận diện hình thức, phương thức, phương pháp giá và cách đánh giá kỹ thuật; **MVP chỉ xử lý kỹ thuật đạt/không đạt**, HSMT chấm điểm thì báo "ngoài phạm vi" | 1.2 | Đúng trên 3/3 HSMT golden | ⬜ |
 | 1.6 | Trích bảng cấu hình và thông số `{tham số, toán tử, giá trị, đơn vị, điều kiện đo, loại tiêu chí}`; chuẩn hóa đơn vị (`pint` + bảng đơn vị y tế); ranh giới mặt hàng Chương V PDF, một dòng hai thông số, toán tử cho danh sách | 1.2 | Dòng thông số trích sai ≤ 5% | ⬜ |
-| 1.8 | Bảng đáp ứng nháp: HSMT có mẫu thì xuất đúng mẫu; không có thì `TSKT_SO_SANH.xlsx` theo quy chuẩn; kiểm giới hạn 30% "chấp nhận được" | 1.5, 1.6 | Bạn dùng được bảng mà không phải nhập lại yêu cầu | ⬜ |
+| 1.8 | Bảng đáp ứng nháp: HSMT có mẫu thì xuất đúng mẫu; không có thì `TSKT_SO_SANH.xlsx` theo quy chuẩn; kiểm giới hạn 30% "chấp nhận được" | 1.5, 1.6 | Bạn dùng được bảng mà không phải nhập lại yêu cầu | 🔄 `TSKT_SO_SANH.xlsx` + sheet `Can_xem`, mẫu đáp ứng của HSMT; chưa kiểm giới hạn 30% |
 
 ## Giai đoạn 1b: hoàn thiện giai đoạn 1 (T9–T12)
 
 | Mã | Hạng mục | Phụ thuộc | Xong khi | Trạng thái |
 | --- | --- | --- | --- | --- |
-| 1.7 | Cờ pháp lý và kiểm toán, mỗi cờ có mức (chặn / cần xem / tham khảo) và nội dung dự kiến hỏi làm rõ. Bộ luật ban đầu là 8 bộ lọc của quy chuẩn bóc tách cộng nhãn hiệu cụ thể, "tương đương" thiếu nội hàm; so với Mẫu 4A TT 79 (Chương I, VI không được sửa). Mỗi căn cứ phải được `law_*` đối chiếu nguyên văn trước khi hiện | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2/HSMT; 100% căn cứ đã qua `law_*` | ⬜ |
+| 1.7 | Cờ pháp lý và kiểm toán, mỗi cờ có mức (chặn / cần xem / tham khảo) và nội dung dự kiến hỏi làm rõ. Bộ luật ban đầu là 8 bộ lọc của quy chuẩn bóc tách cộng nhãn hiệu cụ thể, "tương đương" thiếu nội hàm; so với Mẫu 4A TT 79 (Chương I, VI không được sửa). Mỗi căn cứ phải được `law_*` đối chiếu nguyên văn trước khi hiện | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2/HSMT; 100% căn cứ đã qua `law_*` | 🔄 làm sớm phần đầu; golden 5/6 cờ |
 | 1.9 | Kho năng lực tối thiểu (SQLite). Hồ sơ năng lực là **bản scan (bạn gửi sau)**: OCR (so Tesseract `vie`, PaddleOCR, mô hình thị giác trong phiên Claude, công cụ OCR của xlvp) + trích vào mẫu Excel, bạn xác nhận từng dòng; file gốc giữ ở `data/` kèm mã băm; thông tin cá nhân che trước khi gửi LLM | 0.9, 1.1 | Dữ liệu thật đã nhập và bạn xác nhận | ⏳ chờ hồ sơ scan |
 | 1.10 | Rules engine (JSONLogic hoặc CEL) + lọc sơ bộ nên dự thầu | 1.2, 1.9 | Đạt/Không đạt/Thiếu dữ liệu khớp đánh giá tay trên 10 gói | ⬜ |
 | 1.11 | Nhật ký đối chiếu theo tiêu chí (chỉ ghi thêm), đánh dấu kiểm lại khi bằng chứng đổi | 1.8, 1.10 | Sửa một file bằng chứng thì kết luận liên quan chuyển "cần kiểm lại" | ⬜ |
@@ -187,9 +234,9 @@ Chỉ bắt đầu khi qua cổng 3 và có người dùng thật cần giao di�
 
 | Mã | Chủ đầu tư | Nội dung | Phương pháp | Định dạng | Gợi ý dùng |
 | --- | --- | --- | --- | --- | --- |
-| IB2600622133 | Sư đoàn 320 / Quân đoàn 34 | Máy siêu âm xách tay màu, hai đầu dò; hợp đồng trọn gói | **Giá đánh giá**; kỹ thuật đạt/không đạt | PDF webform 148 trang + 3 DOCX | Golden set #1; baseline làm tay (0.12) |
-| IB2600622367 | BV Bưu Điện | 2 phần: máy X-quang di động; monitor 5 thông số | Giá thấp nhất; đạt/không đạt | PDF 160 trang + 2 DOCX | Golden set #2 (nháp 188 dòng, chờ duyệt); HSMT mẫu cho 1.18 |
-| IB2600617857 | BV Phùng Chí Kiên | Vật tư xét nghiệm, thiết bị y tế | Giá thấp nhất; đạt/không đạt | PDF 165 trang + 2 PDF đính kèm | Golden set #3, ưu tiên phần thiết bị |
+| IB2600622133 | Sư đoàn 320 / Quân đoàn 34 | Máy siêu âm xách tay màu, hai đầu dò; hợp đồng trọn gói | **Giá đánh giá**; kỹ thuật đạt/không đạt | PDF webform 148 trang + 3 DOCX | Đã chạy trích yêu cầu 03/12/2026 (259 yêu cầu); chưa có golden; bạn đã xem kết quả máy nên không dùng làm bộ gán nhãn độc lập |
+| IB2600622367 | BV Bưu Điện | 2 phần: máy X-quang di động; monitor 5 thông số | Giá thấp nhất; đạt/không đạt | PDF 160 trang + 2 DOCX | Golden set #1, **đã duyệt** 02/12/2026; HSMT mẫu cho 1.18 |
+| IB2600617857 | BV Phùng Chí Kiên | Vật tư xét nghiệm, thiết bị y tế | Giá thấp nhất; đạt/không đạt | PDF 165 trang + 2 PDF đính kèm | Baseline làm tay (0.12): **không chạy máy trước khi bạn làm tay xong**; sau đó có thể làm golden |
 | IB2600610309 | BV Ung bướu Nghệ An | Hóa chất, vật tư cho máy AU680, khoảng 200 phần | Giá thấp nhất; đạt/không đạt | PDF 842 trang + Chương V `.rar` (parser đã giải nén) + DOCX | Thử cờ nhãn hiệu cụ thể; quá lớn để gán nhãn trọn |
 | IB2600619054 | (tải thử 02/12/2026) | Chào giá trực tuyến rút gọn, 16 phần | — | PDF + Excel | Dùng cho parser Mẫu 12C sau MVP; không vào golden set MVP |
 
@@ -234,15 +281,16 @@ Khoảng trống: mới 2 bộ thiết bị thuần và 1 bộ giá đánh giá.
 
 Phía phát triển:
 
-- [ ] 1.2 + 1.3: skill trích yêu cầu trong phiên Claude Code chạy trên IB2600622367, kiểm `quote` bằng code, so với golden nháp (làm được ngay, không chờ bản duyệt).
+- [ ] 1.6: chuẩn hóa thông số và đơn vị, ranh giới mặt hàng Chương V PDF; 1.5: nhận diện phương pháp đánh giá (hai mảnh còn thiếu của MVP).
+- [ ] 1.7: chuyển nốt 8 bộ lọc kiểm toán của quy chuẩn bóc tách.
 - [ ] 0.3 / 1.15: tra cứu + tải thêm 4 mã IB/PL mẫu qua trình duyệt.
-- [ ] 0.7: xử lý lỗi Điều 4 Luật trong lớp tra luật.
-- [ ] 0.8: bắt đầu nguồn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT.
+- [ ] 0.7: xử lý lỗi Điều 4 Luật trong lớp tra luật; 0.8: bắt đầu nguồn NĐ 98/2021, TT 14/2023/TT-BYT.
 
 Phía bạn:
 
-- [ ] Duyệt golden nháp IB2600622367; chọn và gán nhãn thêm 2 HSMT (0.10), 1 bộ gán nhãn độc lập.
-- [ ] Làm baseline tay IB2600622133 (0.12).
+- [x] Duyệt golden IB2600622367 (02/12/2026).
+- [ ] Làm baseline tay IB2600617857 (0.12), ghi thời gian từng bước.
+- [ ] Chọn và gán nhãn thêm 2 HSMT (0.10), 1 bộ gán nhãn độc lập.
 - [ ] Duyệt bảng cấu hình chào nháp (1.18).
 - [ ] Chặn cổng 1234 từ ngoài máy bằng Windows Firewall (spec mục 3.0.1).
 

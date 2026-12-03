@@ -1,6 +1,6 @@
 # Tiến độ — AI hỗ trợ đấu thầu thiết bị y tế
 
-Cập nhật: 02/12/2026. Theo plan v1.4 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.4.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
+Cập nhật: 03/12/2026. Theo plan v1.4 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.4.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
 
 Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa bắt đầu · ⏸ hoãn
 
@@ -60,6 +60,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 03/12/2026: plan v1.4 thêm mục **Checklist tiến độ** (thay mục Hiện trạng) và cập nhật trạng thái theo PR #14–#17.
 - 03/12/2026: người dùng chọn xem ngay kết quả máy của IB2600622133; baseline tay (0.12) chuyển sang gói khác, dự kiến IB2600617857.
 - 03/12/2026: chạy trích yêu cầu trên IB2600622133. Sửa lõi: nhận bảng chào đáp ứng không có "Mẫu số" (theo tiêu đề "BẢNG ... ĐÁP ỨNG"), mẫu xuất gộp yêu cầu nguyên tử cùng dòng HSMT, dòng TSKT mà LLM xếp "không phải yêu cầu" (tiêu đề nhóm) hạ từ ưu tiên cao xuống trung bình. Golden IB2600622367 không đổi.
 - 02/12/2026: người dùng duyệt golden IB2600622367; `TSKT_SO_SANH.xlsx` thêm sheet đầu `Can_xem` gom yêu cầu cần duyệt, cờ chặn/cần xem và khối chưa trích ưu tiên cao/trung bình; cột kiểm của code thu gọn, mọi sheet có bộ lọc.
