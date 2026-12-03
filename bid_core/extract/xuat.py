@@ -41,6 +41,9 @@ LOAI_CO = {
     "nhan_hieu_cu_the": "Nhãn hiệu cụ thể", "xuat_xu_cu_the": "Xuất xứ cụ thể / nhóm nước",
     "tuong_duong_thieu_noi_ham": "\"Tương đương\" thiếu nội hàm", "giay_phep_ban_hang": "Giấy phép bán hàng",
     "ho_so_ngoai_webform": "Hồ sơ ngoài webform", "khac": "Khác / hạn chế cạnh tranh",
+    "bao_dam_du_thau_mau_thuan": "Mâu thuẫn bảo đảm dự thầu", "mau_04_thieu_tt134": "Mẫu 04A chưa theo TT 134",
+    "phu_tung_bao_gia_an": "Phụ tùng / báo giá ẩn", "chi_phi_an_tron_goi": "Chi phí ẩn / điều chỉnh giá",
+    "tien_do_dich_vu_dinh_tinh": "Tiến độ dịch vụ định tính",
 }
 
 _HDR_FILL = PatternFill("solid", fgColor="1F4E78")
