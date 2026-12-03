@@ -285,8 +285,8 @@
    "block_id": "M3:46",
    "loai_co": "khac",
    "quote": "Nhà thầu phải có cam kết cung cấp Giấy chứng nhận an toàn bức xạ",
-   "giai_thich": "Đòi cam kết Giấy chứng nhận an toàn bức xạ cho máy siêu âm (không phát bức xạ ion hóa).",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận tiêu chí này không áp dụng cho máy siêu âm."
+   "giai_thich": "Tiêu chí an toàn bức xạ không áp dụng cho máy siêu âm (không có nguồn phát xạ ion hóa) nhưng vẫn là tiêu chí đạt/không đạt: nên vẫn nộp cam kết để tránh bị đánh giá không đạt.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ tiêu chí 5 có áp dụng cho máy siêu âm không."
   }
  ],
  "khong_phai_yeu_cau": [

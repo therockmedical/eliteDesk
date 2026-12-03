@@ -691,15 +691,15 @@
    "block_id": "CV:383",
    "loai_co": "khac",
    "quote": "nhà thầu có mặt trong vòng 12-48 giờ kể từ khi nhận được thông báo",
-   "giai_thich": "Thời gian có mặt \"12-48 giờ\" mơ hồ (trùng ý với M3:61).",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ thời gian có mặt tối đa dùng để đánh giá."
+   "giai_thich": "Ngưỡng thời gian có mặt \"12-48 giờ\" mơ hồ, không rõ đánh giá theo 12 hay 48 giờ.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ thời gian có mặt tối đa là 12 giờ hay 48 giờ."
   },
   {
    "block_id": "CV:391",
    "loai_co": "chi_phi_an_tron_goi",
    "quote": "các bên sẽ thương lượng để xem xét điều chỉnh lại giá",
-   "giai_thich": "Cho thương lượng điều chỉnh giá trong khi hợp đồng trọn gói, giá cố định.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ điều kiện điều chỉnh giá với hợp đồng trọn gói."
+   "giai_thich": "Điều khoản thương lượng điều chỉnh giá trong cam kết 21D trái bản chất hợp đồng trọn gói (CV:15).",
+   "de_xuat_lam_ro": "Đề nghị làm rõ điều khoản điều chỉnh giá áp dụng thế nào với hợp đồng trọn gói."
   }
  ],
  "khong_phai_yeu_cau": [
