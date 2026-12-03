@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622133",
  "lo": "04_chuong_v_yeu_cau_chung__1",
- "phien_ban_prompt": "trich-yeu-cau/v1",
- "model": "dung-lai-tu-xlsx",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "CV:1",
   "CV:2",
@@ -743,6 +743,30 @@
    "do_tin_cay": 0.9
   }
  ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": []
+ "co_phap_ly": [
+  {
+   "block_id": "CV:173",
+   "loai_co": "khac",
+   "quote": "được coi là hành vi gian lận trong đấu thầu quy định tại Khoản 4 Điều 89 Luật Đấu thầu",
+   "giai_thich": "HSMT viện dẫn Khoản 4 Điều 89 Luật Đấu thầu về gian lận; Luật Đấu thầu 22/2023 đã được sửa đổi (Luật 90/2025), cần kiểm số Điều/khoản còn đúng.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận căn cứ viện dẫn về hành vi gian lận theo Luật Đấu thầu hiện hành."
+  },
+  {
+   "block_id": "CV:216",
+   "loai_co": "khac",
+   "quote": "Bản phân loại trang thiết bị y tế theo quy định tại Nghị định số 98/2021/NĐ-CP, Nghị định số 07/2023/NĐ-CP",
+   "giai_thich": "Yêu cầu tài liệu hợp lệ viện dẫn NĐ 98/2021, NĐ 07/2023 và TT 05/2022 (CV:217): cần kiểm hiệu lực các văn bản thiết bị y tế viện dẫn.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận văn bản quản lý trang thiết bị y tế áp dụng còn hiệu lực tại thời điểm đóng thầu."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:126",
+  "CV:127",
+  "CV:158",
+  "CV:202",
+  "CV:204",
+  "CV:211",
+  "CV:215",
+  "CV:260"
+ ]
 }

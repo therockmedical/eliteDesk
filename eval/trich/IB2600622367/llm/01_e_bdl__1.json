@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622367",
  "lo": "01_e_bdl__1",
- "phien_ban_prompt": "trich-yeu-cau/v1",
- "model": "dung-lai-tu-xlsx",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:33.1",
   "WF:33.2",
@@ -507,8 +507,47 @@
    "nhom": "hop_dong",
    "loai": "bat_buoc",
    "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:37.10",
+   "quote": "Có yêu cầu giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất hoặc của đại lý phân phối",
+   "noi_dung": "Có yêu cầu Giấy phép bán hàng (ủy quyền của nhà sản xuất/đại lý, quan hệ đối tác hoặc cam kết hỗ trợ kỹ thuật, bảo hành)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "tai_lieu_yeu_cau": [
+    "Giấy phép bán hàng / ủy quyền bán hàng"
+   ],
+   "do_tin_cay": 0.85
   }
  ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": []
+ "co_phap_ly": [
+  {
+   "block_id": "WF:37.10",
+   "loai_co": "giay_phep_ban_hang",
+   "quote": "Có yêu cầu giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất hoặc của đại lý phân phối",
+   "giai_thich": "E-BDL yêu cầu Giấy phép bán hàng; HSMT cho phép không đính kèm trong E-HSDT nhưng phải xuất trình trước ký hợp đồng (WF:38.2).",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận hàng hóa của gói thuộc loại đặc thù, phức tạp cần Giấy phép bán hàng và thời điểm phải xuất trình."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:33.5",
+  "WF:33.13",
+  "WF:35.3",
+  "WF:35.6",
+  "WF:37.8",
+  "WF:37.11",
+  "WF:37.12",
+  "WF:37.13",
+  "WF:38.1",
+  "WF:39.3",
+  "WF:39.6",
+  "WF:39.7",
+  "WF:40.1",
+  "WF:40.2",
+  "WF:40.3",
+  "WF:41.1",
+  "WF:41.6"
+ ]
 }

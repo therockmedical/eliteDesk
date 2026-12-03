@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622367",
  "lo": "04_chuong_v_yeu_cau_chung__1",
- "phien_ban_prompt": "trich-yeu-cau/v1",
- "model": "dung-lai-tu-xlsx",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "CV:1",
   "CV:2",
@@ -687,5 +687,24 @@
   }
  ],
  "co_phap_ly": [],
- "khong_phai_yeu_cau": []
+ "khong_phai_yeu_cau": [
+  "CV:6",
+  "CV:7",
+  "CV:10",
+  "CV:11",
+  "CV:17",
+  "CV:22",
+  "CV:188",
+  "CV:255",
+  "CV:271",
+  "CV:318",
+  "CV:319",
+  "CV:323",
+  "CV:325",
+  "CV:357",
+  "CV:360",
+  "CV:363",
+  "CV:392",
+  "CV:393"
+ ]
 }
