@@ -3036,8 +3036,8 @@
    "block_id": "CV:101",
    "loai_co": "khac",
    "quote": "Có bảng báo giá chi tiết các phụ kiện, vật tư thay thế, vật tư tiêu hao",
-   "giai_thich": "Đòi bảng báo giá phụ kiện, vật tư thay thế ngoài giá dự thầu: dễ thành báo giá ẩn.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ bảng báo giá phụ kiện có dùng để đánh giá hoặc ràng buộc giá không."
+   "giai_thich": "Yêu cầu báo giá phụ kiện và bảo trì trong Chương V: cần đối chiếu Mẫu 01E (phụ tùng) có bật không; dễ thành báo giá ẩn.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ bảng báo giá phụ kiện, bảo trì có bắt buộc nộp trong E-HSDT và có tính vào giá dự thầu không."
   }
  ],
  "khong_phai_yeu_cau": [

@@ -762,8 +762,8 @@
    "block_id": "CV:167",
    "loai_co": "khac",
    "quote": "nội dung cam kết phải kèm theo tài liệu do các tổ chức hoặc đơn vị kiểm tra chất lượng hợp pháp xác nhận",
-   "giai_thich": "Cam kết của hãng phải kèm tài liệu do tổ chức kiểm tra chất lượng xác nhận: yêu cầu khó đáp ứng.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ loại tài liệu xác nhận được chấp nhận."
+   "giai_thich": "Đòi cam kết của nhà sản xuất phải được tổ chức kiểm tra chất lượng (ví dụ FDA) xác nhận: yêu cầu khó đáp ứng, có thể hạn chế cạnh tranh.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ loại tài liệu xác nhận được chấp nhận cho cam kết của nhà sản xuất."
   }
  ],
  "khong_phai_yeu_cau": [

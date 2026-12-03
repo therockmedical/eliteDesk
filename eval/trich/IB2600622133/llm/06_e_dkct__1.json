@@ -428,15 +428,15 @@
    "block_id": "WF:134.10",
    "loai_co": "khac",
    "quote": "Lần 2: Chủ đầu tư thanh toán cho Nhà thầu 100% giá trị Hợp đồng",
-   "giai_thich": "Lần 1 thanh toán 90%, lần 2 lại ghi 100% giá trị hợp đồng: tỷ lệ thanh toán mâu thuẫn.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ tỷ lệ thanh toán lần 2 (10% còn lại hay lũy kế 100%)."
+   "giai_thich": "Lần 1 đã thanh toán 90%, lần 2 ghi \"100% giá trị Hợp đồng\": nhiều khả năng là lũy kế 100% (còn lại 10%), cần làm rõ.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ lần 2 thanh toán phần còn lại 10% hay 100%."
   },
   {
    "block_id": "WF:136.11",
    "loai_co": "khac",
    "quote": "Nếu sau 48 giờ không giải quyết được sự cố",
-   "giai_thich": "Cách bù thời gian bảo hành ở E-ĐKCT (48 giờ) lệch với Chương V.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư thống nhất cách tính bù thời gian bảo hành."
+   "giai_thich": "Mâu thuẫn với Chương V (CV:208): Chương V cho bù bảo hành 1:1 khi máy hỏng quá 18 ngày/năm, E-ĐKCT bù khi quá 48 giờ chưa khắc phục.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ điều kiện bù thời gian bảo hành áp dụng theo Chương V hay E-ĐKCT 23.5."
   }
  ],
  "khong_phai_yeu_cau": [

@@ -1474,8 +1474,8 @@
    "block_id": "CV:111",
    "loai_co": "khac",
    "quote": "Yêu cầu chi tiết về Tính năng ưu việt/ vượt trội",
-   "giai_thich": "Tính năng ưu việt có hệ số chất lượng KCL cộng vào giá đánh giá: cần xem có hướng tới một hãng cụ thể.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư nêu căn cứ chọn các tính năng ưu việt và hệ số KCL."
+   "giai_thich": "Bảng tính năng ưu việt có hệ số chất lượng KCL: cần đối chiếu cách áp hệ số khi đánh giá (Chương III) vì MVP chỉ xử lý kỹ thuật đạt/không đạt; tính năng cụ thể (sức căng cơ tim, màn hình cảm ứng 10 inch 0-60°) có thể thu hẹp hãng.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ cách áp dụng hệ số chất lượng KCL khi so sánh, xếp hạng."
   }
  ],
  "khong_phai_yeu_cau": [

@@ -542,15 +542,15 @@
    "block_id": "WF:36.1",
    "loai_co": "ho_so_ngoai_webform",
    "quote": "Báo cáo tài chính và các tài liệu liên quan",
-   "giai_thich": "Đòi scan báo cáo tài chính, thuế, hợp đồng tương tự ngoài webform.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận các tài liệu đã có trên Hệ thống có cần nộp thêm bản scan không."
+   "giai_thich": "E-BDL 10.8 đòi nộp kèm E-HSDT báo cáo tài chính, xác nhận thuế, hợp đồng tương tự dạng scan, trong khi năng lực tài chính, kinh nghiệm kê khai trên webform và chỉ đối chiếu khi trúng thầu.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ các tài liệu năng lực tại E-BDL 10.8 mục 2 là bắt buộc đính kèm hay chỉ nộp khi đối chiếu."
   },
   {
    "block_id": "WF:36.4",
    "loai_co": "khac",
    "quote": "Bản cam kết/hợp đồng thực hiện bảo hành, bảo trì của chính Hãng sản xuất",
-   "giai_thich": "Đòi cam kết/hợp đồng bảo hành của hãng hoặc nhà phân phối chính hãng ngay trong E-HSDT.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận cam kết bảo hành của nhà thầu là đủ."
+   "giai_thich": "Đòi cam kết/hợp đồng bảo hành của hãng hoặc nhà phân phối chính hãng ngay trong E-HSDT: tác dụng gần như giấy phép bán hàng (có thêm lựa chọn \"hoặc Nhà thầu\").",
+   "de_xuat_lam_ro": "Đề nghị làm rõ cam kết bảo hành của chính nhà thầu có được chấp nhận không."
   }
  ],
  "khong_phai_yeu_cau": [
