@@ -178,6 +178,9 @@ def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
     assert ("Cờ pháp lý", "CV:5") not in loai_bid  # tham khảo: chỉ ở Audit_LamRo_HSMT
     assert ("Khối chưa gắn yêu cầu", "CV:6") in loai_bid
     assert ("Phương pháp đánh giá", "") in {(row[1], "") for row in cx}  # không rõ phương pháp → cần xem
+    # cột quyết định có danh sách gợi ý nhưng vẫn cho gõ tự do ("Sửa: ...", "Hỏi CĐT: ...")
+    dv = [d for d in wb["Can_xem"].data_validations.dataValidation if "I4" in d.sqref]
+    assert dv and "Đúng" in dv[0].formula1 and "Hỏi CĐT" in dv[0].formula1 and not dv[0].showErrorMessage
     assert all(row[2] != "thấp" for row in cx)
     ts = wb["TSKT_SoSanh"]
     assert ts.cell(row=1, column=10).value == "Yêu cầu nguyên văn (E-HSMT)"
