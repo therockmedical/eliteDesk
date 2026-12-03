@@ -57,7 +57,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 **Giai đoạn 1a: MVP (21/12/2026 – 24/01/2027)**
 
 - [x] 1.1 Parser HSMT (DOCX, PDF có lớp chữ, XLSX; `block_id` ổn định; golden 188/188)
-- [~] 1.2 Trích yêu cầu bằng skill trong phiên: IB2600622367 (310 yêu cầu, recall golden 142/142), IB2600622133 (259 yêu cầu, 357/357 quote khớp); còn chạy trên HSMT golden thứ 2, 3
+- [x] 1.2 Trích yêu cầu bằng skill trong phiên trên 3 HSMT golden: IB2600622367 (recall 142/142), IB2600622133 (96/97), IB2600617857 (594 yêu cầu, 113/113 trên mặt hàng 1–20); golden 2 và 3 còn là bản nháp chờ soát
 - [x] 1.3 Kiểm `quote` bằng code (khớp mờ ≥ 0,95; không khớp → `needs_review`)
 - [x] 1.4 Kiểm độ phủ tất định (IB2600622133: bắt 13 dòng LLM bỏ sót)
 - [x] 1.5 Nhận diện phương pháp đánh giá bằng code từ E-BDL, Mục 3, 4 Chương III (đúng 4/4 HSMT có sẵn; chấm điểm → "ngoài phạm vi")
@@ -150,7 +150,7 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | Mã | Hạng mục | Phụ thuộc | Xong khi | Trạng thái |
 | --- | --- | --- | --- | --- |
 | 1.1 | Parser: chuyển `split_ehsmt.py` vào `bid_core`; `block_id` ổn định (`CV:n` DOCX, `WF:trang.n` PDF, `CV2:sheet!ô` XLSX), NFC, offset; PDF có lớp chữ bằng pypdfium2 (bỏ PyMuPDF AGPL); PDF scan báo "cần OCR"; giải nén `.rar` lồng | 0.9 | 4 HSMT chạy hết, đúng bản đồ trang, đủ file đính kèm; golden khớp | ✅ golden IB2600622367 188/188. Chuyển sang 1.6: ranh giới mặt hàng Chương V PDF (IB2600617857), một dòng hai thông số |
-| 1.2 | Trích yêu cầu: Claude đọc toàn văn từng phần trong phiên → JSON theo schema; mỗi yêu cầu một dòng, có `block_id + quote` | 1.1, 0.10 | Chạy được trên 3 HSMT golden | 🔄 IB2600622367 (recall golden 142/142), IB2600622133 (259 yêu cầu); PR #14, #16 |
+| 1.2 | Trích yêu cầu: Claude đọc toàn văn từng phần trong phiên → JSON theo schema; mỗi yêu cầu một dòng, có `block_id + quote` | 1.1, 0.10 | Chạy được trên 3 HSMT golden | ✅ 3 HSMT golden: IB2600622367 142/142, IB2600622133 96/97, IB2600617857 113/113 (golden 2, 3 nháp) |
 | 1.3 | Kiểm `quote` bằng code (chuẩn hóa, khớp mờ ≥ 0,95, lưu offset); dưới ngưỡng → `needs_review` | 1.2 | 100% dòng được kiểm; tỷ lệ `needs_review` được báo cáo | ✅ IB2600622367 446/446, IB2600622133 357/357 |
 | 1.4 | Kiểm độ phủ tất định: câu có từ khóa bắt buộc hoặc toán tử số mà chưa gắn yêu cầu nào → hàng đợi duyệt; dùng các dòng TSKT do regex của parser bóc ra làm lưới đối chiếu | 1.2 | Trên golden set không yêu cầu bắt buộc nào lọt qua cả LLM lẫn bước này | ✅ (golden IB2600622367) |
 | 1.5 | Nhận diện hình thức, phương thức, phương pháp giá và cách đánh giá kỹ thuật; **MVP chỉ xử lý kỹ thuật đạt/không đạt**, HSMT chấm điểm thì báo "ngoài phạm vi" | 1.2 | Đúng trên 3/3 HSMT golden | ✅ tất định (không cần LLM): đọc dòng E-BDL do Hệ thống sinh + Mục 3, 4 Chương III, có `block_id` + `quote`, nguồn lệch nhau → `needs_review`; đúng golden IB2600622367 và 3 HSMT còn lại (kiểm tay) |
