@@ -128,10 +128,19 @@ def main(argv: list[str] | None = None) -> int:
     es.add_argument("json_file", help="File JSON theo references/hsmt_extract.schema.json")
     ec = sub.add_parser("extract-check", help="Gộp các lô, kiểm quote, độ phủ, cờ + căn cứ, xuất bảng đáp ứng")
     ec.add_argument("target")
+    kc = sub.add_parser("kiem-chap-nhan", help="Đếm 'Chấp nhận được' trên TSKT_SO_SANH.xlsx đã điền, so ngưỡng % của HSMT")
+    kc.add_argument("target", help="Thư mục gói (có _parsed/extract/ket_qua.json)")
+    kc.add_argument("--file", help="Bảng đã điền (mặc định _parsed/extract/TSKT_SO_SANH.xlsx)")
 
     args = p.parse_args(argv)
     if args.cmd.startswith("extract-"):
         return _cmd_extract(args)
+    if args.cmd == "kiem-chap-nhan":
+        from bid_core.extract.chap_nhan import kiem
+
+        r = kiem(args.target, args.file)
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r["can_xem"] else 0
     if args.cmd == "law":
         from bid_core.law.tra_cuu import get_article
 
