@@ -1,11 +1,11 @@
-"""Nhận E-HSMT vừa tải từ muasamcong vào kho `HSMT/<IB>/` (nền cho hạng mục 0.11 / 1.15).
+"""Nhận E-HSMT vừa tải từ muasamcong vào kho `HSMT-HSDT/<IB>/` (nền cho hạng mục 0.11 / 1.15).
 
 Mô hình (theo skill `tai-hsmt` của người dùng, đã kiểm chứng 01/12/2026):
 - Việc tải làm trên trình duyệt thật của người dùng: người dùng tự đăng nhập (kể cả 2FA), agent chỉ bấm
   "Tải TBMT" → "Tải về" (PDF E-HSMT do hệ thống sinh) và "Xuất Excel" (bảng phạm vi cung cấp).
   Không gọi VNeGP Client Agent, không gọi API, không lưu mật khẩu/token/cookie.
 - Module này chỉ làm phần tất định sau khi tải: tìm file, kiểm định dạng, kiểm PDF đúng mã IB,
-  tính sha256, chép vào `HSMT/<IB>/` và ghi `manifest.json` (URL nguồn + thời điểm tải, spec 3.4.1.2).
+  tính sha256, chép vào `HSMT-HSDT/<IB>/` và ghi `manifest.json` (URL nguồn + thời điểm tải, spec 3.4.1.2).
 
 Khác với script gốc: không lấy "file mới nhất" mù quáng (PDF phải chứa đúng mã IB ở trang đầu), không
 ghi đè im lặng (file khác nội dung được giữ cả hai và gắn cờ), không cần lệnh `file`, nhận cả .xls cũ.
@@ -47,7 +47,7 @@ class ImportResult:
 
 
 def hsmt_root() -> Path:
-    return Path(os.environ.get(HSMT_ENV) or REPO_ROOT / "HSMT")
+    return Path(os.environ.get(HSMT_ENV) or REPO_ROOT / "HSMT-HSDT")
 
 
 def downloads_dir() -> Path:

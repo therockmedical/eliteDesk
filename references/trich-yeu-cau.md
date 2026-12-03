@@ -9,15 +9,15 @@ giá trị ghép đơn vị giữ nguyên văn (code chuẩn hóa, 1.6); dải �
 
 ## Luồng
 
-1. `bid parse HSMT/<IB>` (hoặc MCP `hsmt_parse`).
+1. `bid parse HSMT-HSDT/<IB>` (hoặc MCP `hsmt_parse`).
 2. `hsmt_extract_prepare(pkg_dir)` → danh sách lô `_parsed/extract/lo/<lô>.md`, kèm phương pháp đánh giá code
    đọc từ E-BDL (1.5). `pham_vi_mvp` = `ngoai_pham_vi` (kỹ thuật chấm điểm, hoặc không phải một giai đoạn một túi)
    thì báo người dùng trước khi trích: MVP chỉ xử lý kỹ thuật đạt/không đạt.
 3. Với từng lô: đọc **trọn** file lô, trích theo mục dưới, gọi `hsmt_extract_save(pkg_dir, lo, data)`.
    Công cụ trả quote không khớp và khối chưa xác nhận đã đọc: sửa quote cho đúng nguyên văn rồi lưu lại.
-   Không có MCP thì ghi JSON ra file và chạy `bid extract-save HSMT/<IB> <lô> <file.json>`.
+   Không có MCP thì ghi JSON ra file và chạy `bid extract-save HSMT-HSDT/<IB> <lô> <file.json>`.
 4. `hsmt_extract_check(pkg_dir)` (hoặc `bid extract-check`) → `ket_qua.json` (có `phuong_phap_danh_gia` và
-   `chuan_hoa` của từng thông số), `TSKT_SO_SANH.xlsx`, bảng theo mẫu HSMT (nếu có). Có golden set thì `python eval/run.py HSMT/<IB> --golden <file gán nhãn>`.
+   `chuan_hoa` của từng thông số), `TSKT_SO_SANH.xlsx`, bảng theo mẫu HSMT (nếu có). Có golden set thì `python eval/run.py HSMT-HSDT/<IB> --golden <file gán nhãn>`.
 
 ## Quy tắc bắt buộc
 

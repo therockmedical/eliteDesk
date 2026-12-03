@@ -1,4 +1,4 @@
-"""Test nhận E-HSMT vừa tải vào HSMT/<IB>/ (không mạng)."""
+"""Test nhận E-HSMT vừa tải vào HSMT-HSDT/<IB>/ (không mạng)."""
 
 import json
 import os

@@ -1,7 +1,7 @@
 """Đối chiếu block_id + quote trong bảng gán nhãn golden với kết quả parser.
 
 Dùng: python scripts/kiem_golden_block_id.py <thư mục gói HSMT> <file gán nhãn .xlsx>
-Ví dụ: python scripts/kiem_golden_block_id.py HSMT/IB2600622367 project-docs/golden/IB2600622367-gan-nhan.xlsx
+Ví dụ: python scripts/kiem_golden_block_id.py HSMT-HSDT/IB2600622367 project-docs/golden/IB2600622367-gan-nhan.xlsx
 
 In tỉ lệ dòng có block_id tồn tại và quote khớp (khớp mờ ≥ 0,95) với văn bản khối đó. Không ghi gì vào HSMT.
 """

@@ -3,6 +3,7 @@ data/*
 !data/.gitkeep
 # HSMT tải về để ở thư mục riêng, không đưa vào repo
 HSMT/
+HSMT-HSDT/
 # Báo cáo agent eGP có thông tin máy và mã nhà thầu: chỉ để local
 project-docs/docs-reverse-egp-agent/
 # Bản gốc tài liệu cũ chỉ để local

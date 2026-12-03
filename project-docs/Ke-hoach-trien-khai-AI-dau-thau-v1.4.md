@@ -73,7 +73,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [ ] 1.12 Skill `hsmt-analyze` trọn luồng một lệnh
 - [ ] 1.13 Golden set 10 HSMT, đo cổng 1
 - [ ] 1.14 HSMT sửa đổi, văn bản làm rõ
-- [~] 1.15 Tải HSMT vào `HSMT/<IB>/` (1/5 mã mẫu)
+- [~] 1.15 Tải HSMT vào `HSMT-HSDT/<IB>/` (1/5 mã mẫu)
 - [ ] 1.16 Duyệt qua XLSX hai chiều
 - [ ] 1.17 Checklist nộp thầu 3 tầng
 - [~] 1.18 Cấu hình chào 2 phần IB2600622367: bản nháp làm tay ở `data/`
@@ -168,7 +168,7 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | 1.12 | Skill `hsmt-analyze` trọn luồng + artifact checklist và bảng đáp ứng | 1.8 | Chạy trọn luồng bằng một lệnh trong phiên Claude Code | ⬜ |
 | 1.13 | Mở rộng golden set lên 10 HSMT, `eval/run.py`, đo cổng 1 | 1.1–1.16 | Đạt bảng cổng đo | ⬜ |
 | 1.14 | HSMT sửa đổi, văn bản làm rõ: so khác biệt theo `block_id`, đánh dấu lại yêu cầu và dòng đáp ứng bị ảnh hưởng | 1.3, 1.11 | Trên 2 bộ HSMT có sửa đổi, mọi yêu cầu đổi đều được đánh dấu | ⬜ |
-| 1.15 | **Tải HSMT (làm sớm từ GĐ0):** agent mở trang công khai trên Chrome, bấm tải; `bid hsmt-import` / `msc_hsmt_import` kiểm (PDF đúng mã IB, Excel theo mã IB trong tên), tính sha256, ghi `manifest.json` (URL + thời điểm tải), lưu `HSMT/<IB>/`, không ghi đè; không gọi API agent | 0.3, 0.11 | Tải đúng bộ file của 5 mã IB mẫu | 🔄 1/5 (IB2600619054) |
+| 1.15 | **Tải HSMT (làm sớm từ GĐ0):** agent mở trang công khai trên Chrome, bấm tải; `bid hsmt-import` / `msc_hsmt_import` kiểm (PDF đúng mã IB, Excel theo mã IB trong tên), tính sha256, ghi `manifest.json` (URL + thời điểm tải), lưu `HSMT-HSDT/<IB>/`, không ghi đè; không gọi API agent | 0.3, 0.11 | Tải đúng bộ file của 5 mã IB mẫu | 🔄 1/5 (IB2600619054) |
 | 1.16 | Duyệt qua XLSX hai chiều: xuất `needs_review` và bảng đáp ứng, bạn sửa, script nhập lại và ghi nhật ký | 1.3, 1.8 | Phản hồi trên 3 HSMT về được SQLite mà không ai nhập tay | ⬜ |
 | 1.17 | Checklist nộp thầu 3 tầng (A nộp trước đóng thầu, B đối chiếu và ký hợp đồng, C lỗi loại thẳng) sinh từ yêu cầu đã trích | 1.2, 1.7 | Trên 3 HSMT golden, bạn không phải thêm mục nào thuộc tầng C | ⬜ |
 | 1.18 | **Cấu hình chào tối thiểu (đưa vào GĐ1, chốt 01/12/2026):** cây cấu hình chào cho một phần từ catalogue (LLM đề xuất, bạn xác nhận từng dòng), liên kết dòng với yêu cầu HSMT, điền cột "Đề xuất chào" của TSKT_SoSanh, gắn bằng chứng theo thứ tự ưu tiên pháp lý > hãng > báo giá, khóa phiên bản bằng mã băm | 0.9, 1.6, 1.8 | Khóa được cấu hình chào thật cho 2 phần (X-quang di động, monitor 5 thông số của IB2600622367) | 🔄 bản nháp làm tay ở `data/` (không commit), giả định tạm đã chốt; chờ bạn duyệt rồi khóa; code dựng cây chưa viết |
@@ -222,7 +222,7 @@ Chỉ bắt đầu khi qua cổng 3 và có người dùng thật cần giao di�
 
 ## Golden set và cách đo
 
-- **Thành phần:** 3 HSMT ở giai đoạn 0, 10 HSMT cuối 1b, đa dạng nhóm thiết bị, DOCX hoặc PDF có lớp chữ, kỹ thuật đạt/không đạt, ít nhất 2 HSMT dùng giá đánh giá. Bản scan và HSMT chấm điểm kỹ thuật chưa cần. **Không chọn các bản đẹp nhất.** HSMT mới lấy qua 1.15 vào `HSMT/<IB>/`.
+- **Thành phần:** 3 HSMT ở giai đoạn 0, 10 HSMT cuối 1b, đa dạng nhóm thiết bị, DOCX hoặc PDF có lớp chữ, kỹ thuật đạt/không đạt, ít nhất 2 HSMT dùng giá đánh giá. Bản scan và HSMT chấm điểm kỹ thuật chưa cần. **Không chọn các bản đẹp nhất.** HSMT mới lấy qua 1.15 vào `HSMT-HSDT/<IB>/`.
 - **Gán nhãn (LLM trích trước, bạn duyệt):** trên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (giữ nguyên, chốt 02/12/2026).
   - Dùng **model hoặc prompt khác** với bản đang được đo để trích nháp.
   - Bạn duyệt/sửa trên bảng tính; mỗi dòng sửa ghi độ tin cậy và lý do. **Bạn vẫn đọc lướt toàn văn phần yêu cầu kỹ thuật và tiêu chuẩn đánh giá để thêm yêu cầu bị sót.**

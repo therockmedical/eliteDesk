@@ -83,12 +83,12 @@ ruff check .                    # lint
 bid init-db data/bid.sqlite3    # tạo CSDL theo schema
 python -m mcp_server.server     # MCP server sidecar-doc (stdio)
 bid law "NĐ 214/2025" 79 3     # tra nguyên văn + trạng thái (cần submodule law-wiki)
-bid hsmt-import IB... --url ... # nhận E-HSMT vừa tải trên trình duyệt vào HSMT/<IB>/
+bid hsmt-import IB... --url ... # nhận E-HSMT vừa tải trên trình duyệt vào HSMT-HSDT/<IB>/
 bid msc-watchlist list          # chủ đầu tư theo dõi
 ```
 
-`eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT/` (không commit).
+`eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).
 
 ## Câu hỏi còn mở (đừng tự giả định khác)
 
-Đã chốt (01/12/2026): **chế độ B (nhà thầu)** trước; 1 người phát triển 20–25 giờ/tuần, người dùng 4–6 giờ/tuần gán nhãn; ngân sách API 200 USD/tháng; MVP chỉ xử lý kỹ thuật đạt/không đạt (chấm điểm để sau cổng 3); bảng cấu hình chào làm từ giai đoạn 1 (1.18); HSMT đầu vào là DOCX hoặc PDF có lớp chữ (chưa làm OCR HSMT); không tự upload, không tự ký HSDT. Đã chốt (02/12/2026): **tạm chưa dùng API key**; việc cần LLM chạy trong phiên Claude Code theo gói đăng ký (skill gọi MCP `sidecar-doc`), lõi Python chỉ làm việc tất định; lớp gọi API để khi build ứng dụng. HSMT mẫu ở `HSMT/<mã IB>/`; hồ sơ năng lực là bản scan (người dùng gửi sau, để ở `data/`). Gán nhãn golden set trên `project-docs/Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`. Chưa chốt: có được gửi PR vào repo `msc` và law-wiki không (nếu chưa, dùng patch tạm trong repo này).
+Đã chốt (01/12/2026): **chế độ B (nhà thầu)** trước; 1 người phát triển 20–25 giờ/tuần, người dùng 4–6 giờ/tuần gán nhãn; ngân sách API 200 USD/tháng; MVP chỉ xử lý kỹ thuật đạt/không đạt (chấm điểm để sau cổng 3); bảng cấu hình chào làm từ giai đoạn 1 (1.18); HSMT đầu vào là DOCX hoặc PDF có lớp chữ (chưa làm OCR HSMT); không tự upload, không tự ký HSDT. Đã chốt (02/12/2026): **tạm chưa dùng API key**; việc cần LLM chạy trong phiên Claude Code theo gói đăng ký (skill gọi MCP `sidecar-doc`), lõi Python chỉ làm việc tất định; lớp gọi API để khi build ứng dụng. HSMT mẫu ở `HSMT-HSDT/<mã IB>/`; hồ sơ năng lực là bản scan (người dùng gửi sau, để ở `data/`). Gán nhãn golden set trên `project-docs/Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx`. Chưa chốt: có được gửi PR vào repo `msc` và law-wiki không (nếu chưa, dùng patch tạm trong repo này).
