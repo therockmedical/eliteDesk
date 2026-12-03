@@ -1,0 +1,748 @@
+{
+ "ma_tbmt": "IB2600622133",
+ "lo": "04_chuong_v_yeu_cau_chung__1",
+ "phien_ban_prompt": "trich-yeu-cau/v1",
+ "model": "dung-lai-tu-xlsx",
+ "khoi_da_doc": [
+  "CV:1",
+  "CV:2",
+  "CV:3",
+  "CV:4",
+  "CV:5",
+  "CV:6",
+  "CV:7",
+  "CV:8",
+  "CV:9",
+  "CV:10",
+  "CV:11",
+  "CV:12",
+  "CV:13",
+  "CV:14",
+  "CV:15",
+  "CV:16",
+  "CV:108",
+  "CV:109",
+  "CV:125",
+  "CV:126",
+  "CV:127",
+  "CV:128",
+  "CV:129",
+  "CV:130",
+  "CV:131",
+  "CV:132",
+  "CV:133",
+  "CV:134",
+  "CV:135",
+  "CV:136",
+  "CV:137",
+  "CV:138",
+  "CV:139",
+  "CV:140",
+  "CV:141",
+  "CV:142",
+  "CV:143",
+  "CV:144",
+  "CV:145",
+  "CV:146",
+  "CV:147",
+  "CV:148",
+  "CV:149",
+  "CV:150",
+  "CV:151",
+  "CV:152",
+  "CV:153",
+  "CV:154",
+  "CV:155",
+  "CV:156",
+  "CV:157",
+  "CV:158",
+  "CV:159",
+  "CV:160",
+  "CV:161",
+  "CV:162",
+  "CV:163",
+  "CV:164",
+  "CV:165",
+  "CV:166",
+  "CV:167",
+  "CV:168",
+  "CV:169",
+  "CV:170",
+  "CV:171",
+  "CV:172",
+  "CV:173",
+  "CV:174",
+  "CV:175",
+  "CV:176",
+  "CV:177",
+  "CV:178",
+  "CV:179",
+  "CV:180",
+  "CV:181",
+  "CV:182",
+  "CV:183",
+  "CV:184",
+  "CV:185",
+  "CV:186",
+  "CV:187",
+  "CV:188",
+  "CV:189",
+  "CV:190",
+  "CV:191",
+  "CV:192",
+  "CV:193",
+  "CV:194",
+  "CV:195",
+  "CV:196",
+  "CV:197",
+  "CV:198",
+  "CV:199",
+  "CV:200",
+  "CV:201",
+  "CV:202",
+  "CV:203",
+  "CV:204",
+  "CV:205",
+  "CV:206",
+  "CV:207",
+  "CV:208",
+  "CV:209",
+  "CV:210",
+  "CV:211",
+  "CV:212",
+  "CV:213",
+  "CV:214",
+  "CV:215",
+  "CV:216",
+  "CV:217",
+  "CV:218",
+  "CV:219",
+  "CV:220",
+  "CV:221",
+  "CV:222",
+  "CV:223",
+  "CV:224",
+  "CV:225",
+  "CV:226",
+  "CV:227",
+  "CV:228",
+  "CV:229",
+  "CV:230",
+  "CV:231",
+  "CV:232",
+  "CV:233",
+  "CV:234",
+  "CV:235",
+  "CV:236",
+  "CV:237",
+  "CV:238",
+  "CV:239",
+  "CV:240",
+  "CV:241",
+  "CV:242",
+  "CV:243",
+  "CV:244",
+  "CV:245",
+  "CV:246",
+  "CV:247",
+  "CV:248",
+  "CV:249",
+  "CV:250",
+  "CV:251",
+  "CV:252",
+  "CV:253",
+  "CV:254",
+  "CV:255",
+  "CV:256",
+  "CV:257",
+  "CV:258",
+  "CV:259",
+  "CV:260",
+  "CV:261",
+  "CV:262"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:12",
+   "quote": "- Loại hợp đồng: Hợp đồng trọn gói.",
+   "noi_dung": "Loại hợp đồng trọn gói",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:13",
+   "quote": "- Thời gian thực hiện gói thầu: 150 ngày kể từ ngày hợp đồng có hiệu lực.",
+   "noi_dung": "Thời gian thực hiện gói thầu 150 ngày kể từ ngày hợp đồng có hiệu lực",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:15",
+   "quote": "Nhà thầu có thể chào thầu những hàng hóa có thông số kỹ thuật, thương hiệu, ký mã hiệu khác nhưng phải đảm bảo và chứng minh được các tiêu chuẩn kỹ thuật",
+   "noi_dung": "Chào hàng khác thương hiệu phải chứng minh tương đương hoặc tốt hơn yêu cầu E-HSMT",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:141",
+   "quote": "Nhà thầu kê khai đầy đủ các thông tin yêu cầu.",
+   "noi_dung": "Kê khai đủ Model, Hãng sản xuất, Xuất xứ, Hãng chủ sở hữu trong bảng chào đáp ứng",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:147",
+   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu",
+   "noi_dung": "Bảng chào đáp ứng ghi rõ tên tài liệu, số trang và trích dẫn nội dung tham chiếu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:164",
+   "quote": "Nhà thầu cam kết và/hoặc cung cấp tài liệu theo yêu cầu.",
+   "noi_dung": "Yêu cầu khác: cam kết và/hoặc cung cấp tài liệu theo yêu cầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:166",
+   "quote": "Nhà thầu phải chào các nội dung, cấu hình, thông số kỹ thuật theo đúng thứ tự, cấu hình, thông số kỹ thuật trong E-HSMT",
+   "noi_dung": "Chào nội dung, cấu hình, thông số theo đúng thứ tự E-HSMT",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:166",
+   "quote": "Cung cấp file định dạng Word kèm E-HSDT cùng file scan bản in có ký, đóng dấu, hợp lệ.",
+   "noi_dung": "Nộp bảng chào đáp ứng dạng file Word kèm file scan bản in có ký, đóng dấu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:166",
+   "quote": "Nhà thầu phải đảm bảo và chịu trách nhiệm về sự thống nhất giữa nội dung file word và file scan.",
+   "noi_dung": "File Word và file scan phải thống nhất",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:167",
+   "quote": "Có catalogue, tài liệu kỹ thuật hoặc cam kết của nhà sản xuất thì nội dung cam kết phải kèm theo tài liệu do các tổ chức hoặc đơn vị kiểm tra chất lượng hợp pháp xác nhận.",
+   "noi_dung": "Cam kết của nhà sản xuất phải kèm tài liệu do tổ chức kiểm tra chất lượng hợp pháp xác nhận",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:167",
+   "quote": "Cung cấp cả bản gốc và bản dịch",
+   "noi_dung": "Tài liệu kỹ thuật nộp cả bản gốc và bản dịch",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:168",
+   "quote": "+ Ký mã hiệu, nhãn mác sản phẩm (theo quy định của nhà sản xuất);",
+   "noi_dung": "Tài liệu nêu ký mã hiệu, nhãn mác",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:169",
+   "quote": "+ Tên nhà sản xuất;",
+   "noi_dung": "Tài liệu nêu tên nhà sản xuất",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:170",
+   "quote": "+ Thông số kỹ thuật hàng hóa;",
+   "noi_dung": "Tài liệu nêu thông số kỹ thuật",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:171",
+   "quote": "+ Quy cách hàng hóa (nếu có);",
+   "noi_dung": "Tài liệu nêu quy cách hàng hóa (nếu có)",
+   "nhom": "ho_so_nop",
+   "loai": "khong_bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:172",
+   "quote": "Nhà thầu phải dùng công cụ đánh dấu (highlight) vào các nội dung cụ thể chứng minh hàng hóa đáp ứng kỹ thuật tại catalogue hoặc tài liệu kỹ thuật.",
+   "noi_dung": "Highlight nội dung chứng minh đáp ứng trong catalogue/tài liệu kỹ thuật",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:173",
+   "quote": "Việc nhà thầu cố tình kê khai thông tin không đúng với thông số kỹ thuật mà nhà sản xuất đã công bố",
+   "noi_dung": "Kê khai sai thông số so với công bố của nhà sản xuất bị coi là gian lận",
+   "nhom": "ky_thuat",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:174",
+   "quote": "BẢNG DANH MỤC HÀNG HÓA DỰ THẦU",
+   "noi_dung": "Nộp Bảng danh mục hàng hóa dự thầu (xuất xứ, tài liệu năng lực, phân loại, số lưu hành, tiêu chuẩn chất lượng)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:206",
+   "quote": "1. Thời gian bàn giao nghiệm thu toàn bộ trang thiết bị: 150 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Bàn giao nghiệm thu trong 150 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bàn giao nghiệm thu",
+     "toan_tu": "<=",
+     "gia_tri": "150",
+     "don_vi": "ngày",
+     "quote": "1. Thời gian bàn giao nghiệm thu toàn bộ trang thiết bị: 150 ngày kể từ khi hợp đồng có hiệu lực."
+    }
+   ]
+  },
+  {
+   "block_id": "CV:207",
+   "quote": "- Thời gian bảo hành đối với máy chính tối thiểu: 12 tháng",
+   "noi_dung": "Bảo hành máy chính tối thiểu 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành máy chính",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "- Thời gian bảo hành đối với máy chính tối thiểu: 12 tháng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:208",
+   "quote": "Có cam kết chịu trách nhiệm bảo dưỡng định kỳ thiết bị theo tiêu chuẩn của hãng sản xuất trong thời gian bảo hành",
+   "noi_dung": "Cam kết bảo dưỡng định kỳ theo tiêu chuẩn hãng trong thời gian bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian có mặt xử lý sự cố",
+     "toan_tu": "<=",
+     "gia_tri": "24",
+     "don_vi": "giờ",
+     "quote": "có mặt để xử lý sự cố trong vòng 24 giờ khi có yêu cầu của chủ đầu tư"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:208",
+   "quote": "có mặt để xử lý sự cố trong vòng 24 giờ khi có yêu cầu của chủ đầu tư",
+   "noi_dung": "Có mặt xử lý sự cố trong 24 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian dừng máy tối đa trước khi bù bảo hành",
+     "toan_tu": "<=",
+     "gia_tri": "18",
+     "don_vi": "ngày/năm",
+     "quote": "Nếu thời gian để máy hỏng vượt quá 18 ngày/năm thì nhà thầu phải chịu trách nhiệm bù thời gian bảo hành với tỷ lệ 1:1"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:208",
+   "quote": "Nếu thời gian để máy hỏng vượt quá 18 ngày/năm thì nhà thầu phải chịu trách nhiệm bù thời gian bảo hành với tỷ lệ 1:1",
+   "noi_dung": "Máy hỏng quá 18 ngày/năm thì bù bảo hành tỷ lệ 1:1",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:209",
+   "quote": "- Có cam kết sẵn sàng cung cấp vật tư tiêu hao, phụ kiện thay thế và dịch vụ sửa chữa trong thời gian tối thiểu 10 năm sau bảo hành",
+   "noi_dung": "Cam kết cung cấp vật tư, phụ kiện, sửa chữa tối thiểu 10 năm sau bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cung cấp vật tư, phụ kiện, sửa chữa sau bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "10",
+     "don_vi": "năm",
+     "quote": "- Có cam kết sẵn sàng cung cấp vật tư tiêu hao, phụ kiện thay thế và dịch vụ sửa chữa trong thời gian tối thiểu 10 năm sau bảo hành"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:210",
+   "quote": "- Có cam kết đào tạo vận hành thành thạo cho bác sĩ, kỹ thuật viên.",
+   "noi_dung": "Cam kết đào tạo vận hành cho bác sĩ, kỹ thuật viên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:210",
+   "quote": "Đào tạo bảo dưỡng, sửa chữa cho cán bộ kỹ thuật.",
+   "noi_dung": "Đào tạo bảo dưỡng, sửa chữa cho cán bộ kỹ thuật",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:210",
+   "quote": "Lắp đặt, chạy thử ngay sau khi bàn giao, được thực hiện bởi kỹ sư có đủ trình độ, kinh nghiệm.",
+   "noi_dung": "Lắp đặt, chạy thử ngay sau bàn giao bởi kỹ sư đủ trình độ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:213",
+   "quote": "- Giấy phép/ủy quyền bán hàng hoặc các tài liệu tương đương khác theo quy định tại E-CDNT 16.2.",
+   "noi_dung": "Giấy phép/ủy quyền bán hàng hoặc tài liệu tương đương theo E-CDNT 16.2",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:214",
+   "quote": "- Việc ủy quyền phải tuân thủ quy định của pháp luật về dân sự.",
+   "noi_dung": "Ủy quyền tuân thủ pháp luật dân sự",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:216",
+   "quote": "+ Bản phân loại trang thiết bị y tế theo quy định tại Nghị định số 98/2021/NĐ-CP",
+   "noi_dung": "Bản phân loại TTBYT theo NĐ 98/2021, NĐ 07/2023",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:217",
+   "quote": "+ Số lưu hành còn hạn hoặc được nhập khẩu theo quy định tại Nghị định số 98/2021/NĐ-CP",
+   "noi_dung": "Số lưu hành còn hạn hoặc được nhập khẩu theo quy định",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:218",
+   "quote": "* Đối với trang thiết bị y tế loại A, B: Số công bố và Phiếu tiếp nhận (hoặc Phiếu thông tin) Hồ sơ công bố tiêu chuẩn áp dụng",
+   "noi_dung": "TTBYT loại A, B: số công bố + phiếu tiếp nhận hồ sơ công bố tiêu chuẩn áp dụng",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:219",
+   "quote": "* Đối với trang thiết bị y tế loại C, D: Giấy chứng nhận đăng ký lưu hành hoặc được nhập khẩu",
+   "noi_dung": "TTBYT loại C, D: giấy chứng nhận đăng ký lưu hành hoặc được nhập khẩu",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:219",
+   "quote": "Nhà thầu kê khai rõ đối với trang thiết bị y tế không thuộc danh mục phải cấp phép nhập khẩu",
+   "noi_dung": "Kê khai rõ TTBYT không thuộc danh mục phải cấp phép nhập khẩu, kèm bản phân loại C, D đã công bố",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:220",
+   "quote": "+ Số công bố và Phiếu tiếp nhận (hoặc Phiếu thông tin) hồ sơ công bố đủ điều kiện sản xuất đối với trang thiết bị y tế sản xuất trong nước",
+   "noi_dung": "TTBYT sản xuất trong nước: số công bố + phiếu tiếp nhận hồ sơ công bố đủ điều kiện sản xuất",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:221",
+   "quote": "+ Giấy chứng nhận nhà sản xuất/cơ sở sản xuất đáp ứng tiêu chuẩn chất lượng ISO 13485 (còn hiệu lực đến thời điểm đóng thầu).",
+   "noi_dung": "ISO 13485 của nhà sản xuất còn hiệu lực đến thời điểm đóng thầu",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:222",
+   "quote": "- Bản cam kết của nhà thầu sẽ cung cấp tài liệu khi giao hàng bao gồm:",
+   "noi_dung": "Bản cam kết cung cấp tài liệu khi giao hàng",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:223",
+   "quote": "+ Có chứng thư kiểm định đối với “Trang thiết bị y tế là phương tiện đo hoặc thiết bị bức xạ”",
+   "noi_dung": "Chứng thư kiểm định nếu là phương tiện đo hoặc thiết bị bức xạ (nếu có)",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:224",
+   "quote": "+ Đối với hàng hóa nhập khẩu: Bản gốc hoặc bản sao công chứng Giấy chứng nhận xuất xứ (CO), Giấy chứng nhận chất lượng (CQ)",
+   "noi_dung": "Hàng nhập khẩu: CO, CQ bản gốc hoặc sao công chứng khi giao hàng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:224",
+   "quote": "vận đơn, phiếu đóng gói (packing list), Giấy phép nhập khẩu nếu hàng hóa là trang thiết bị y tế",
+   "noi_dung": "Hàng nhập khẩu: vận đơn, packing list, giấy phép nhập khẩu, tờ khai hải quan khi giao hàng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:225",
+   "quote": "+ Đối với hàng hóa sản xuất tại Việt Nam: Giấy chứng nhận chất lượng xuất xưởng",
+   "noi_dung": "Hàng sản xuất trong nước: chứng nhận chất lượng xuất xưởng, số đăng ký lưu hành",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:226",
+   "quote": "+ Đối với hàng hóa mua trong nước: Cung cấp Hóa đơn Giá trị gia tăng (GTGT).",
+   "noi_dung": "Hàng mua trong nước: hóa đơn GTGT",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:228",
+   "quote": "+ Nếu là bản sao phải có công chứng",
+   "noi_dung": "Tài liệu bản sao phải công chứng; tài liệu cấp trực tuyến có dấu xác nhận",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:229",
+   "quote": "+ Nếu sử dụng bằng tiếng nước ngoài phải có bản dịch sang tiếng Việt Nam",
+   "noi_dung": "Tài liệu tiếng nước ngoài phải có bản dịch tiếng Việt",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:231",
+   "quote": "Các file dữ liệu của hàng hóa đính kèm E-HSDT phải được phân chia riêng biệt theo folder như sau:",
+   "noi_dung": "Sắp file đính kèm E-HSDT theo cấu trúc folder quy định (Tính hợp lệ, Năng lực - kinh nghiệm, Kỹ thuật)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:233",
+   "quote": "- File Bảo đảm dự thầu + tài liệu chứng minh tính hợp lệ của người ký thư bảo lãnh.",
+   "noi_dung": "Folder 1: bảo đảm dự thầu + tài liệu hợp lệ của người ký thư bảo lãnh",
+   "nhom": "bao_dam_du_thau",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:235",
+   "quote": "- File 1. Báo cáo tài chính năm ___ (ví dụ: 2020)",
+   "noi_dung": "Folder 2: báo cáo tài chính các năm",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:238",
+   "quote": "- File 4. Xác nhận thực hiện nghĩa vụ thuế",
+   "noi_dung": "Folder 2: xác nhận thực hiện nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:239",
+   "quote": "- File 5. Bảng kê hợp đồng tương tự theo mã HS",
+   "noi_dung": "Folder 2: bảng kê hợp đồng tương tự theo mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:240",
+   "quote": "- File 6. Hợp đồng tương tự 1 (bao gồm hợp đồng, biên bản nghiệm thu/ thanh lý/ hóa đơn GTGT...)",
+   "noi_dung": "Folder 2: hợp đồng tương tự kèm nghiệm thu/thanh lý/hóa đơn",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:244",
+   "quote": "- File 1. Bảng danh mục hàng hóa dự thầu (File scan từ bản ký, đóng dấu)",
+   "noi_dung": "Folder 3: Bảng danh mục hàng hóa (scan có ký, đóng dấu)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:245",
+   "quote": "- File 2. Bảng danh mục hàng hóa dự thầu (File excel)",
+   "noi_dung": "Folder 3: Bảng danh mục hàng hóa (Excel)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:247",
+   "quote": "- File 1. Giấy ủy quyền",
+   "noi_dung": "Folder 3.x: giấy ủy quyền",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:248",
+   "quote": "- File 2. Bản kết quả phân loại TTBYT",
+   "noi_dung": "Folder 3.x: kết quả phân loại TTBYT",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:249",
+   "quote": "- File 3. Số lưu hành",
+   "noi_dung": "Folder 3.x: số lưu hành",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:250",
+   "quote": "- File 4. Chứng nhận chất lượng (bao gồm: ISO 13485, ISO 9001, CE...)",
+   "noi_dung": "Folder 3.x: chứng nhận chất lượng",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:251",
+   "quote": "- File 5. CFS",
+   "noi_dung": "Folder 3.x: CFS",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:252",
+   "quote": "- File 6. Tài liệu kỹ thuật",
+   "noi_dung": "Folder 3.x: tài liệu kỹ thuật (gốc + dịch, đặt tên theo bảng chào, đánh dấu dạ quang)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:257",
+   "quote": "- Bên Chủ đầu tư có quyền yêu cầu kiểm tra, thử nghiệm hàng hóa được cung cấp",
+   "noi_dung": "Chủ đầu tư được kiểm tra, thử nghiệm hàng hóa tại đơn vị sử dụng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:261",
+   "quote": "+ Chi phí tổ chức thực hiện: do nhà thầu chi trả.",
+   "noi_dung": "Chi phí kiểm tra, thử nghiệm do nhà thầu chi trả",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:262",
+   "quote": "Nhà thầu phải có trách nhiệm thay thế hoặc tiến hành những điều chỉnh cần thiết để đáp ứng đúng các yêu cầu về đặc tính kỹ thuật.",
+   "noi_dung": "Hàng không phù hợp: nhà thầu thay thế/điều chỉnh, chịu rủi ro và chi phí",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": []
+}
