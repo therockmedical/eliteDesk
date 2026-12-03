@@ -30,7 +30,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 0.9 | Schema v0.2 (SQLite + JSON Schema) | ✅ | `bid_core/schema.sql`, `references/hsmt_extract.schema.json`, `project-docs/schema/Schema-du-thao-v0.2.md`; thêm `loai_nguon` bằng chứng (PR #3) |
 | 0.10 | Golden set 3 HSMT | ⏳ | IB2600622367 người dùng duyệt 02/12/2026 (`project-docs/golden/IB2600622367-gan-nhan.xlsx`, bỏ hậu tố `-nhap`); cần thêm 2 HSMT gán nhãn. Giữ nguyên sheet `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` (chốt 02/12/2026) |
 | 0.11 | Khảo sát tải HSMT | ✅ | Không cần HAR: theo skill `tai-hsmt` của người dùng (kiểm chứng 01/12/2026), E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trình duyệt sau khi người dùng tự đăng nhập. Quy trình: `references/tai-hsmt.md` |
-| 0.12 | Baseline làm tay | ⏳ | Người dùng làm tay một HSMT máy chưa chạy, ghi thời gian. Đổi từ IB2600622133 sang gói khác (dự kiến IB2600617857) ngày 03/12/2026 vì người dùng đã xem kết quả máy của IB2600622133 |
+| 0.12 | Baseline làm tay | ✅ | Người dùng bỏ bước đo làm tay (03/12/2026). Baseline lấy theo ước lượng của người dùng: mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày |
 
 ## Giai đoạn 1a / 1b
 
@@ -54,12 +54,12 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 ## Chờ người dùng
 
 - Gán nhãn thêm 2 HSMT cho golden set (0.10).
-- Làm baseline tay một HSMT máy chưa chạy, dự kiến IB2600617857 (0.12). Đừng chạy trích yêu cầu trên gói này trước khi người dùng làm tay xong.
 - Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 03/12/2026: bỏ bước baseline làm tay (0.12); dùng ước lượng của người dùng 3–5 ngày/gói (đọc HSMT + làm HSDT) làm mốc so cho cổng giai đoạn 3. Không còn giữ HSMT nào chưa chạy máy.
 - 03/12/2026: người dùng chọn xem ngay kết quả máy của IB2600622133; baseline tay (0.12) chuyển sang gói khác, dự kiến IB2600617857.
 - 03/12/2026: chạy trích yêu cầu trên IB2600622133. Sửa lõi: nhận bảng chào đáp ứng không có "Mẫu số" (theo tiêu đề "BẢNG ... ĐÁP ỨNG"), mẫu xuất gộp yêu cầu nguyên tử cùng dòng HSMT, dòng TSKT mà LLM xếp "không phải yêu cầu" (tiêu đề nhóm) hạ từ ưu tiên cao xuống trung bình. Golden IB2600622367 không đổi.
 - 02/12/2026: người dùng duyệt golden IB2600622367; `TSKT_SO_SANH.xlsx` thêm sheet đầu `Can_xem` gom yêu cầu cần duyệt, cờ chặn/cần xem và khối chưa trích ưu tiên cao/trung bình; cột kiểm của code thu gọn, mọi sheet có bộ lọc.
