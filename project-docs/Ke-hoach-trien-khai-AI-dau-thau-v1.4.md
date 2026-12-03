@@ -49,7 +49,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [~] 0.7 Lỗi dữ liệu law-wiki (còn lỗi Điều 4 Luật)
 - [ ] 0.8 Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025
 - [x] 0.9 Schema (v0.2, phần trích yêu cầu lên v0.3)
-- [~] 0.10 Golden set 3 HSMT: **IB2600622367 đã duyệt** (1/3)
+- [~] 0.10 Golden set 3 HSMT: **IB2600622367 đã duyệt** (1/3); nháp IB2600622133, IB2600617857 chờ soát (03/12/2026)
 - [!] 0.10 Gán nhãn thêm 2 HSMT, trong đó 1 bộ gán nhãn độc lập (trước khi xem kết quả máy)
 - [x] 0.11 Cách tải E-HSMT (không cần HAR)
 - [-] 0.12 Baseline làm tay có bấm giờ (bỏ 03/12/2026; mốc: mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày)
@@ -62,7 +62,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [x] 1.4 Kiểm độ phủ tất định (IB2600622133: bắt 13 dòng LLM bỏ sót)
 - [x] 1.5 Nhận diện phương pháp đánh giá bằng code từ E-BDL, Mục 3, 4 Chương III (đúng 4/4 HSMT có sẵn; chấm điểm → "ngoài phạm vi")
 - [x] 1.6 Chuẩn hóa thông số, đơn vị (golden thông số sai 1/40); ranh giới mặt hàng Chương V PDF (IB2600617857: 73/73 mặt hàng)
-- [~] 1.8 Bảng đáp ứng nháp `TSKT_SO_SANH.xlsx` (có sheet `Can_xem`, cột giá trị chuẩn hóa) và mẫu đáp ứng của HSMT; còn kiểm giới hạn 30% "chấp nhận được" (ngưỡng % đã đọc được ở 1.5)
+- [x] 1.8 Bảng đáp ứng nháp `TSKT_SO_SANH.xlsx` (có sheet `Can_xem`, cột giá trị chuẩn hóa), mẫu đáp ứng của HSMT, kiểm giới hạn "chấp nhận được" (`bid kiem-chap-nhan`)
 
 **Giai đoạn 1b: hoàn thiện (25/01 – 21/02/2027)**
 
@@ -139,7 +139,7 @@ Ký hiệu trạng thái: ✅ xong · 🔄 đang làm · ⏳ chờ bạn · ⬜ 
 | 0.7 | Lỗi dữ liệu law-wiki: xử lý trong lớp tra luật của eliteDesk (không sửa law-wiki) | 0.5 | Xử lý trong `bid_core/law/` | Cả 3 lỗi được xử lý hoặc ghi rõ | 🔄 còn lỗi (1) Điều 4 Luật |
 | 0.8 | Nguyên văn NĐ 98/2021 và văn bản sửa (NĐ 07/2023, NĐ 04/2025), TT 14/2023/TT-BYT, Luật 91/2025 | — | Nguồn chuyên ngành, đọc như law-wiki | Điều 4, 21 NĐ 98 và điều khoản công khai giá có nguyên văn và trạng thái | ⬜ |
 | 0.9 | Schema v0.2 theo quy chuẩn bóc tách (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình, `loai_nguon` bằng chứng) | — | `bid_core/schema.sql`, `references/hsmt_extract.schema.json` | Bạn duyệt schema | ✅ |
-| 0.10 | Golden set ban đầu: 3 HSMT thật, đa dạng (khác nhóm thiết bị, có giá đánh giá); sheet gán nhãn giữ nguyên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` | 0.9 | `eval/golden/` | Mỗi HSMT có danh sách yêu cầu bắt buộc đã duyệt | 🔄 IB2600622367 đã duyệt (02/12/2026); cần 2 HSMT nữa ⏳ |
+| 0.10 | Golden set ban đầu: 3 HSMT thật, đa dạng (khác nhóm thiết bị, có giá đánh giá); sheet gán nhãn giữ nguyên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` | 0.9 | `eval/golden/` | Mỗi HSMT có danh sách yêu cầu bắt buộc đã duyệt | 🔄 IB2600622367 đã duyệt (02/12/2026); nháp IB2600622133, IB2600617857 chờ soát; chưa có bộ gán nhãn độc lập ⏳ |
 | 0.11 | Khảo sát tải HSMT | — | `references/tai-hsmt.md` | Biết đường tải | ✅ không cần HAR: E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trang công khai |
 | 0.12 | ~~Baseline làm tay có bấm giờ~~ | — | — | — | ⏸ bỏ (03/12/2026). Mốc cho cổng giai đoạn 3: mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày |
 
@@ -155,7 +155,7 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | 1.4 | Kiểm độ phủ tất định: câu có từ khóa bắt buộc hoặc toán tử số mà chưa gắn yêu cầu nào → hàng đợi duyệt; dùng các dòng TSKT do regex của parser bóc ra làm lưới đối chiếu | 1.2 | Trên golden set không yêu cầu bắt buộc nào lọt qua cả LLM lẫn bước này | ✅ (golden IB2600622367) |
 | 1.5 | Nhận diện hình thức, phương thức, phương pháp giá và cách đánh giá kỹ thuật; **MVP chỉ xử lý kỹ thuật đạt/không đạt**, HSMT chấm điểm thì báo "ngoài phạm vi" | 1.2 | Đúng trên 3/3 HSMT golden | ✅ tất định (không cần LLM): đọc dòng E-BDL do Hệ thống sinh + Mục 3, 4 Chương III, có `block_id` + `quote`, nguồn lệch nhau → `needs_review`; đúng golden IB2600622367 và 3 HSMT còn lại (kiểm tay) |
 | 1.6 | Trích bảng cấu hình và thông số `{tham số, toán tử, giá trị, đơn vị, điều kiện đo, loại tiêu chí}`; chuẩn hóa đơn vị (bảng đơn vị y tế riêng, không dùng `pint`); ranh giới mặt hàng Chương V PDF, một dòng hai thông số, toán tử cho danh sách | 1.2 | Dòng thông số trích sai ≤ 5% | ✅ golden IB2600622367 sai 1/40 (2,5%), prompt `trich-yeu-cau/v2`; IB2600617857 tách 73/73 mặt hàng |
-| 1.8 | Bảng đáp ứng nháp: HSMT có mẫu thì xuất đúng mẫu; không có thì `TSKT_SO_SANH.xlsx` theo quy chuẩn; kiểm giới hạn 30% "chấp nhận được" | 1.5, 1.6 | Bạn dùng được bảng mà không phải nhập lại yêu cầu | 🔄 `TSKT_SO_SANH.xlsx` + sheet `Can_xem`, mẫu đáp ứng của HSMT; chưa kiểm giới hạn 30% |
+| 1.8 | Bảng đáp ứng nháp: HSMT có mẫu thì xuất đúng mẫu; không có thì `TSKT_SO_SANH.xlsx` theo quy chuẩn; kiểm giới hạn 30% "chấp nhận được" | 1.5, 1.6 | Bạn dùng được bảng mà không phải nhập lại yêu cầu | ✅ `TSKT_SO_SANH.xlsx` + sheet `Can_xem`, mẫu đáp ứng của HSMT, `bid kiem-chap-nhan` |
 
 ## Giai đoạn 1b: hoàn thiện giai đoạn 1 (T9–T12)
 

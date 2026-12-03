@@ -19,7 +19,7 @@ mcp = FastMCP("sidecar-doc")
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
     return {"version": __version__, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "law_get_article", "law_check_status", "law_verify_quote", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "law_get_article", "law_check_status", "law_verify_quote", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -97,6 +97,16 @@ def hsmt_extract_check(pkg_dir: str) -> dict:
     from bid_core import extract
 
     return extract.check(pkg_dir)
+
+
+@mcp.tool()
+def hsmt_kiem_chap_nhan(pkg_dir: str, file: str = "") -> dict:
+    """Đọc cột "Đánh giá" của TSKT_SO_SANH.xlsx đã điền: đếm "Chấp nhận được" theo (phần, nhóm yêu cầu), so với
+    ngưỡng % đọc từ HSMT (thường 30%), báo nhóm vượt ngưỡng và dòng "Chấp nhận được" đặt trên tiêu chí cơ bản. Là cờ
+    cho người duyệt, không phải kết luận của tổ chuyên gia."""
+    from bid_core.extract.chap_nhan import kiem
+
+    return kiem(pkg_dir, file or None)
 
 
 @mcp.tool()
