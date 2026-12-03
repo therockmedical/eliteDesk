@@ -1,0 +1,428 @@
+{
+ "ma_tbmt": "IB2600622133",
+ "lo": "06_e_dkct__1",
+ "phien_ban_prompt": "trich-yeu-cau/v1",
+ "model": "dung-lai-tu-xlsx",
+ "khoi_da_doc": [
+  "WF:130.1",
+  "WF:130.2",
+  "WF:130.3",
+  "WF:130.4",
+  "WF:130.5",
+  "WF:130.6",
+  "WF:130.7",
+  "WF:130.8",
+  "WF:130.9",
+  "WF:130.10",
+  "WF:131.1",
+  "WF:131.2",
+  "WF:131.3",
+  "WF:131.4",
+  "WF:131.5",
+  "WF:131.6",
+  "WF:131.7",
+  "WF:131.8",
+  "WF:131.9",
+  "WF:131.10",
+  "WF:131.11",
+  "WF:131.12",
+  "WF:131.13",
+  "WF:131.14",
+  "WF:131.15",
+  "WF:131.16",
+  "WF:131.17",
+  "WF:131.18",
+  "WF:132.1",
+  "WF:132.2",
+  "WF:132.3",
+  "WF:132.4",
+  "WF:132.5",
+  "WF:132.6",
+  "WF:132.7",
+  "WF:132.8",
+  "WF:132.9",
+  "WF:132.10",
+  "WF:132.11",
+  "WF:132.12",
+  "WF:132.13",
+  "WF:132.14",
+  "WF:133.1",
+  "WF:133.2",
+  "WF:133.3",
+  "WF:133.4",
+  "WF:133.5",
+  "WF:133.6",
+  "WF:133.7",
+  "WF:133.8",
+  "WF:133.9",
+  "WF:133.10",
+  "WF:133.11",
+  "WF:134.1",
+  "WF:134.2",
+  "WF:134.3",
+  "WF:134.4",
+  "WF:134.5",
+  "WF:134.6",
+  "WF:134.7",
+  "WF:134.8",
+  "WF:134.9",
+  "WF:134.10",
+  "WF:134.11",
+  "WF:134.12",
+  "WF:134.13",
+  "WF:134.14",
+  "WF:134.15",
+  "WF:135.1",
+  "WF:135.2",
+  "WF:135.3",
+  "WF:135.4",
+  "WF:135.5",
+  "WF:135.6",
+  "WF:135.7",
+  "WF:135.8",
+  "WF:135.9",
+  "WF:135.10",
+  "WF:135.11",
+  "WF:135.12",
+  "WF:135.13",
+  "WF:135.14",
+  "WF:135.15",
+  "WF:135.16",
+  "WF:135.17",
+  "WF:135.18",
+  "WF:136.1",
+  "WF:136.2",
+  "WF:136.3",
+  "WF:136.4",
+  "WF:136.5",
+  "WF:136.6",
+  "WF:136.7",
+  "WF:136.8",
+  "WF:136.9",
+  "WF:136.10",
+  "WF:136.11",
+  "WF:136.12"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "WF:132.4",
+   "quote": "Giá trị bảo đảm thực hiện hợp đồng: 3 % giá hợp đồng",
+   "noi_dung": "Bảo đảm thực hiện hợp đồng 3% giá hợp đồng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:132.4",
+   "quote": "Bảo đảm thực hiện hợp đồng có hiệu lực kể từ ngày hợp đồng có hiệu lực cho đến: khi toàn bộ hàng hóa được bàn giao",
+   "noi_dung": "Hiệu lực bảo đảm thực hiện hợp đồng đến khi bàn giao, nghiệm thu và chuyển sang bảo hành",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:132.6",
+   "quote": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng: Trong vòng 30 ngày kể từ ngày bàn giao đưa vào sử dụng.",
+   "noi_dung": "Hoàn trả bảo đảm thực hiện hợp đồng trong 30 ngày kể từ bàn giao",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:132.10",
+   "quote": "Thời gian để tiến hành hòa giải: 30 ngày kể từ ngày phát sinh tranh chấp",
+   "noi_dung": "Hòa giải tranh chấp trong 30 ngày; giải quyết tranh chấp 60 ngày",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:132.11",
+   "quote": "bất cứ bên nào cũng đều có thể yêu cầu đưa việc tranh chấp ra giải quyết tại Tòa án nhân dân có thẩm quyền",
+   "noi_dung": "Không hòa giải được thì đưa tranh chấp ra Tòa án; quyết định của Tòa án là cuối cùng",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:132.12",
+   "quote": "nhà thầu vẫn phải chịu trách nhiệm thực hiện hợp đồng theo đúng tiến độ",
+   "noi_dung": "Trong thời gian chờ Tòa án phân xử, nhà thầu vẫn thực hiện hợp đồng đúng tiến độ",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:132.13",
+   "quote": "+ Quyết định của Toà án là quyết định cuối cùng ràng buộc các bên phải thực hiện.",
+   "noi_dung": "Quyết định của Tòa án ràng buộc các bên",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.1",
+   "quote": "Bản gốc hoặc bản sao công chứng Giấy chứng nhận kết quả kiểm định đối với các thiết bị thuộc diện phải kiểm định theo quy định. Chi phí kiểm định do nhà thầu chi trả.",
+   "noi_dung": "Giấy chứng nhận kết quả kiểm định (nếu thuộc diện phải kiểm định), chi phí do nhà thầu chịu",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.2",
+   "quote": "(ii) Đối với hàng hóa nhập khẩu: Bản gốc hoặc bản sao công chứng Giấy chứng nhận xuất xứ (CO), Giấy chứng nhận chất lượng (CQ)",
+   "noi_dung": "Hàng nhập khẩu: CO, CQ bản gốc hoặc sao công chứng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.2",
+   "quote": "Bản sao tờ khai hải quan, vận đơn, packing list, số lưu hành",
+   "noi_dung": "Hàng nhập khẩu: tờ khai hải quan, vận đơn, packing list, số lưu hành",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.3",
+   "quote": "(iii) Đối với hàng hóa sản xuất tại Việt Nam: Giấy chứng nhận chất lượng xuất xưởng hoặc tương đương",
+   "noi_dung": "Hàng sản xuất trong nước: chứng nhận chất lượng xuất xưởng, số lưu hành",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.4",
+   "quote": "Chứng thư giám định về số lượng, chất lượng, tính mới, đồng bộ, chủng loại",
+   "noi_dung": "Chứng thư giám định khi bàn giao nếu chủ đầu tư yêu cầu; đơn vị do chủ đầu tư chỉ định, nhà thầu trả phí",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.5",
+   "quote": "- Hóa đơn GTGT: Chủ đầu tư phải nhận được các hóa đơn và chứng từ nêu trên trước khi hàng hóa đến địa điểm quy định",
+   "noi_dung": "Hóa đơn GTGT và chứng từ phải đến chủ đầu tư trước khi hàng đến địa điểm quy định",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.6",
+   "quote": "Chủ đầu tư phải nhận được các tài liệu chứng từ nói trên trước khi hàng hóa được nghiệm thu",
+   "noi_dung": "Nộp đủ hóa đơn, chứng từ trước khi hàng đến/nghiệm thu, nếu không nhà thầu chịu chi phí phát sinh",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.7",
+   "quote": "Chủ đầu tư phải nhận được các hóa đơn và chứng từ nêu trên trước khi hàng hóa đến địa điểm quy định",
+   "noi_dung": "Nhắc lại: hóa đơn, chứng từ phải đến trước khi hàng đến địa điểm quy định",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:133.9",
+   "quote": "Loại hợp đồng: Trọn gói",
+   "noi_dung": "Hợp đồng trọn gói",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:133.11",
+   "quote": "Giá hợp đồng: Cố định",
+   "noi_dung": "Giá hợp đồng cố định",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:134.2",
+   "quote": "Điều chỉnh thuế: Không được phép",
+   "noi_dung": "Không điều chỉnh thuế",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:134.4",
+   "quote": "Tạm ứng: 30% giá trị hợp đồng trong vòng 07 ngày kể từ ngày nhận được Bảo lãnh tạm ứng.",
+   "noi_dung": "Tạm ứng 30% trong 07 ngày sau khi nhận bảo lãnh tạm ứng",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:134.9",
+   "quote": "+ Lần 1: Chủ đầu tư thanh toán cho Nhà thầu 90% giá trị Hợp đồng",
+   "noi_dung": "Thanh toán lần 1: 90% giá trị hợp đồng khi thiết bị về đến chân công trình",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:134.10",
+   "quote": "nhà thầu nộp 01 Bảo lãnh bảo hành thiết bị có giá trị bằng 3% tổng giá trị hợp đồng",
+   "noi_dung": "Nộp bảo lãnh bảo hành 3% giá trị hợp đồng để thanh toán lần 2",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:134.14",
+   "quote": "Nhà thầu phải đóng gói, vận chuyển hàng hóa đảm bảo yêu cầu về đóng gói và bảo quản của nhà sản xuất",
+   "noi_dung": "Đóng gói, vận chuyển theo yêu cầu của nhà sản xuất",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:135.4",
+   "quote": "Việc vận chuyển hàng hóa đến địa điểm dự án, bao gồm cả bảo hiểm và lưu kho theo quy định trong hợp đồng, do Nhà thầu thực hiện",
+   "noi_dung": "Nhà thầu vận chuyển, bảo hiểm, lưu kho đến địa điểm dự án; chi phí tính trong giá hợp đồng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:135.8",
+   "quote": "a) Thực hiện việc lắp đặt và giám sát việc lắp đặt tại hiện trường, chạy thử các máy móc, thiết bị đã cung cấp;",
+   "noi_dung": "Lắp đặt, giám sát lắp đặt, chạy thử tại hiện trường",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:135.9",
+   "quote": "b) Cung cấp các dụng cụ cần thiết để lắp ráp, bảo dưỡng máy móc, thiết bị được cung cấp;",
+   "noi_dung": "Cung cấp dụng cụ lắp ráp, bảo dưỡng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:135.10",
+   "quote": "c) Cung cấp các tài liệu chỉ dẫn chi tiết về vận hành và bảo dưỡng cho mỗi loại thiết bị được cung cấp;",
+   "noi_dung": "Cung cấp tài liệu chỉ dẫn vận hành, bảo dưỡng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:135.11",
+   "quote": "d) Thực hiện hoặc giám sát việc bảo dưỡng, sửa chữa các máy móc, thiết bị đã cung cấp;",
+   "noi_dung": "Thực hiện/giám sát bảo dưỡng, sửa chữa",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:135.12",
+   "quote": "đ) Đào tạo nhân sự cho chủ đầu tư về việc lắp đặt, chạy thử, vận hành, bảo dưỡng, sửa chữa các máy móc, thiết bị được cung cấp;",
+   "noi_dung": "Đào tạo nhân sự chủ đầu tư về lắp đặt, vận hành, bảo dưỡng, sửa chữa",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:135.14",
+   "quote": "Kiểm tra, thử nghiệm hàng hóa: Nhà thầu phải tiến hành kiểm tra, thử nghiệm thiết bị và cấp các giấy chứng nhận (nếu có)",
+   "noi_dung": "Nhà thầu kiểm tra, thử nghiệm thiết bị tại địa điểm lắp đặt và cấp giấy chứng nhận (nếu có)",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:136.2",
+   "quote": "nếu Nhà thầu không thể giao hàng hay cung cấp các dịch vụ liên quan theo đúng thời hạn đã nêu trong hợp đồng thì Chủ đầu tư có thể khấu trừ vào giá hợp đồng một khoản tiền phạt",
+   "noi_dung": "Chậm giao hàng/dịch vụ (trừ bất khả kháng) bị khấu trừ tiền phạt vào giá hợp đồng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:136.3",
+   "quote": "0.5%/ tuần cho đến khi nội dung công việc đó được thực hiện. Chủ đầu tư sẽ khấu trừ đến 8%.",
+   "noi_dung": "Phạt chậm giao hàng 0,5%/tuần, tối đa 8%",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:136.5",
+   "quote": "- Bồi thường thiệt hại trên cơ sở toàn bộ thiệt hại thực tế;",
+   "noi_dung": "Bồi thường toàn bộ thiệt hại thực tế",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:136.7",
+   "quote": "Thời hạn bảo hành là: ≥ 365 ngày (12 tháng)",
+   "noi_dung": "Bảo hành ≥ 365 ngày (12 tháng) tại Sư đoàn 320",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "365",
+     "don_vi": "ngày",
+     "quote": "Thời hạn bảo hành là: ≥ 365 ngày (12 tháng)"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:136.10",
+   "quote": "+ Đơn vị cung cấp phải có mặt khắc phục sự cố sau 24 giờ.",
+   "noi_dung": "Có mặt khắc phục sự cố sau 24 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian có mặt khắc phục sự cố",
+     "toan_tu": "<=",
+     "gia_tri": "24",
+     "don_vi": "giờ",
+     "quote": "+ Đơn vị cung cấp phải có mặt khắc phục sự cố sau 24 giờ."
+    }
+   ]
+  },
+  {
+   "block_id": "WF:136.11",
+   "quote": "+ Nếu sau 48 giờ không giải quyết được sự cố thì thời gian máy ngừng hoạt động sẽ được tính bù vào thời gian bảo hành.",
+   "noi_dung": "Sau 48 giờ chưa khắc phục thì thời gian ngừng máy được bù vào bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:136.12",
+   "quote": "Chủ đầu tư thanh toán cho Nhà thầu 0% giá trị giảm giá hợp đồng",
+   "noi_dung": "Giải pháp tiết kiệm chi phí được chấp thuận: thanh toán 0% giá trị giảm",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": []
+}

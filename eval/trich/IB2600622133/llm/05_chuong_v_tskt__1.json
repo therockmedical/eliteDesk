@@ -1,0 +1,1438 @@
+{
+ "ma_tbmt": "IB2600622133",
+ "lo": "05_chuong_v_tskt__1",
+ "phien_ban_prompt": "trich-yeu-cau/v1",
+ "model": "dung-lai-tu-xlsx",
+ "khoi_da_doc": [
+  "CV:17",
+  "CV:18",
+  "CV:19",
+  "CV:20",
+  "CV:21",
+  "CV:22",
+  "CV:23",
+  "CV:24",
+  "CV:25",
+  "CV:26",
+  "CV:27",
+  "CV:28",
+  "CV:29",
+  "CV:30",
+  "CV:31",
+  "CV:32",
+  "CV:33",
+  "CV:34",
+  "CV:35",
+  "CV:36",
+  "CV:37",
+  "CV:38",
+  "CV:39",
+  "CV:40",
+  "CV:41",
+  "CV:42",
+  "CV:43",
+  "CV:44",
+  "CV:45",
+  "CV:46",
+  "CV:47",
+  "CV:48",
+  "CV:49",
+  "CV:50",
+  "CV:51",
+  "CV:52",
+  "CV:53",
+  "CV:54",
+  "CV:55",
+  "CV:56",
+  "CV:57",
+  "CV:58",
+  "CV:59",
+  "CV:60",
+  "CV:61",
+  "CV:62",
+  "CV:63",
+  "CV:64",
+  "CV:65",
+  "CV:66",
+  "CV:67",
+  "CV:68",
+  "CV:69",
+  "CV:70",
+  "CV:71",
+  "CV:72",
+  "CV:73",
+  "CV:74",
+  "CV:75",
+  "CV:76",
+  "CV:77",
+  "CV:78",
+  "CV:79",
+  "CV:80",
+  "CV:81",
+  "CV:82",
+  "CV:83",
+  "CV:84",
+  "CV:85",
+  "CV:86",
+  "CV:87",
+  "CV:88",
+  "CV:89",
+  "CV:90",
+  "CV:91",
+  "CV:92",
+  "CV:93",
+  "CV:94",
+  "CV:95",
+  "CV:96",
+  "CV:97",
+  "CV:98",
+  "CV:99",
+  "CV:100",
+  "CV:101",
+  "CV:102",
+  "CV:103",
+  "CV:104",
+  "CV:105",
+  "CV:106",
+  "CV:107",
+  "CV:110",
+  "CV:111",
+  "CV:112",
+  "CV:113",
+  "CV:114",
+  "CV:115",
+  "CV:116",
+  "CV:117",
+  "CV:118",
+  "CV:119",
+  "CV:120",
+  "CV:121",
+  "CV:122",
+  "CV:123",
+  "CV:124"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:21",
+   "quote": "- Số lượng: 01 Bộ",
+   "noi_dung": "Số lượng 01 bộ",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": "=",
+     "gia_tri": "01",
+     "don_vi": "Bộ",
+     "quote": "- Số lượng: 01 Bộ",
+     "bo_phan": "Yêu cầu chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:22",
+   "quote": "- Máy mới 100%, Năm sản xuất: 2026 trở về sau",
+   "noi_dung": "Máy mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng máy",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%",
+     "don_vi": null,
+     "quote": "- Máy mới 100%, Năm sản xuất: 2026 trở về sau",
+     "bo_phan": "Yêu cầu chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:22",
+   "quote": "- Máy mới 100%, Năm sản xuất: 2026 trở về sau",
+   "noi_dung": "Năm sản xuất từ 2026 trở về sau",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "- Máy mới 100%, Năm sản xuất: 2026 trở về sau",
+     "bo_phan": "Yêu cầu chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:23",
+   "quote": "- Xuất xứ máy chính: các nước thuộc nhóm G20",
+   "noi_dung": "Xuất xứ máy chính thuộc nhóm nước G20",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước thuộc nhóm G20",
+     "don_vi": null,
+     "quote": "- Xuất xứ máy chính: các nước thuộc nhóm G20",
+     "bo_phan": "Yêu cầu chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:24",
+   "quote": "- Nguồn điện sử dụng: Phù hợp mạng lưới điện của Việt Nam",
+   "noi_dung": "Nguồn điện phù hợp lưới điện Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn điện",
+     "toan_tu": "co",
+     "gia_tri": "Phù hợp mạng lưới điện của Việt Nam",
+     "don_vi": null,
+     "quote": "- Nguồn điện sử dụng: Phù hợp mạng lưới điện của Việt Nam",
+     "bo_phan": "Yêu cầu chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:25",
+   "quote": "Sản phẩm phải có Số lưu hành tại Việt Nam Hoặc Giấy tiếp nhận hồ sơ cấp số lưu hành",
+   "noi_dung": "Có số lưu hành tại Việt Nam hoặc giấy tiếp nhận hồ sơ cấp số lưu hành",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số lưu hành / giấy tiếp nhận hồ sơ cấp số lưu hành",
+     "toan_tu": "co",
+     "gia_tri": "Số lưu hành tại Việt Nam Hoặc Giấy tiếp nhận hồ sơ cấp số lưu hành",
+     "don_vi": null,
+     "quote": "Sản phẩm phải có Số lưu hành tại Việt Nam Hoặc Giấy tiếp nhận hồ sơ cấp số lưu hành",
+     "bo_phan": "Tiêu chuẩn chất lượng"
+    }
+   ],
+   "nhom_phu": "Tiêu chuẩn chất lượng"
+  },
+  {
+   "block_id": "CV:25",
+   "quote": "CFS - Lưu hành tự do tại nước sản xuất",
+   "noi_dung": "Kèm CFS (lưu hành tự do tại nước sản xuất)",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:25",
+   "quote": "ISO 13485",
+   "noi_dung": "Kèm ISO 13485",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:25",
+   "quote": "Giấy ủy quyền của Chủ sở hữu TTBYT cho cơ sở thực hiện đăng ký lưu hành",
+   "noi_dung": "Kèm giấy ủy quyền của chủ sở hữu TTBYT cho cơ sở đăng ký lưu hành",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:25",
+   "quote": "Cam kết cung cấp số lưu hành trước khi bàn giao hàng",
+   "noi_dung": "Cam kết cung cấp số lưu hành trước khi bàn giao",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:27",
+   "quote": "+ Nhiệt độ tối đa: ≥ 30ºC",
+   "noi_dung": "Nhiệt độ làm việc tối đa ≥ 30 ºC",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "30",
+     "don_vi": "ºC",
+     "quote": "+ Nhiệt độ tối đa: ≥ 30ºC",
+     "bo_phan": "Môi trường làm việc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:28",
+   "quote": "+ Độ ẩm tối đa (không ngưng tụ): ≥ 75%",
+   "noi_dung": "Độ ẩm tối đa (không ngưng tụ) ≥ 75%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "75",
+     "don_vi": "%",
+     "quote": "+ Độ ẩm tối đa (không ngưng tụ): ≥ 75%",
+     "bo_phan": "Môi trường làm việc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:31",
+   "quote": "- Máy chính dạng xách tay: 01 máy",
+   "noi_dung": "Máy chính dạng xách tay: 01 máy",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính dạng xách tay (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "máy",
+     "quote": "- Máy chính dạng xách tay: 01 máy",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:32",
+   "quote": "- Đầu dò Convex đa tần: 01 cái",
+   "noi_dung": "Đầu dò Convex đa tần: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò Convex đa tần (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "- Đầu dò Convex đa tần: 01 cái",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:33",
+   "quote": "- Đầu dò Linear đa tần: 01 cái",
+   "noi_dung": "Đầu dò Linear đa tần: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò Linear đa tần (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "- Đầu dò Linear đa tần: 01 cái",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:34",
+   "quote": "- Vali đựng máy: 01 chiếc",
+   "noi_dung": "Vali đựng máy: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vali đựng máy (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "- Vali đựng máy: 01 chiếc",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:35",
+   "quote": "- Máy in nhiệt đen trắng kèm 01 cuộn giấy in: 01 chiếc",
+   "noi_dung": "Máy in nhiệt đen trắng kèm 01 cuộn giấy: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Máy in nhiệt đen trắng kèm 01 cuộn giấy (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "- Máy in nhiệt đen trắng kèm 01 cuộn giấy in: 01 chiếc",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:36",
+   "quote": "- Hướng dẫn sử dụng tiếng Việt + tiếng Anh: 01 bộ",
+   "noi_dung": "Hướng dẫn sử dụng tiếng Việt + tiếng Anh: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hướng dẫn sử dụng tiếng Việt + tiếng Anh (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Hướng dẫn sử dụng tiếng Việt + tiếng Anh: 01 bộ",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:39",
+   "quote": "Ứng dụng: máy siêu âm xách tay dùng cho thăm khám mạch máu, bụng, sản khoa, tim, bộ phận nhỏ, phụ khoa",
+   "noi_dung": "Ứng dụng thăm khám mạch máu, bụng, sản khoa, tim, bộ phận nhỏ, phụ khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ứng dụng thăm khám mạch máu, bụng, sản khoa, tim, bộ phận nhỏ, phụ khoa",
+     "toan_tu": "co",
+     "gia_tri": "Ứng dụng: máy siêu âm xách tay dùng cho thăm khám mạch máu, bụng, sản khoa, tim, bộ phận nhỏ, phụ khoa",
+     "don_vi": null,
+     "quote": "Ứng dụng: máy siêu âm xách tay dùng cho thăm khám mạch máu, bụng, sản khoa, tim, bộ phận nhỏ, phụ khoa",
+     "bo_phan": "Ứng dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:41",
+   "quote": "Thiết kế dạng laptop",
+   "noi_dung": "Thiết kế dạng laptop",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thiết kế dạng laptop",
+     "toan_tu": "co",
+     "gia_tri": "Thiết kế dạng laptop",
+     "don_vi": null,
+     "quote": "Thiết kế dạng laptop",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:41",
+   "quote": "Có 01 cổng đầu dò hoạt động trên máy chính",
+   "noi_dung": "01 cổng đầu dò hoạt động trên máy chính",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số cổng đầu dò hoạt động",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cổng",
+     "quote": "Có 01 cổng đầu dò hoạt động trên máy chính",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:42",
+   "quote": "- Độ sâu hiển thị ảnh lên đến ≥ 30cm (phụ thuộc đầu dò)",
+   "noi_dung": "Độ sâu hiển thị ≥ 30 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ sâu hiển thị ảnh",
+     "toan_tu": ">=",
+     "gia_tri": "30",
+     "don_vi": "cm",
+     "quote": "- Độ sâu hiển thị ảnh lên đến ≥ 30cm (phụ thuộc đầu dò)",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:43",
+   "quote": "- Tốc độ khung hình: tối đa ≥ 1700 khung hình/giây phụ thuộc đầu dò hoặc ≥ 2200 khung hình 2D",
+   "noi_dung": "Tốc độ khung hình tối đa ≥ 1700 khung hình/giây hoặc ≥ 2200 khung hình 2D",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ khung hình tối đa",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "≥ 1700 khung hình/giây phụ thuộc đầu dò hoặc ≥ 2200 khung hình 2D",
+     "don_vi": "khung hình/giây",
+     "quote": "- Tốc độ khung hình: tối đa ≥ 1700 khung hình/giây phụ thuộc đầu dò hoặc ≥ 2200 khung hình 2D",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:44",
+   "quote": "- Số kênh xử lý hệ thống: ≥ 4.700.000 kênh",
+   "noi_dung": "Số kênh xử lý ≥ 4.700.000 kênh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số kênh xử lý hệ thống",
+     "toan_tu": ">=",
+     "gia_tri": "4.700.000",
+     "don_vi": "kênh",
+     "quote": "- Số kênh xử lý hệ thống: ≥ 4.700.000 kênh",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:45",
+   "quote": "- Dải động: ≥ 265 dB",
+   "noi_dung": "Dải động ≥ 265 dB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dải động",
+     "toan_tu": ">=",
+     "gia_tri": "265",
+     "don_vi": "dB",
+     "quote": "- Dải động: ≥ 265 dB",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:46",
+   "quote": "- Hỗ trợ tần số thăm khám tối đa lên đến ≥ 18 MHz phụ thuộc đầu dò",
+   "noi_dung": "Tần số thăm khám tối đa ≥ 18 MHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tần số thăm khám tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "18",
+     "don_vi": "MHz",
+     "quote": "- Hỗ trợ tần số thăm khám tối đa lên đến ≥ 18 MHz phụ thuộc đầu dò",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:47",
+   "quote": "- Có kỹ thuật phát và thu nhận chùm tia siêu âm từ nhiều hướng (hình ảnh phức hợp không gian)",
+   "noi_dung": "Có hình ảnh phức hợp không gian",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Có hình ảnh phức hợp không gian",
+     "toan_tu": "co",
+     "gia_tri": "Có kỹ thuật phát và thu nhận chùm tia siêu âm từ nhiều hướng (hình ảnh phức hợp không gian)",
+     "don_vi": null,
+     "quote": "- Có kỹ thuật phát và thu nhận chùm tia siêu âm từ nhiều hướng (hình ảnh phức hợp không gian)",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:48",
+   "quote": "- Có giảm nhiễu, tăng cường độ mịn và chất lượng hình ảnh siêu âm",
+   "noi_dung": "Có giảm nhiễu, tăng cường chất lượng ảnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Có giảm nhiễu, tăng cường chất lượng ảnh",
+     "toan_tu": "co",
+     "gia_tri": "Có giảm nhiễu, tăng cường độ mịn và chất lượng hình ảnh siêu âm",
+     "don_vi": null,
+     "quote": "- Có giảm nhiễu, tăng cường độ mịn và chất lượng hình ảnh siêu âm",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:49",
+   "quote": "- Có tính năng tự động tối ưu hóa hình ảnh",
+   "noi_dung": "Có tự động tối ưu hóa hình ảnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Có tự động tối ưu hóa hình ảnh",
+     "toan_tu": "co",
+     "gia_tri": "Có tính năng tự động tối ưu hóa hình ảnh",
+     "don_vi": null,
+     "quote": "- Có tính năng tự động tối ưu hóa hình ảnh",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:51",
+   "quote": "Màn hình hiển thị: ≥15.6 inchs",
+   "noi_dung": "Màn hình ≥ 15.6 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước màn hình",
+     "toan_tu": ">=",
+     "gia_tri": "15.6",
+     "don_vi": "inchs",
+     "quote": "Màn hình hiển thị: ≥15.6 inchs",
+     "bo_phan": "Màn hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:51",
+   "quote": "độ phân giải: ≥ 1920 x 1080 điểm ảnh",
+   "noi_dung": "Độ phân giải màn hình ≥ 1920 x 1080",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải màn hình",
+     "toan_tu": ">=",
+     "gia_tri": "1920 x 1080",
+     "don_vi": "điểm ảnh",
+     "quote": "độ phân giải: ≥ 1920 x 1080 điểm ảnh",
+     "bo_phan": "Màn hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "- Đầu dò Convex",
+   "noi_dung": "Hỗ trợ Đầu dò Convex",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hỗ trợ Đầu dò Convex",
+     "toan_tu": "co",
+     "gia_tri": "Đầu dò Convex",
+     "don_vi": null,
+     "quote": "- Đầu dò Convex",
+     "bo_phan": "Kiểu đầu dò hỗ trợ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:54",
+   "quote": "- Đầu dò Sector",
+   "noi_dung": "Hỗ trợ Đầu dò Sector",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hỗ trợ Đầu dò Sector",
+     "toan_tu": "co",
+     "gia_tri": "Đầu dò Sector",
+     "don_vi": null,
+     "quote": "- Đầu dò Sector",
+     "bo_phan": "Kiểu đầu dò hỗ trợ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:55",
+   "quote": "- Đầu dò Linear",
+   "noi_dung": "Hỗ trợ Đầu dò Linear",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hỗ trợ Đầu dò Linear",
+     "toan_tu": "co",
+     "gia_tri": "Đầu dò Linear",
+     "don_vi": null,
+     "quote": "- Đầu dò Linear",
+     "bo_phan": "Kiểu đầu dò hỗ trợ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:56",
+   "quote": "- Đầu dò 4D hoặc đầu dò ma trận",
+   "noi_dung": "Hỗ trợ Đầu dò 4D hoặc đầu dò ma trận",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hỗ trợ Đầu dò 4D hoặc đầu dò ma trận",
+     "toan_tu": "co",
+     "gia_tri": "Đầu dò 4D hoặc đầu dò ma trận",
+     "don_vi": null,
+     "quote": "- Đầu dò 4D hoặc đầu dò ma trận",
+     "bo_phan": "Kiểu đầu dò hỗ trợ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "- Chế độ B-Mode (2D)",
+   "noi_dung": "Có Chế độ B-Mode (2D)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ Chế độ B-Mode (2D)",
+     "toan_tu": "co",
+     "gia_tri": "Chế độ B-Mode (2D)",
+     "don_vi": null,
+     "quote": "- Chế độ B-Mode (2D)",
+     "bo_phan": "Chế độ hình ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:59",
+   "quote": "- Hòa âm mô",
+   "noi_dung": "Có Hòa âm mô",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ Hòa âm mô",
+     "toan_tu": "co",
+     "gia_tri": "Hòa âm mô",
+     "don_vi": null,
+     "quote": "- Hòa âm mô",
+     "bo_phan": "Chế độ hình ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:60",
+   "quote": "- M-Mode",
+   "noi_dung": "Có M-Mode",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ M-Mode",
+     "toan_tu": "co",
+     "gia_tri": "M-Mode",
+     "don_vi": null,
+     "quote": "- M-Mode",
+     "bo_phan": "Chế độ hình ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:61",
+   "quote": "- Mode Doppler màu (dòng màu)",
+   "noi_dung": "Có Mode Doppler màu (dòng màu)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ Mode Doppler màu (dòng màu)",
+     "toan_tu": "co",
+     "gia_tri": "Mode Doppler màu (dòng màu)",
+     "don_vi": null,
+     "quote": "- Mode Doppler màu (dòng màu)",
+     "bo_phan": "Chế độ hình ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:62",
+   "quote": "- Mode Doppler năng lượng",
+   "noi_dung": "Có Mode Doppler năng lượng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ Mode Doppler năng lượng",
+     "toan_tu": "co",
+     "gia_tri": "Mode Doppler năng lượng",
+     "don_vi": null,
+     "quote": "- Mode Doppler năng lượng",
+     "bo_phan": "Chế độ hình ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "- Mode Doppler xung",
+   "noi_dung": "Có Mode Doppler xung",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ Mode Doppler xung",
+     "toan_tu": "co",
+     "gia_tri": "Mode Doppler xung",
+     "don_vi": null,
+     "quote": "- Mode Doppler xung",
+     "bo_phan": "Chế độ hình ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:66",
+   "quote": "- Ứng dụng: Bụng, sản phụ khoa, tiết niệu.",
+   "noi_dung": "Đầu dò Convex: ứng dụng bụng, sản phụ khoa, tiết niệu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò Convex: ứng dụng bụng, sản phụ khoa, tiết niệu",
+     "toan_tu": "co",
+     "gia_tri": "Ứng dụng: Bụng, sản phụ khoa, tiết niệu.",
+     "don_vi": null,
+     "quote": "- Ứng dụng: Bụng, sản phụ khoa, tiết niệu.",
+     "bo_phan": "Đầu dò Convex đa tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:67",
+   "quote": "- Dải tần: ≤ 2.0 – ≥ 5.0 MHz",
+   "noi_dung": "Đầu dò Convex dải tần bao phủ 2.0–5.0 MHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dải tần",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "≤ 2.0 – ≥ 5.0",
+     "don_vi": "MHz",
+     "quote": "- Dải tần: ≤ 2.0 – ≥ 5.0 MHz",
+     "bo_phan": "Đầu dò Convex đa tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "- Số chấn tử: ≥ 128",
+   "noi_dung": "Đầu dò Convex ≥ 128 chấn tử",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số chấn tử",
+     "toan_tu": ">=",
+     "gia_tri": "128",
+     "don_vi": null,
+     "quote": "- Số chấn tử: ≥ 128",
+     "bo_phan": "Đầu dò Convex đa tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:69",
+   "quote": "- Trường nhìn: tối đa ≥ 55°",
+   "noi_dung": "Đầu dò Convex trường nhìn tối đa ≥ 55°",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Trường nhìn tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "55",
+     "don_vi": "°",
+     "quote": "- Trường nhìn: tối đa ≥ 55°",
+     "bo_phan": "Đầu dò Convex đa tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:71",
+   "quote": "- Ứng dụng: mạch máu, phần nông, cơ xương khớp",
+   "noi_dung": "Đầu dò Linear: ứng dụng mạch máu, phần nông, cơ xương khớp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò Linear: ứng dụng mạch máu, phần nông, cơ xương khớp",
+     "toan_tu": "co",
+     "gia_tri": "Ứng dụng: mạch máu, phần nông, cơ xương khớp",
+     "don_vi": null,
+     "quote": "- Ứng dụng: mạch máu, phần nông, cơ xương khớp",
+     "bo_phan": "Đầu dò Linear đa tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:72",
+   "quote": "- Dải tần số: ≤ 5 – ≥ 13 MHz",
+   "noi_dung": "Đầu dò Linear dải tần bao phủ 5–13 MHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dải tần số",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "≤ 5 – ≥ 13",
+     "don_vi": "MHz",
+     "quote": "- Dải tần số: ≤ 5 – ≥ 13 MHz",
+     "bo_phan": "Đầu dò Linear đa tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "- Số chấn tử: ≥ 128",
+   "noi_dung": "Đầu dò Linear ≥ 128 chấn tử",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số chấn tử",
+     "toan_tu": ">=",
+     "gia_tri": "128",
+     "don_vi": null,
+     "quote": "- Số chấn tử: ≥ 128",
+     "bo_phan": "Đầu dò Linear đa tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:75",
+   "quote": "- Đo đạc/tính toán trong ứng dụng mạch máu",
+   "noi_dung": "Đo đạc/tính toán trong ứng dụng mạch máu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán trong ứng dụng mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "Đo đạc/tính toán trong ứng dụng mạch máu",
+     "don_vi": null,
+     "quote": "- Đo đạc/tính toán trong ứng dụng mạch máu",
+     "bo_phan": "Đo đạc, tính toán"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:76",
+   "quote": "- Đo đạc/tính toán trong sản khoa",
+   "noi_dung": "Đo đạc/tính toán trong sản khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán trong sản khoa",
+     "toan_tu": "co",
+     "gia_tri": "Đo đạc/tính toán trong sản khoa",
+     "don_vi": null,
+     "quote": "- Đo đạc/tính toán trong sản khoa",
+     "bo_phan": "Đo đạc, tính toán"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:77",
+   "quote": "- Đo đạc/tính toán trong phụ khoa",
+   "noi_dung": "Đo đạc/tính toán trong phụ khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán trong phụ khoa",
+     "toan_tu": "co",
+     "gia_tri": "Đo đạc/tính toán trong phụ khoa",
+     "don_vi": null,
+     "quote": "- Đo đạc/tính toán trong phụ khoa",
+     "bo_phan": "Đo đạc, tính toán"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:78",
+   "quote": "- Đầy đủ các phép đo cơ bản: Khoảng cách, chu vi, nhịp tim, thể tích, diện tích",
+   "noi_dung": "Đầy đủ các phép đo cơ bản: Khoảng cách, chu vi, nhịp tim, thể tích, diện tích",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đầy đủ các phép đo cơ bản: Khoảng cách, chu vi, nhịp tim, thể tích, diện tích",
+     "toan_tu": "co",
+     "gia_tri": "Đầy đủ các phép đo cơ bản: Khoảng cách, chu vi, nhịp tim, thể tích, diện tích",
+     "don_vi": null,
+     "quote": "- Đầy đủ các phép đo cơ bản: Khoảng cách, chu vi, nhịp tim, thể tích, diện tích",
+     "bo_phan": "Đo đạc, tính toán"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:79",
+   "quote": "- Tự động tính toán các thông số Doppler thời gian thực",
+   "noi_dung": "Tự động tính toán các thông số Doppler thời gian thực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tự động tính toán các thông số Doppler thời gian thực",
+     "toan_tu": "co",
+     "gia_tri": "Tự động tính toán các thông số Doppler thời gian thực",
+     "don_vi": null,
+     "quote": "- Tự động tính toán các thông số Doppler thời gian thực",
+     "bo_phan": "Đo đạc, tính toán"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:81",
+   "quote": "- Hình ảnh phức hợp không gian lên đến ≥ 9 góc điều chỉnh",
+   "noi_dung": "Phức hợp không gian ≥ 9 góc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số góc hình ảnh phức hợp không gian",
+     "toan_tu": ">=",
+     "gia_tri": "9",
+     "don_vi": "góc",
+     "quote": "- Hình ảnh phức hợp không gian lên đến ≥ 9 góc điều chỉnh",
+     "bo_phan": "B mode"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:82",
+   "quote": "- Mật độ dòng ≥ 5 bước hoặc Tốc độ khung hình ≥ 3 mức",
+   "noi_dung": "Mật độ dòng ≥ 5 bước hoặc tốc độ khung hình ≥ 3 mức",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Mật độ dòng / tốc độ khung hình",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Mật độ dòng ≥ 5 bước hoặc Tốc độ khung hình ≥ 3 mức",
+     "don_vi": null,
+     "quote": "- Mật độ dòng ≥ 5 bước hoặc Tốc độ khung hình ≥ 3 mức",
+     "bo_phan": "B mode"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:83",
+   "quote": "- Có thể điều chỉnh tối thiểu gain, dải động, trung bình khung, bản đồ xám",
+   "noi_dung": "Điều chỉnh gain, dải động, trung bình khung, bản đồ xám",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh gain, dải động, trung bình khung, bản đồ xám",
+     "toan_tu": "co",
+     "gia_tri": "Có thể điều chỉnh tối thiểu gain, dải động, trung bình khung, bản đồ xám",
+     "don_vi": null,
+     "quote": "- Có thể điều chỉnh tối thiểu gain, dải động, trung bình khung, bản đồ xám",
+     "bo_phan": "B mode"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:85",
+   "quote": "- Có thể lựa chọn tốc độ quét",
+   "noi_dung": "M-mode: chọn tốc độ quét",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "M-mode: chọn tốc độ quét",
+     "toan_tu": "co",
+     "gia_tri": "Có thể lựa chọn tốc độ quét",
+     "don_vi": null,
+     "quote": "- Có thể lựa chọn tốc độ quét",
+     "bo_phan": "M-mode"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:86",
+   "quote": "- Có điều chỉnh được độ khuếch đại",
+   "noi_dung": "M-mode: điều chỉnh độ khuếch đại",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "M-mode: điều chỉnh độ khuếch đại",
+     "toan_tu": "co",
+     "gia_tri": "Có điều chỉnh được độ khuếch đại",
+     "don_vi": null,
+     "quote": "- Có điều chỉnh được độ khuếch đại",
+     "bo_phan": "M-mode"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:88",
+   "quote": "- Tần số có thể lựa chọn (với một đầu dò và tùy đầu dò) tối đa ≥ 5 bước hoặc công nghệ tạo dòng chảy đa tần thích ứng (adaptive)",
+   "noi_dung": "Doppler màu: tần số chọn được ≥ 5 bước hoặc công nghệ đa tần thích ứng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Tần số lựa chọn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "tối đa ≥ 5 bước hoặc công nghệ tạo dòng chảy đa tần thích ứng (adaptive)",
+     "don_vi": null,
+     "quote": "- Tần số có thể lựa chọn (với một đầu dò và tùy đầu dò) tối đa ≥ 5 bước hoặc công nghệ tạo dòng chảy đa tần thích ứng (adaptive)",
+     "bo_phan": "Doppler màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:89",
+   "quote": "- Điều chỉnh đường nền: ≥ 10 bước",
+   "noi_dung": "Doppler màu: đường nền ≥ 10 bước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh đường nền",
+     "toan_tu": ">=",
+     "gia_tri": "10",
+     "don_vi": "bước",
+     "quote": "- Điều chỉnh đường nền: ≥ 10 bước",
+     "bo_phan": "Doppler màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:90",
+   "quote": "- Bản đồ màu, bao gồm bản đồ vận tốc ≥ 20 loại, hoặc ≥ 256 hộp màu",
+   "noi_dung": "Doppler màu: bản đồ vận tốc ≥ 20 loại hoặc ≥ 256 hộp màu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Bản đồ màu",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "bản đồ vận tốc ≥ 20 loại, hoặc ≥ 256 hộp màu",
+     "don_vi": null,
+     "quote": "- Bản đồ màu, bao gồm bản đồ vận tốc ≥ 20 loại, hoặc ≥ 256 hộp màu",
+     "bo_phan": "Doppler màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:91",
+   "quote": "- Tần số lặp xung tối đa: ≥ 27 kHz",
+   "noi_dung": "Doppler màu: PRF tối đa ≥ 27 kHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tần số lặp xung tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "27",
+     "don_vi": "kHz",
+     "quote": "- Tần số lặp xung tối đa: ≥ 27 kHz",
+     "bo_phan": "Doppler màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:92",
+   "quote": "- Tự động tối ưu độ nhạy và độ phân giải màu thích ứng hoặc điều chỉnh kích thước gói ≤ 8 - ≥ 20",
+   "noi_dung": "Doppler màu: tự động tối ưu độ nhạy/độ phân giải màu hoặc kích thước gói 8–20",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Tối ưu độ nhạy / kích thước gói",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Tự động tối ưu độ nhạy và độ phân giải màu thích ứng hoặc điều chỉnh kích thước gói ≤ 8 - ≥ 20",
+     "don_vi": null,
+     "quote": "- Tự động tối ưu độ nhạy và độ phân giải màu thích ứng hoặc điều chỉnh kích thước gói ≤ 8 - ≥ 20",
+     "bo_phan": "Doppler màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:94",
+   "quote": "- Bản đồ màu ≥ 14 loại, hoặc ≥ 256 hộp màu",
+   "noi_dung": "Doppler năng lượng: bản đồ màu ≥ 14 loại hoặc ≥ 256 hộp màu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Bản đồ màu",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "≥ 14 loại, hoặc ≥ 256 hộp màu",
+     "don_vi": null,
+     "quote": "- Bản đồ màu ≥ 14 loại, hoặc ≥ 256 hộp màu",
+     "bo_phan": "Doppler năng lượng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:95",
+   "quote": "- Tần số lặp xung tối đa ≥ 26 kHz",
+   "noi_dung": "Doppler năng lượng: PRF tối đa ≥ 26 kHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tần số lặp xung tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "26",
+     "don_vi": "kHz",
+     "quote": "- Tần số lặp xung tối đa ≥ 26 kHz",
+     "bo_phan": "Doppler năng lượng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:97",
+   "quote": "- Tần số lặp xung: ≤ 0.3 - ≥ 27 kHz",
+   "noi_dung": "Doppler xung: PRF bao phủ 0.3–27 kHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tần số lặp xung",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 0.3 - ≥ 27",
+     "don_vi": "kHz",
+     "quote": "- Tần số lặp xung: ≤ 0.3 - ≥ 27 kHz",
+     "bo_phan": "Doppler xung PW"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:98",
+   "quote": "- Có thể lựa chọn đường nền",
+   "noi_dung": "Doppler xung: chọn đường nền",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doppler xung: chọn đường nền",
+     "toan_tu": "co",
+     "gia_tri": "Có thể lựa chọn đường nền",
+     "don_vi": null,
+     "quote": "- Có thể lựa chọn đường nền",
+     "bo_phan": "Doppler xung PW"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:99",
+   "quote": "- Có thể điều chỉnh kích thước cửa sổ lấy mẫu: từ ≤ 1.0 đến ≥ 16 mm",
+   "noi_dung": "Doppler xung: cửa sổ lấy mẫu bao phủ 1.0–16 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước cửa sổ lấy mẫu",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ 1.0 đến ≥ 16",
+     "don_vi": "mm",
+     "quote": "- Có thể điều chỉnh kích thước cửa sổ lấy mẫu: từ ≤ 1.0 đến ≥ 16 mm",
+     "bo_phan": "Doppler xung PW"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:101",
+   "quote": "Bản đồ thang xám, TGC, bản đồ màu, dải động, đường cơ sở, tốc độ quét, đảo phổ, triệt nhiễu, góc doppler, trung bình khung, nén nhiễu",
+   "noi_dung": "Hậu xử lý ảnh lưu: thang xám, TGC, bản đồ màu, dải động, đường cơ sở, tốc độ quét, đảo phổ, triệt nhiễu, góc doppler, trung bình khung, nén nhiễu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hậu xử lý ảnh lưu trữ",
+     "toan_tu": "co",
+     "gia_tri": "Bản đồ thang xám, TGC, bản đồ màu, dải động, đường cơ sở, tốc độ quét, đảo phổ, triệt nhiễu, góc doppler, trung bình khung, nén nhiễu",
+     "don_vi": null,
+     "quote": "Bản đồ thang xám, TGC, bản đồ màu, dải động, đường cơ sở, tốc độ quét, đảo phổ, triệt nhiễu, góc doppler, trung bình khung, nén nhiễu",
+     "bo_phan": "Hậu xử lý"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Khả năng kết nối ngoại vi: Có cổng kết nối HDMI hoặc Display port, Ethernet, USB",
+   "noi_dung": "Cổng HDMI hoặc DisplayPort, Ethernet, USB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cổng kết nối ngoại vi",
+     "toan_tu": "co",
+     "gia_tri": "HDMI hoặc Display port, Ethernet, USB",
+     "don_vi": null,
+     "quote": "Khả năng kết nối ngoại vi: Có cổng kết nối HDMI hoặc Display port, Ethernet, USB",
+     "bo_phan": "Kết nối"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:104",
+   "quote": "Khả năng kết nối: DICOM 3.0",
+   "noi_dung": "Kết nối DICOM 3.0",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chuẩn kết nối",
+     "toan_tu": "co",
+     "gia_tri": "DICOM 3.0",
+     "don_vi": null,
+     "quote": "Khả năng kết nối: DICOM 3.0",
+     "bo_phan": "Kết nối"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:106",
+   "quote": "+ Độ phân giải: ≥ 300 dpi",
+   "noi_dung": "Máy in nhiệt độ phân giải ≥ 300 dpi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải máy in",
+     "toan_tu": ">=",
+     "gia_tri": "300",
+     "don_vi": "dpi",
+     "quote": "+ Độ phân giải: ≥ 300 dpi",
+     "bo_phan": "Máy in nhiệt đen trắng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:107",
+   "quote": "+ In nhiệt",
+   "noi_dung": "Máy in kiểu in nhiệt",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kiểu in",
+     "toan_tu": "co",
+     "gia_tri": "In nhiệt",
+     "don_vi": null,
+     "quote": "+ In nhiệt",
+     "bo_phan": "Máy in nhiệt đen trắng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:114",
+   "quote": "Có chức năng tự động tính toán sức căng dọc cơ tim thất trái toàn bộ",
+   "noi_dung": "Tính năng ưu việt (KCL 0.02): Có chức năng tự động tính toán sức căng dọc cơ tim thất trái toàn bộ",
+   "nhom": "ky_thuat",
+   "loai": "khong_bat_buoc",
+   "loai_tieu_chi": "khong_co_ban",
+   "do_tin_cay": 0.85,
+   "nhom_phu": "Tính năng ưu việt / vượt trội"
+  },
+  {
+   "block_id": "CV:117",
+   "quote": "Tính năng hiệu chỉnh sai lệch mô cho bệnh nhân béo phì",
+   "noi_dung": "Tính năng ưu việt (KCL 0.02): Tính năng hiệu chỉnh sai lệch mô cho bệnh nhân béo phì",
+   "nhom": "ky_thuat",
+   "loai": "khong_bat_buoc",
+   "loai_tieu_chi": "khong_co_ban",
+   "do_tin_cay": 0.85,
+   "nhom_phu": "Tính năng ưu việt / vượt trội"
+  },
+  {
+   "block_id": "CV:120",
+   "quote": "Màn hình cảm ứng điện dung 10 inch nghiêng được 0-60°, kèm bàn phím chữ số trên màn hình",
+   "noi_dung": "Tính năng ưu việt (KCL 0.02): Màn hình cảm ứng điện dung 10 inch nghiêng được 0-60°, kèm bàn phím chữ số trên màn hình",
+   "nhom": "ky_thuat",
+   "loai": "khong_bat_buoc",
+   "loai_tieu_chi": "khong_co_ban",
+   "do_tin_cay": 0.85,
+   "nhom_phu": "Tính năng ưu việt / vượt trội"
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "Số kênh xử lý hệ thống: ≥ 7.400.000 kênh",
+   "noi_dung": "Tính năng ưu việt (KCL 0.02): Số kênh xử lý hệ thống: ≥ 7.400.000 kênh",
+   "nhom": "ky_thuat",
+   "loai": "khong_bat_buoc",
+   "loai_tieu_chi": "khong_co_ban",
+   "do_tin_cay": 0.85,
+   "nhom_phu": "Tính năng ưu việt / vượt trội"
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": []
+}
