@@ -19,6 +19,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 from openpyxl.worksheet.datavalidation import DataValidation
 
+from . import checklist
 from .chuan_hoa import hien_thi
 from .co import MUC_MO_TA
 from .goi import GoiDaParse
@@ -164,14 +165,12 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
     # 1. Checklist
     ws = _sheet(wb, "Checklist_NopThau",
                 ["Tầng", "Hạng mục hồ sơ / yêu cầu", "Hình thức nộp", "Nguồn (E-HSMT)", "Yêu cầu nguyên văn",
-                 "Tài liệu cần có", "Phụ trách", "Trạng thái", "Hạn", "Mã YC", "Cần xem lại"],
-                [24, 44, 18, 30, 52, 30, 14, 12, 12, 10, 10])
-    tang_order = list(TANG)
-    for yc in sorted((y for y in kq["yeu_cau"] if y.get("tang_checklist")),
-                     key=lambda y: tang_order.index(y["tang_checklist"])):
-        ws.append([TANG[yc["tang_checklist"]], yc["noi_dung"], HINH_THUC.get(yc.get("hinh_thuc_nop") or "", ""),
-                   f"{yc.get('nguon', '')} [{yc['block_id']}]", yc["quote"], "; ".join(yc.get("tai_lieu_yeu_cau", [])),
-                   "", "[ ]", "", yc["id"], "Có" if yc["needs_review"] else ""])
+                 "Tài liệu cần có", "Phụ trách", "Trạng thái", "Hạn", "Mã YC", "Cần xem lại", "Nguồn dòng"],
+                [24, 44, 18, 30, 52, 30, 14, 12, 12, 10, 10, 14])
+    for r in checklist.lap(goi, kq):
+        ws.append([TANG[r["tang"]], r["noi_dung"], HINH_THUC.get(r["hinh_thuc_nop"] or "", ""),
+                   f"{r['nguon']} [{r['block_id']}]", r["quote"], "; ".join(r["tai_lieu_yeu_cau"]),
+                   "", "[ ]", "", r["id"], "Có" if r["needs_review"] else "", r["nguon_dong"]])
     _finish(ws)
     # 2. Audit
     ws = _sheet(wb, "Audit_LamRo_HSMT",
