@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622367",
  "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v1",
- "model": "dung-lai-tu-xlsx",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:77.1",
   "WF:77.2",
@@ -542,6 +542,40 @@
    "do_tin_cay": 0.9
   }
  ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": []
+ "co_phap_ly": [
+  {
+   "block_id": "M3:61",
+   "loai_co": "khac",
+   "quote": "nhà thầu có mặt trong vòng 12-48 giờ",
+   "giai_thich": "Thời gian có mặt sửa chữa ghi dạng khoảng \"12-48 giờ\": không rõ ngưỡng đánh giá đạt là 12 hay 48 giờ.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ thời gian có mặt tối đa dùng để đánh giá đạt (12 giờ hay 48 giờ, có phân biệt nội thành/ngoại thành không)."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:77.2",
+  "WF:77.3",
+  "WF:77.13",
+  "WF:78.6",
+  "WF:78.7",
+  "WF:78.8",
+  "WF:78.9",
+  "WF:80.3",
+  "WF:80.4",
+  "WF:81.1",
+  "M3:6",
+  "M3:23",
+  "M3:31",
+  "M3:37",
+  "M3:41",
+  "M3:43",
+  "M3:47",
+  "M3:49",
+  "M3:51",
+  "M3:53",
+  "M3:57",
+  "M3:64",
+  "M3:71",
+  "M3:97",
+  "M3:99"
+ ]
 }
