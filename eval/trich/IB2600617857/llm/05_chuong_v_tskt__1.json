@@ -1,0 +1,4731 @@
+{
+ "ma_tbmt": "IB2600617857",
+ "lo": "05_chuong_v_tskt__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "claude-opus-5-5 (phiên Claude Code)",
+ "khoi_da_doc": [
+  "CV:4.11",
+  "CV:4.12",
+  "CV:4.13",
+  "CV:4.14",
+  "CV:4.15",
+  "CV:4.16",
+  "CV:4.17",
+  "CV:5.1",
+  "CV:5.2",
+  "CV:5.3",
+  "CV:5.4",
+  "CV:5.5",
+  "CV:5.6",
+  "CV:5.7",
+  "CV:5.8",
+  "CV:5.9",
+  "CV:5.10",
+  "CV:5.11",
+  "CV:5.12",
+  "CV:5.13",
+  "CV:5.14",
+  "CV:5.15",
+  "CV:5.16",
+  "CV:5.17",
+  "CV:5.18",
+  "CV:5.19",
+  "CV:5.20",
+  "CV:5.21",
+  "CV:5.22",
+  "CV:5.23",
+  "CV:5.24",
+  "CV:5.25",
+  "CV:5.26",
+  "CV:5.27",
+  "CV:5.28",
+  "CV:5.29",
+  "CV:5.30",
+  "CV:5.31",
+  "CV:5.32",
+  "CV:6.1",
+  "CV:7.1",
+  "CV:7.2",
+  "CV:7.3",
+  "CV:7.4",
+  "CV:7.5",
+  "CV:7.6",
+  "CV:7.7",
+  "CV:7.8",
+  "CV:7.9",
+  "CV:7.10",
+  "CV:7.11",
+  "CV:7.12",
+  "CV:7.13",
+  "CV:7.14",
+  "CV:7.15",
+  "CV:7.16",
+  "CV:7.17",
+  "CV:7.18",
+  "CV:7.19",
+  "CV:7.20",
+  "CV:7.21",
+  "CV:7.22",
+  "CV:7.23",
+  "CV:7.24",
+  "CV:7.25",
+  "CV:7.26",
+  "CV:7.27",
+  "CV:7.28",
+  "CV:8.1",
+  "CV:8.2",
+  "CV:8.3",
+  "CV:8.4",
+  "CV:8.5",
+  "CV:8.6",
+  "CV:8.7",
+  "CV:8.8",
+  "CV:8.9",
+  "CV:8.10",
+  "CV:8.11",
+  "CV:8.12",
+  "CV:8.13",
+  "CV:8.14",
+  "CV:8.15",
+  "CV:8.16",
+  "CV:8.17",
+  "CV:8.18",
+  "CV:8.19",
+  "CV:8.20",
+  "CV:8.21",
+  "CV:8.22",
+  "CV:8.23",
+  "CV:8.24",
+  "CV:8.25",
+  "CV:8.26",
+  "CV:9.2",
+  "CV:9.3",
+  "CV:9.4",
+  "CV:9.5",
+  "CV:9.6",
+  "CV:9.7",
+  "CV:9.8",
+  "CV:9.9",
+  "CV:9.11",
+  "CV:9.12",
+  "CV:9.13",
+  "CV:9.14",
+  "CV:9.15",
+  "CV:9.16",
+  "CV:9.17",
+  "CV:9.18",
+  "CV:9.19",
+  "CV:9.20",
+  "CV:9.21",
+  "CV:9.22",
+  "CV:9.23",
+  "CV:10.1",
+  "CV:10.2",
+  "CV:10.3",
+  "CV:10.4",
+  "CV:10.7",
+  "CV:10.8",
+  "CV:10.9",
+  "CV:10.10",
+  "CV:10.11",
+  "CV:10.13",
+  "CV:10.14",
+  "CV:10.15",
+  "CV:10.16",
+  "CV:10.17",
+  "CV:10.18",
+  "CV:10.19",
+  "CV:10.20",
+  "CV:10.21",
+  "CV:10.22",
+  "CV:10.24",
+  "CV:10.25",
+  "CV:10.26",
+  "CV:10.27",
+  "CV:10.28",
+  "CV:11.2",
+  "CV:11.3",
+  "CV:11.4",
+  "CV:11.5",
+  "CV:11.6",
+  "CV:11.7",
+  "CV:11.8",
+  "CV:11.9",
+  "CV:11.10",
+  "CV:11.11",
+  "CV:11.12",
+  "CV:11.13",
+  "CV:11.14",
+  "CV:11.15",
+  "CV:11.16",
+  "CV:11.17",
+  "CV:11.18",
+  "CV:11.19",
+  "CV:11.20",
+  "CV:11.21",
+  "CV:11.22",
+  "CV:11.23",
+  "CV:11.24",
+  "CV:11.25",
+  "CV:11.26",
+  "CV:11.27",
+  "CV:11.28",
+  "CV:11.29",
+  "CV:11.30",
+  "CV:11.31",
+  "CV:11.32",
+  "CV:11.33",
+  "CV:11.34",
+  "CV:11.35",
+  "CV:12.1",
+  "CV:12.2",
+  "CV:12.4",
+  "CV:12.5",
+  "CV:12.6",
+  "CV:12.7",
+  "CV:12.8",
+  "CV:12.9",
+  "CV:12.10",
+  "CV:12.11",
+  "CV:12.12",
+  "CV:12.13",
+  "CV:12.14",
+  "CV:12.15",
+  "CV:12.16",
+  "CV:12.17",
+  "CV:12.19",
+  "CV:12.20",
+  "CV:12.21",
+  "CV:12.22",
+  "CV:12.23",
+  "CV:12.24",
+  "CV:12.25",
+  "CV:12.26",
+  "CV:12.27",
+  "CV:12.28",
+  "CV:13.1",
+  "CV:13.2",
+  "CV:13.3",
+  "CV:13.4",
+  "CV:13.5",
+  "CV:13.6",
+  "CV:13.7",
+  "CV:13.8",
+  "CV:13.10",
+  "CV:13.11",
+  "CV:13.12",
+  "CV:13.13",
+  "CV:13.14",
+  "CV:13.15",
+  "CV:13.16",
+  "CV:13.17",
+  "CV:13.18",
+  "CV:13.19",
+  "CV:13.20",
+  "CV:13.21",
+  "CV:13.22",
+  "CV:13.23",
+  "CV:13.24",
+  "CV:13.25",
+  "CV:13.26",
+  "CV:13.27",
+  "CV:13.28",
+  "CV:13.29",
+  "CV:13.30",
+  "CV:14.1",
+  "CV:14.2",
+  "CV:14.3",
+  "CV:14.4",
+  "CV:14.5",
+  "CV:14.6",
+  "CV:14.7",
+  "CV:14.8",
+  "CV:14.11",
+  "CV:14.12",
+  "CV:14.13",
+  "CV:14.14",
+  "CV:14.15",
+  "CV:14.16",
+  "CV:14.17",
+  "CV:14.18",
+  "CV:14.19",
+  "CV:14.20",
+  "CV:14.21",
+  "CV:14.22",
+  "CV:14.23",
+  "CV:14.24",
+  "CV:14.25",
+  "CV:14.26",
+  "CV:14.27",
+  "CV:14.28",
+  "CV:15.1",
+  "CV:15.2",
+  "CV:15.3",
+  "CV:15.4",
+  "CV:15.5",
+  "CV:15.6",
+  "CV:15.7",
+  "CV:15.8",
+  "CV:15.9",
+  "CV:15.10",
+  "CV:15.11",
+  "CV:15.12",
+  "CV:15.13",
+  "CV:15.14",
+  "CV:15.15",
+  "CV:15.16",
+  "CV:15.17",
+  "CV:15.18",
+  "CV:15.19",
+  "CV:15.20",
+  "CV:15.21",
+  "CV:15.22",
+  "CV:15.23",
+  "CV:15.24",
+  "CV:16.2",
+  "CV:16.3",
+  "CV:16.4",
+  "CV:16.5",
+  "CV:16.6",
+  "CV:16.7",
+  "CV:16.8",
+  "CV:16.9",
+  "CV:16.11",
+  "CV:16.12",
+  "CV:16.13",
+  "CV:16.14",
+  "CV:16.15",
+  "CV:16.16",
+  "CV:16.17",
+  "CV:16.18",
+  "CV:16.19",
+  "CV:16.20",
+  "CV:16.22",
+  "CV:16.23",
+  "CV:16.24",
+  "CV:16.25",
+  "CV:16.26"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:4.11",
+   "quote": "Kim tiêm nha khoa dùng trong gây tê nha khoa, vật liệu cao cấp dùng trong y tế",
+   "noi_dung": "MH1 Kim nha khoa: Kim tiêm nha khoa dùng trong gây tê nha khoa, vật liệu cao cấp dùng trong y tế",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:4.12",
+   "quote": "Kim được làm bằng thép không gỉ, vát cạnh sắc bén, giảm đau",
+   "noi_dung": "MH1 Kim nha khoa: Kim được làm bằng thép không gỉ, vát cạnh sắc bén, giảm đau",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:4.13",
+   "quote": "Kích cỡ kim 27G, 30G",
+   "noi_dung": "MH1 Kim nha khoa: Kích cỡ kim 27G, 30G",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim nha khoa",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Kích cỡ kim",
+     "toan_tu": "co",
+     "gia_tri": "27G, 30G",
+     "don_vi": "G",
+     "quote": "Kích cỡ kim 27G, 30G",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.14",
+   "quote": "Đóng vỉ riêng từng chiếc",
+   "noi_dung": "MH1 Kim nha khoa: Đóng vỉ riêng từng chiếc",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:4.15",
+   "quote": "Tiệt trùng bằng EO gas",
+   "noi_dung": "MH1 Kim nha khoa: Tiệt trùng bằng EO gas",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485",
+   "noi_dung": "MH1 Kim nha khoa: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim nha khoa",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:4.17",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH1 Kim nha khoa: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim nha khoa",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:5.1",
+   "quote": "Giúp đánh bóng sạch kẽ răng",
+   "noi_dung": "MH2 Chổi đánh bóng dùng trong nha khoa: Giúp đánh bóng sạch kẽ răng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chổi đánh bóng dùng trong nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.2",
+   "quote": "Sản phẩm với độ bền cao",
+   "noi_dung": "MH2 Chổi đánh bóng dùng trong nha khoa: Sản phẩm với độ bền cao",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chổi đánh bóng dùng trong nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.3",
+   "quote": "Kết hợp cùng với sò đánh bóng và oxi già để cho kết quả tốt nhất",
+   "noi_dung": "MH2 Chổi đánh bóng dùng trong nha khoa: Kết hợp cùng với sò đánh bóng và oxi già để cho kết quả tốt nhất",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chổi đánh bóng dùng trong nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.3",
+   "quote": "Sợi cước y tế dẻo và cứng cáp được gắn chắn chắn trên đầu chổi",
+   "noi_dung": "MH2 Chổi đánh bóng dùng trong nha khoa: Sợi cước y tế dẻo và cứng cáp được gắn chắn chắn trên đầu chổi",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chổi đánh bóng dùng trong nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.3",
+   "quote": "Chổi cước lắp vừa vào đầu tay khoan chậm",
+   "noi_dung": "MH2 Chổi đánh bóng dùng trong nha khoa: Chổi cước lắp vừa vào đầu tay khoan chậm",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chổi đánh bóng dùng trong nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.4",
+   "quote": "Vật liệu composite lỏng nano hybrid quang trùng hợp, có độ bền cơ học cao và khả năng chống mài mòn vượt trội",
+   "noi_dung": "MH3 Vật liệu trám răng (composite: Vật liệu composite lỏng nano hybrid quang trùng hợp, có độ bền cơ học cao và khả năng chống mài mòn vượt trội",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vật liệu trám răng (composite",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.4",
+   "quote": "Sản phẩm có khả năng thích ứng tối ưu với bề mặt, dễ dàng thâm nhập vào những vùng khó tiếp cận",
+   "noi_dung": "MH3 Vật liệu trám răng (composite: Sản phẩm có khả năng thích ứng tối ưu với bề mặt, dễ dàng thâm nhập vào những vùng khó tiếp cận",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vật liệu trám răng (composite",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.5",
+   "quote": "Đồng thời, kết hợp tính thẩm mỹ cao với đặc tính chảy linh hoạt theo nhu cầu thao tác, giúp sử dụng thuận tiện và hiệu quả",
+   "noi_dung": "MH3 Vật liệu trám răng (composite: Đồng thời, kết hợp tính thẩm mỹ cao với đặc tính chảy linh hoạt theo nhu cầu thao tác, giúp sử dụng thuận tiện và hiệu quả",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vật liệu trám răng (composite",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.6",
+   "quote": "Trám các xoang sâu kích thước nhỏ",
+   "noi_dung": "MH3 Vật liệu trám răng (composite: Trám các xoang sâu kích thước nhỏ",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vật liệu trám răng (composite",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.7",
+   "quote": "Trám bít mở rộng các hố và rãnh (fissure)",
+   "noi_dung": "MH3 Vật liệu trám răng (composite: Trám bít mở rộng các hố và rãnh (fissure)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vật liệu trám răng (composite",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.8",
+   "quote": "Phục hồi các xoang sâu loại III đến loại V",
+   "noi_dung": "MH3 Vật liệu trám răng (composite: Phục hồi các xoang sâu loại III đến loại V",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vật liệu trám răng (composite",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.9",
+   "quote": "Sửa chữa các miếng trám và mặt dán sứ (veneer) Ống 2g",
+   "noi_dung": "MH3 Vật liệu trám răng (composite: Sửa chữa các miếng trám và mặt dán sứ (veneer) Ống 2g",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vật liệu trám răng (composite",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.10",
+   "quote": "Didecyldimethylammonium Chloride 10% (w/w)",
+   "noi_dung": "MH4 Dung dịch khử khuẩn mức độ trung bình dụng cụ y tế: Didecyldimethylammonium Chloride 10% (w/w)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dung dịch khử khuẩn mức độ trung bình dụng cụ y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Didecyldimethylammonium Chloride",
+     "toan_tu": "=",
+     "gia_tri": "10",
+     "don_vi": "% (w/w)",
+     "quote": "Didecyldimethylammonium Chloride 10% (w/w)",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.11",
+   "quote": "Chlorhexidine Digluconate 1.5% (w/w)",
+   "noi_dung": "MH4 Dung dịch khử khuẩn mức độ trung bình dụng cụ y tế: Chlorhexidine Digluconate 1.5% (w/w)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dung dịch khử khuẩn mức độ trung bình dụng cụ y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Chlorhexidine Digluconate",
+     "toan_tu": "=",
+     "gia_tri": "1.5",
+     "don_vi": "% (w/w)",
+     "quote": "Chlorhexidine Digluconate 1.5% (w/w)",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.12",
+   "quote": "Chất hoạt động bề mặt non-ionic; và các phụ gia vừa đủ 100% Chai 1 lít",
+   "noi_dung": "MH4 Dung dịch khử khuẩn mức độ trung bình dụng cụ y tế: Chất hoạt động bề mặt non-ionic; và các phụ gia vừa đủ 100% Chai 1 lít",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dung dịch khử khuẩn mức độ trung bình dụng cụ y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.13",
+   "quote": "Gạc được dệt từ sợi 100% cotton có độ thấm hút cao",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Gạc được dệt từ sợi 100% cotton có độ thấm hút cao",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.14",
+   "quote": "Không có độc tố, đã được giặt sạch",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Không có độc tố, đã được giặt sạch",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.15",
+   "quote": "Không chứa chất gây dị ứng, không có tinh bột hoặc Dextrin, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Không chứa chất gây dị ứng, không có tinh bột hoặc Dextrin, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.16",
+   "quote": "Tốc độ hút nước ≤ 5 giây",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Tốc độ hút nước ≤ 5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ hút nước",
+     "toan_tu": "<=",
+     "gia_tri": "5",
+     "don_vi": "giây",
+     "quote": "Tốc độ hút nước ≤ 5 giây",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.17",
+   "quote": "Độ ngậm nước: 12,3gr nước/1gr gạc",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Độ ngậm nước: 12,3gr nước/1gr gạc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ ngậm nước",
+     "toan_tu": "=",
+     "gia_tri": "12,3",
+     "don_vi": "g/g",
+     "quote": "Độ ngậm nước: 12,3gr nước/1gr gạc",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.18",
+   "quote": "Chất tan trong nước: 0,105%",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Chất tan trong nước: 0,105%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Chất tan trong nước",
+     "toan_tu": "=",
+     "gia_tri": "0,105",
+     "don_vi": "%",
+     "quote": "Chất tan trong nước: 0,105%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.19",
+   "quote": "Độ ẩm: 4,62%",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Độ ẩm: 4,62%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm",
+     "toan_tu": "=",
+     "gia_tri": "4,62",
+     "don_vi": "%",
+     "quote": "Độ ẩm: 4,62%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.20",
+   "quote": "Tro sulfate: 0,05%",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Tro sulfate: 0,05%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Tro sulfate",
+     "toan_tu": "=",
+     "gia_tri": "0,05",
+     "don_vi": "%",
+     "quote": "Tro sulfate: 0,05%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.21",
+   "quote": "Độ pH: trung tính",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Độ pH: trung tính",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.22",
+   "quote": "Muối kim loại: không phát hiện",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Muối kim loại: không phát hiện",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.23",
+   "quote": "Hàm lượng chất béo: 0,032%",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Hàm lượng chất béo: 0,032%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Hàm lượng chất béo",
+     "toan_tu": "=",
+     "gia_tri": "0,032",
+     "don_vi": "%",
+     "quote": "Hàm lượng chất béo: 0,032%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.24",
+   "quote": "Độ trắng: 84.3%",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Độ trắng: 84.3%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ trắng",
+     "toan_tu": "=",
+     "gia_tri": "84.3",
+     "don_vi": "%",
+     "quote": "Độ trắng: 84.3%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.25",
+   "quote": "Có kiểm nghiệm của trung tâm kiểm nghiệm",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Có kiểm nghiệm của trung tâm kiểm nghiệm",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Kết quả kiểm nghiệm"
+   ]
+  },
+  {
+   "block_id": "CV:5.26",
+   "quote": "Kích thước: 10cm x 10cm x 8 lớp vô trùng",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Kích thước: 10cm x 10cm x 8 lớp vô trùng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Kích thước",
+     "toan_tu": "=",
+     "gia_tri": "10 x 10",
+     "don_vi": "cm",
+     "quote": "Kích thước: 10cm x 10cm x 8 lớp vô trùng",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.27",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:5.28",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định 10 cái/gói",
+   "noi_dung": "MH5 Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng): Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định 10 cái/gói",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc phẫu thuật (10 x 10cm x 8 lớp vô trùng)",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:5.28",
+   "quote": "Vật liệu thép không gỉ, mạ kim cương phần đầu Vỉ 5 cái",
+   "noi_dung": "MH6 Mũi khoan răng: Vật liệu thép không gỉ, mạ kim cương phần đầu Vỉ 5 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mũi khoan răng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.29",
+   "quote": "Dung dịch trong, không màu",
+   "noi_dung": "MH7 Cồn y tế 90 độ: Dung dịch trong, không màu",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Cồn y tế 90 độ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:5.30",
+   "quote": "Hàm lượng Etanol ≥ 90% (v/v), thể hiện ở kết quả kiểm nghiệm Chai 500ml",
+   "noi_dung": "MH7 Cồn y tế 90 độ: Hàm lượng Etanol ≥ 90% (v/v), thể hiện ở kết quả kiểm nghiệm Chai 500ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Cồn y tế 90 độ",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Kết quả kiểm nghiệm"
+   ],
+   "thong_so": [
+    {
+     "tham_so": "Hàm lượng Etanol",
+     "toan_tu": ">=",
+     "gia_tri": "90",
+     "don_vi": "% (v/v)",
+     "quote": "Hàm lượng Etanol ≥ 90% (v/v)",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.31",
+   "quote": "Làm từ bột thạch cao liền gạc (thạch cao ≥97%, gạc 100% cotton)",
+   "noi_dung": "MH8 Bột bó 10cm: Làm từ bột thạch cao liền gạc (thạch cao ≥97%, gạc 100% cotton)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 10cm",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Hàm lượng thạch cao",
+     "toan_tu": ">=",
+     "gia_tri": "97",
+     "don_vi": "%",
+     "quote": "thạch cao ≥97%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.32",
+   "quote": "Trọng lượng thạch cao 400g/m2-420g/m2 , trọng lượng gạc 28g/m2-29g/m2",
+   "noi_dung": "MH8 Bột bó 10cm: Trọng lượng thạch cao 400g/m2-420g/m2 , trọng lượng gạc 28g/m2-29g/m2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 10cm",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Trọng lượng thạch cao",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "400-420",
+     "don_vi": "g/m2",
+     "quote": "Trọng lượng thạch cao 400g/m2-420g/m2",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.32",
+   "quote": "Vỏ là giấy bạc chống ẩm, lõi nhựa 4 cạnh, 2 cạnh phình to ở giữa giúp thấm nước đều và giữ băng bột 72 cuộn/thùng",
+   "noi_dung": "MH8 Bột bó 10cm: Vỏ là giấy bạc chống ẩm, lõi nhựa 4 cạnh, 2 cạnh phình to ở giữa giúp thấm nước đều và giữ băng bột 72 cuộn/thùng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 10cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Bột đảm bảo độ cứng, độ trắng, độ mịn",
+   "noi_dung": "MH8 Bột bó 10cm: Bột đảm bảo độ cứng, độ trắng, độ mịn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 10cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Thời gian đông kết từ 2-4 phút, rộng 10cm, chiều dài 270cm",
+   "noi_dung": "MH8 Bột bó 10cm: Thời gian đông kết từ 2-4 phút, rộng 10cm, chiều dài 270cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 10cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH8 Bột bó 10cm: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 10cm",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Đạt tiêu chuẩn chất lượng TCVN 6794:2001 hoặc tương đương",
+   "noi_dung": "MH8 Bột bó 10cm: Đạt tiêu chuẩn chất lượng TCVN 6794:2001 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 10cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Làm từ bột thạch cao liền gạc (thạch cao ≥97%, gạc 100% cotton)",
+   "noi_dung": "MH9 Bột bó 15cm: Làm từ bột thạch cao liền gạc (thạch cao ≥97%, gạc 100% cotton)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 15cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Trọng lượng thạch cao 400g/m2-420g/m2, trọng lượng gạc 28g/m2-29g/m2",
+   "noi_dung": "MH9 Bột bó 15cm: Trọng lượng thạch cao 400g/m2-420g/m2, trọng lượng gạc 28g/m2-29g/m2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 15cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Vỏ là giấy bạc chống ẩm, lõi nhựa 4 cạnh, 2 cạnh phình to ở giữa giúp thấm nước đều và giữ băng bột",
+   "noi_dung": "MH9 Bột bó 15cm: Vỏ là giấy bạc chống ẩm, lõi nhựa 4 cạnh, 2 cạnh phình to ở giữa giúp thấm nước đều và giữ băng bột",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 15cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Bột đảm bảo độ cứng, độ trắng, độ mịn",
+   "noi_dung": "MH9 Bột bó 15cm: Bột đảm bảo độ cứng, độ trắng, độ mịn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 15cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Thời gian đông kết từ 2-4 phút, rộng 15cm, chiều dài 270cm",
+   "noi_dung": "MH9 Bột bó 15cm: Thời gian đông kết từ 2-4 phút, rộng 15cm, chiều dài 270cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 15cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH9 Bột bó 15cm: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 15cm",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Đạt tiêu chuẩn chất lượng TCVN 6794 hoặc tương đương 72 cuộn/thùng",
+   "noi_dung": "MH9 Bột bó 15cm: Đạt tiêu chuẩn chất lượng TCVN 6794 hoặc tương đương 72 cuộn/thùng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 15cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Làm từ bột thạch cao liền gạc (thạch cao ≥97%, gạc 100% cotton)",
+   "noi_dung": "MH10 Bột bó 20cm: Làm từ bột thạch cao liền gạc (thạch cao ≥97%, gạc 100% cotton)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 20cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Trọng lượng thạch cao 400g/m2-420g/m2, trọng lượng gạc 28g/m2-29g/m2",
+   "noi_dung": "MH10 Bột bó 20cm: Trọng lượng thạch cao 400g/m2-420g/m2, trọng lượng gạc 28g/m2-29g/m2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 20cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Vỏ là giấy bạc chống ẩm, lõi nhựa 4 cạnh, 2 cạnh phình to ở giữa giúp thấm nước đều và giữ băng bột",
+   "noi_dung": "MH10 Bột bó 20cm: Vỏ là giấy bạc chống ẩm, lõi nhựa 4 cạnh, 2 cạnh phình to ở giữa giúp thấm nước đều và giữ băng bột",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 20cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Bột đảm bảo độ cứng, độ trắng, độ mịn",
+   "noi_dung": "MH10 Bột bó 20cm: Bột đảm bảo độ cứng, độ trắng, độ mịn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 20cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Thời gian đông kết từ 2-4 phút, rộng 20cm, chiều dài 270cm",
+   "noi_dung": "MH10 Bột bó 20cm: Thời gian đông kết từ 2-4 phút, rộng 20cm, chiều dài 270cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 20cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH10 Bột bó 20cm: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 20cm",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Đạt tiêu chuẩn chất lượng TCVN 6794 hoặc tương đương 36 cuộn/thùng",
+   "noi_dung": "MH10 Bột bó 20cm: Đạt tiêu chuẩn chất lượng TCVN 6794 hoặc tương đương 36 cuộn/thùng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bột bó 20cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Sản phẩm được dệt từ sợi 100% cotton có độ thấm hút cao, không có độc tố",
+   "noi_dung": "MH11 Băng cuộn: Sản phẩm được dệt từ sợi 100% cotton có độ thấm hút cao, không có độc tố",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Hai đầu cuộn băng bằng, không lệch, không xơ",
+   "noi_dung": "MH11 Băng cuộn: Hai đầu cuộn băng bằng, không lệch, không xơ",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Không chứa chất gây dị ứng, không có tinh bột hoặc Dextrin, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "noi_dung": "MH11 Băng cuộn: Không chứa chất gây dị ứng, không có tinh bột hoặc Dextrin, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Tốc độ hút nước ≤ 5 giây",
+   "noi_dung": "MH11 Băng cuộn: Tốc độ hút nước ≤ 5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "noi_dung": "MH11 Băng cuộn: Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Chất tan trong nước <0.5%",
+   "noi_dung": "MH11 Băng cuộn: Chất tan trong nước <0.5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Độ pH: trung tính",
+   "noi_dung": "MH11 Băng cuộn: Độ pH: trung tính",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Độ trắng: ≥ 80% +/- 10%",
+   "noi_dung": "MH11 Băng cuộn: Độ trắng: ≥ 80% +/- 10%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Muối kim loại: không quá hàm lượng cho phép",
+   "noi_dung": "MH11 Băng cuộn: Muối kim loại: không quá hàm lượng cho phép",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Hàm lượng chất béo: không vượt quá 0,5%",
+   "noi_dung": "MH11 Băng cuộn: Hàm lượng chất béo: không vượt quá 0,5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Được đóng gói bằng 2 lớp, một lớp bằng PE (hoặc tương đương), một lớp bằng giấy",
+   "noi_dung": "MH11 Băng cuộn: Được đóng gói bằng 2 lớp, một lớp bằng PE (hoặc tương đương), một lớp bằng giấy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Kích thước: 10cm x 5m",
+   "noi_dung": "MH11 Băng cuộn: Kích thước: 10cm x 5m",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485, ISO 9001 hoặc tương đương",
+   "noi_dung": "MH11 Băng cuộn: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485, ISO 9001 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Đạt tiêu chuẩn chất lượng QCVN 01:2017/BCT hoặc tương đương 10 cuộn/gói",
+   "noi_dung": "MH11 Băng cuộn: Đạt tiêu chuẩn chất lượng QCVN 01:2017/BCT hoặc tương đương 10 cuộn/gói",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.1",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH11 Băng cuộn: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cuộn",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:7.2",
+   "quote": "Chỉ phẫu thuật Polyglactin 910 số: 2/0, 3/0, 4/0 dài 75, kim tròn 26 mm, 1/2C",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Chỉ phẫu thuật Polyglactin 910 số: 2/0, 3/0, 4/0 dài 75, kim tròn 26 mm, 1/2C",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.3",
+   "quote": "Làm từ nguyên liệu: Polyglycolide (90%)",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Làm từ nguyên liệu: Polyglycolide (90%)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.3",
+   "quote": "colactide (10%)",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: colactide (10%)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.4",
+   "quote": "Chỉ được bao phủ bởi lớp calcium stearate và polyglactin 370",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Chỉ được bao phủ bởi lớp calcium stearate và polyglactin 370",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.5",
+   "quote": "Kim đạt độ bền kéo ≥ 2800mPA, độ cứng bề mặt ≥ 600VPN",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Kim đạt độ bền kéo ≥ 2800mPA, độ cứng bề mặt ≥ 600VPN",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ bền kéo của kim",
+     "toan_tu": ">=",
+     "gia_tri": "2800",
+     "don_vi": "MPa",
+     "quote": "Kim đạt độ bền kéo ≥ 2800mPA",
+     "nhom_yc": "ky_thuat"
+    },
+    {
+     "tham_so": "Độ cứng bề mặt kim",
+     "toan_tu": ">=",
+     "gia_tri": "600",
+     "don_vi": "VPN",
+     "quote": "độ cứng bề mặt ≥ 600VPN",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.6",
+   "quote": "Kim được khắc bằng hóa chất để đảm bảo hiệu suất kim ổn định",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Kim được khắc bằng hóa chất để đảm bảo hiệu suất kim ổn định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.7",
+   "quote": "Kim có rãnh bên trong và bên ngoài thân kim để giúp cố định kìm kẹp",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Kim có rãnh bên trong và bên ngoài thân kim để giúp cố định kìm kẹp",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.8",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:7.9",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định 12 sợi/hộp",
+   "noi_dung": "MH12 Chỉ khâu liền kim các số: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định 12 sợi/hộp",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu liền kim các số",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:7.10",
+   "quote": "Chu vi vòng quấn cánh tay (22 đến 32cm)",
+   "noi_dung": "MH13 Vòng bít máy đo huyết áp bắp tay: Chu vi vòng quấn cánh tay (22 đến 32cm)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vòng bít máy đo huyết áp bắp tay",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Chu vi vòng quấn cánh tay",
+     "toan_tu": "bao_phu",
+     "gia_tri": "22 đến 32",
+     "don_vi": "cm",
+     "quote": "Chu vi vòng quấn cánh tay (22 đến 32cm)",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.11",
+   "quote": "Kích thước vòng quấn: Xấp xỉ 145 mm x 466 mm (ống khí: 610mm) Túi 1 cái",
+   "noi_dung": "MH13 Vòng bít máy đo huyết áp bắp tay: Kích thước vòng quấn: Xấp xỉ 145 mm x 466 mm (ống khí: 610mm) Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Vòng bít máy đo huyết áp bắp tay",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.11",
+   "quote": "phẫu thuật",
+   "noi_dung": "MH14 Kéo chuôi vàng phẫu thuật các loại: phẫu thuật",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kéo chuôi vàng phẫu thuật các loại",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.11",
+   "quote": "Kéo thẳng",
+   "noi_dung": "MH14 Kéo chuôi vàng phẫu thuật các loại: Kéo thẳng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kéo chuôi vàng phẫu thuật các loại",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.12",
+   "quote": "Chất liệu thép y tế không gỉ, kích thước 14cm Túi 1 cái",
+   "noi_dung": "MH14 Kéo chuôi vàng phẫu thuật các loại: Chất liệu thép y tế không gỉ, kích thước 14cm Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kéo chuôi vàng phẫu thuật các loại",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.12",
+   "quote": "mấu Chất liệu thép y tế không gỉ, kích thước 14cm Túi 1 cái",
+   "noi_dung": "MH15 Panh không mẫu 14 cm: mấu Chất liệu thép y tế không gỉ, kích thước 14cm Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Panh không mẫu 14 cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.13",
+   "quote": "Kích thước: 0,75cm x 200cm x 4 lớp",
+   "noi_dung": "MH16 Gạc dẫn lưu: Kích thước: 0,75cm x 200cm x 4 lớp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Kích thước",
+     "toan_tu": "=",
+     "gia_tri": "0,75 x 200",
+     "don_vi": "cm",
+     "quote": "Kích thước: 0,75cm x 200cm x 4 lớp",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.14",
+   "quote": "Gạc được sản xuất từ vải không dệt thấm hút nhanh",
+   "noi_dung": "MH16 Gạc dẫn lưu: Gạc được sản xuất từ vải không dệt thấm hút nhanh",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.15",
+   "quote": "Không có độc tố",
+   "noi_dung": "MH16 Gạc dẫn lưu: Không có độc tố",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.16",
+   "quote": "Không chứa chất gây dị ứng, không có tinh bột, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "noi_dung": "MH16 Gạc dẫn lưu: Không chứa chất gây dị ứng, không có tinh bột, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.17",
+   "quote": "Tốc độ hút nước ≤ 5 giây",
+   "noi_dung": "MH16 Gạc dẫn lưu: Tốc độ hút nước ≤ 5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ hút nước",
+     "toan_tu": "<=",
+     "gia_tri": "5",
+     "don_vi": "giây",
+     "quote": "Tốc độ hút nước ≤ 5 giây",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.18",
+   "quote": "Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "noi_dung": "MH16 Gạc dẫn lưu: Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ ngậm nước",
+     "toan_tu": ">=",
+     "gia_tri": "5",
+     "don_vi": "g/g",
+     "quote": "Độ ngậm nước ≥ 5gr nước/1gr gạc",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.19",
+   "quote": "Độ ẩm: 5-6.5%",
+   "noi_dung": "MH16 Gạc dẫn lưu: Độ ẩm: 5-6.5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "5-6.5",
+     "don_vi": "%",
+     "quote": "Độ ẩm: 5-6.5%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.20",
+   "quote": "Hàm lượng chất béo: không vượt quá 0,5%",
+   "noi_dung": "MH16 Gạc dẫn lưu: Hàm lượng chất béo: không vượt quá 0,5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Hàm lượng chất béo",
+     "toan_tu": "<=",
+     "gia_tri": "0,5",
+     "don_vi": "%",
+     "quote": "Hàm lượng chất béo: không vượt quá 0,5%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.21",
+   "quote": "Độ pH: trung tính",
+   "noi_dung": "MH16 Gạc dẫn lưu: Độ pH: trung tính",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.22",
+   "quote": "Tiệt trùng bằng khí EO.Gas",
+   "noi_dung": "MH16 Gạc dẫn lưu: Tiệt trùng bằng khí EO.Gas",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.23",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485, ISO 9001, ISO 11135 hoặc tương đương",
+   "noi_dung": "MH16 Gạc dẫn lưu: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485, ISO 9001, ISO 11135 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:7.24",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định Gói 1 cái",
+   "noi_dung": "MH16 Gạc dẫn lưu: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định Gói 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:7.25",
+   "quote": "Có thể sử dụng phổ biến trong tất cả các dòng máy in Sony, Mitsubishi và Toshiba , kích thước 110 mm x 20 m, độ dày 76 ± 4µm, không chứa BPA",
+   "noi_dung": "MH17 Giấy siêu âm 110mmx20m: Có thể sử dụng phổ biến trong tất cả các dòng máy in Sony, Mitsubishi và Toshiba , kích thước 110 mm x 20 m, độ dày 76 ± 4µm, không chứa BPA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Giấy siêu âm 110mmx20m",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ dày",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "72-80",
+     "don_vi": "µm",
+     "quote": "độ dày 76 ± 4µm",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.26",
+   "quote": "Số lượng in trên mỗi cuộn 215 bản in Hộp 10 cuộn",
+   "noi_dung": "MH17 Giấy siêu âm 110mmx20m: Số lượng in trên mỗi cuộn 215 bản in Hộp 10 cuộn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Giấy siêu âm 110mmx20m",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Số bản in mỗi cuộn",
+     "toan_tu": "=",
+     "gia_tri": "215",
+     "don_vi": "bản in",
+     "quote": "Số lượng in trên mỗi cuộn 215 bản in",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.27",
+   "quote": "Găng Latex tự nhiên có phủ bột bắp, nhám đầu ngón tay",
+   "noi_dung": "MH18 Găng tay khám bệnh: Găng Latex tự nhiên có phủ bột bắp, nhám đầu ngón tay",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay khám bệnh",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:7.28",
+   "quote": "Chiều dài: Tất cả các kích thước trung bình 240mm Hộp 50 đôi",
+   "noi_dung": "MH18 Găng tay khám bệnh: Chiều dài: Tất cả các kích thước trung bình 240mm Hộp 50 đôi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay khám bệnh",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Chiều dài trung bình",
+     "toan_tu": "=",
+     "gia_tri": "240",
+     "don_vi": "mm",
+     "quote": "Chiều dài: Tất cả các kích thước trung bình 240mm",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.1",
+   "quote": "Chiều rộng: cỡ XS (70mm ± 10); S (80mm ± 10);",
+   "noi_dung": "MH18 Găng tay khám bệnh: Chiều rộng: cỡ XS (70mm ± 10); S (80mm ± 10);",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay khám bệnh",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.2",
+   "quote": "M (95mm ± 10); L (111mm ± 10); XL (120mm ± 10)",
+   "noi_dung": "MH18 Găng tay khám bệnh: M (95mm ± 10); L (111mm ± 10); XL (120mm ± 10)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay khám bệnh",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.3",
+   "quote": "Độ dày ngón tay tối thiểu 0,08mm, độ dày lòng bàn tay tối thiểu 0,08mm, độ giãn dài trước già hoá (650%) và độ dãn dài sau già hoá tối thiểu (500%)",
+   "noi_dung": "MH18 Găng tay khám bệnh: Độ dày ngón tay tối thiểu 0,08mm, độ dày lòng bàn tay tối thiểu 0,08mm, độ giãn dài trước già hoá (650%) và độ dãn dài sau già hoá tối thiểu (500%)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay khám bệnh",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ dày ngón tay",
+     "toan_tu": ">=",
+     "gia_tri": "0,08",
+     "don_vi": "mm",
+     "quote": "Độ dày ngón tay tối thiểu 0,08mm",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.4",
+   "quote": "Hàm lượng bột tối đa 10mg/dm2. AQL: 2.5",
+   "noi_dung": "MH18 Găng tay khám bệnh: Hàm lượng bột tối đa 10mg/dm2. AQL: 2.5",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay khám bệnh",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Hàm lượng bột",
+     "toan_tu": "<=",
+     "gia_tri": "10",
+     "don_vi": "mg/dm2",
+     "quote": "Hàm lượng bột tối đa 10mg/dm2",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.5",
+   "quote": "Bông y tế thấm nước 100% bông xơ thiên nhiên",
+   "noi_dung": "MH19 Bông y tế: Bông y tế thấm nước 100% bông xơ thiên nhiên",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.6",
+   "quote": "Bông trắng, không mùi, mềm mịn, dai, không bị tơi và có độ thấm hút rất cao",
+   "noi_dung": "MH19 Bông y tế: Bông trắng, không mùi, mềm mịn, dai, không bị tơi và có độ thấm hút rất cao",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.7",
+   "quote": "Bông dạng dải, được cuộn thành cuộn chắc, đáp ứng yêu cầu của người sử dụng, không độc tố và không gây dị ứng, không có tinh bột, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "noi_dung": "MH19 Bông y tế: Bông dạng dải, được cuộn thành cuộn chắc, đáp ứng yêu cầu của người sử dụng, không độc tố và không gây dị ứng, không có tinh bột, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.8",
+   "quote": "Tốc độ hút nước ≤ 5 giây",
+   "noi_dung": "MH19 Bông y tế: Tốc độ hút nước ≤ 5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ hút nước",
+     "toan_tu": "<=",
+     "gia_tri": "5",
+     "don_vi": "giây",
+     "quote": "Tốc độ hút nước ≤ 5 giây",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.9",
+   "quote": "Độ acid và độ kiềm: Trung tính",
+   "noi_dung": "MH19 Bông y tế: Độ acid và độ kiềm: Trung tính",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.10",
+   "quote": "Hàm lượng chất béo: Không vượt quá 0.5%",
+   "noi_dung": "MH19 Bông y tế: Hàm lượng chất béo: Không vượt quá 0.5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Hàm lượng chất béo",
+     "toan_tu": "<=",
+     "gia_tri": "0.5",
+     "don_vi": "%",
+     "quote": "Hàm lượng chất béo: Không vượt quá 0.5%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.11",
+   "quote": "Các chất tan trong nước: ≤ 0,5%",
+   "noi_dung": "MH19 Bông y tế: Các chất tan trong nước: ≤ 0,5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Các chất tan trong nước",
+     "toan_tu": "<=",
+     "gia_tri": "0,5",
+     "don_vi": "%",
+     "quote": "Các chất tan trong nước: ≤ 0,5%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.12",
+   "quote": "Độ ẩm: ≤ 8%;",
+   "noi_dung": "MH19 Bông y tế: Độ ẩm: ≤ 8%;",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm",
+     "toan_tu": "<=",
+     "gia_tri": "8",
+     "don_vi": "%",
+     "quote": "Độ ẩm: ≤ 8%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.12",
+   "quote": "Kich thước: 1kg/ gói",
+   "noi_dung": "MH19 Bông y tế: Kich thước: 1kg/ gói",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.12",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485, ISO 9001 hoặc tương đương",
+   "noi_dung": "MH19 Bông y tế: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485, ISO 9001 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:8.13",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định Gói 1kg",
+   "noi_dung": "MH19 Bông y tế: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định Gói 1kg",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bông y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Xy lanh dung tích 10ml được sản xuất từ nhựa nguyên sinh trong suốt, nhẵn bóng, không cong vênh, không có ba via",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Xy lanh dung tích 10ml được sản xuất từ nhựa nguyên sinh trong suốt, nhẵn bóng, không cong vênh, không có ba via",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.15",
+   "quote": "Vạch chia dung tích rõ nét",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Vạch chia dung tích rõ nét",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.15",
+   "quote": "Có thang chia dung tích hút tối đa đến 12ml, vạch chia nhỏ nhất ≤0,2ml",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Có thang chia dung tích hút tối đa đến 12ml, vạch chia nhỏ nhất ≤0,2ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Vạch chia nhỏ nhất",
+     "toan_tu": "<=",
+     "gia_tri": "0,2",
+     "don_vi": "ml",
+     "quote": "vạch chia nhỏ nhất ≤0,2ml",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.15",
+   "quote": "Pít tông có khía bẻ gãy để hủy, không có ba via",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Pít tông có khía bẻ gãy để hủy, không có ba via",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.16",
+   "quote": "Kim làm bằng thép không gỉ, sắc nhọn, vát 3 cạnh",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Kim làm bằng thép không gỉ, sắc nhọn, vát 3 cạnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.17",
+   "quote": "Kim các cỡ 23Gx1\", 25Gx1\"",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Kim các cỡ 23Gx1\", 25Gx1\"",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Cỡ kim",
+     "toan_tu": "co",
+     "gia_tri": "23G, 25G",
+     "don_vi": "G",
+     "quote": "Kim các cỡ 23Gx1\", 25Gx1\"",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.18",
+   "quote": "Đốc kim có màu giúp phân biệt cỡ kim theo tiêu chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Đốc kim có màu giúp phân biệt cỡ kim theo tiêu chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.19",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:8.20",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:8.21",
+   "quote": "Đạt tiêu chuẩn TCVN 5903, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương Hộp 100 cái x 12h/kiện",
+   "noi_dung": "MH20 Bơm tiêm 10ml: Đạt tiêu chuẩn TCVN 5903, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương Hộp 100 cái x 12h/kiện",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 10ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:8.22",
+   "quote": "Xy lanh dung tích 5ml, được sản xuất từ nhựa nguyên sinh trong suốt, nhẵn bóng, không cong vênh, không có ba via",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Xy lanh dung tích 5ml, được sản xuất từ nhựa nguyên sinh trong suốt, nhẵn bóng, không cong vênh, không có ba via",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.23",
+   "quote": "Vạch chia dung tích rõ nét",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Vạch chia dung tích rõ nét",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.23",
+   "quote": "Có thang chia dung tích hút tối đa đến 6ml",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Có thang chia dung tích hút tối đa đến 6ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.23",
+   "quote": "Pít tông có khía bẻ gãy để hủy, không có ba via",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Pít tông có khía bẻ gãy để hủy, không có ba via",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.24",
+   "quote": "Kim làm bằng thép không gỉ, sắc nhọn, vát 3 cạnh",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Kim làm bằng thép không gỉ, sắc nhọn, vát 3 cạnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.25",
+   "quote": "Kim các cỡ 23Gx1\", 25Gx1\"",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Kim các cỡ 23Gx1\", 25Gx1\"",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:8.26",
+   "quote": "Đốc kim có màu giúp phân biệt cỡ kim theo tiêu Hộp 100 cái x 20h/kiện",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Đốc kim có màu giúp phân biệt cỡ kim theo tiêu Hộp 100 cái x 20h/kiện",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.2",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:9.3",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:9.4",
+   "quote": "Đạt tiêu chuẩn TCVN 5903, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương",
+   "noi_dung": "MH21 Bơm tiêm 5ml: Đạt tiêu chuẩn TCVN 5903, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 5ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:9.5",
+   "quote": "Sản xuất từ cao su thiên nhiên",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: Sản xuất từ cao su thiên nhiên",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.6",
+   "quote": "Dày trung bình 0,15÷0,20mm, chiều dài trung bình 280mm, chiều rộng lòng bàn tay: Size 61/2:",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: Dày trung bình 0,15÷0,20mm, chiều dài trung bình 280mm, chiều rộng lòng bàn tay: Size 61/2:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.7",
+   "quote": "83±5mm, Size 7: 89±5mm, Size 71/2: 95±5mm",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: 83±5mm, Size 7: 89±5mm, Size 71/2: 95±5mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.8",
+   "quote": "Cường lực khi đứt trước lão hóa: min 12,5N, sau lão hóa: min 9,5N",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: Cường lực khi đứt trước lão hóa: min 12,5N, sau lão hóa: min 9,5N",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Cường lực khi đứt trước lão hóa",
+     "toan_tu": ">=",
+     "gia_tri": "12,5",
+     "don_vi": "N",
+     "quote": "Cường lực khi đứt trước lão hóa: min 12,5N",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.9",
+   "quote": "Độ giãn đứt trước lão hóa: min 700%, sau lão hóa:",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: Độ giãn đứt trước lão hóa: min 700%, sau lão hóa:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ giãn đứt trước lão hóa",
+     "toan_tu": ">=",
+     "gia_tri": "700",
+     "don_vi": "%",
+     "quote": "Độ giãn đứt trước lão hóa: min 700%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.11",
+   "quote": "Lượng bột: 8,6mg/dm2",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: Lượng bột: 8,6mg/dm2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.11",
+   "quote": "Lượng protein: max 200μg/dm2 , mức độ nhiễm tĩnh điện dưới 100V",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: Lượng protein: max 200μg/dm2 , mức độ nhiễm tĩnh điện dưới 100V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.12",
+   "quote": "Tiệt trùng bằng khí EO Túi 1 đôi",
+   "noi_dung": "MH22 Găng tay phẫu thuật tiệt trùng các số: Tiệt trùng bằng khí EO Túi 1 đôi",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Chất liệu: Ống được làm bằng nhựa y tế PP hoặc tương đương",
+   "noi_dung": "MH23 Ống nghiệm EDTA: Chất liệu: Ống được làm bằng nhựa y tế PP hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm EDTA",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.14",
+   "quote": "Kích thước ống 12x75mm, nắp xanh dương,nắp bằng nhựa LDPE hoặc tương đương mới 100%, nắp nhựa LDPE hoặc tương đương đậy kín thành ống và được giữ chặt bởi khe tròn giữa 3 vòng răng ở thành trong của nắp và lõi lọt lòng trong của ống",
+   "noi_dung": "MH23 Ống nghiệm EDTA: Kích thước ống 12x75mm, nắp xanh dương,nắp bằng nhựa LDPE hoặc tương đương mới 100%, nắp nhựa LDPE hoặc tương đương đậy kín thành ống và được giữ chặt bởi khe tròn giữa 3 vòng răng ở thành trong của nắp và lõi lọt lòng t",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm EDTA",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.15",
+   "quote": "Hóa chất bên trong là EDTA K2 với nồng độ tiêu chuẩn để giữ các tế bào trong máu nhất là tiểu cầu luôn ở trạng thái tách rời tối đa từ 6 - 8 giờ",
+   "noi_dung": "MH23 Ống nghiệm EDTA: Hóa chất bên trong là EDTA K2 với nồng độ tiêu chuẩn để giữ các tế bào trong máu nhất là tiểu cầu luôn ở trạng thái tách rời tối đa từ 6 - 8 giờ",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm EDTA",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.16",
+   "quote": "Dùng trong xét nghiệm huyết học (công thức máu và xét nghiệm HbA1c..)",
+   "noi_dung": "MH23 Ống nghiệm EDTA: Dùng trong xét nghiệm huyết học (công thức máu và xét nghiệm HbA1c..)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm EDTA",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.17",
+   "quote": "Hóa chất bên trong dùng kháng đông cho 1ml hoặc 2ml máu với vạch lấy mẫu 1ml hoặc 2ml riêng biệt trên nhãn ống",
+   "noi_dung": "MH23 Ống nghiệm EDTA: Hóa chất bên trong dùng kháng đông cho 1ml hoặc 2ml máu với vạch lấy mẫu 1ml hoặc 2ml riêng biệt trên nhãn ống",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm EDTA",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.18",
+   "quote": "Nồng độ muối EDTA phải ở trong khoảng từ 1,2 mg đến 2mg EDTA khan trên 1ml máu, và chịu được lực quay ly tâm gia tốc 6.000 vòng/phút trong thời gian từ 5 - 10 phút 100 cái/khay",
+   "noi_dung": "MH23 Ống nghiệm EDTA: Nồng độ muối EDTA phải ở trong khoảng từ 1,2 mg đến 2mg EDTA khan trên 1ml máu, và chịu được lực quay ly tâm gia tốc 6.000 vòng/phút trong thời gian từ 5 - 10 phút 100 cái/khay",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm EDTA",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.19",
+   "quote": "Chất liệu: Ống được làm bằng nhựa y tế PP hoặc tương đương, nắp bằng nhựa LDPE hoặc tương đương mới 100%, nắp nhựa LDPE hoặc tương đương đậy kín thành ống và được giữ chặt bởi khe tròn giữa 3 vòng răng ở thành trong của nắp và lõi lọt lòng trong của ống",
+   "noi_dung": "MH24 Ống nghiệm heparin: Chất liệu: Ống được làm bằng nhựa y tế PP hoặc tương đương, nắp bằng nhựa LDPE hoặc tương đương mới 100%, nắp nhựa LDPE hoặc tương đương đậy kín thành ống và được giữ chặt bởi khe tròn giữa 3 vòng răng ở thành trong của ",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm heparin",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.20",
+   "quote": "Hóa chất: Được bơm hóa chất chống đông Lithium Heparin dưới dạng hạt sương",
+   "noi_dung": "MH24 Ống nghiệm heparin: Hóa chất: Được bơm hóa chất chống đông Lithium Heparin dưới dạng hạt sương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm heparin",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.21",
+   "quote": "Kích thước ống 12x75mm, có vạch định mức lấy mẫu, chịu được lực quay ly tâm 6000 vòng/phút trong vòng 5 - 10 phút, nhãn màu đen 100 cái/khay",
+   "noi_dung": "MH24 Ống nghiệm heparin: Kích thước ống 12x75mm, có vạch định mức lấy mẫu, chịu được lực quay ly tâm 6000 vòng/phút trong vòng 5 - 10 phút, nhãn màu đen 100 cái/khay",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm heparin",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.22",
+   "quote": "Thân kim sử dụng thép chuyên dụng, dẫn điện tốt",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Thân kim sử dụng thép chuyên dụng, dẫn điện tốt",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.22",
+   "quote": "Vô trùng Kích thước của kim: Đường kính x chiều dài: (0,12 - 0,80)mm x (8 – 150) mm",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Vô trùng Kích thước của kim: Đường kính x chiều dài: (0,12 - 0,80)mm x (8 – 150) mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:9.23",
+   "quote": "Độ cứng của kim: 420~680 HV (theo thang độ 10 cái/túi",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Độ cứng của kim: 420~680 HV (theo thang độ 10 cái/túi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.1",
+   "quote": "cứng Vicke), tương ứng với đường kính kim 0,3≤d<0,45",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: cứng Vicke), tương ứng với đường kính kim 0,3≤d<0,45",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.2",
+   "quote": "Thân kim được làm bằng chất liệu chống ăn mòn tốt Lực châm đầu kim: 0.12≤d＜ 0.25 độ cứng (480",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Thân kim được làm bằng chất liệu chống ăn mòn tốt Lực châm đầu kim: 0.12≤d＜ 0.25 độ cứng (480",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.3",
+   "quote": "- 680) 0.25≤d ≤0.30 độ cứng (460 - 655) 0.30＜ d ≤0.45 độ cứng (450 - 655) 0.45＜ d ≤0.80 độ cứng (420 - 630) 200 cái/ Hộp",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: - 680) 0.25≤d ≤0.30 độ cứng (460 - 655) 0.30＜ d ≤0.45 độ cứng (450 - 655) 0.45＜ d ≤0.80 độ cứng (420 - 630) 200 cái/ Hộp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.4",
+   "quote": "Kích thước : 0,18mmx25mm;0.18mmx40mm;",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Kích thước : 0,18mmx25mm;0.18mmx40mm;",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.7",
+   "quote": "Tiệt trùng bằng khí EO",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Tiệt trùng bằng khí EO",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.8",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:10.9",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH25 Kim châm cứu các cỡ: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim châm cứu các cỡ",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:10.10",
+   "quote": "Phim khô laser cỡ 8x10 inch tương thích máy in phim khô laser Konica",
+   "noi_dung": "MH26 Phim Xquang số hóa 8x10 inch: Phim khô laser cỡ 8x10 inch tương thích máy in phim khô laser Konica",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Phim Xquang số hóa 8x10 inch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.11",
+   "quote": "Phim khô được xử lý nhiệt",
+   "noi_dung": "MH26 Phim Xquang số hóa 8x10 inch: Phim khô được xử lý nhiệt",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Phim Xquang số hóa 8x10 inch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.11",
+   "quote": "Thành phần chính gồm: Polyethylene terephthalate: 85-95%, polyme: 1-10%, bạc hữu cơ:",
+   "noi_dung": "MH26 Phim Xquang số hóa 8x10 inch: Thành phần chính gồm: Polyethylene terephthalate: 85-95%, polyme: 1-10%, bạc hữu cơ:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Phim Xquang số hóa 8x10 inch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.13",
+   "quote": "Lưỡi dao mổ sắc, làm bằng thép không gỉ hoặc thép cacbon",
+   "noi_dung": "MH27 Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế: Lưỡi dao mổ sắc, làm bằng thép không gỉ hoặc thép cacbon",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.14",
+   "quote": "Tiệt trùng bằng tia Gamma",
+   "noi_dung": "MH27 Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế: Tiệt trùng bằng tia Gamma",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.15",
+   "quote": "Số 11, 21",
+   "noi_dung": "MH27 Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế: Số 11, 21",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Các rãnh dọc lưỡi dao thương thích với mọi loại cán dao mổ tiêu chuẩn fitment số 3 và số 4 cũng như là 3L và 4L...do tất cả các nhà máy sản xuất Hộp 100 cái",
+   "noi_dung": "MH27 Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế: Các rãnh dọc lưỡi dao thương thích với mọi loại cán dao mổ tiêu chuẩn fitment số 3 và số 4 cũng như là 3L và 4L...do tất cả các nhà máy sản xuất Hộp 100 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Lưỡi dao mổ Doctor số 11 dùng trong tiểu phẫu y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.17",
+   "quote": "Phạm vi áp suất vòng bít: 0 - 299 mmHg",
+   "noi_dung": "MH28 Huyết áp điện tử: Phạm vi áp suất vòng bít: 0 - 299 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Phạm vi áp suất vòng bít",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0 - 299",
+     "don_vi": "mmHg",
+     "quote": "Phạm vi áp suất vòng bít: 0 - 299 mmHg",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.18",
+   "quote": "Độ chính xác: Huyết áp ±3 mmHg / Nhịp tim: ± 5% kết quả đo trên màn hình",
+   "noi_dung": "MH28 Huyết áp điện tử: Độ chính xác: Huyết áp ±3 mmHg / Nhịp tim: ± 5% kết quả đo trên màn hình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.19",
+   "quote": "Phạm vi đo huyết áp: SYS (Huyết áp tâm thu): 60",
+   "noi_dung": "MH28 Huyết áp điện tử: Phạm vi đo huyết áp: SYS (Huyết áp tâm thu): 60",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.20",
+   "quote": "- 260 mmHg / DIA (Huyết áp tâm trương): 40 - 215 mmHg",
+   "noi_dung": "MH28 Huyết áp điện tử: - 260 mmHg / DIA (Huyết áp tâm trương): 40 - 215 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.21",
+   "quote": "Bơm khí: Tự động bằng điện Phạm vi đo mạch: 40",
+   "noi_dung": "MH28 Huyết áp điện tử: Bơm khí: Tự động bằng điện Phạm vi đo mạch: 40",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.22",
+   "quote": "- 180 nhịp / phút",
+   "noi_dung": "MH28 Huyết áp điện tử: - 180 nhịp / phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.22",
+   "quote": "Vòng bít: Khoảng 146 mm × 466 mm (ống khí:",
+   "noi_dung": "MH28 Huyết áp điện tử: Vòng bít: Khoảng 146 mm × 466 mm (ống khí:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.24",
+   "quote": "Độ bền sản phẩm (Tuổi thọ sử dụng): Máy đo huyết áp: 5 năm hoặc khi đạt đến 30.000 lần sử dụng",
+   "noi_dung": "MH28 Huyết áp điện tử: Độ bền sản phẩm (Tuổi thọ sử dụng): Máy đo huyết áp: 5 năm hoặc khi đạt đến 30.000 lần sử dụng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Tuổi thọ máy đo huyết áp",
+     "toan_tu": ">=",
+     "gia_tri": "5",
+     "don_vi": "năm",
+     "quote": "Máy đo huyết áp: 5 năm",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.25",
+   "quote": "Vòng bít: 5 năm hoặc khi đạt đến 10.000 lần sử dụng",
+   "noi_dung": "MH28 Huyết áp điện tử: Vòng bít: 5 năm hoặc khi đạt đến 10.000 lần sử dụng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.26",
+   "quote": "Bộ chuyển điện xoay chiều tùy chọn: 5 năm Hộp 1 cái",
+   "noi_dung": "MH28 Huyết áp điện tử: Bộ chuyển điện xoay chiều tùy chọn: 5 năm Hộp 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Huyết áp điện tử",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.26",
+   "quote": "Kích thước 80mmx30mx16mm Túi 1 cuộn",
+   "noi_dung": "MH29 Giấy in nhiệt: Kích thước 80mmx30mx16mm Túi 1 cuộn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Giấy in nhiệt",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.26",
+   "quote": "Mũi cong, chất liệu thép không gỉ Túi 1 cái",
+   "noi_dung": "MH30 Kim bơm rửa lệ đạo: Mũi cong, chất liệu thép không gỉ Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim bơm rửa lệ đạo",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.26",
+   "quote": "Chất liệu thép không gỉ Túi 1 cái",
+   "noi_dung": "MH31 Que thông lệ đạo: Chất liệu thép không gỉ Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Que thông lệ đạo",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.26",
+   "quote": "Stephens Chất liệu thép không gỉ Túi 1 cái",
+   "noi_dung": "MH32 Kẹp bờ mi: Stephens Chất liệu thép không gỉ Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kẹp bờ mi",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.27",
+   "quote": "Đầu côn vàng dung tích 200 ul, làm từ nhựa PP hoặc tương đương, không kim loại, không DNAse, RNAse",
+   "noi_dung": "MH33 Đầu côn vàng: Đầu côn vàng dung tích 200 ul, làm từ nhựa PP hoặc tương đương, không kim loại, không DNAse, RNAse",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đầu côn vàng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:10.28",
+   "quote": "Thiết kế phù hợp với các loại cây pipet trên thị Túi 1000 cái",
+   "noi_dung": "MH33 Đầu côn vàng: Thiết kế phù hợp với các loại cây pipet trên thị Túi 1000 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đầu côn vàng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.2",
+   "quote": "Nguồn điện: 220 V",
+   "noi_dung": "MH34 Đèn cực tím: Nguồn điện: 220 V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đèn cực tím",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.3",
+   "quote": "Kích thước: 60 cm",
+   "noi_dung": "MH34 Đèn cực tím: Kích thước: 60 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đèn cực tím",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.4",
+   "quote": "Máng đèn hình chữ C Inox",
+   "noi_dung": "MH34 Đèn cực tím: Máng đèn hình chữ C Inox",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đèn cực tím",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.5",
+   "quote": "Công suất: 15W-20W Hộp 1 cái",
+   "noi_dung": "MH34 Đèn cực tím: Công suất: 15W-20W Hộp 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đèn cực tím",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Công suất",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "15-20",
+     "don_vi": "W",
+     "quote": "Công suất: 15W-20W",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.6",
+   "quote": "Số 18 G, 23 G",
+   "noi_dung": "MH35 Kim lấy thuốc 18G: Số 18 G, 23 G",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim lấy thuốc 18G",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.6",
+   "quote": "Vỉ đựng kim có chỉ thị màu phân biệt các cỡ kim",
+   "noi_dung": "MH35 Kim lấy thuốc 18G: Vỉ đựng kim có chỉ thị màu phân biệt các cỡ kim",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim lấy thuốc 18G",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.7",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH35 Kim lấy thuốc 18G: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim lấy thuốc 18G",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Sản phẩm đạt tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương Hộp 200 cái x 50h/kiện",
+   "noi_dung": "MH35 Kim lấy thuốc 18G: Sản phẩm đạt tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương Hộp 200 cái x 50h/kiện",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim lấy thuốc 18G",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:11.9",
+   "quote": "Thành phần gồm: 97-98% thuỷ tinh; 1-2% thuỷ ngân; <1% bạc",
+   "noi_dung": "MH36 Nhiệt kế thủy ngân: Thành phần gồm: 97-98% thuỷ tinh; 1-2% thuỷ ngân; <1% bạc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nhiệt kế thủy ngân",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.10",
+   "quote": "Nhiệt kế có thể cho kết quả trong vòng 60s Hộp 12 cái",
+   "noi_dung": "MH36 Nhiệt kế thủy ngân: Nhiệt kế có thể cho kết quả trong vòng 60s Hộp 12 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nhiệt kế thủy ngân",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.11",
+   "quote": "Tổng chiều dài: 100 mm",
+   "noi_dung": "MH37 Tăm bông nha khoa: Tổng chiều dài: 100 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tăm bông nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.12",
+   "quote": "Đường kính đầu: 2–3 mm",
+   "noi_dung": "MH37 Tăm bông nha khoa: Đường kính đầu: 2–3 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tăm bông nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.13",
+   "quote": "Chiều dài đầu: 13 mm Hộp 100 cái",
+   "noi_dung": "MH37 Tăm bông nha khoa: Chiều dài đầu: 13 mm Hộp 100 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tăm bông nha khoa",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.13",
+   "quote": "Chất liệu nhựa PVC hoặc tương đương Túi 100 cái",
+   "noi_dung": "MH38 Ống hút nước bọt: Chất liệu nhựa PVC hoặc tương đương Túi 100 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống hút nước bọt",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.14",
+   "quote": "Công nghệ: Cảm biến sinh học/Điện hóa, đường oxidase (GOD)",
+   "noi_dung": "MH39 Máy đo đường huyết: Công nghệ: Cảm biến sinh học/Điện hóa, đường oxidase (GOD)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.15",
+   "quote": "Chuẩn định kết quả: Tương đương huyết tương",
+   "noi_dung": "MH39 Máy đo đường huyết: Chuẩn định kết quả: Tương đương huyết tương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.16",
+   "quote": "Thời gian đo: 10 giây",
+   "noi_dung": "MH39 Máy đo đường huyết: Thời gian đo: 10 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian đo",
+     "toan_tu": "=",
+     "gia_tri": "10",
+     "don_vi": "giây",
+     "quote": "Thời gian đo: 10 giây",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.17",
+   "quote": "Lượng mẫu tối thiểu: 0.5 µL",
+   "noi_dung": "MH39 Máy đo đường huyết: Lượng mẫu tối thiểu: 0.5 µL",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Lượng mẫu tối thiểu",
+     "toan_tu": "=",
+     "gia_tri": "0.5",
+     "don_vi": "µL",
+     "quote": "Lượng mẫu tối thiểu: 0.5 µL",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.18",
+   "quote": "Loại mẫu xét nghiệm: Máu tươi toàn phần từ mao mạch",
+   "noi_dung": "MH39 Máy đo đường huyết: Loại mẫu xét nghiệm: Máu tươi toàn phần từ mao mạch",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.19",
+   "quote": "Phạm vi HCT: 25 - 60%",
+   "noi_dung": "MH39 Máy đo đường huyết: Phạm vi HCT: 25 - 60%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.20",
+   "quote": "Khoảng đo đường huyết: 1.1 - 33.3mmol/L (20 - 600mg/dL)",
+   "noi_dung": "MH39 Máy đo đường huyết: Khoảng đo đường huyết: 1.1 - 33.3mmol/L (20 - 600mg/dL)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Khoảng đo đường huyết",
+     "toan_tu": "bao_phu",
+     "gia_tri": "1.1 - 33.3",
+     "don_vi": "mmol/L",
+     "quote": "Khoảng đo đường huyết: 1.1 - 33.3mmol/L",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.21",
+   "quote": "Bộ nhớ: 300 kết quả kèm ngày tháng và thời gian đo",
+   "noi_dung": "MH39 Máy đo đường huyết: Bộ nhớ: 300 kết quả kèm ngày tháng và thời gian đo",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Bộ nhớ",
+     "toan_tu": ">=",
+     "gia_tri": "300",
+     "don_vi": "kết quả",
+     "quote": "Bộ nhớ: 300 kết quả",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.22",
+   "quote": "Kết quả trung bình: Trung bình 7, 14, 30 ngày",
+   "noi_dung": "MH39 Máy đo đường huyết: Kết quả trung bình: Trung bình 7, 14, 30 ngày",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.23",
+   "quote": "Truyền dữ liệu: USB",
+   "noi_dung": "MH39 Máy đo đường huyết: Truyền dữ liệu: USB",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.24",
+   "quote": "Dung dịch chứng: 3 mức",
+   "noi_dung": "MH39 Máy đo đường huyết: Dung dịch chứng: 3 mức",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.25",
+   "quote": "Tính năng âm báo: Tùy chọn âm báo khi phát hiện mẫu, thông báo lỗi",
+   "noi_dung": "MH39 Máy đo đường huyết: Tính năng âm báo: Tùy chọn âm báo khi phát hiện mẫu, thông báo lỗi",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.25",
+   "quote": "Chế độ tự động tắt: Sau 2 phút không hoạt động",
+   "noi_dung": "MH39 Máy đo đường huyết: Chế độ tự động tắt: Sau 2 phút không hoạt động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.26",
+   "quote": "Pin nguồn: 1 pin tròn dẹt CR 2032 3.0V",
+   "noi_dung": "MH39 Máy đo đường huyết: Pin nguồn: 1 pin tròn dẹt CR 2032 3.0V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.27",
+   "quote": "Tuổi pin nguồn: 1000 lần đo",
+   "noi_dung": "MH39 Máy đo đường huyết: Tuổi pin nguồn: 1000 lần đo",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.28",
+   "quote": "Điều kiện làm việc: 5 - 45ºC; 10 - 90% RH",
+   "noi_dung": "MH39 Máy đo đường huyết: Điều kiện làm việc: 5 - 45ºC; 10 - 90% RH",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.29",
+   "quote": "Điều kiện bảo quản que thử: 2 - 35ºC Hộp 1 chiếc",
+   "noi_dung": "MH39 Máy đo đường huyết: Điều kiện bảo quản que thử: 2 - 35ºC Hộp 1 chiếc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo đường huyết",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.30",
+   "quote": "Vải lụa Taffeta trắng, làm bằng sợi cellulose acetate",
+   "noi_dung": "MH40 Băng dính vải 5cm x 5cm: Vải lụa Taffeta trắng, làm bằng sợi cellulose acetate",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng dính vải 5cm x 5cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.31",
+   "quote": "Lực dính 1,8-5,5 N/cm",
+   "noi_dung": "MH40 Băng dính vải 5cm x 5cm: Lực dính 1,8-5,5 N/cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng dính vải 5cm x 5cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.32",
+   "quote": "Keo Zinc oxide và các thành phần: Zinc dibutyl dithiocarbamate, SIS copolymer, Lanolin stellux AIPF, Titanium dioxide, Styrenic Block Copolymers, dầu khoáng trắng",
+   "noi_dung": "MH40 Băng dính vải 5cm x 5cm: Keo Zinc oxide và các thành phần: Zinc dibutyl dithiocarbamate, SIS copolymer, Lanolin stellux AIPF, Titanium dioxide, Styrenic Block Copolymers, dầu khoáng trắng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng dính vải 5cm x 5cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.33",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH40 Băng dính vải 5cm x 5cm: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng dính vải 5cm x 5cm",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:11.34",
+   "quote": "Kích thước 5cm x 5m",
+   "noi_dung": "MH40 Băng dính vải 5cm x 5cm: Kích thước 5cm x 5m",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng dính vải 5cm x 5cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:11.35",
+   "quote": "Có nhất 02 CFS được cấp bởi các nước tham chiếu Hộp 01 cuộn",
+   "noi_dung": "MH40 Băng dính vải 5cm x 5cm: Có nhất 02 CFS được cấp bởi các nước tham chiếu Hộp 01 cuộn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng dính vải 5cm x 5cm",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "CFS"
+   ]
+  },
+  {
+   "block_id": "CV:11.35",
+   "quote": "Thể tích 60ml Túi 1 cái",
+   "noi_dung": "MH41 Bơm hút thai 1 van: Thể tích 60ml Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm hút thai 1 van",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.1",
+   "quote": "Áp suất hút chân không 610-660mm",
+   "noi_dung": "MH41 Bơm hút thai 1 van: Áp suất hút chân không 610-660mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm hút thai 1 van",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.2",
+   "quote": "Đóng gói riêng lẻ và dùng một lần",
+   "noi_dung": "MH41 Bơm hút thai 1 van: Đóng gói riêng lẻ và dùng một lần",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm hút thai 1 van",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.4",
+   "quote": "Xy lanh dung tích 1ml được sản xuất từ nhựa nguyên sinh trong suốt, nhẵn bóng, không cong vênh, không có ba via",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Xy lanh dung tích 1ml được sản xuất từ nhựa nguyên sinh trong suốt, nhẵn bóng, không cong vênh, không có ba via",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.5",
+   "quote": "Vạch chia dung tích rõ nét",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Vạch chia dung tích rõ nét",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.5",
+   "quote": "Kim làm bằng thép không gỉ, sắc nhọn, vát 3 cạnh",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Kim làm bằng thép không gỉ, sắc nhọn, vát 3 cạnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.6",
+   "quote": "Kim 26Gx1/2\"",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Kim 26Gx1/2\"",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.7",
+   "quote": "Đốc kim có màu giúp phân biệt cỡ kim theo tiêu chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Đốc kim có màu giúp phân biệt cỡ kim theo tiêu chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.8",
+   "quote": "Sản phẩm được tiệt trùng bằng khí Ethylene Oxide (E.O)",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Sản phẩm được tiệt trùng bằng khí Ethylene Oxide (E.O)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.9",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:12.10",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:12.11",
+   "quote": "Đạt tiêu chuẩn TCVN 5903, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương Hộp 100 Cái x 42h/kiện",
+   "noi_dung": "MH42 Bơm tiêm 1ml: Đạt tiêu chuẩn TCVN 5903, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương Hộp 100 Cái x 42h/kiện",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm tiêm 1ml",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:12.12",
+   "quote": "Chỉ không tan tự nhiên đa sợi Silk số 2/0; 3/0; 4/0 dài 75cm kim tròn 1/2C dài 26mm",
+   "noi_dung": "MH43 Chỉ Silk các số: Chỉ không tan tự nhiên đa sợi Silk số 2/0; 3/0; 4/0 dài 75cm kim tròn 1/2C dài 26mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ Silk các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.13",
+   "quote": "Chất liệu: sợi bện từ kén của tằm Bombyx mori L, phủ silicon",
+   "noi_dung": "MH43 Chỉ Silk các số: Chất liệu: sợi bện từ kén của tằm Bombyx mori L, phủ silicon",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ Silk các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.14",
+   "quote": "Kim làm bằng thép không gỉ 300-302",
+   "noi_dung": "MH43 Chỉ Silk các số: Kim làm bằng thép không gỉ 300-302",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ Silk các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.15",
+   "quote": "Đóng gói bằng giấy Tyvek 100% sợi HDPE bền dai chống rách ngăn khuẩn hiệu quả",
+   "noi_dung": "MH43 Chỉ Silk các số: Đóng gói bằng giấy Tyvek 100% sợi HDPE bền dai chống rách ngăn khuẩn hiệu quả",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ Silk các số",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.16",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định. Hộp 12 sợi",
+   "noi_dung": "MH43 Chỉ Silk các số: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định. Hộp 12 sợi",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ Silk các số",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:12.17",
+   "quote": "Chủng loại : CHROMIC CATGUT; USP Size 4/0;",
+   "noi_dung": "MH44 Chỉ khâu phẫu thuật tự tiêu: Chủng loại : CHROMIC CATGUT; USP Size 4/0;",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chỉ khâu phẫu thuật tự tiêu",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.19",
+   "quote": "Dung dịch trong, không màu",
+   "noi_dung": "MH45 Cồn 70 độ: Dung dịch trong, không màu",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Cồn 70 độ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.20",
+   "quote": "Hàm lượng Etanol ≥ 70% (v/v), thể hiện ở kết quả kiểm nghiệm Can 30 lít",
+   "noi_dung": "MH45 Cồn 70 độ: Hàm lượng Etanol ≥ 70% (v/v), thể hiện ở kết quả kiểm nghiệm Can 30 lít",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Cồn 70 độ",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Kết quả kiểm nghiệm"
+   ],
+   "thong_so": [
+    {
+     "tham_so": "Hàm lượng Etanol",
+     "toan_tu": ">=",
+     "gia_tri": "70",
+     "don_vi": "% (v/v)",
+     "quote": "Hàm lượng Etanol ≥ 70% (v/v)",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.21",
+   "quote": "Đầu côn xanh dung tích 1000 ul, làm từ nhựa PP hoặc tương đương, không kim loại, không DNAse, RNAse",
+   "noi_dung": "MH46 Đầu côn xanh: Đầu côn xanh dung tích 1000 ul, làm từ nhựa PP hoặc tương đương, không kim loại, không DNAse, RNAse",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đầu côn xanh",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.22",
+   "quote": "Thiết kế phù hợp với các loại cây pipet trên thị trường, ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác 500 cái/ túi",
+   "noi_dung": "MH46 Đầu côn xanh: Thiết kế phù hợp với các loại cây pipet trên thị trường, ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác 500 cái/ túi",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Đầu côn xanh",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.23",
+   "quote": "Dầu parafin là loại dầu khoáng sản ở dạng chất lỏng nhờ không màu không mùi, không vị, màu trắng",
+   "noi_dung": "MH47 Dầu Paraphin: Dầu parafin là loại dầu khoáng sản ở dạng chất lỏng nhờ không màu không mùi, không vị, màu trắng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dầu Paraphin",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.24",
+   "quote": "Không tan trong nước và Ethanol Chai 500ml",
+   "noi_dung": "MH47 Dầu Paraphin: Không tan trong nước và Ethanol Chai 500ml",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dầu Paraphin",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.25",
+   "quote": "Tinh dầu có màu vàng nhạt",
+   "noi_dung": "MH48 Dầu xả: Tinh dầu có màu vàng nhạt",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dầu xả",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.25",
+   "quote": "Mùi vị: Mùi chanh tươi, mùi đặc trưng của dầu sả Can 5 lít",
+   "noi_dung": "MH48 Dầu xả: Mùi vị: Mùi chanh tươi, mùi đặc trưng của dầu sả Can 5 lít",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dầu xả",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.26",
+   "quote": "Kim chai làm bằng nhựa ABS nguyên sinh (hoặc tương đương), van thoát khí có thiết kế màng lọc vô khuẩn",
+   "noi_dung": "MH49 Dây truyền dịch: Kim chai làm bằng nhựa ABS nguyên sinh (hoặc tương đương), van thoát khí có thiết kế màng lọc vô khuẩn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.27",
+   "quote": "Khóa điều chỉnh làm bằng nhựa PP nguyên sinh (hoặc tương đương), có thiết kế lỗ kẹp dây đảm bảo an toàn khi sử dụng",
+   "noi_dung": "MH49 Dây truyền dịch: Khóa điều chỉnh làm bằng nhựa PP nguyên sinh (hoặc tương đương), có thiết kế lỗ kẹp dây đảm bảo an toàn khi sử dụng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:12.28",
+   "quote": "Buồng nhỏ giọt thể tích ≥ 8,5ml, có màng lọc dịch Túi 1 bộ x 500 bộ/kiện",
+   "noi_dung": "MH49 Dây truyền dịch: Buồng nhỏ giọt thể tích ≥ 8,5ml, có màng lọc dịch Túi 1 bộ x 500 bộ/kiện",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Thể tích buồng nhỏ giọt",
+     "toan_tu": ">=",
+     "gia_tri": "8,5",
+     "don_vi": "ml",
+     "quote": "Buồng nhỏ giọt thể tích ≥ 8,5ml",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Dây dẫn cấu tạo từ chất liệu nhựa PVC nguyên sinh (hoặc tương đương)",
+   "noi_dung": "MH49 Dây truyền dịch: Dây dẫn cấu tạo từ chất liệu nhựa PVC nguyên sinh (hoặc tương đương)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.3",
+   "quote": "Độ dài dây truyền ≥ 1700mm",
+   "noi_dung": "MH49 Dây truyền dịch: Độ dài dây truyền ≥ 1700mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ dài dây truyền",
+     "toan_tu": ">=",
+     "gia_tri": "1700",
+     "don_vi": "mm",
+     "quote": "Độ dài dây truyền ≥ 1700mm",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.4",
+   "quote": "Dây truyền dịch kèm kim 23Gx1\"",
+   "noi_dung": "MH49 Dây truyền dịch: Dây truyền dịch kèm kim 23Gx1\"",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.5",
+   "quote": "Đầu nối Luer lock có cơ chế xoay giúp cho việc gắn kết với kim luồn chắc chắn và dễ thao tác khi sử dụng",
+   "noi_dung": "MH49 Dây truyền dịch: Đầu nối Luer lock có cơ chế xoay giúp cho việc gắn kết với kim luồn chắc chắn và dễ thao tác khi sử dụng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.6",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH49 Dây truyền dịch: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:13.7",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "MH49 Dây truyền dịch: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:13.8",
+   "quote": "Đạt tiêu chuẩn TCVN 6591-4, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương",
+   "noi_dung": "MH49 Dây truyền dịch: Đạt tiêu chuẩn TCVN 6591-4, tiêu chuẩn tiệt trùng EN ISO 11135 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dây truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:13.8",
+   "quote": "Chất liệu thép y tế không gỉ",
+   "noi_dung": "MH50 Dụng cụ vành mi: Chất liệu thép y tế không gỉ",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dụng cụ vành mi",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.8",
+   "quote": "Kích thước nhà em: 3cm x 2cm; 5cm x 2.8cm;",
+   "noi_dung": "MH50 Dụng cụ vành mi: Kích thước nhà em: 3cm x 2cm; 5cm x 2.8cm;",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dụng cụ vành mi",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.10",
+   "quote": "Chlorhexidine Digluconate 0,5% (v/v); Ethanol 50% (v/v); Isopropyl alcohol 28% (v/v) và các chất phụ gia, chất dưỡng da (Glycerine, Alpha- Terpineol, Alpha-Bisabolol, Aloe Vera, Vitamin E…) vừa đủ 100%. Chai",
+   "noi_dung": "MH51 Dung dịch sát khuẩn tay Chai: Chlorhexidine Digluconate 0,5% (v/v); Ethanol 50% (v/v); Isopropyl alcohol 28% (v/v) và các chất phụ gia, chất dưỡng da (Glycerine, Alpha- Terpineol, Alpha-Bisabolol, Aloe Vera, Vitamin E…) vừa đủ 100%. Chai",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Dung dịch sát khuẩn tay Chai",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.11",
+   "quote": "Kích thước: 1cm x 200cm x 4 lớp",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Kích thước: 1cm x 200cm x 4 lớp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.12",
+   "quote": "Gạc được sản xuất từ vải không dệt thấm hút nhanh",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Gạc được sản xuất từ vải không dệt thấm hút nhanh",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.13",
+   "quote": "Không có độc tố",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Không có độc tố",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.14",
+   "quote": "Không chứa chất gây dị ứng, không có tinh bột, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Không chứa chất gây dị ứng, không có tinh bột, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.15",
+   "quote": "Tốc độ hút nước < 5 giây",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Tốc độ hút nước < 5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ hút nước",
+     "toan_tu": "<",
+     "gia_tri": "5",
+     "don_vi": "giây",
+     "quote": "Tốc độ hút nước < 5 giây",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.16",
+   "quote": "Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ ngậm nước",
+     "toan_tu": ">=",
+     "gia_tri": "5",
+     "don_vi": "g/g",
+     "quote": "Độ ngậm nước ≥ 5gr nước/1gr gạc",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.17",
+   "quote": "Độ ẩm: 5-6.5%",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Độ ẩm: 5-6.5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.18",
+   "quote": "Hàm lượng chất béo: không vượt quá 0,5%",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Hàm lượng chất béo: không vượt quá 0,5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.19",
+   "quote": "Độ pH: trung tính",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Độ pH: trung tính",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.20",
+   "quote": "Tiệt trùng bằng khí EO.Gas",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Tiệt trùng bằng khí EO.Gas",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.21",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485; ISO 11135 hoặc tương đương",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485; ISO 11135 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:13.22",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định 1 cái/gói",
+   "noi_dung": "MH52 Gạc dẫn lưu dùng trong tai mũi họng: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định 1 cái/gói",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc dẫn lưu dùng trong tai mũi họng",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:13.23",
+   "quote": "Gạc được dệt từ sợi 100% cotton có độ thấm hút cao",
+   "noi_dung": "MH53 Gạc mét: Gạc được dệt từ sợi 100% cotton có độ thấm hút cao",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.24",
+   "quote": "Không có độc tố, đã được giặt sạch",
+   "noi_dung": "MH53 Gạc mét: Không có độc tố, đã được giặt sạch",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.25",
+   "quote": "Không chứa chất gây dị ứng, không có tinh bột hoặc Dextrin, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "noi_dung": "MH53 Gạc mét: Không chứa chất gây dị ứng, không có tinh bột hoặc Dextrin, không có xơ mùn hòa tan trong nước và dịch phủ tạng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.26",
+   "quote": "Tốc độ hút nước ≤ 5 giây. Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "noi_dung": "MH53 Gạc mét: Tốc độ hút nước ≤ 5 giây. Độ ngậm nước ≥ 5gr nước/1gr gạc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.27",
+   "quote": "Chất tan trong nước <0.5%",
+   "noi_dung": "MH53 Gạc mét: Chất tan trong nước <0.5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.28",
+   "quote": "Độ pH: trung tính",
+   "noi_dung": "MH53 Gạc mét: Độ pH: trung tính",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.29",
+   "quote": "Độ trắng: ≥ 80% +/- 10%",
+   "noi_dung": "MH53 Gạc mét: Độ trắng: ≥ 80% +/- 10%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:13.30",
+   "quote": "Muối kim loại: không quá hàm lượng cho phép 100 mét/tệp;",
+   "noi_dung": "MH53 Gạc mét: Muối kim loại: không quá hàm lượng cho phép 100 mét/tệp;",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.1",
+   "quote": "Hàm lượng chất béo: không vượt quá 0,5%",
+   "noi_dung": "MH53 Gạc mét: Hàm lượng chất béo: không vượt quá 0,5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.2",
+   "quote": "Khổ 0.8m",
+   "noi_dung": "MH53 Gạc mét: Khổ 0.8m",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.3",
+   "quote": "Quy cách: 100 mét/ tệp, 1000 mét/ kiện",
+   "noi_dung": "MH53 Gạc mét: Quy cách: 100 mét/ tệp, 1000 mét/ kiện",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.4",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485",
+   "noi_dung": "MH53 Gạc mét: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH53 Gạc mét: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Quy chuẩn kỹ thuật quốc gia của Việt Nam QCVN 01:2017/BCT",
+   "noi_dung": "MH53 Gạc mét: Quy chuẩn kỹ thuật quốc gia của Việt Nam QCVN 01:2017/BCT",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gạc mét",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.7",
+   "quote": "Sản xuất từ cao su thiên nhiên, không bột, không gây kích ứng da, có cỡ S và M",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Sản xuất từ cao su thiên nhiên, không bột, không gây kích ứng da, có cỡ S và M",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.8",
+   "quote": "Thuận cho cả tay trái và tay phải, chiều dài min 240mm",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Thuận cho cả tay trái và tay phải, chiều dài min 240mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.11",
+   "quote": "Lực kéo đứt tối thiểu trước già hóa: ≥7,0 N;Sau già hóa: ≥ 6,0 N",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Lực kéo đứt tối thiểu trước già hóa: ≥7,0 N;Sau già hóa: ≥ 6,0 N",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Lực kéo đứt trước già hóa",
+     "toan_tu": ">=",
+     "gia_tri": "7,0",
+     "don_vi": "N",
+     "quote": "Lực kéo đứt tối thiểu trước già hóa: ≥7,0 N",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.12",
+   "quote": "Độ giãn dài tối thiểu khi đứt trước già hóa: 650%",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Độ giãn dài tối thiểu khi đứt trước già hóa: 650%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.13",
+   "quote": "Sau già hóa: 500%",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Sau già hóa: 500%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.14",
+   "quote": "Lượng bột bôi trơn ≤ 2mg/chiếc",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Lượng bột bôi trơn ≤ 2mg/chiếc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Lượng bột bôi trơn",
+     "toan_tu": "<=",
+     "gia_tri": "2",
+     "don_vi": "mg/chiếc",
+     "quote": "Lượng bột bôi trơn ≤ 2mg/chiếc",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.15",
+   "quote": "Hàm lượng Protein dưới 200 µg/dm2",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Hàm lượng Protein dưới 200 µg/dm2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.15",
+   "quote": "Đạt tiêu chuẩn Việt Nam 6343-1 hoặc tương đương",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Đạt tiêu chuẩn Việt Nam 6343-1 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.16",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485 hoặc tương đương 50 đôi/hộp",
+   "noi_dung": "MH54 Găng tay cao su y tế không bột: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485 hoặc tương đương 50 đôi/hộp",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:14.17",
+   "quote": "Gel sử dụng trong siêu âm, phù hợp với tần số siêu âm đang sử dụng, không phát hiện vi khuẩn Staphyloccus, Pseudomonas aeruginosa, không gây mẩn cảm hoặc rát da",
+   "noi_dung": "MH55 Gel siêu âm: Gel sử dụng trong siêu âm, phù hợp với tần số siêu âm đang sử dụng, không phát hiện vi khuẩn Staphyloccus, Pseudomonas aeruginosa, không gây mẩn cảm hoặc rát da",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gel siêu âm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.18",
+   "quote": "Gel trong, tan hoàn toàn trong nước",
+   "noi_dung": "MH55 Gel siêu âm: Gel trong, tan hoàn toàn trong nước",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gel siêu âm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.19",
+   "quote": "Độ PH trong khoảng 6.5-7.5 can 5 lít",
+   "noi_dung": "MH55 Gel siêu âm: Độ PH trong khoảng 6.5-7.5 can 5 lít",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Gel siêu âm",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Độ pH",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "6.5-7.5",
+     "don_vi": null,
+     "quote": "Độ PH trong khoảng 6.5-7.5",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.19",
+   "quote": "Chất liệu thép không gỉ, dài 9cm Túi 1 cái",
+   "noi_dung": "MH56 Kẹp trích chắp trẻ em: Chất liệu thép không gỉ, dài 9cm Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kẹp trích chắp trẻ em",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.20",
+   "quote": "Khẩu trang tế gồm 4 lớp",
+   "noi_dung": "MH57 Khẩu trang y tế: Khẩu trang tế gồm 4 lớp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.21",
+   "quote": "Màu sắc đồng đều, không loang bẩn",
+   "noi_dung": "MH57 Khẩu trang y tế: Màu sắc đồng đều, không loang bẩn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.22",
+   "quote": "Hiệu suất lọc sương dầu đối với kích thước hạt 3µm: ≥ 98% Hiệu suất vi khuẩn: > 98%",
+   "noi_dung": "MH57 Khẩu trang y tế: Hiệu suất lọc sương dầu đối với kích thước hạt 3µm: ≥ 98% Hiệu suất vi khuẩn: > 98%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Hiệu suất lọc sương dầu (hạt 3 µm)",
+     "toan_tu": ">=",
+     "gia_tri": "98",
+     "don_vi": "%",
+     "quote": "Hiệu suất lọc sương dầu đối với kích thước hạt 3µm: ≥ 98%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.23",
+   "quote": "Dây đeo: Dây đeo bằng sợi polyester và spandex, độ giãn thun thỏai mái giúp cho việc đeo, tháo khẩu trang dễ dàng, đảm bảo vệ sinh an toàn khi sử dụng, không gây dị ứng",
+   "noi_dung": "MH57 Khẩu trang y tế: Dây đeo: Dây đeo bằng sợi polyester và spandex, độ giãn thun thỏai mái giúp cho việc đeo, tháo khẩu trang dễ dàng, đảm bảo vệ sinh an toàn khi sử dụng, không gây dị ứng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.24",
+   "quote": "Các lớp vải : dạng phẳng, có nếp gấp",
+   "noi_dung": "MH57 Khẩu trang y tế: Các lớp vải : dạng phẳng, có nếp gấp",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.25",
+   "quote": "+ Hai lớp vải không dệt tác dụng chống thấm nước, ngăn cản các hạt chất lỏng, bọt bắn kích thước lớn",
+   "noi_dung": "MH57 Khẩu trang y tế: + Hai lớp vải không dệt tác dụng chống thấm nước, ngăn cản các hạt chất lỏng, bọt bắn kích thước lớn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.26",
+   "quote": "+ Lớp trong: màu trắng, mặt vải quay vào trong tiếp xúc trực tiếp với da mặt, có khả năng thấm hút nước, mồ hôi",
+   "noi_dung": "MH57 Khẩu trang y tế: + Lớp trong: màu trắng, mặt vải quay vào trong tiếp xúc trực tiếp với da mặt, có khả năng thấm hút nước, mồ hôi",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.27",
+   "quote": "+ Lớp vi lọc ở giữa (lớp màng lọc khuẩn) có tác dụng ngăn các giọt bắn, lọc bụi, vi khuẩn, đóng vai trò quan trọng nhất. Yêu cầu đối với lớp vi lọc là thấu khí, không thấm nước",
+   "noi_dung": "MH57 Khẩu trang y tế: + Lớp vi lọc ở giữa (lớp màng lọc khuẩn) có tác dụng ngăn các giọt bắn, lọc bụi, vi khuẩn, đóng vai trò quan trọng nhất. Yêu cầu đối với lớp vi lọc là thấu khí, không thấm nước",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:14.28",
+   "quote": "Thanh nẹp mũi: Bằng nhựa 100% nguyên chất hoặc kẽm bọc nhựa. Thanh nẹp mũi mềm, dễ uốn cong có tác dụng kẹp kín khẩu trang lên sống mũi",
+   "noi_dung": "MH57 Khẩu trang y tế: Thanh nẹp mũi: Bằng nhựa 100% nguyên chất hoặc kẽm bọc nhựa. Thanh nẹp mũi mềm, dễ uốn cong có tác dụng kẹp kín khẩu trang lên sống mũi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.1",
+   "quote": "Khẩu trang y tế được sử dụng 1 lần có tác dụng ngăn ngừa bụi bẩn, hóa chất. 100 nguyên liệu sạch",
+   "noi_dung": "MH57 Khẩu trang y tế: Khẩu trang y tế được sử dụng 1 lần có tác dụng ngăn ngừa bụi bẩn, hóa chất. 100 nguyên liệu sạch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.2",
+   "quote": "Đạt theo tiêu chuẩn TCVN 8389-1 hoặc tương đương",
+   "noi_dung": "MH57 Khẩu trang y tế: Đạt theo tiêu chuẩn TCVN 8389-1 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485 hoặc tương đương",
+   "noi_dung": "MH57 Khẩu trang y tế: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 9001; ISO 13485 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:15.4",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "noi_dung": "MH57 Khẩu trang y tế: Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế theo quy định",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận CE hoặc FDA"
+   ]
+  },
+  {
+   "block_id": "CV:15.5",
+   "quote": "Quy chuẩn kỹ thuật quốc gia của Việt Nam QCVN 01:2017/BCT",
+   "noi_dung": "MH57 Khẩu trang y tế: Quy chuẩn kỹ thuật quốc gia của Việt Nam QCVN 01:2017/BCT",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khẩu trang y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.5",
+   "quote": "Làm bằng Inox, kích thước 20x10cm Túi 1 cái",
+   "noi_dung": "MH58 Khay quả đậu: Làm bằng Inox, kích thước 20x10cm Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Khay quả đậu",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.6",
+   "quote": "Vật liệu thép không gỉ, dùng để chưa chất hàn vào ống tủy",
+   "noi_dung": "MH59 Kim đưa chất hàn vào ống tuỷ: Vật liệu thép không gỉ, dùng để chưa chất hàn vào ống tủy",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim đưa chất hàn vào ống tuỷ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.7",
+   "quote": "Chiều dài 21mm, 25mm Hộp 4 cây",
+   "noi_dung": "MH59 Kim đưa chất hàn vào ống tuỷ: Chiều dài 21mm, 25mm Hộp 4 cây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Kim đưa chất hàn vào ống tuỷ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.8",
+   "quote": "Chất liệu kính Soda vôi, kích thước 25.4*76.2mm, độ dày 1.0-1.2mm, mài mờ một đầu, bề mặt phẳng, không mốc Hộp 72 cái",
+   "noi_dung": "MH60 Lam kính đầu mờ: Chất liệu kính Soda vôi, kích thước 25.4*76.2mm, độ dày 1.0-1.2mm, mài mờ một đầu, bề mặt phẳng, không mốc Hộp 72 cái",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Lam kính đầu mờ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.9",
+   "quote": "Mặt nạ được sản xuất từ nhựa PVC nguyên sinh (hoặc tương đương), màu trắng trong, không có chất tạo màu",
+   "noi_dung": "MH61 Mặt nạ khí dung: Mặt nạ được sản xuất từ nhựa PVC nguyên sinh (hoặc tương đương), màu trắng trong, không có chất tạo màu",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.10",
+   "quote": "Có bộ khí dung",
+   "noi_dung": "MH61 Mặt nạ khí dung: Có bộ khí dung",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.11",
+   "quote": "Dây dẫn có chiều dài ≥2m, lòng ống có khía chống gập được sản xuất từ chất liệu nhựa PVC nguyên sinh (hoặc tương đương), màu trắng trong",
+   "noi_dung": "MH61 Mặt nạ khí dung: Dây dẫn có chiều dài ≥2m, lòng ống có khía chống gập được sản xuất từ chất liệu nhựa PVC nguyên sinh (hoặc tương đương), màu trắng trong",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Chiều dài dây dẫn",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "m",
+     "quote": "Dây dẫn có chiều dài ≥2m",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.12",
+   "quote": "Dây dẫn có khía đảm bảo khí oxy luôn được tuần hoàn",
+   "noi_dung": "MH61 Mặt nạ khí dung: Dây dẫn có khía đảm bảo khí oxy luôn được tuần hoàn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.13",
+   "quote": "Thanh nhôm mềm dẻo đảm bảo giữ kín khít mặt nạ và mũi bệnh nhân",
+   "noi_dung": "MH61 Mặt nạ khí dung: Thanh nhôm mềm dẻo đảm bảo giữ kín khít mặt nạ và mũi bệnh nhân",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.14",
+   "quote": "Dây chun cố định bộ mặt nạ và đầu bệnh nhân có độ đàn hồi cao",
+   "noi_dung": "MH61 Mặt nạ khí dung: Dây chun cố định bộ mặt nạ và đầu bệnh nhân có độ đàn hồi cao",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.15",
+   "quote": "Các cỡ: S, M, L, XL",
+   "noi_dung": "MH61 Mặt nạ khí dung: Các cỡ: S, M, L, XL",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.16",
+   "quote": "Sản phẩm được tiệt trùng bằng khí Ethylene Oxide (E.O)",
+   "noi_dung": "MH61 Mặt nạ khí dung: Sản phẩm được tiệt trùng bằng khí Ethylene Oxide (E.O)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.17",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485; ISO 111354 hoặc tương đương Túi 01 cái x 100 túi/kiện",
+   "noi_dung": "MH61 Mặt nạ khí dung: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485; ISO 111354 hoặc tương đương Túi 01 cái x 100 túi/kiện",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Mặt nạ khí dung",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:15.18",
+   "quote": "Gồm mút Eva mềm nhẹ và nhám dính (Khóa velcro)",
+   "noi_dung": "MH62 Nẹp cổ cứng cố định cột sống cổ: Gồm mút Eva mềm nhẹ và nhám dính (Khóa velcro)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cổ cứng cố định cột sống cổ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.19",
+   "quote": "Làm từ chất liệu mút xốp mật độ cao EVA gồm 2 mảnh được gắn với nhau bởi băng nhám dính giúp cố định cột sống cổ, sản phẩm có những lỗ nhỏ giúp thoáng khí, an toàn khi sử dụng",
+   "noi_dung": "MH62 Nẹp cổ cứng cố định cột sống cổ: Làm từ chất liệu mút xốp mật độ cao EVA gồm 2 mảnh được gắn với nhau bởi băng nhám dính giúp cố định cột sống cổ, sản phẩm có những lỗ nhỏ giúp thoáng khí, an toàn khi sử dụng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cổ cứng cố định cột sống cổ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.20",
+   "quote": "Gồm các cỡ: XXS, XS, S, M, L",
+   "noi_dung": "MH62 Nẹp cổ cứng cố định cột sống cổ: Gồm các cỡ: XXS, XS, S, M, L",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cổ cứng cố định cột sống cổ",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.21",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 Túi 1 cái",
+   "noi_dung": "MH62 Nẹp cổ cứng cố định cột sống cổ: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cổ cứng cố định cột sống cổ",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:15.22",
+   "quote": "Gồm vật liệu là vải tự dính, mút xốp, vải cotton dệt kim, vải có lỗ thoáng khí, vải cào lông, thanh nẹp hợp kim nhôm và băng nhám dính (khóa velcro)",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: Gồm vật liệu là vải tự dính, mút xốp, vải cotton dệt kim, vải có lỗ thoáng khí, vải cào lông, thanh nẹp hợp kim nhôm và băng nhám dính (khóa velcro)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.23",
+   "quote": "Sản phẩm được làm từ vật liệu tự dính, mút xốp, vải cotton, thanh nẹp hợp kim nhôm uốn định hình và thanh nẹp đàn hồi tạo nên tính cố định cho sản phẩm",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: Sản phẩm được làm từ vật liệu tự dính, mút xốp, vải cotton, thanh nẹp hợp kim nhôm uốn định hình và thanh nẹp đàn hồi tạo nên tính cố định cho sản phẩm",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:15.24",
+   "quote": "Sản phẩm giúp cố định chấn thương gãy xương Túi 1 cái",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: Sản phẩm giúp cố định chấn thương gãy xương Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.2",
+   "quote": "Sơ cấp cứu chấn thương xương, khớp, cân cơ vùng cẳng tay, cổ tay",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: Sơ cấp cứu chấn thương xương, khớp, cân cơ vùng cẳng tay, cổ tay",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.3",
+   "quote": "Hỗ trợ cố định sau gãy đầu dưới xương quay, xương trụ, gãy Pouteau Colles",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: Hỗ trợ cố định sau gãy đầu dưới xương quay, xương trụ, gãy Pouteau Colles",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.4",
+   "quote": "Gồm bên trái/ phải",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: Gồm bên trái/ phải",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.4",
+   "quote": "và các cỡ: XXS, XS, S, M, L, XL",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: và các cỡ: XXS, XS, S, M, L, XL",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.5",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485",
+   "noi_dung": "MH63 Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:16.6",
+   "quote": "Gồm đệm mút, nẹp hợp kim nhôm, vải có lỗ thoáng khí, vải tricot và băng nhám dính (khóa velcro)",
+   "noi_dung": "MH64 Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân: Gồm đệm mút, nẹp hợp kim nhôm, vải có lỗ thoáng khí, vải tricot và băng nhám dính (khóa velcro)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.7",
+   "quote": "Làm từ bản nẹp hợp kim nhôm đàn hồi uốn cong theo độ cong của bàn chân và cẳng chân kết hợp với thanh nẹp hợp kim nhôm xoay ngang đặc biệt chịu lực tốt, có tác dụng chống xoay và giữ thẳng đầu gối , hệ thống băng nhám dính giúp cố định chân với sản phẩm",
+   "noi_dung": "MH64 Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân: Làm từ bản nẹp hợp kim nhôm đàn hồi uốn cong theo độ cong của bàn chân và cẳng chân kết hợp với thanh nẹp hợp kim nhôm xoay ngang đặc biệt chịu lực tốt, có tác dụng chống xoay và giữ thẳng đầu gối , hệ thống băng nhám dí",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.8",
+   "quote": "Cố dịnh xương đùi, khớp gối, cẳng chân sau mổ, chống xoay ở tư thế nằm của chân chấn thương",
+   "noi_dung": "MH64 Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân: Cố dịnh xương đùi, khớp gối, cẳng chân sau mổ, chống xoay ở tư thế nằm của chân chấn thương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.8",
+   "quote": "Gồm các cỡ: S, M, L, XL",
+   "noi_dung": "MH64 Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân: Gồm các cỡ: S, M, L, XL",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.9",
+   "quote": "Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương Túi 1 cái",
+   "noi_dung": "MH64 Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân: Sản phẩm được sản xuất tại nhà máy đạt tiêu chuẩn hệ thống quản lý chất lượng ISO 13485 hoặc tương đương Túi 1 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nẹp cố định hỗ trợ gãy xương đùi, khớp gối, cẳng chân",
+   "hinh_thuc_nop": "khong_nop",
+   "tai_lieu_yeu_cau": [
+    "Chứng nhận ISO của nhà máy"
+   ]
+  },
+  {
+   "block_id": "CV:16.11",
+   "quote": "Chất liệu: Ống được làm bằng nhựa y tế PS hoặc tương đương, kích thước 16x100mm, nắp trắng, mới 100% 250 cái/túi",
+   "noi_dung": "MH65 Ống nghiệm nhựa 100 mm: Chất liệu: Ống được làm bằng nhựa y tế PS hoặc tương đương, kích thước 16x100mm, nắp trắng, mới 100% 250 cái/túi",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Ống nghiệm nhựa 100 mm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.12",
+   "quote": "Được làm từ gỗ Bạch Dương trắng",
+   "noi_dung": "MH66 Que đè lưỡi gỗ tiệt trùng: Được làm từ gỗ Bạch Dương trắng",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Que đè lưỡi gỗ tiệt trùng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.13",
+   "quote": "Cạnh bên bo tròn, tổng thể phẳng đều, bề mặt nhẵn mịn",
+   "noi_dung": "MH66 Que đè lưỡi gỗ tiệt trùng: Cạnh bên bo tròn, tổng thể phẳng đều, bề mặt nhẵn mịn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Que đè lưỡi gỗ tiệt trùng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.14",
+   "quote": "Kích thước: 150x17x1.6mm",
+   "noi_dung": "MH66 Que đè lưỡi gỗ tiệt trùng: Kích thước: 150x17x1.6mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Que đè lưỡi gỗ tiệt trùng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.15",
+   "quote": "Tiệt trùng bång khí ethylene oxide 1 cái/túi; 100 túi/hộp",
+   "noi_dung": "MH66 Que đè lưỡi gỗ tiệt trùng: Tiệt trùng bång khí ethylene oxide 1 cái/túi; 100 túi/hộp",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Que đè lưỡi gỗ tiệt trùng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.16",
+   "quote": "Chiệu liệu ống, nắp, bằng nhựa, que bằng gỗ, đầu cotton, chiều dài 175mm",
+   "noi_dung": "MH67 Tăm bông y tế: Chiệu liệu ống, nắp, bằng nhựa, que bằng gỗ, đầu cotton, chiều dài 175mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tăm bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.17",
+   "quote": "Đóng gói riêng từng chiếc, tiệt trùng bằng EO Gas",
+   "noi_dung": "MH67 Tăm bông y tế: Đóng gói riêng từng chiếc, tiệt trùng bằng EO Gas",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tăm bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.18",
+   "quote": "Được sử dụng để thu thập, lưu trữ, truyền mẫu vật",
+   "noi_dung": "MH67 Tăm bông y tế: Được sử dụng để thu thập, lưu trữ, truyền mẫu vật",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tăm bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.18",
+   "quote": "Được sử dụng rộng rãi trong nha khoa, da liễu, phụ khoa, tiết niệu và các mẫu bệnh phẩm khác Túi 100 cái",
+   "noi_dung": "MH67 Tăm bông y tế: Được sử dụng rộng rãi trong nha khoa, da liễu, phụ khoa, tiết niệu và các mẫu bệnh phẩm khác Túi 100 cái",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tăm bông y tế",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.18",
+   "quote": "Kích thước điện cực kết nối : 3mm 2 cái/ túi",
+   "noi_dung": "MH68 Tấm dán điện xung: Kích thước điện cực kết nối : 3mm 2 cái/ túi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tấm dán điện xung",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.19",
+   "quote": "Công dụng: chứa lượng nước nóng một cách an toàn",
+   "noi_dung": "MH69 Túi chườm nóng: Công dụng: chứa lượng nước nóng một cách an toàn",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Túi chườm nóng",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.20",
+   "quote": "Dung tích : 2000cc 50 cái/thùng",
+   "noi_dung": "MH69 Túi chườm nóng: Dung tích : 2000cc 50 cái/thùng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Túi chườm nóng",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Dung tích",
+     "toan_tu": "=",
+     "gia_tri": "2000",
+     "don_vi": "cc",
+     "quote": "Dung tích : 2000cc",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.22",
+   "quote": "Băng sợi vải đàn hồi gồm (70% Viscose và 30% Polyamide). Lực dính 2.2-2.9N/cm",
+   "noi_dung": "MH70 Băng cá nhân vải 2cm *6cm: Băng sợi vải đàn hồi gồm (70% Viscose và 30% Polyamide). Lực dính 2.2-2.9N/cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cá nhân vải 2cm *6cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.23",
+   "quote": "Keo kẽm Oxide và hỗn hợp SIS/SI, dầu khoáng trắng, Lanolin, Titanium dioxie, Kẽm dibutyl dithiocarbamate",
+   "noi_dung": "MH70 Băng cá nhân vải 2cm *6cm: Keo kẽm Oxide và hỗn hợp SIS/SI, dầu khoáng trắng, Lanolin, Titanium dioxie, Kẽm dibutyl dithiocarbamate",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cá nhân vải 2cm *6cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.24",
+   "quote": "Lớp thấm hút có khả năng thấm hút > 500%",
+   "noi_dung": "MH70 Băng cá nhân vải 2cm *6cm: Lớp thấm hút có khả năng thấm hút > 500%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cá nhân vải 2cm *6cm",
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Khả năng thấm hút",
+     "toan_tu": ">",
+     "gia_tri": "500",
+     "don_vi": "%",
+     "quote": "Lớp thấm hút có khả năng thấm hút > 500%",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.25",
+   "quote": "Lớp chống dính bằng Polyethylene hoặc tương đương",
+   "noi_dung": "MH70 Băng cá nhân vải 2cm *6cm: Lớp chống dính bằng Polyethylene hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cá nhân vải 2cm *6cm",
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:16.26",
+   "quote": "Kích thước: 20mm x 60mm",
+   "noi_dung": "MH70 Băng cá nhân vải 2cm *6cm: Kích thước: 20mm x 60mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Băng cá nhân vải 2cm *6cm",
+   "hinh_thuc_nop": "khong_nop"
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:5.18",
+   "loai_co": "khac",
+   "quote": "- Chất tan trong nước: 0,105%",
+   "giai_thich": "Gạc phẫu thuật (MH5): nhiều thông số ghi giá trị chính xác lấy từ phiếu kiểm nghiệm (0,105%; 4,62%; 0,05%; 0,032%; 84,3%) không có ≥/≤: dễ hạn chế cạnh tranh",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư cho phép giá trị tương đương hoặc ghi ngưỡng ≥/≤ cho các chỉ tiêu kiểm nghiệm của gạc phẫu thuật"
+  },
+  {
+   "block_id": "CV:6.1",
+   "loai_co": "khac",
+   "quote": "Độ trắng: ≥ 80% +/- 10%",
+   "giai_thich": "Băng cuộn (MH11): 'Độ trắng ≥ 80% +/- 10%' mâu thuẫn (vừa ngưỡng tối thiểu vừa dung sai)",
+   "de_xuat_lam_ro": "Đề nghị làm rõ ngưỡng độ trắng của băng cuộn"
+  },
+  {
+   "block_id": "CV:7.25",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "Có thể sử dụng phổ biến trong tất cả các dòng máy in Sony, Mitsubishi và Toshiba",
+   "giai_thich": "Nêu tên hãng máy in để chỉ tương thích, không có 'hoặc tương đương'"
+  },
+  {
+   "block_id": "CV:10.10",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "Phim khô laser cỡ 8x10 inch tương thích máy in phim khô laser Konica",
+   "giai_thich": "Phim tương thích máy in Konica: tương thích thiết bị sẵn có, không có 'hoặc tương đương'"
+  },
+  {
+   "block_id": "CV:7.6",
+   "loai_co": "khac",
+   "quote": "Kim được khắc bằng hóa chất để đảm bảo hiệu suất kim ổn định",
+   "giai_thich": "Mô tả công nghệ riêng của một hãng chỉ khâu"
+  },
+  {
+   "block_id": "CV:11.35",
+   "loai_co": "khac",
+   "quote": "Có nhất 02 CFS được cấp bởi các nước tham chiếu",
+   "giai_thich": "Băng dính vải (MH40) đòi tối thiểu 02 CFS của nước tham chiếu: yêu cầu pháp lý cao hơn TBYT loại A"
+  },
+  {
+   "block_id": "CV:15.17",
+   "loai_co": "khac",
+   "quote": "ISO 111354",
+   "giai_thich": "Mặt nạ khí dung: 'ISO 111354' có lẽ gõ sai từ ISO 11135",
+   "de_xuat_lam_ro": "Đề nghị xác nhận tiêu chuẩn ISO 11135"
+  }
+ ],
+ "khong_phai_yeu_cau": []
+}
