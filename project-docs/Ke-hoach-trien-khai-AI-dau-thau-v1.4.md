@@ -69,7 +69,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [~] 1.7 Cờ pháp lý: luật tất định (nhãn hiệu, xuất xứ, giấy phép bán hàng, địa bàn, hồ sơ ngoài webform) + 8 bộ lọc kiểm toán của script (xong 03/12/2026); golden cờ 6/6, 4/4, 5/5; căn cứ Luật Đấu thầu và Mục E-CDNT Mẫu 4A tra được qua `law_*` (04/12/2026)
 - [!] 1.9 Kho năng lực tối thiểu (chờ hồ sơ năng lực scan)
 - [ ] 1.10 Rules engine + lọc sơ bộ nên dự thầu
-- [ ] 1.11 Nhật ký đối chiếu
+- [x] 1.11 Nhật ký đối chiếu (04/12/2026)
 - [~] 1.12 Skill `hsmt-analyze` trọn luồng một lệnh + `TOM_TAT.html` (04/12/2026); chưa chạy trên HSMT mới có bước trích LLM
 - [ ] 1.13 Golden set 10 HSMT, đo cổng 1
 - [ ] 1.14 HSMT sửa đổi, văn bản làm rõ
@@ -164,7 +164,7 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | 1.7 | Cờ pháp lý và kiểm toán, mỗi cờ có mức (chặn / cần xem / tham khảo) và nội dung dự kiến hỏi làm rõ. Bộ luật ban đầu là 8 bộ lọc của quy chuẩn bóc tách cộng nhãn hiệu cụ thể, "tương đương" thiếu nội hàm; so với Mẫu 4A TT 79 (Chương I, VI không được sửa). Mỗi căn cứ phải được `law_*` đối chiếu nguyên văn trước khi hiện | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2/HSMT; 100% căn cứ đã qua `law_*` | 🔄 8 bộ lọc đã chuyển; golden cờ 6/6, 4/4, 5/5 |
 | 1.9 | Kho năng lực tối thiểu (SQLite). Hồ sơ năng lực là **bản scan (bạn gửi sau)**: OCR (so Tesseract `vie`, PaddleOCR, mô hình thị giác trong phiên Claude, công cụ OCR của xlvp) + trích vào mẫu Excel, bạn xác nhận từng dòng; file gốc giữ ở `data/` kèm mã băm; thông tin cá nhân che trước khi gửi LLM | 0.9, 1.1 | Dữ liệu thật đã nhập và bạn xác nhận | ⏳ chờ hồ sơ scan |
 | 1.10 | Rules engine (JSONLogic hoặc CEL) + lọc sơ bộ nên dự thầu | 1.2, 1.9 | Đạt/Không đạt/Thiếu dữ liệu khớp đánh giá tay trên 10 gói | ⬜ |
-| 1.11 | Nhật ký đối chiếu theo tiêu chí (chỉ ghi thêm), đánh dấu kiểm lại khi bằng chứng đổi | 1.8, 1.10 | Sửa một file bằng chứng thì kết luận liên quan chuyển "cần kiểm lại" | ⬜ |
+| 1.11 | Nhật ký đối chiếu theo tiêu chí (chỉ ghi thêm), đánh dấu kiểm lại khi bằng chứng đổi | 1.8, 1.10 | Sửa một file bằng chứng thì kết luận liên quan chuyển "cần kiểm lại" | ✅ 04/12/2026 (`bid doi-chieu`, test) |
 | 1.12 | Skill `hsmt-analyze` trọn luồng + artifact checklist và bảng đáp ứng | 1.8 | Chạy trọn luồng bằng một lệnh trong phiên Claude Code | 🔄 skill + trang tóm tắt xong 04/12/2026, chờ chạy trên HSMT mới |
 | 1.13 | Mở rộng golden set lên 10 HSMT, `eval/run.py`, đo cổng 1 | 1.1–1.16 | Đạt bảng cổng đo | ⬜ |
 | 1.14 | HSMT sửa đổi, văn bản làm rõ: so khác biệt theo `block_id`, đánh dấu lại yêu cầu và dòng đáp ứng bị ảnh hưởng | 1.3, 1.11 | Trên 2 bộ HSMT có sửa đổi, mọi yêu cầu đổi đều được đánh dấu | ⬜ |

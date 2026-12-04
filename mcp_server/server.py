@@ -19,7 +19,7 @@ mcp = FastMCP("sidecar-doc")
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
     return {"version": __version__, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -127,6 +127,40 @@ def hsmt_duyet_nhap(pkg_dir: str, db: str = "") -> dict:
     from bid_core.muasamcong import db_mac_dinh
 
     return nhap(pkg_dir, db or db_mac_dinh())
+
+
+@mcp.tool()
+def rules_doi_chieu_ghi(ma_tbmt: str, tieu_chi: str, ket_qua: str, bang_chung: list[dict] | None = None,
+                        yeu_cau: dict | None = None, can_cu: list | None = None, giai_thich: str = "",
+                        nguoi: str = "code", goc: str = ".", db: str = "") -> dict:
+    """Ghi thêm một kết luận vào nhật ký đối chiếu (chỉ ghi thêm). `bang_chung` = [{file, loai_nguon:
+    phap_ly|hang|ncc_tu_soan, trang?, url?, ngay_tai?}], file tương đối với `goc`; sha256 do code tính.
+    `ket_qua` phải do code/rules engine tính, không do LLM tự kết luận."""
+    from bid_core.db import connect
+    from bid_core.doi_chieu import ghi
+    from bid_core.muasamcong import db_mac_dinh
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return ghi(conn, ma_tbmt, tieu_chi, ket_qua, bang_chung, yeu_cau=yeu_cau, can_cu=can_cu,
+                   giai_thich=giai_thich or None, nguoi=nguoi, goc=goc)
+    finally:
+        conn.close()
+
+
+@mcp.tool()
+def rules_doi_chieu_kiem(ma_tbmt: str, goc: str = ".", db: str = "") -> dict:
+    """Tính lại sha256 file bằng chứng của mọi kết luận hiện hành trong gói; file đổi hoặc mất thì ghi thêm bản
+    ghi "can_kiem_lai". Trả danh sách tiêu chí cần kiểm lại và kết luận hiện hành."""
+    from bid_core.db import connect
+    from bid_core.doi_chieu import hien_hanh, kiem_lai
+    from bid_core.muasamcong import db_mac_dinh
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return {**kiem_lai(conn, ma_tbmt, goc), "hien_hanh": hien_hanh(conn, ma_tbmt)}
+    finally:
+        conn.close()
 
 
 @mcp.tool()
