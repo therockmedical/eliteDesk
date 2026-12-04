@@ -269,3 +269,46 @@ def test_cham_thong_so_sau_chuan_hoa():
     r = cham(kq, golden)
     assert r["thong_so"]["sai"] == 0
     assert r["phuong_phap_danh_gia"]["dung"]
+
+
+def test_duyet_hai_chieu_giu_quyet_dinh_va_nhap_sqlite(tmp_path):
+    from bid_core.extract import duyet
+
+    pkg = _make_parsed(tmp_path)
+    extract.prepare(pkg)
+    _luu_tskt(pkg, sai_quote=True)
+    extract.check(pkg)
+    f = pkg / "_parsed/extract/TSKT_SO_SANH.xlsx"
+    wb = openpyxl.load_workbook(f)
+    ws = wb["Can_xem"]
+    assert ws.cell(row=3, column=10).value == "Mã dòng (code)"
+    ma = {ws.cell(row=r, column=10).value: r for r in range(4, ws.max_row + 1)}
+    assert "co:CV:3|xuat_xu_cu_the" in ma and "khoi:CV:6" in ma and "pp" in ma
+    ws.cell(row=ma["co:CV:3|xuat_xu_cu_the"], column=9).value = "Hỏi CĐT: xuất xứ áp dụng cho phụ kiện?"
+    ws.cell(row=ma["khoi:CV:6"], column=9).value = "Sai"
+    wb.save(f)
+    # chạy lại bảng: quyết định giữ theo mã dòng
+    extract.check(pkg)
+    qd = {q["ma"]: q for q in duyet.doc_quyet_dinh(f)}
+    assert qd["co:CV:3|xuat_xu_cu_the"]["hanh_dong"] == "hoi_cdt"
+    assert qd["co:CV:3|xuat_xu_cu_the"]["noi_dung"] == "xuất xứ áp dụng cho phụ kiện?"
+    assert qd["khoi:CV:6"]["hanh_dong"] == "sai"
+    # nhập SQLite: lần 2 không ghi trùng
+    db = tmp_path / "bid.sqlite3"
+    r = duyet.nhap(pkg, db)
+    assert r["ghi_moi"] == 2 and r["theo_hanh_dong"] == {"hoi_cdt": 1, "sai": 1}
+    assert duyet.nhap(pkg, db)["ghi_moi"] == 0
+    import sqlite3
+
+    rows = sqlite3.connect(db).execute("SELECT dong_id, hanh_dong FROM nhat_ky WHERE bang='can_xem'").fetchall()
+    assert sorted(h for _, h in rows) == ["hoi_cdt", "sai"] and all(d.count(":") >= 2 for d, _ in rows)
+
+
+@pytest.mark.parametrize("o,ky_vong", [
+    ("Đúng", ("dung", "")), ("đúng", ("dung", "")), ("Sửa: ≥ 6 kW", ("sua", "≥ 6 kW")),
+    ("Hỏi CĐT: có cần CO không", ("hoi_cdt", "có cần CO không")), ("bỏ qua", ("khac", "bỏ qua")),
+])
+def test_phan_tich_quyet_dinh(o, ky_vong):
+    from bid_core.extract.duyet import phan_tich
+
+    assert phan_tich(o) == ky_vong

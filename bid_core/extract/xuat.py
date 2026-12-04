@@ -22,6 +22,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 from . import checklist
 from .chuan_hoa import hien_thi
 from .co import MUC_MO_TA
+from .duyet import doc_quyet_dinh, ma_dong
 from .goi import GoiDaParse
 
 NHOM_YC = {"yeu_cau_chung": "Yêu cầu chung", "cau_hinh": "Cấu hình", "ky_thuat": "Kỹ thuật",
@@ -113,31 +114,34 @@ def _dong_tskt(goi: GoiDaParse, kq: dict) -> list[dict]:
 _UU_TIEN = {"cao": "cao", "trung_binh": "trung bình", "thap": "thấp"}
 
 
-def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict]) -> None:
-    """Sheet đầu: chỉ những dòng cần người duyệt quyết định, kèm hướng dẫn ngắn ở đầu sheet."""
+def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict], qd_cu: dict[str, str] | None = None) -> None:
+    """Sheet đầu: chỉ những dòng cần người duyệt quyết định, kèm hướng dẫn ngắn ở đầu sheet.
+
+    Cột J là mã dòng ổn định (`duyet.ma_dong`); `qd_cu` {mã: ô quyết định} của bảng trước được chép lại."""
+    qd_cu = qd_cu or {}
     ws = wb.active
     ws.title = "Can_xem"
     rows = []
     for yc in kq["yeu_cau"]:
         if yc["needs_review"]:
-            rows.append(["Yêu cầu cần duyệt", "cao", yc["noi_dung"], yc["quote"],
+            rows.append([ma_dong("yeu_cau", id=yc["id"]), "Yêu cầu cần duyệt", "cao", yc["noi_dung"], yc["quote"],
                          f"{yc.get('nguon', '')} [{yc['block_id']}]", "; ".join(yc["ly_do_xem_lai"]),
                          f"Kiểm lại nội dung, phân loại và nguyên văn ở sheet Yeu_cau ({yc['id']})", "review"])
     for c in co:
         if c["muc"] == "tham_khao":
             continue
         ly_do = c["giai_thich"] + ("" if c["can_cu_da_kiem"] else " (căn cứ pháp lý chưa đối chiếu được)")
-        rows.append(["Cờ pháp lý", MUC_MO_TA[c["muc"]], LOAI_CO.get(c["loai_co"], c["loai_co"]), c["quote"][:600],
+        rows.append([ma_dong("co", block_id=c["block_id"], loai_co=c["loai_co"]), "Cờ pháp lý", MUC_MO_TA[c["muc"]], LOAI_CO.get(c["loai_co"], c["loai_co"]), c["quote"][:600],
                      f"{c['nguon']} [{c['block_id']}]", ly_do, c["de_xuat_lam_ro"], c["muc"]])
     pp = kq.get("phuong_phap_danh_gia")
     if pp and pp["needs_review"]:
         bc = (pp["ky_thuat"]["bang_chung"] or [{}])[0]
-        rows.insert(0, ["Phương pháp đánh giá", "cao", pp["mo_ta"], bc.get("quote", "")[:600],
+        rows.insert(0, [ma_dong("pp"), "Phương pháp đánh giá", "cao", pp["mo_ta"], bc.get("quote", "")[:600],
                         f"{bc.get('vi_tri', '')} [{bc.get('block_id', '')}]", "; ".join(pp["ly_do_xem_lai"]),
                         "Đọc E-BDL (Mục 29.1 E-CDNT) và Mục 3, 4 Chương III để chốt phương pháp", "chan"])
     for h in kq["hang_doi_duyet"]:
         if h["uu_tien"] in ("cao", "trung_binh"):
-            rows.append(["Khối chưa gắn yêu cầu", _UU_TIEN[h["uu_tien"]], "Câu có dấu hiệu yêu cầu nhưng chưa trích", h["van_ban"], f"{h['nguon']} [{h['block_id']}]", h["ly_do"],
+            rows.append([ma_dong("khoi", block_id=h["block_id"]), "Khối chưa gắn yêu cầu", _UU_TIEN[h["uu_tien"]], "Câu có dấu hiệu yêu cầu nhưng chưa trích", h["van_ban"], f"{h['nguon']} [{h['block_id']}]", h["ly_do"],
                          "Nếu là yêu cầu thật: thêm vào bảng; nếu không: ghi \"không phải yêu cầu\"", "can_xem"])
     tieu_de = f"CẦN XEM: {len(rows)} dòng. Chỉ cần duyệt các dòng dưới đây và ghi quyết định ở cột cuối."
     if pp:
@@ -145,18 +149,19 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict]) -> None:
     ws.append([tieu_de])
     ws.append([("Các sheet khác là bảng đầy đủ để tra cứu: mọi dòng ở đó đã khớp nguyên văn HSMT, trừ dòng tô "
                 "màu cam. Khối ưu tiên thấp nằm ở sheet Can_xem_lai, xem khi có thời gian. Cột cuối ghi: Đúng / Sai / "
-                "\"Sửa: ...\" / \"Hỏi CĐT: ...\"; chưa chắc thì để trống.")])
+                "\"Sửa: ...\" / \"Hỏi CĐT: ...\"; chưa chắc thì để trống. Cột J là mã dòng của code, đừng sửa: chạy lại "
+                "bảng thì quyết định đã ghi được giữ theo mã này.")])
     ws["A1"].font = Font(bold=True, size=13)
     header = ["STT", "Loại việc", "Mức / Ưu tiên", "Nội dung cần xem", "Nguyên văn E-HSMT", "Nguồn [block_id]",
-              "Vì sao cần xem", "Gợi ý xử lý / câu hỏi làm rõ", "Quyết định của người duyệt"]
+              "Vì sao cần xem", "Gợi ý xử lý / câu hỏi làm rõ", "Quyết định của người duyệt", "Mã dòng (code)"]
     ws.append(header)
-    for i, w in enumerate([6, 18, 12, 36, 56, 28, 44, 44, 30], 1):
+    for i, w in enumerate([6, 18, 12, 36, 56, 28, 44, 44, 30, 14], 1):
         c = ws.cell(row=3, column=i)
         c.fill, c.font = _HDR_FILL, _HDR_FONT
         c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
         ws.column_dimensions[get_column_letter(i)].width = w
     for i, r in enumerate(rows, 1):
-        ws.append([i, *r[:-1], ""])
+        ws.append([i, *r[1:-1], qd_cu.get(r[0], ""), r[0]])
         for c in ws[ws.max_row]:
             c.alignment = _WRAP
             c.fill = PatternFill("solid", fgColor=_FILL[r[-1]])
@@ -167,12 +172,13 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict]) -> None:
         ws.add_data_validation(dv)
         dv.add(f"I4:I{ws.max_row}")
     ws.freeze_panes = "A4"
-    ws.auto_filter.ref = f"A3:I{max(ws.max_row, 3)}"
+    ws.auto_filter.ref = f"A3:J{max(ws.max_row, 3)}"
 
 
 def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> Path:
+    qd_cu = {q["ma"]: q["o"] for q in doc_quyet_dinh(path)}  # giữ quyết định đã ghi ở bảng trước
     wb = Workbook()
-    _sheet_can_xem(wb, kq, co)
+    _sheet_can_xem(wb, kq, co, qd_cu)
     # 1. Checklist
     ws = _sheet(wb, "Checklist_NopThau",
                 ["Tầng", "Hạng mục hồ sơ / yêu cầu", "Hình thức nộp", "Nguồn (E-HSMT)", "Yêu cầu nguyên văn",
