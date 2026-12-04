@@ -139,3 +139,46 @@ def test_mat_hang_cuoi_dung_truoc_muc_yeu_cau_khac():
     rg = ranh_gioi(g)
     assert rg[-1]["block_cuoi"] == "CV:5.3"
     assert gan_mat_hang(g, rg, "CV:5.5", "Nhà thầu phải nộp") is None
+
+
+# Gói nhiều phần (IB2600613384): Mẫu 01A có cột mã phần (bị ngắt "PP2600497 363"), tên phần lô = danh mục hàng hóa;
+# Chương V PDF chèn khoảng trắng giữa chữ ("Đ èn m ổ").
+_SUMMARY_PHAN = {"ban_do_trang": {"chuong_4_mau_01": {"tu": 88, "den": 89}}}
+_PHAM_VI_PHAN = [
+    ("WF:88.1", ("STT Mã phần lô Tên phần lô Danh mục hàng hóa(1) Đơn vị tính Khối lượng 1 PP2600497 363 Phần 1. "
+                 "MÁY XQUANG KỸ THUẬT SỐ Phần 1. MÁY XQUANG KỸ THUẬT SỐ Bộ 1 Theo quy định tại Chương V. Bệnh viện "
+                 "90 ngày STT Mã phần lô Hóa 2 PP2600497 364 Phần 2. Máy đo độ loãng xương toàn thân Phần 2. Máy đo "
+                 "độ loãng xương toàn thân Máy 1 Theo quy định tại Chương V."), 88),
+    ("WF:89.1", ("Bệnh viện 90 ngày 3 PP2600497 370 Phần 3. Hệ thống nội soi tai mũi họng Phần 3. Hệ thống nội soi "
+                 "tai mũi họng Hệ thống 1 Theo quy định tại Chương V."), 89),
+]
+_CV_PHAN = [
+    ("CV:3.1", "1", 3),  # STT và tên ở khối riêng
+    ("CV:3.2", "MÁY X", 3),
+    ("CV:3.4", "QUANG K", 3),
+    ("CV:3.9", "- Hàng hóa m ới 100%", 3),
+    ("CV:6.35", "K ết n ối His/Pac 2 Máy đo đ ộ loãng xương toàn thân", 6),
+    ("CV:6.36", "- Đo toàn thân", 6),
+    ("CV:11.1", "3 H ệ thống nội soi tai mũi họng", 11),
+    ("CV:11.2", "- Nguồn sáng LED", 11),
+    ("CV:11.13", "* Ghi chú: Nhà thầu dự thầu hàng hóa theo yêu cầu có đặc tính thông số kỹ thuật quy định", 11),
+    ("CV:12.2", "BIỂU MẪU DỰ THẦU VỀ MẶT KỸ THUẬT", 12),
+]
+
+
+def test_danh_muc_pham_vi_goi_nhieu_phan():
+    dm = danh_muc_pham_vi(goi_gia(_PHAM_VI_PHAN, _SUMMARY_PHAN))
+    assert [d["ten"] for d in dm] == [
+        "Phần 1. MÁY XQUANG KỸ THUẬT SỐ", "Phần 2. Máy đo độ loãng xương toàn thân",
+        "Phần 3. Hệ thống nội soi tai mũi họng"]
+
+
+def test_ranh_gioi_goi_nhieu_phan_chu_bi_chen_khoang_trang():
+    g = goi_gia(_PHAM_VI_PHAN + _CV_PHAN, _SUMMARY_PHAN, {"05_chuong_v_tskt": [b for b, _, _ in _CV_PHAN]})
+    rg = ranh_gioi(g)
+    assert [(r["stt"], r["block_dau"], r["block_cuoi"]) for r in rg] == [
+        (1, "CV:3.1", "CV:6.35"), (2, "CV:6.35", "CV:6.36"), (3, "CV:11.1", "CV:11.2")]
+    assert rg[1]["giua_khoi"] and not rg[0]["giua_khoi"]
+    assert gan_mat_hang(g, rg, "CV:3.4", "QUANG K")["stt"] == 1
+    assert gan_mat_hang(g, rg, "CV:11.2", "Nguồn sáng")["ten"] == "Phần 3. Hệ thống nội soi tai mũi họng"
+    assert gan_mat_hang(g, rg, "CV:12.2", "BIỂU MẪU DỰ THẦU") is None  # mặt hàng cuối dừng trước ghi chú sau bảng
