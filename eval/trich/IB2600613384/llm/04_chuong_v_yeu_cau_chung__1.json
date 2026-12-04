@@ -1,0 +1,1707 @@
+{
+ "ma_tbmt": "IB2600613384",
+ "lo": "04_chuong_v_yeu_cau_chung__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "khoi_da_doc": [
+  "CV:1.1",
+  "CV:1.2",
+  "CV:1.3",
+  "CV:1.4",
+  "CV:1.5",
+  "CV:1.6",
+  "CV:1.7",
+  "CV:1.8",
+  "CV:1.9",
+  "CV:1.10",
+  "CV:1.11",
+  "CV:1.12",
+  "CV:1.13",
+  "CV:1.14",
+  "CV:1.15",
+  "CV:1.16",
+  "CV:1.17",
+  "CV:1.18",
+  "CV:1.19",
+  "CV:1.20",
+  "CV:2.1",
+  "CV:2.2",
+  "CV:2.3",
+  "CV:2.4",
+  "CV:2.5",
+  "CV:2.6",
+  "CV:2.7",
+  "CV:2.8",
+  "CV:2.9",
+  "CV:2.10",
+  "CV:2.11",
+  "CV:2.12",
+  "CV:2.13",
+  "CV:3.1",
+  "CV:3.2",
+  "CV:3.4",
+  "CV:3.5",
+  "CV:3.6",
+  "CV:3.7",
+  "CV:3.8",
+  "CV:3.13",
+  "CV:3.14",
+  "CV:3.31",
+  "CV:3.32",
+  "CV:3.33",
+  "CV:3.37",
+  "CV:3.46",
+  "CV:3.48",
+  "CV:4.2",
+  "CV:4.6",
+  "CV:4.7",
+  "CV:4.8",
+  "CV:4.9",
+  "CV:4.16",
+  "CV:4.17",
+  "CV:4.20",
+  "CV:4.24",
+  "CV:5.1",
+  "CV:5.2",
+  "CV:5.7",
+  "CV:5.14",
+  "CV:5.18",
+  "CV:5.22",
+  "CV:5.28",
+  "CV:5.30",
+  "CV:5.33",
+  "CV:5.38",
+  "CV:6.16",
+  "CV:6.17",
+  "CV:6.22",
+  "CV:6.29",
+  "CV:6.30",
+  "CV:6.35",
+  "CV:6.36",
+  "CV:6.41",
+  "CV:6.44",
+  "CV:7.7",
+  "CV:7.33",
+  "CV:7.34",
+  "CV:7.35",
+  "CV:8.1",
+  "CV:8.2",
+  "CV:8.3",
+  "CV:8.4",
+  "CV:8.6",
+  "CV:8.7",
+  "CV:8.12",
+  "CV:8.15",
+  "CV:8.16",
+  "CV:8.17",
+  "CV:8.18",
+  "CV:8.26",
+  "CV:8.27",
+  "CV:8.28",
+  "CV:8.29",
+  "CV:8.30",
+  "CV:8.31",
+  "CV:8.32",
+  "CV:8.35",
+  "CV:8.39",
+  "CV:8.43",
+  "CV:9.4",
+  "CV:9.5",
+  "CV:9.11",
+  "CV:9.15",
+  "CV:9.19",
+  "CV:9.24",
+  "CV:9.27",
+  "CV:9.45",
+  "CV:10.6",
+  "CV:10.11",
+  "CV:10.17",
+  "CV:10.23",
+  "CV:10.27",
+  "CV:10.29",
+  "CV:10.31",
+  "CV:10.36",
+  "CV:10.46",
+  "CV:11.1",
+  "CV:11.2",
+  "CV:11.6",
+  "CV:11.9",
+  "CV:11.13",
+  "CV:12.1",
+  "CV:12.2",
+  "CV:12.3",
+  "CV:12.4",
+  "CV:12.5",
+  "CV:12.6",
+  "CV:12.7",
+  "CV:12.8",
+  "CV:12.9",
+  "CV:12.10",
+  "CV:12.11",
+  "CV:12.12",
+  "CV:12.13",
+  "CV:12.14",
+  "CV:12.20",
+  "CV:13.1",
+  "CV:13.2",
+  "CV:13.3",
+  "CV:13.4",
+  "CV:13.5",
+  "CV:13.7",
+  "CV:13.8"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:1.10",
+   "quote": "- Loại hợp đồng: Trọn gói;",
+   "noi_dung": "Loại hợp đồng trọn gói",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.11",
+   "quote": "- Thời gian thực hiện gói thầu: 90 ngày.",
+   "noi_dung": "Thời gian thực hiện gói thầu 90 ngày",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.14",
+   "quote": "Tất cả các hàng hóa phải có nguồn gốc xuất xứ rõ ràng, hợp pháp",
+   "noi_dung": "Hàng hóa có nguồn gốc xuất xứ rõ ràng, hợp pháp",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.14",
+   "quote": "đảm bảo chất lượng mới 100%, chưa qua sử dụng",
+   "noi_dung": "Hàng mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.15",
+   "quote": "- Cam kết hàng hóa có nhãn với đầy đủ thông tin theo quy định hiện hành của pháp luật về nhãn mác hàng hóa.",
+   "noi_dung": "Cam kết hàng có nhãn đủ thông tin theo pháp luật về nhãn hàng hóa",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.16",
+   "quote": "- Cam kết Bảo quản, đóng gói, vận chuyển và lắp đặt hướng dẫn sử dụng: Theo tiêu chuẩn của nhà sản xuất.",
+   "noi_dung": "Cam kết bảo quản, đóng gói, vận chuyển, lắp đặt, hướng dẫn sử dụng theo tiêu chuẩn nhà sản xuất",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.17",
+   "quote": "- Cam kết thu hồi trong trường hợp hàng hóa bị lỗi, bị hỏng hoặc có các khuyết tật nảy sinh có thể dẫn đến những bất lợi trong quá trình sử dụng bình thường của hàng hóa do lỗi của nhà thầu, hoặc khi có thông báo thu hồi của cơ quan có thẩm quyền.",
+   "noi_dung": "Cam kết thu hồi hàng lỗi, hỏng, khuyết tật hoặc khi cơ quan có thẩm quyền thông báo",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.18",
+   "quote": "- Cam kết thu hồi hàng hoá trong trường hợp hàng hoá đã giao nhưng không đảm bảo chất lượng, hoặc không sử dụng được với trang thiết bị hiện có của đơn vị thụ hưởng",
+   "noi_dung": "Cam kết thu hồi hàng đã giao không đảm bảo chất lượng hoặc không dùng được với thiết bị hiện có",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.19",
+   "quote": "Nội dung E-HSDT bản gốc và bản up lên hệ thống là hoàn toàn giống nhau",
+   "noi_dung": "E-HSDT bản gốc và bản tải lên phải giống nhau",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.20",
+   "quote": "- Cam kết cung cấp chứng nhận xuất xứ và chất lượng của nhà sản xuất (CO, CQ) đối với hàng nhập khẩu hoặc cam kết cung cấp chứng nhận chất lượng xuất xưởng của nhà sản xuất đối với hàng hóa trong nước.",
+   "noi_dung": "Cam kết cung cấp CO, CQ (nhập khẩu) hoặc chứng nhận chất lượng xuất xưởng (trong nước)",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tai_lieu_yeu_cau": [
+    "Cam kết CO, CQ"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.2",
+   "quote": "+ Bản phân loại thiết bị y tế theo quy định tại Nghị định số 98/2021/NĐ-CP, Nghị định số 07/2023/NĐ-CP và các quy định pháp luật hiện hành.",
+   "noi_dung": "Cung cấp bản phân loại thiết bị y tế",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "tai_lieu_yeu_cau": [
+    "Bản phân loại thiết bị y tế"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.3",
+   "quote": "Số lưu hành còn hạn hoặc được nhập khẩu theo quy định",
+   "noi_dung": "Cung cấp số lưu hành còn hạn hoặc tài liệu nhập khẩu hợp lệ",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "tai_lieu_yeu_cau": [
+    "Số lưu hành / giấy phép nhập khẩu"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.4",
+   "quote": "+ Đối với thiết bị y tế loại A, B: Số công bố tiêu chuẩn áp dụng đối với thiết bị y tế thuộc loại A, B của cơ quan có thẩm quyền và tài liệu chứng minh.",
+   "noi_dung": "Thiết bị y tế loại A, B: số công bố tiêu chuẩn áp dụng và tài liệu chứng minh",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "tai_lieu_yeu_cau": [
+    "Số công bố tiêu chuẩn áp dụng"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.6",
+   "quote": "Phải cung cấp Giấy chứng nhận đăng ký lưu hành (số lưu hành) hoặc giấy phép nhập khẩu do Bộ Y tế cấp còn hiệu lực đến thời điểm đóng thầu",
+   "noi_dung": "Loại C, D nhập khẩu: giấy chứng nhận đăng ký lưu hành hoặc giấy phép nhập khẩu còn hiệu lực đến đóng thầu",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận đăng ký lưu hành hoặc giấy phép nhập khẩu"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.6",
+   "quote": "Trong trường hợp thiết bị y tế không thuộc danh mục phải cấp phép nhập khẩu theo quy định tại Thông tư 05/2022/TT-BYT ngày 01/8/2022 thì nhà thầu phải cung cấp tờ khai hàng hóa nhập khẩu, Giấy phép nhập khẩu hoặc các tài liệu khác theo quy định hiện hành và bản phân loại là thiết bị y tế thuộc loại C, D",
+   "noi_dung": "Loại C, D không thuộc danh mục phải cấp phép nhập khẩu: tờ khai hàng nhập khẩu hoặc tài liệu khác và bản phân loại",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai hàng hóa nhập khẩu",
+    "Bản phân loại"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.7",
+   "quote": "Nhà thầu phải cung cấp giấy phép lưu hành của sản phẩm do Bộ Y tế cấp còn hiệu lực",
+   "noi_dung": "Loại C, D sản xuất trong nước: giấy phép lưu hành còn hiệu lực",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "tai_lieu_yeu_cau": [
+    "Giấy phép lưu hành"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.9",
+   "quote": "- Cam kết Hàng hóa tham dự thầu phải đáp ứng đủ điều kiện về lưu hành theo quy định pháp luật hiện hành.",
+   "noi_dung": "Cam kết hàng dự thầu đủ điều kiện lưu hành",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.10",
+   "quote": "- Cam kết chịu toàn bộ chi phí vận chuyển, bốc xếp, bảo hiểm, cất giữ trong quá trình cung ứng hàng hóa, kiểm tra, nghiệm thu và giao nhận hàng, hướng dẫn sử dụng.",
+   "noi_dung": "Cam kết chịu mọi chi phí vận chuyển, bốc xếp, bảo hiểm, cất giữ, hướng dẫn sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.11",
+   "quote": "- Hàng hóa phải được vận chuyển và bàn giao, lắp đặt tại Kho - Bệnh viện đa khoa Hoằng Hóa, địa chỉ: Bệnh viện đa khoa Hoằng Hóa, Địa chỉ: Thôn Đạo Sơn, Xã Hoằng Hóa, Tỉnh Thanh Hóa.",
+   "noi_dung": "Vận chuyển, bàn giao, lắp đặt tại Kho - Bệnh viện đa khoa Hoằng Hóa",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:11.13",
+   "quote": "Nhà thầu dự thầu hàng hóa theo yêu cầu có đặc tính thông số kỹ thuật quy định hoặc tương đương hoặc tốt hơn so với E-HSMT",
+   "noi_dung": "Được chào hàng tương đương hoặc tốt hơn; tên, mã hiệu chỉ để tham khảo",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:11.13",
+   "quote": "trường hợp hàng hóa tương đương hoặc tốt hơn thì nhà thầu phải có tài liệu chứng minh",
+   "noi_dung": "Chào hàng tương đương/tốt hơn phải có tài liệu chứng minh",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh tương đương"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:12.1",
+   "quote": "Nhà thầu phải sử dụng biểu mẫu dự thầu về mặt kỹ thuật của hàng hóa theo mẫu sau",
+   "noi_dung": "Dùng biểu mẫu dự thầu về mặt kỹ thuật của HSMT",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Biểu mẫu dự thầu về mặt kỹ thuật"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:12.1",
+   "quote": "Nhà thầu kê khai và đính kèm file excel hoặc Word",
+   "noi_dung": "Đính kèm biểu mẫu bằng file Excel hoặc Word",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:12.10",
+   "quote": "Trang … của Catalog, tài liệu sử dụng hoặc các tài liệu khác tương đương, thuộc EHSDT",
+   "noi_dung": "Cột tài liệu tham chiếu ghi rõ trang của catalog hoặc tài liệu tương đương",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:12.20",
+   "quote": "Nhà thầu phải chịu trách nhiệm toàn bộ các thông tin được liệt kê trong biểu này.",
+   "noi_dung": "Nhà thầu chịu trách nhiệm về thông tin trong biểu mẫu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "nhà thầu phải có trách nhiệm cung ứng hàng hóa theo đúng tiêu chuẩn nhà thầu đã chào",
+   "noi_dung": "Hàng không đúng thì bị từ chối; phải cung ứng đúng tiêu chuẩn đã chào",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:13.4",
+   "quote": "Bước 1: Khi hàng hóa được chuyển đến bên mua, bên bán báo cho bên mua biết để hai bên cùng nhau tiến hành kiểm tra các hồ sơ, chứng từ liên quan đến hàng hóa theo hợp đồng đã ký kết.",
+   "noi_dung": "Khi hàng tới, báo chủ đầu tư cùng kiểm tra hồ sơ, chứng từ",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:13.5",
+   "quote": "Nhà thầu phải tiến hành kiểm tra thử nghiệm hàng hóa dưới sự giám sát của chủ đầu tư",
+   "noi_dung": "Kiểm tra, thử nghiệm hàng dưới sự giám sát của chủ đầu tư",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:13.7",
+   "quote": "nhà thầu sẽ phải thay thế các hàng hóa hoặc chi tiết hàng hóa bị từ chối, mọi chi phí thay thế hàng hóa đều do nhà thầu chịu trách nhiệm",
+   "noi_dung": "Thay thế hàng bị từ chối, nhà thầu chịu chi phí",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:13.7",
+   "quote": "các hàng hóa thay thế phải đáp ứng các yêu cầu về đặc tính kỹ thuật",
+   "noi_dung": "Hàng thay thế phải đáp ứng đặc tính kỹ thuật",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:13.8",
+   "quote": "Sau khi thử nghiệm hai bên tiến hành nghiệm thu hàng hóa và đưa vào sử dụng",
+   "noi_dung": "Nghiệm thu sau thử nghiệm rồi đưa vào sử dụng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.7",
+   "quote": "T ối thi ểu máy chính đ ạt tiêu chu ẩn ch ất lư ợng: ISO 13485, CE ho ặc FDA ho ặc tương đương.",
+   "noi_dung": "Tiêu chuẩn chất lượng máy chính: ISO 13485, CE hoặc FDA hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485, CE hoặc FDA hoặc tương đương",
+     "don_vi": null,
+     "quote": "T ối thi ểu máy chính đ ạt tiêu chu ẩn ch ất lư ợng: ISO 13485, CE ho ặc FDA ho ặc tương đương.",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.8",
+   "quote": "Nhà th ầu đ ủ đi ều ki ện cung c ấp",
+   "noi_dung": "Nhà thầu đủ điều kiện cung cấp",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nhà thầu đủ điều kiện cung cấp",
+     "toan_tu": "co",
+     "gia_tri": "Nhà thầu đủ điều kiện cung cấp",
+     "don_vi": null,
+     "quote": "Nhà th ầu đ ủ đi ều ki ện cung c ấp",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.8",
+   "quote": "hàng hóa đư ợc phép lưu hành trên th ị trư ờng",
+   "noi_dung": "Hàng hóa được phép lưu hành",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hàng hóa được phép lưu hành",
+     "toan_tu": "co",
+     "gia_tri": "Hàng hóa được phép lưu hành",
+     "don_vi": null,
+     "quote": "hàng hóa đư ợc phép lưu hành trên th ị trư ờng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.31",
+   "quote": "Có ch ức năng hi ển th ị li ều tia th ực t ế sau khi ch ụp",
+   "noi_dung": "Hiển thị liều tia thực tế sau khi chụp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Bảng điều khiển",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị liều tia thực tế sau khi chụp",
+     "toan_tu": "co",
+     "gia_tri": "Hiển thị liều tia thực tế sau khi chụp",
+     "don_vi": null,
+     "quote": "Có ch ức năng hi ển th ị li ều tia th ực t ế sau khi ch ụp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bảng điều khiển"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.6",
+   "quote": "Chuy ển đ ổi X -quang: Cesium Iodide (Csl)",
+   "noi_dung": "Chuyển đổi X-quang: Cesium Iodide (CsI)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chuyển đổi X-quang",
+     "toan_tu": "co",
+     "gia_tri": "Cesium Iodide (CsI)",
+     "don_vi": null,
+     "quote": "Chuy ển đ ổi X -quang: Cesium Iodide (Csl)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Vùng ho ạt đ ộng: ≥ 430 x 430mm",
+   "noi_dung": "Vùng hoạt động: ≥ 430 x 430 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vùng hoạt động",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 430 x 430",
+     "don_vi": "mm",
+     "quote": "Vùng ho ạt đ ộng: ≥ 430 x 430mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Ma tr ận đi ểm ảnh: ≥ 3072 x 3072 pixels",
+   "noi_dung": "Ma trận điểm ảnh: ≥ 3072 x 3072 pixels",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ma trận điểm ảnh",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 3072 x 3072",
+     "don_vi": "pixels",
+     "quote": "Ma tr ận đi ểm ảnh: ≥ 3072 x 3072 pixels",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Kích c ỡ đi ểm ảnh ≤ 140µm",
+   "noi_dung": "Kích cỡ điểm ảnh: ≤ 140 µm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích cỡ điểm ảnh",
+     "toan_tu": "<=",
+     "gia_tri": "≤ 140",
+     "don_vi": "µm",
+     "quote": "Kích c ỡ đi ểm ảnh ≤ 140µm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Đ ộ phân gi ải: ≥ 3.6 lp/mm",
+   "noi_dung": "Độ phân giải: ≥ 3.6 lp/mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 3.6",
+     "don_vi": "lp/mm",
+     "quote": "Đ ộ phân gi ải: ≥ 3.6 lp/mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Th ời gian thu nh ận ảnh: ≤ 1.5s",
+   "noi_dung": "Thời gian thu nhận ảnh: ≤ 1.5 s",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian thu nhận ảnh",
+     "toan_tu": "<=",
+     "gia_tri": "≤ 1.5",
+     "don_vi": "s",
+     "quote": "Th ời gian thu nh ận ảnh: ≤ 1.5s",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Tiêu chu ẩn ch ống nư ớc, b ụi: ≥ IP68",
+   "noi_dung": "Tiêu chuẩn chống nước, bụi: ≥ IP68",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chống nước, bụi",
+     "toan_tu": ">=",
+     "gia_tri": "≥ IP68",
+     "don_vi": null,
+     "quote": "Tiêu chu ẩn ch ống nư ớc, b ụi: ≥ IP68",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "T ải toàn b ộ: ≥400kg",
+   "noi_dung": "Trọng lượng tải tối đa toàn bộ: ≥ 400 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Trọng lượng tải tối đa toàn bộ",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 400",
+     "don_vi": "kg",
+     "quote": "T ải toàn b ộ: ≥400kg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "c ục b ộ: ≥200kg",
+   "noi_dung": "Trọng lượng tải tối đa cục bộ: ≥ 200 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Trọng lượng tải tối đa cục bộ",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 200",
+     "don_vi": "kg",
+     "quote": "c ục b ộ: ≥200kg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Lưu tr ữ hình ảnh trên DXD: ≥200 ảnh",
+   "noi_dung": "Lưu trữ hình ảnh: ≥ 200 ảnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lưu trữ hình ảnh",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 200",
+     "don_vi": "ảnh",
+     "quote": "Lưu tr ữ hình ảnh trên DXD: ≥200 ảnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Th ời gian chu k ỳ: ≤ 4.5 giây (Có dây)",
+   "noi_dung": "Thời gian chu kỳ: ≤ 4.5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian chu kỳ",
+     "toan_tu": "<=",
+     "gia_tri": "≤ 4.5",
+     "don_vi": "giây",
+     "quote": "Th ời gian chu k ỳ: ≤ 4.5 giây (Có dây)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số",
+     "dieu_kien_do": "Có dây"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Th ời gian chuy ển ảnh (Hình ảnh g ốc): ≤ 1.5 giây (Có dây)",
+   "noi_dung": "Thời gian chuyển ảnh gốc: ≤ 1.5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Tấm nhận ảnh kỹ thuật số",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian chuyển ảnh gốc",
+     "toan_tu": "<=",
+     "gia_tri": "≤ 1.5",
+     "don_vi": "giây",
+     "quote": "Th ời gian chuy ển ảnh (Hình ảnh g ốc): ≤ 1.5 giây (Có dây)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tấm nhận ảnh kỹ thuật số",
+     "dieu_kien_do": "Có dây"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "Tìm ki ếm và xem thông tin khám b ệnh cho b ệnh nhân",
+   "noi_dung": "Tìm kiếm và xem thông tin khám bệnh cho bệnh nhân",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Phần mềm xử lý ảnh",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tìm kiếm và xem thông tin khám bệnh cho bệnh nhân",
+     "toan_tu": "co",
+     "gia_tri": "Tìm kiếm và xem thông tin khám bệnh cho bệnh nhân",
+     "don_vi": null,
+     "quote": "Tìm ki ếm và xem thông tin khám b ệnh cho b ệnh nhân",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm xử lý ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "Đăng ký / Ch ỉnh s ửa / Xóa thông tin khám b ệnh cho b ệnh nhân",
+   "noi_dung": "Đăng ký / Chỉnh sửa / Xóa thông tin khám bệnh cho bệnh nhân",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Phần mềm xử lý ảnh",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đăng ký / Chỉnh sửa / Xóa thông tin khám bệnh cho bệnh nhân",
+     "toan_tu": "co",
+     "gia_tri": "Đăng ký / Chỉnh sửa / Xóa thông tin khám bệnh cho bệnh nhân",
+     "don_vi": null,
+     "quote": "Đăng ký / Ch ỉnh s ửa / Xóa thông tin khám b ệnh cho b ệnh nhân",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm xử lý ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "X ử lý ảnh sau khi ch ụp xong",
+   "noi_dung": "Xử lý ảnh sau khi chụp xong",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Phần mềm xử lý ảnh",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Xử lý ảnh sau khi chụp xong",
+     "toan_tu": "co",
+     "gia_tri": "Xử lý ảnh sau khi chụp xong",
+     "don_vi": null,
+     "quote": "X ử lý ảnh sau khi ch ụp xong",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm xử lý ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "Phóng to / thu nh ỏ",
+   "noi_dung": "Phóng to / thu nhỏ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Phần mềm xử lý ảnh",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phóng to / thu nhỏ",
+     "toan_tu": "co",
+     "gia_tri": "Phóng to / thu nhỏ",
+     "don_vi": null,
+     "quote": "Phóng to / thu nh ỏ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm xử lý ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "Phóng toàn màn hình, phóng v ừa v ới màn hình, xoay, l ật, đ ảo",
+   "noi_dung": "Phóng toàn màn hình, phóng vừa với màn hình, xoay, lật, đảo",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Phần mềm xử lý ảnh",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phóng toàn màn hình, phóng vừa với màn hình, xoay, lật, đảo",
+     "toan_tu": "co",
+     "gia_tri": "Phóng toàn màn hình, phóng vừa với màn hình, xoay, lật, đảo",
+     "don_vi": null,
+     "quote": "Phóng toàn màn hình, phóng v ừa v ới màn hình, xoay, l ật, đ ảo",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm xử lý ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "K ết n ối His/Pac",
+   "noi_dung": "Kết nối HIS/PACS",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "nhom_phu": "Phần mềm xử lý ảnh",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kết nối HIS/PACS",
+     "toan_tu": "co",
+     "gia_tri": "Kết nối HIS/PACS",
+     "don_vi": null,
+     "quote": "K ết n ối His/Pac",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm xử lý ảnh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.17",
+   "quote": "Năm s ản xu ất: Năm 2026 tr ở v ề sau",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Năm s ản xu ất: Năm 2026 tr ở v ề sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.24",
+   "quote": "Máy chính: 01 máy",
+   "noi_dung": "Máy chính (số lượng): ≥ 01 máy",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "máy",
+     "quote": "Máy chính: 01 máy",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.16",
+   "quote": "- So sánh theo xu hư ớng/bi ểu đ ồ quá trình thăm khám c ủa b ệnh nhân:",
+   "noi_dung": "So sánh theo xu hướng/biểu đồ quá trình thăm khám",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "nhom_phu": "Phần mềm",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "So sánh theo xu hướng/biểu đồ quá trình thăm khám",
+     "toan_tu": "co",
+     "gia_tri": "So sánh theo xu hướng/biểu đồ quá trình thăm khám",
+     "don_vi": null,
+     "quote": "- So sánh theo xu hư ớng/bi ểu đ ồ quá trình thăm khám c ủa b ệnh nhân:",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.17",
+   "quote": "thay đ ổi ng ắn h ạn, thay đ ổi dài h ạn, thay đ ổi th ể hi ện b ằng % và % m ỗi năm",
+   "noi_dung": "Thay đổi ngắn hạn, dài hạn, thể hiện bằng % và % mỗi năm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "nhom_phu": "Phần mềm",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thay đổi ngắn hạn, dài hạn, thể hiện bằng % và % mỗi năm",
+     "toan_tu": "co",
+     "gia_tri": "Thay đổi ngắn hạn, dài hạn, thể hiện bằng % và % mỗi năm",
+     "don_vi": null,
+     "quote": "thay đ ổi ng ắn h ạn, thay đ ổi dài h ạn, thay đ ổi th ể hi ện b ằng % và % m ỗi năm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần mềm"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.29",
+   "quote": "Có s ẵn chu ẩn DICOM",
+   "noi_dung": "Có sẵn chuẩn DICOM",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "nhom_phu": "Kết nối",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Có sẵn chuẩn DICOM",
+     "toan_tu": "co",
+     "gia_tri": "Có sẵn chuẩn DICOM",
+     "don_vi": null,
+     "quote": "Có s ẵn chu ẩn DICOM",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Kết nối"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.29",
+   "quote": "h ỗ tr ợ k ết n ối h ệ th ống PACS/HIS/RIS",
+   "noi_dung": "Hỗ trợ kết nối hệ thống PACS/HIS/RIS",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "nhom_phu": "Kết nối",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hỗ trợ kết nối hệ thống PACS/HIS/RIS",
+     "toan_tu": "co",
+     "gia_tri": "Hỗ trợ kết nối hệ thống PACS/HIS/RIS",
+     "don_vi": null,
+     "quote": "h ỗ tr ợ k ết n ối h ệ th ống PACS/HIS/RIS",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Kết nối"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.33",
+   "quote": "FEV0.75, FEV0.75/FVC, FEV2, FEV2/FVC, FEV3, FEV3/FVC,",
+   "noi_dung": "Thông số đo tối thiểu (2): FEV0.75, FEV0.75/FVC, FEV2, FEV2/FVC, FEV3, FEV3/FVC",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497365",
+   "hang_muc": "Máy đo chức năng hô hấp",
+   "nhom_phu": "Đo chức năng hô hấp",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thông số đo tối thiểu (2)",
+     "toan_tu": "co",
+     "gia_tri": "FEV0.75, FEV0.75/FVC, FEV2, FEV2/FVC, FEV3, FEV3/FVC",
+     "don_vi": null,
+     "quote": "FEV0.75, FEV0.75/FVC, FEV2, FEV2/FVC, FEV3, FEV3/FVC,",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đo chức năng hô hấp"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.34",
+   "quote": "FEV6, FEV1/FEV6, PEF, FEF25, FEF50, FEF75, FEF2575,",
+   "noi_dung": "Thông số đo tối thiểu (3): FEV6, FEV1/FEV6, PEF, FEF25, FEF50, FEF75, FEF2575",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497365",
+   "hang_muc": "Máy đo chức năng hô hấp",
+   "nhom_phu": "Đo chức năng hô hấp",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thông số đo tối thiểu (3)",
+     "toan_tu": "co",
+     "gia_tri": "FEV6, FEV1/FEV6, PEF, FEF25, FEF50, FEF75, FEF2575",
+     "don_vi": null,
+     "quote": "FEV6, FEV1/FEV6, PEF, FEF25, FEF50, FEF75, FEF2575,",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đo chức năng hô hấp"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.35",
+   "quote": "FEF7585, FET, Vext, ELA, EVOL, FIVC, FIV1, PIF, FIV1/FIVC, FIF25, FIF50, FIF75, R50, MVVcal, PIF, IRV, VC, EVC, IVC, IC, ERV, IRV, FEV1/VC, TV, VE, RR, ti, te, ti/t-tot, tv/ti, MVV.",
+   "noi_dung": "Thông số đo tối thiểu (4): FEF7585, FET, Vext, ELA, EVOL, FIVC, FIV1, PIF, FIV1/FIVC, FIF25, FIF50, FIF75, R50, MVVcal, PIF, IRV, VC, EVC, IVC, IC, ERV, IRV, FEV1/VC, TV, VE, RR, ti, te, ti/t-tot, tv/ti, MVV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497365",
+   "hang_muc": "Máy đo chức năng hô hấp",
+   "nhom_phu": "Đo chức năng hô hấp",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thông số đo tối thiểu (4)",
+     "toan_tu": "co",
+     "gia_tri": "FEF7585, FET, Vext, ELA, EVOL, FIVC, FIV1, PIF, FIV1/FIVC, FIF25, FIF50, FIF75, R50, MVVcal, PIF, IRV, VC, EVC, IVC, IC, ERV, IRV, FEV1/VC, TV, VE, RR, ti, te, ti/t-tot, tv/ti, MVV",
+     "don_vi": null,
+     "quote": "FEF7585, FET, Vext, ELA, EVOL, FIVC, FIV1, PIF, FIV1/FIVC, FIF25, FIF50, FIF75, R50, MVVcal, PIF, IRV, VC, EVC, IVC, IC, ERV, IRV, FEV1/VC, TV, VE, RR, ti, te, ti/t-tot, tv/ti, MVV.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đo chức năng hô hấp"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.2",
+   "quote": "Thi ết b ị m ới 100%",
+   "noi_dung": "Thiết bị mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thiết bị mới 100%",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị mới 100%",
+     "don_vi": null,
+     "quote": "Thi ết b ị m ới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.2",
+   "quote": "Năm 2026 s ản xu ất tr ở v ề sau",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Năm 2026 s ản xu ất tr ở v ề sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.2",
+   "quote": "Nhà s ản xu ất đư ợc ch ứng nh ận đáp ứng các tiêu chu ẩn v ề h ệ th ống qu ản lý ch ất lư ợng ISO 13485",
+   "noi_dung": "Tiêu chuẩn nhà sản xuất: ISO 13485",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn nhà sản xuất",
+     "toan_tu": "co",
+     "gia_tri": "ISO 13485",
+     "don_vi": null,
+     "quote": "Nhà s ản xu ất đư ợc ch ứng nh ận đáp ứng các tiêu chu ẩn v ề h ệ th ống qu ản lý ch ất lư ợng ISO 13485",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.2",
+   "quote": "Xu ất x ứ thu ộc nhóm nư ớc: G7",
+   "noi_dung": "Xuất xứ: G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7",
+     "don_vi": null,
+     "quote": "Xu ất x ứ thu ộc nhóm nư ớc: G7",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.3",
+   "quote": "Máy chính: 01 máy",
+   "noi_dung": "Máy chính (số lượng): ≥ 01 máy",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "máy",
+     "quote": "Máy chính: 01 máy",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.3",
+   "quote": "Roto văng: 01 cái",
+   "noi_dung": "Roto văng (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Roto văng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Roto văng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.3",
+   "quote": "Xô đ ựng giá đ ỡ ống nghi ệm: 01 b ộ",
+   "noi_dung": "Xô đựng giá đỡ ống nghiệm (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Xô đựng giá đỡ ống nghiệm (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Xô đ ựng giá đ ỡ ống nghi ệm: 01 b ộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.3",
+   "quote": "Giá đ ỡ ống nghi ệm lo ại 32 ống: 01 b ộ",
+   "noi_dung": "Giá đỡ ống nghiệm loại 32 ống (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá đỡ ống nghiệm loại 32 ống (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Giá đ ỡ ống nghi ệm lo ại 32 ống: 01 b ộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.3",
+   "quote": "Tài li ệu hư ớng d ẫn s ử d ụng ti ếng Anh và ti ếng Vi ệt Nam: 01 b ộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài li ệu hư ớng d ẫn s ử d ụng ti ếng Anh và ti ếng Vi ệt Nam: 01 b ộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.4",
+   "quote": "Có th ể phát hi ện m ất cân b ằng ho ặc va ch ạm bucket",
+   "noi_dung": "Phát hiện mất cân bằng hoặc va chạm bucket",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": "Thông số kỹ thuật",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phát hiện mất cân bằng hoặc va chạm bucket",
+     "toan_tu": "co",
+     "gia_tri": "Phát hiện mất cân bằng hoặc va chạm bucket",
+     "don_vi": null,
+     "quote": "Có th ể phát hi ện m ất cân b ằng ho ặc va ch ạm bucket",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số kỹ thuật"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.4",
+   "quote": "Có màn hình hi ển th ị",
+   "noi_dung": "Có màn hình hiển thị",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": "Thông số kỹ thuật",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Có màn hình hiển thị",
+     "toan_tu": "co",
+     "gia_tri": "Có màn hình hiển thị",
+     "don_vi": null,
+     "quote": "Có màn hình hi ển th ị",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số kỹ thuật"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.4",
+   "quote": "Phương pháp v ận hành: H ệ th ống đi ều khi ển vi x ử lý",
+   "noi_dung": "Phương pháp vận hành: Hệ thống điều khiển vi xử lý",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": "Thông số kỹ thuật",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phương pháp vận hành",
+     "toan_tu": "co",
+     "gia_tri": "Hệ thống điều khiển vi xử lý",
+     "don_vi": null,
+     "quote": "Phương pháp v ận hành: H ệ th ống đi ều khi ển vi x ử lý",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số kỹ thuật"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.4",
+   "quote": "Hi ển th ị báo đ ộng: Hi ển th ị l ỗi g ặp ph ả i",
+   "noi_dung": "Hiển thị báo động: Hiển thị lỗi gặp phải",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": "Thông số kỹ thuật",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị báo động",
+     "toan_tu": "co",
+     "gia_tri": "Hiển thị lỗi gặp phải",
+     "don_vi": null,
+     "quote": "Hi ển th ị báo đ ộng: Hi ển th ị l ỗi g ặp ph ả i",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số kỹ thuật"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.4",
+   "quote": "Báo đ ộng d ừng: B ằng âm thanh ≥ 10 lo ại",
+   "noi_dung": "Số loại âm thanh báo động dừng: ≥ 10 loại",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "nhom_phu": "Thông số kỹ thuật",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số loại âm thanh báo động dừng",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 10",
+     "don_vi": "loại",
+     "quote": "Báo đ ộng d ừng: B ằng âm thanh ≥ 10 lo ại",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số kỹ thuật"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.18",
+   "quote": "Đèn m ổ treo tr ần 2 nhánh, kèm thi ết b ị ph ụ tr ợ và ph ụ ki ện tiêu chu ẩn",
+   "noi_dung": "Đèn mổ treo trần 2 nhánh kèm thiết bị phụ trợ và phụ kiện tiêu chuẩn",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600497367",
+   "hang_muc": "Đèn mổ treo trần",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đèn mổ treo trần 2 nhánh kèm thiết bị phụ trợ và phụ kiện tiêu chuẩn",
+     "toan_tu": "co",
+     "gia_tri": "Đèn mổ treo trần 2 nhánh kèm thiết bị phụ trợ và phụ kiện tiêu chuẩn",
+     "don_vi": null,
+     "quote": "Đèn m ổ treo tr ần 2 nhánh, kèm thi ết b ị ph ụ tr ợ và ph ụ ki ện tiêu chu ẩn",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:12.1",
+   "loai_co": "ho_so_ngoai_webform",
+   "quote": "Nhà thầu phải sử dụng biểu mẫu dự thầu về mặt kỹ thuật của hàng hóa theo mẫu sau",
+   "giai_thich": "Đòi biểu mẫu kỹ thuật riêng (Excel/Word) ngoài webform."
+  },
+  {
+   "block_id": "CV:11.13",
+   "loai_co": "tuong_duong_thieu_noi_ham",
+   "quote": "“Tương đương” có nghĩa là có đặc tính kỹ thuật tương tự",
+   "giai_thich": "Định nghĩa chung chung, không có tiêu chí hay sai số để xác định tương đương.",
+   "de_xuat_lam_ro": "Đề nghị nêu tiêu chí xác định \"tương đương\" cho từng thông số."
+  },
+  {
+   "block_id": "CV:1.18",
+   "loai_co": "khac",
+   "quote": "không sử dụng được với trang thiết bị hiện có của đơn vị thụ hưởng",
+   "giai_thich": "Đòi thu hồi khi không dùng được với thiết bị hiện có nhưng HSMT không liệt kê thiết bị hiện có.",
+   "de_xuat_lam_ro": "Đề nghị cung cấp danh mục thiết bị hiện có cần tương thích."
+  },
+  {
+   "block_id": "CV:8.2",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Xu ất x ứ thu ộc nhóm nư ớc: G7",
+   "giai_thich": "Đòi xuất xứ G7, trong khi cột xuất xứ ở Mẫu 01A để trống.",
+   "de_xuat_lam_ro": "Mẫu 01A không yêu cầu xuất xứ, Chương V đòi G7: áp dụng theo phần nào?"
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:1.1",
+  "CV:1.2",
+  "CV:1.3",
+  "CV:1.4",
+  "CV:1.5",
+  "CV:1.6",
+  "CV:1.7",
+  "CV:1.8",
+  "CV:1.9",
+  "CV:1.12",
+  "CV:1.13",
+  "CV:2.1",
+  "CV:2.5",
+  "CV:2.8",
+  "CV:2.12",
+  "CV:2.13",
+  "CV:3.1",
+  "CV:3.2",
+  "CV:3.4",
+  "CV:3.5",
+  "CV:3.6",
+  "CV:3.13",
+  "CV:3.14",
+  "CV:3.32",
+  "CV:3.33",
+  "CV:3.37",
+  "CV:3.46",
+  "CV:3.48",
+  "CV:4.2",
+  "CV:4.8",
+  "CV:4.9",
+  "CV:4.20",
+  "CV:5.1",
+  "CV:5.2",
+  "CV:5.7",
+  "CV:5.14",
+  "CV:5.18",
+  "CV:5.22",
+  "CV:5.28",
+  "CV:5.30",
+  "CV:5.33",
+  "CV:5.38",
+  "CV:6.22",
+  "CV:6.30",
+  "CV:6.35",
+  "CV:6.36",
+  "CV:6.41",
+  "CV:6.44",
+  "CV:7.7",
+  "CV:8.1",
+  "CV:8.6",
+  "CV:8.7",
+  "CV:8.12",
+  "CV:8.15",
+  "CV:8.16",
+  "CV:8.17",
+  "CV:8.26",
+  "CV:8.27",
+  "CV:8.28",
+  "CV:8.29",
+  "CV:8.30",
+  "CV:8.31",
+  "CV:8.32",
+  "CV:8.35",
+  "CV:8.39",
+  "CV:8.43",
+  "CV:9.4",
+  "CV:9.5",
+  "CV:9.11",
+  "CV:9.15",
+  "CV:9.19",
+  "CV:9.24",
+  "CV:9.27",
+  "CV:9.45",
+  "CV:10.6",
+  "CV:10.11",
+  "CV:10.17",
+  "CV:10.23",
+  "CV:10.27",
+  "CV:10.29",
+  "CV:10.31",
+  "CV:10.36",
+  "CV:10.46",
+  "CV:11.1",
+  "CV:11.2",
+  "CV:11.6",
+  "CV:11.9",
+  "CV:12.2",
+  "CV:12.3",
+  "CV:12.4",
+  "CV:12.5",
+  "CV:12.6",
+  "CV:12.7",
+  "CV:12.8",
+  "CV:12.9",
+  "CV:12.11",
+  "CV:12.12",
+  "CV:12.13",
+  "CV:12.14",
+  "CV:13.1",
+  "CV:13.3"
+ ]
+}
