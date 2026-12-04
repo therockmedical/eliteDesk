@@ -14,19 +14,26 @@ from .quote import KHONG_KHOP, verify_quote
 CHAN, CAN_XEM, THAM_KHAO = "chan", "can_xem", "tham_khao"
 MUC_MO_TA = {CHAN: "Chặn", CAN_XEM: "Cần xem", THAM_KHAO: "Tham khảo"}
 
-# (văn bản, Điều, khoản, điểm) — điểm chỉ để ghi nhãn; nguyên văn lấy theo khoản cho đủ ngữ cảnh
+# (văn bản, Điều, khoản, điểm) — điểm chỉ để ghi nhãn; nguyên văn lấy theo khoản cho đủ ngữ cảnh.
+# Căn cứ trong mẫu E-HSMT: ("Mẫu 4A", "E-CDNT", mục, tiểu mục) — tra qua `bid_core.law.mau`.
 CAN_CU = {
-    "nhan_hieu": [("NĐ 214/2025", "26", "9", "c"), ("NĐ 214/2025", "26", "9", "a")],
-    "xuat_xu": [("NĐ 214/2025", "26", "9", "a"), ("NĐ 214/2025", "26", "9", "b")],
+    "nhan_hieu": [("NĐ 214/2025", "26", "9", "c"), ("NĐ 214/2025", "26", "9", "a"),
+                  ("Luật Đấu thầu", "16", "6", "i")],
+    "xuat_xu": [("NĐ 214/2025", "26", "9", "a"), ("NĐ 214/2025", "26", "9", "b"), ("Luật Đấu thầu", "44", "2", None),
+                ("Mẫu 4A", "E-CDNT", "15", "6")],
     "giay_phep_ban_hang": [("NĐ 214/2025", "26", "12", None)],
     "han_che_canh_tranh": [("NĐ 214/2025", "26", "2", None), ("TT 79/2025", "26", "5", None)],
     "ngoai_webform": [("TT 79/2025", "26", "3", None)],
     "mau_04a_tt134": [("TT 134/2026", "6", "3", "a")],
+    "bao_dam_du_thau": [("Mẫu 4A", "E-CDNT", "18", "8")],
+    "phu_tung": [("Mẫu 4A", "E-CDNT", "15", "10")],
+    "hop_dong_tron_goi": [("Luật Đấu thầu", "64", "1", None)],
 }
 CAN_CU_THEO_LOAI_CO = {
     "nhan_hieu_cu_the": "nhan_hieu", "tuong_duong_thieu_noi_ham": "nhan_hieu", "xuat_xu_cu_the": "xuat_xu",
     "giay_phep_ban_hang": "giay_phep_ban_hang", "ho_so_ngoai_webform": "ngoai_webform",
-    "mau_04_thieu_tt134": "mau_04a_tt134",
+    "mau_04_thieu_tt134": "mau_04a_tt134", "bao_dam_du_thau_mau_thuan": "bao_dam_du_thau",
+    "phu_tung_bao_gia_an": "phu_tung", "chi_phi_an_tron_goi": "hop_dong_tron_goi",
 }
 
 # Nhãn hiệu hay gặp trong HSMT thiết bị y tế và CNTT kèm theo. Danh sách mồi: LLM bổ sung cờ ngoài danh sách.
@@ -78,15 +85,25 @@ _01D_DINH_TINH = re.compile(r"cho đến khi thiết bị đưa vào sử dụng
 CHUNK_KY_THUAT = {"03_pham_vi_va_tieu_chuan", "04_chuong_v_yeu_cau_chung", "05_chuong_v_tskt"}
 
 
+def _tra_mot(vb: str, dieu: str, khoan: str, diem: str | None) -> dict:
+    if dieu == "E-CDNT":
+        from bid_core.law.mau import get_muc
+
+        art = get_muc(vb.split()[-1], khoan, diem)
+        return {**art, "nguyen_van_sua_doi": []}
+    from bid_core.law.tra_cuu import get_article
+
+    return get_article(vb, dieu, khoan, diem)
+
+
 def tra_can_cu(nhom: str) -> list[dict]:
     """Tra nguyên văn + trạng thái từng căn cứ. Không bao giờ ném lỗi: lỗi ghi vào `da_doi_chieu=False`."""
     out = []
     for vb, dieu, khoan, diem in CAN_CU.get(nhom, []):
-        ref = f"{'điểm ' + diem + ' ' if diem else ''}khoản {khoan} Điều {dieu} {vb}"
+        ref = (f"Mục {khoan}{'.' + diem if diem else ''} E-CDNT {vb}" if dieu == "E-CDNT"
+               else f"{'điểm ' + diem + ' ' if diem else ''}khoản {khoan} Điều {dieu} {vb}")
         try:
-            from bid_core.law.tra_cuu import get_article
-
-            art = get_article(vb, dieu, khoan, diem)
+            art = _tra_mot(vb, dieu, khoan, diem)
             nv = art.get("nguyen_van") or ""
             ok = bool(nv) and art.get("trang_thai") in ("active", "amended")
             out.append({
@@ -211,7 +228,7 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
                                "(TT 79/2025) nhà thầu chỉ cam kết trong đơn dự thầu, nhưng E-BDL 10.8 vẫn liệt kê "
                                "thư bảo lãnh / Mẫu 04A.",
                                "Đề nghị chủ đầu tư xác nhận nhà thầu không thuộc diện vi phạm (nộp gấp 3 lần) thì "
-                               "không phải nộp thư bảo lãnh dự thầu Mẫu 04A/04B.", None))
+                               "không phải nộp thư bảo lãnh dự thầu Mẫu 04A/04B.", "bao_dam_du_thau"))
                 break
 
     # 2. Mẫu 04A trong E-HSMT chưa theo TT 134/2026 (thiếu cam kết số 5 về thương thảo hợp đồng)
@@ -248,7 +265,7 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
                                f"Mẫu 01E ghi không yêu cầu vật tư, phụ tùng thay thế [{m01e.block_id}] nhưng Chương V "
                                "đòi kèm bảng báo giá phụ kiện / chi phí bảo trì.",
                                "Đề nghị làm rõ bảng báo giá này nộp trong E-HSDT (ở mục nào) hay chỉ cam kết khi "
-                               "thương thảo, và không cộng vào giá dự thầu.", None))
+                               "thương thảo, và không cộng vào giá dự thầu.", "phu_tung"))
 
     # 4. Chi phí ẩn và điều khoản điều chỉnh giá trái hợp đồng trọn gói
     for bid in ky_thuat:
@@ -257,11 +274,11 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
             out.append(_co("chi_phi_an_tron_goi", CAN_XEM, goi, bid, t,
                            "Điều khoản thương lượng điều chỉnh lại giá: hợp đồng trọn gói có giá cố định trong suốt "
                            "thời gian thực hiện.",
-                           "Đề nghị làm rõ loại hợp đồng và căn cứ điều chỉnh giá.", None))
+                           "Đề nghị làm rõ loại hợp đồng và căn cứ điều chỉnh giá.", "hop_dong_tron_goi"))
         elif _KIEM_DINH.search(t) and _NGHIA_VU.search(t) and not _PHU_DINH.search(t):
             out.append(_co("chi_phi_an_tron_goi", THAM_KHAO, goi, bid, t,
                            "Nghĩa vụ kiểm định / an toàn bức xạ do nhà thầu chịu: tính đủ chi phí vào giá chào.",
-                           "", None))
+                           "", "hop_dong_tron_goi"))
 
     # 5. Quy cách trình bày hồ sơ kỹ thuật (tách thư mục, highlight catalogue)
     for bid in goi.chunks.get("03_pham_vi_va_tieu_chuan", []) + goi.chunks.get("04_chuong_v_yeu_cau_chung", []):

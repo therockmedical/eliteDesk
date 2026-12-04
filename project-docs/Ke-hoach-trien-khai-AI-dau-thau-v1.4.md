@@ -46,7 +46,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [-] 0.4 Dịch vụ token của `msc` (bỏ)
 - [x] 0.5 Tách 216 Điều NĐ 214, NĐ 349, TT 79, TT 134 lúc tra; 20/20 Điều mẫu đạt
 - [x] 0.6 `law_get_article`, `law_check_status`, `law_verify_quote`, CLI `bid law`
-- [~] 0.7 Lỗi dữ liệu law-wiki (còn lỗi Điều 4 Luật)
+- [x] 0.7 Lỗi dữ liệu law-wiki (Điều 4 Luật: đọc bản hợp nhất `raw/`, 04/12/2026)
 - [ ] 0.8 Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025
 - [x] 0.9 Schema (v0.2, phần trích yêu cầu lên v0.3)
 - [x] 0.10 Golden set 3 HSMT: đã duyệt cả 3 (IB2600622367 02/12; IB2600622133, IB2600617857 chấp nhận nguyên bản nháp 03/12/2026)
@@ -66,7 +66,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 
 **Giai đoạn 1b: hoàn thiện (25/01 – 21/02/2027)**
 
-- [~] 1.7 Cờ pháp lý: luật tất định (nhãn hiệu, xuất xứ, giấy phép bán hàng, địa bàn, hồ sơ ngoài webform) + 8 bộ lọc kiểm toán của script (xong 03/12/2026); golden cờ 6/6, 4/4, 5/5; còn căn cứ trong mẫu E-HSMT và Luật Đấu thầu chưa tra được qua `law_*`
+- [~] 1.7 Cờ pháp lý: luật tất định (nhãn hiệu, xuất xứ, giấy phép bán hàng, địa bàn, hồ sơ ngoài webform) + 8 bộ lọc kiểm toán của script (xong 03/12/2026); golden cờ 6/6, 4/4, 5/5; căn cứ Luật Đấu thầu và Mục E-CDNT Mẫu 4A tra được qua `law_*` (04/12/2026)
 - [!] 1.9 Kho năng lực tối thiểu (chờ hồ sơ năng lực scan)
 - [ ] 1.10 Rules engine + lọc sơ bộ nên dự thầu
 - [ ] 1.11 Nhật ký đối chiếu
@@ -287,7 +287,8 @@ Phía phát triển:
 - [x] 1.8: kiểm giới hạn 30% "chấp nhận được" trên bảng đáp ứng.
 - [x] 1.7: chuyển nốt 8 bộ lọc kiểm toán của quy chuẩn bóc tách (03/12/2026).
 - [ ] 0.3 / 1.15: tra cứu + tải thêm 4 mã IB/PL mẫu qua trình duyệt.
-- [ ] 0.7: xử lý lỗi Điều 4 Luật trong lớp tra luật; 0.8: bắt đầu nguồn NĐ 98/2021, TT 14/2023/TT-BYT.
+- [x] 0.7: xử lý lỗi Điều 4 Luật trong lớp tra luật (04/12/2026).
+- [ ] 0.8: bắt đầu nguồn NĐ 98/2021, TT 14/2023/TT-BYT.
 
 Phía bạn:
 
