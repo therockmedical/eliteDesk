@@ -284,6 +284,7 @@ def test_duyet_hai_chieu_giu_quyet_dinh_va_nhap_sqlite(tmp_path):
     assert ws.cell(row=3, column=10).value == "Mã dòng (code)"
     ma = {ws.cell(row=r, column=10).value: r for r in range(4, ws.max_row + 1)}
     assert "co:CV:3|xuat_xu_cu_the" in ma and "khoi:CV:6" in ma and "pp" in ma
+    assert any(m.startswith("yc:CV:5|") for m in ma)  # mã yêu cầu theo block_id + nguyên văn, không theo số thứ tự
     ws.cell(row=ma["co:CV:3|xuat_xu_cu_the"], column=9).value = "Hỏi CĐT: xuất xứ áp dụng cho phụ kiện?"
     ws.cell(row=ma["khoi:CV:6"], column=9).value = "Sai"
     wb.save(f)

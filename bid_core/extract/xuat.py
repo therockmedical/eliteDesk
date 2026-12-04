@@ -124,7 +124,7 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict], qd_cu: dict[str, str]
     rows = []
     for yc in kq["yeu_cau"]:
         if yc["needs_review"]:
-            rows.append([ma_dong("yeu_cau", id=yc["id"]), "Yêu cầu cần duyệt", "cao", yc["noi_dung"], yc["quote"],
+            rows.append([ma_dong("yeu_cau", block_id=yc["block_id"], quote=yc["quote"]), "Yêu cầu cần duyệt", "cao", yc["noi_dung"], yc["quote"],
                          f"{yc.get('nguon', '')} [{yc['block_id']}]", "; ".join(yc["ly_do_xem_lai"]),
                          f"Kiểm lại nội dung, phân loại và nguyên văn ở sheet Yeu_cau ({yc['id']})", "review"])
     for c in co:
@@ -160,6 +160,11 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict], qd_cu: dict[str, str]
         c.fill, c.font = _HDR_FILL, _HDR_FONT
         c.alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
         ws.column_dimensions[get_column_letter(i)].width = w
+    seen: dict[str, int] = {}
+    for r in rows:  # hai dòng trùng mã (cùng khối, cùng nguyên văn): thêm hậu tố #2, #3
+        seen[r[0]] = seen.get(r[0], 0) + 1
+        if seen[r[0]] > 1:
+            r[0] = f"{r[0]}#{seen[r[0]]}"
     for i, r in enumerate(rows, 1):
         ws.append([i, *r[1:-1], qd_cu.get(r[0], ""), r[0]])
         for c in ws[ws.max_row]:

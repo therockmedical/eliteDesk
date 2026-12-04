@@ -8,6 +8,7 @@ Quyết định là ghi nhận của người duyệt; code không tự sửa y�
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from datetime import datetime
@@ -26,8 +27,9 @@ _HANH_DONG = [  # (regex, hành động) — so khớp đầu ô, không phân b
 
 def ma_dong(loai: str, **k) -> str:
     """Mã ổn định của một dòng Can_xem: theo block_id + loại, không theo số thứ tự."""
-    if loai == "yeu_cau":
-        return f"yc:{k['id']}"
+    if loai == "yeu_cau":  # id YC-… là số thứ tự, trích lại có thể lệch: dùng block_id + băm nguyên văn
+        h = hashlib.sha1(re.sub(r"\s+", " ", k["quote"]).strip().encode("utf-8")).hexdigest()[:8]
+        return f"yc:{k['block_id']}|{h}"
     if loai == "co":
         return f"co:{k['block_id']}|{k['loai_co']}"
     if loai == "khoi":
