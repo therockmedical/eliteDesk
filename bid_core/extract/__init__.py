@@ -15,6 +15,7 @@ from .goi import load_goi
 from .kiem import gop_ket_qua, save_lo
 from .lo import PHIEN_BAN_PROMPT, extract_dir, prepare
 from .phuong_phap import nhan_dien
+from .tom_tat import xuat_tom_tat
 from .xuat import tim_mau_dap_ung, xuat_mau_hsmt, xuat_tskt_so_sanh
 
 __all__ = ["PHIEN_BAN_PROMPT", "check", "prepare", "save_lo"]
@@ -34,7 +35,8 @@ def check(pkg_dir: str | Path) -> dict:
     kq["thong_ke"]["co_chua_kiem_can_cu"] = sum(not c["can_cu_da_kiem"] for c in co)
     ed = extract_dir(goi)
     (ed / "ket_qua.json").write_text(json.dumps(kq, ensure_ascii=False, indent=1), encoding="utf-8")
-    files = [str(xuat_tskt_so_sanh(goi, kq, co, ed / "TSKT_SO_SANH.xlsx"))]
+    files = [str(xuat_tskt_so_sanh(goi, kq, co, ed / "TSKT_SO_SANH.xlsx")),
+             str(xuat_tom_tat(kq, co, cl, ed / "TOM_TAT.html"))]
     mau = tim_mau_dap_ung(goi)
     if mau:
         files += [str(p) for p in xuat_mau_hsmt(goi, kq, mau, ed)]
