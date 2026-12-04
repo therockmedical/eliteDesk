@@ -190,6 +190,9 @@ def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
     assert "Yêu cầu đặc tính kỹ thuật Trong E-HSMT" in vals and "Tên hàng hóa theo E-HSMT" in vals
     assert "- Công suất máy phát tia tối đa: ≥ 5 kW" in vals
     assert vals.count("- Bảo hành tối thiểu: 12 tháng kể từ ngày nghiệm thu") <= 1  # một dòng HSMT một dòng mẫu
+    # 1.12: trang tóm tắt tự chứa
+    html = (pkg / "_parsed/extract/TOM_TAT.html").read_text(encoding="utf-8")
+    assert "Tầng C: sai là bị loại ngay" in html and "Xuất xứ cụ thể" in html and "<script" not in html
 
 
 def test_mau_dap_ung_khong_co_so_mau(tmp_path):
