@@ -1,0 +1,942 @@
+{
+ "ma_tbmt": "IB2600613384",
+ "lo": "02_nang_luc_kinh_nghiem__2",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "khoi_da_doc": [
+  "WF:59.3",
+  "WF:59.4",
+  "WF:59.5",
+  "WF:59.6",
+  "WF:59.7",
+  "WF:59.8",
+  "WF:59.9",
+  "WF:60.1",
+  "WF:60.2",
+  "WF:60.3",
+  "WF:60.4",
+  "WF:60.5",
+  "WF:60.6",
+  "WF:60.7",
+  "WF:60.8",
+  "WF:60.9",
+  "WF:61.1",
+  "WF:62.1",
+  "WF:62.2",
+  "WF:62.3",
+  "WF:62.4",
+  "WF:62.5",
+  "WF:62.6",
+  "WF:62.7",
+  "WF:62.8",
+  "WF:62.9",
+  "WF:63.1",
+  "WF:63.2",
+  "WF:63.3",
+  "WF:63.4",
+  "WF:63.5",
+  "WF:63.6",
+  "WF:63.7",
+  "WF:63.8",
+  "WF:63.9",
+  "WF:63.10",
+  "WF:63.11",
+  "WF:64.1",
+  "WF:64.2",
+  "WF:64.3",
+  "WF:64.4",
+  "WF:64.5",
+  "WF:64.6",
+  "WF:64.7",
+  "WF:64.8",
+  "WF:64.9",
+  "WF:64.10",
+  "WF:64.11",
+  "WF:64.12",
+  "WF:65.1",
+  "WF:65.2",
+  "WF:65.3",
+  "WF:65.4",
+  "WF:65.5",
+  "WF:65.6",
+  "WF:65.7",
+  "WF:65.8",
+  "WF:65.9",
+  "WF:65.10",
+  "WF:66.1",
+  "WF:66.2",
+  "WF:66.3",
+  "WF:66.4",
+  "WF:66.5",
+  "WF:67.1",
+  "WF:67.2",
+  "WF:67.3",
+  "WF:67.4",
+  "WF:67.5",
+  "WF:68.1",
+  "WF:69.1",
+  "WF:70.1",
+  "WF:71.1",
+  "WF:72.1",
+  "WF:73.1",
+  "WF:74.1",
+  "WF:75.1",
+  "WF:76.1",
+  "WF:77.1",
+  "WF:78.1",
+  "WF:79.1",
+  "WF:79.2",
+  "WF:79.3",
+  "WF:79.4",
+  "WF:80.1",
+  "WF:80.2",
+  "WF:81.1",
+  "WF:82.1"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "WF:59.3",
+   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
+   "noi_dung": "Từ 01/01/2023 đến đóng thầu không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu (nhà sản xuất, Bảng 02)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tieu_chi_tong_quat": "Lịch sử không hoàn thành hợp đồng",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 07"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:59.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu",
+   "noi_dung": "Đã kê khai, nộp thuế năm tài chính gần nhất (nhà sản xuất, Bảng 02)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tieu_chi_tong_quat": "Nghĩa vụ thuế",
+   "tai_lieu_yeu_cau": [
+    "Cam kết trong đơn dự thầu"
+   ],
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:59.6",
+   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương",
+   "noi_dung": "Giá trị tài sản ròng năm tài chính gần nhất phải dương (nhà sản xuất, Bảng 02)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tieu_chi_tong_quat": "Năng lực tài chính",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:59.8",
+   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (8) năm tài chính gần",
+   "noi_dung": "Doanh thu bình quân 3 năm tài chính gần nhất (không VAT) đạt mức tối thiểu ở Bảng X (nhà sản xuất, Bảng 02)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tieu_chi_tong_quat": "Năng lực tài chính",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:62.9",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh đã thực hiện nghĩa vụ kê khai thuế và nộp thuế thu nhập doanh nghiệp (thuế thu nhập cá nhân đối với nhà thầu là hộ kinh doanh) của năm tài chính gần nhất so với thời điểm đóng thầu (đối với trường hợp Hệ thống chưa cập nhật thông tin về nghĩa vụ nộp thuế) để đối chiếu khi được mời vào đối chiếu tài liệu",
+   "noi_dung": "Cung cấp tài liệu kê khai, nộp thuế để đối chiếu nếu Hệ thống chưa cập nhật",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai thuế",
+    "Giấy nộp tiền / xác nhận của cơ quan thuế"
+   ],
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi đối chiếu tài liệu",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:63.2",
+   "quote": "- Tờ khai thuế (hoặc thông báo nộp tiền của cơ quan thuế đối với hộ kinh doanh) và Giấy nộp tiền có xác nhận của cơ quan thuế được in từ Hệ thống thuế điện tử hoặc",
+   "noi_dung": "Tài liệu thuế (cách 1): tờ khai thuế và giấy nộp tiền có xác nhận",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai thuế",
+    "Giấy nộp tiền"
+   ],
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:63.3",
+   "quote": "- Tờ khai thuế (hoặc thông báo nộp tiền của cơ quan thuế đối với hộ kinh doanh) và xác nhận của cơ quan thuế về việc thực hiện nghĩa vụ thuế.",
+   "noi_dung": "Tài liệu thuế (cách 2): tờ khai thuế và xác nhận của cơ quan thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai thuế",
+    "Xác nhận của cơ quan thuế"
+   ],
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:64.4",
+   "quote": "nhà thầu phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế",
+   "noi_dung": "Hộ kinh doanh cung cấp tài liệu chứng minh doanh thu theo nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:66.5",
+   "quote": "Trường hợp nhà thầu không bổ sung cam kết trong khoảng thời gian hợp lý theo yêu cầu của Chủ đầu tư thì E-HSDT của nhà thầu được coi là không đáp ứng yêu cầu về khả năng bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng khác và bị loại",
+   "noi_dung": "Không bổ sung cam kết bảo hành/sau bán hàng khi được yêu cầu thì bị loại",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.2",
+   "quote": "+ Công suất thiết kế của nhà máy, dây chuyền sản xuất tối thiểu của 01 tháng hoặc tối thiểu của 01 năm theo quy định tại Bảng X.",
+   "noi_dung": "Nhà sản xuất: công suất thiết kế tối thiểu theo Bảng X (cách 1)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.4",
+   "quote": "+ Sản lượng sản xuất cao nhất của 01 tháng trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu hoặc sản lượng sản xuất cao nhất của 01 năm trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu đạt tối thiểu theo quy định tại Bảng X.",
+   "noi_dung": "Nhà sản xuất: sản lượng cao nhất trong 5 năm gần nhất theo Bảng X (cách 2)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.8",
+   "quote": "- Nhà thầu cam kết có năng lực tự thực hiện các nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của E-HSMT.",
+   "noi_dung": "Nhà sản xuất chứng minh khả năng sau bán hàng (cách 1): cam kết",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu"
+   ],
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:61.1",
+   "quote": "- Nhà thầu ký hợp đồng nguyên tắc với đơn vị có đủ khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của EHSMT.",
+   "noi_dung": "Nhà sản xuất chứng minh khả năng sau bán hàng (cách 2): hợp đồng nguyên tắc",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Hợp đồng nguyên tắc"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:65.9",
+   "quote": "nhà thầu phải chứng minh công suất thiết kế hoặc sản lượng sản xuất đáp ứng yêu cầu",
+   "noi_dung": "Hàng Việt Nam sản xuất trong nước: chứng minh công suất hoặc sản lượng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:65.10",
+   "quote": "nhà thầu còn phải kê khai về kinh nghiệm thực hiện hợp đồng tương tự",
+   "noi_dung": "Nhà thầu vừa sản xuất vừa cung cấp: kê khai thêm hợp đồng tương tự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:67.5",
+   "quote": "2.083.333.33 4",
+   "noi_dung": "Phần 1. MÁY X-QUANG KỸ THUẬT SỐ: doanh thu bình quân hằng năm tối thiểu 2.083.333.334 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:67.5",
+   "quote": "750.000.000",
+   "noi_dung": "Phần 1. MÁY X-QUANG KỸ THUẬT SỐ: hợp đồng tương tự quy mô tối thiểu 750.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:67.5",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật",
+   "noi_dung": "Phần 1. MÁY X-QUANG KỸ THUẬT SỐ: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:67.5",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 1. MÁY X-QUANG KỸ THUẬT SỐ: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497363",
+   "hang_muc": "MÁY X-QUANG KỸ THUẬT SỐ",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "1.633.333.33 4",
+   "noi_dung": "Phần 2. Máy đo độ loãng xương toàn thân: doanh thu bình quân hằng năm tối thiểu 1.633.333.334 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "588.000.000",
+   "noi_dung": "Phần 2. Máy đo độ loãng xương toàn thân: hợp đồng tương tự quy mô tối thiểu 588.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật",
+   "noi_dung": "Phần 2. Máy đo độ loãng xương toàn thân: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 2. Máy đo độ loãng xương toàn thân: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497364",
+   "hang_muc": "Máy đo độ loãng xương toàn thân",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:70.1",
+   "quote": "358.333.334",
+   "noi_dung": "Phần 3. Máy đo chức năng hô hấp: doanh thu bình quân hằng năm tối thiểu 358.333.334 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497365",
+   "hang_muc": "Máy đo chức năng hô hấp",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:70.1",
+   "quote": "129.000.000",
+   "noi_dung": "Phần 3. Máy đo chức năng hô hấp: hợp đồng tương tự quy mô tối thiểu 129.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497365",
+   "hang_muc": "Máy đo chức năng hô hấp",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:70.1",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật",
+   "noi_dung": "Phần 3. Máy đo chức năng hô hấp: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497365",
+   "hang_muc": "Máy đo chức năng hô hấp",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:70.1",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 3. Máy đo chức năng hô hấp: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497365",
+   "hang_muc": "Máy đo chức năng hô hấp",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "233.450.000",
+   "noi_dung": "Phần 4. Máy ly tâm: doanh thu bình quân hằng năm tối thiểu 233.450.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "84.042.000",
+   "noi_dung": "Phần 4. Máy ly tâm: hợp đồng tương tự quy mô tối thiểu 84.042.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật",
+   "noi_dung": "Phần 4. Máy ly tâm: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 4. Máy ly tâm: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497366",
+   "hang_muc": "Máy ly tâm",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "895.833.334",
+   "noi_dung": "Phần 5. Đèn mổ treo trần: doanh thu bình quân hằng năm tối thiểu 895.833.334 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497367",
+   "hang_muc": "Đèn mổ treo trần",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "322.500.000",
+   "noi_dung": "Phần 5. Đèn mổ treo trần: hợp đồng tương tự quy mô tối thiểu 322.500.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497367",
+   "hang_muc": "Đèn mổ treo trần",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "Cùng chủng loại, đặc",
+   "noi_dung": "Phần 5. Đèn mổ treo trần: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497367",
+   "hang_muc": "Đèn mổ treo trần",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 5. Đèn mổ treo trần: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497367",
+   "hang_muc": "Đèn mổ treo trần",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "79.861.112",
+   "noi_dung": "Phần 6. Bơm tiêm điện: doanh thu bình quân hằng năm tối thiểu 79.861.112 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497368",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "28.750.000",
+   "noi_dung": "Phần 6. Bơm tiêm điện: hợp đồng tương tự quy mô tối thiểu 28.750.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497368",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật",
+   "noi_dung": "Phần 6. Bơm tiêm điện: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497368",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 6. Bơm tiêm điện: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497368",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:75.1",
+   "quote": "63.888.889",
+   "noi_dung": "Phần 7. Máy theo dõi sản khoa 2 chức năng: doanh thu bình quân hằng năm tối thiểu 63.888.889 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497369",
+   "hang_muc": "Máy theo dõi sản khoa 2 chức năng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:75.1",
+   "quote": "23.000.000",
+   "noi_dung": "Phần 7. Máy theo dõi sản khoa 2 chức năng: hợp đồng tương tự quy mô tối thiểu 23.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497369",
+   "hang_muc": "Máy theo dõi sản khoa 2 chức năng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:75.1",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật",
+   "noi_dung": "Phần 7. Máy theo dõi sản khoa 2 chức năng: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497369",
+   "hang_muc": "Máy theo dõi sản khoa 2 chức năng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:75.1",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 7. Máy theo dõi sản khoa 2 chức năng: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497369",
+   "hang_muc": "Máy theo dõi sản khoa 2 chức năng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:76.1",
+   "quote": "131.944.445",
+   "noi_dung": "Phần 8. Hệ thống nội soi tai mũi họng: doanh thu bình quân hằng năm tối thiểu 131.944.445 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497370",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:76.1",
+   "quote": "47.500.000",
+   "noi_dung": "Phần 8. Hệ thống nội soi tai mũi họng: hợp đồng tương tự quy mô tối thiểu 47.500.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497370",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:76.1",
+   "quote": "131.944.445 Cùng",
+   "noi_dung": "Phần 8. Hệ thống nội soi tai mũi họng: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497370",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:76.1",
+   "quote": "47.500.000 1,5 x (Số",
+   "noi_dung": "Phần 8. Hệ thống nội soi tai mũi họng: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497370",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:78.1",
+   "quote": "91.666.667",
+   "noi_dung": "Phần 9. Máy nhổ răng: doanh thu bình quân hằng năm tối thiểu 91.666.667 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "phan_lo": "PP2600497371",
+   "hang_muc": "Máy nhổ răng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:78.1",
+   "quote": "33.000.000",
+   "noi_dung": "Phần 9. Máy nhổ răng: hợp đồng tương tự quy mô tối thiểu 33.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "phan_lo": "PP2600497371",
+   "hang_muc": "Máy nhổ răng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:78.1",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật",
+   "noi_dung": "Phần 9. Máy nhổ răng: hợp đồng tương tự cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh mã HS hàng dự thầu",
+    "Tài liệu chứng minh mã HS hàng trong hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497371",
+   "hang_muc": "Máy nhổ răng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:78.1",
+   "quote": "1,5 x (Số lượng yêu cầu",
+   "noi_dung": "Phần 9. Máy nhổ răng: nhà sản xuất đạt năng lực 1,5 x (số lượng x 30 / thời gian thực hiện)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600497371",
+   "hang_muc": "Máy nhổ răng",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:79.4",
+   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với các phần mà nhà thầu tham dự",
+   "noi_dung": "Dự nhiều phần: doanh thu phải đạt tổng mức của các phần tham dự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:80.2",
+   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về hợp đồng tương tự tương ứng với từng phần mà nhà thầu tham dự",
+   "noi_dung": "Dự nhiều phần: hợp đồng tương tự xét theo từng phần, không cộng dồn",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:82.1",
+   "quote": "Yêu cầu nhân sự chủ chốt: Không",
+   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:67.5",
+   "loai_co": "khac",
+   "quote": "Cùng chủng loại, đặc tính kỹ thuật, tính năng sử dụng hoặc mã HS",
+   "giai_thich": "Cột mã HS để trống; \"cùng chủng loại, đặc tính kỹ thuật\" hẹp hơn \"cùng lĩnh vực tổng quát\" hoặc cùng 4 số đầu mã HS ở ghi chú (10).",
+   "de_xuat_lam_ro": "Đề nghị ghi rõ lĩnh vực tổng quát và mã HS từng phần; hợp đồng cùng lĩnh vực thiết bị y tế có được chấp nhận không?"
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:59.4",
+  "WF:59.7",
+  "WF:59.9",
+  "WF:60.1",
+  "WF:60.3",
+  "WF:60.5",
+  "WF:60.6",
+  "WF:60.7",
+  "WF:60.9",
+  "WF:62.1",
+  "WF:62.2",
+  "WF:62.3",
+  "WF:62.4",
+  "WF:62.5",
+  "WF:62.6",
+  "WF:62.7",
+  "WF:62.8",
+  "WF:63.1",
+  "WF:63.4",
+  "WF:63.5",
+  "WF:63.6",
+  "WF:63.7",
+  "WF:63.8",
+  "WF:63.9",
+  "WF:63.10",
+  "WF:63.11",
+  "WF:64.1",
+  "WF:64.2",
+  "WF:64.3",
+  "WF:64.5",
+  "WF:64.6",
+  "WF:64.7",
+  "WF:64.8",
+  "WF:64.9",
+  "WF:64.10",
+  "WF:64.11",
+  "WF:64.12",
+  "WF:65.1",
+  "WF:65.2",
+  "WF:65.3",
+  "WF:65.4",
+  "WF:65.5",
+  "WF:65.6",
+  "WF:65.7",
+  "WF:65.8",
+  "WF:66.1",
+  "WF:66.2",
+  "WF:66.3",
+  "WF:66.4",
+  "WF:67.1",
+  "WF:67.2",
+  "WF:67.3",
+  "WF:67.4",
+  "WF:69.1",
+  "WF:73.1",
+  "WF:77.1",
+  "WF:79.1",
+  "WF:79.2",
+  "WF:79.3",
+  "WF:80.1",
+  "WF:81.1"
+ ]
+}
