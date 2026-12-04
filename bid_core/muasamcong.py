@@ -69,6 +69,13 @@ def _data_root() -> Path:
     return Path(os.environ.get(DATA_ENV) or REPO_ROOT / "data")
 
 
+def db_mac_dinh() -> Path:
+    """CSDL SQLite mặc định của bid_core: $BID_DB hoặc data/bid.sqlite3 (tạo thư mục nếu chưa có)."""
+    path = Path(os.environ.get(DB_ENV) or _data_root() / "bid.sqlite3")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    return path
+
+
 def _slug(s: str) -> str:
     s = unicodedata.normalize("NFD", s.replace("đ", "d").replace("Đ", "D"))
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")

@@ -19,7 +19,7 @@ mcp = FastMCP("sidecar-doc")
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
     return {"version": __version__, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -117,6 +117,16 @@ def hsmt_kiem_chap_nhan(pkg_dir: str, file: str = "") -> dict:
     from bid_core.extract.chap_nhan import kiem
 
     return kiem(pkg_dir, file or None)
+
+
+@mcp.tool()
+def hsmt_duyet_nhap(pkg_dir: str, db: str = "") -> dict:
+    """Nhập quyết định người duyệt ghi ở cột I sheet Can_xem (Đúng / Sai / "Sửa: ..." / "Hỏi CĐT: ...") vào bảng
+    nhat_ky của SQLite (chỉ ghi thêm, bỏ qua dòng đã nhập y hệt) và quyet_dinh.json. Không tự sửa yêu cầu hay cờ."""
+    from bid_core.extract.duyet import nhap
+    from bid_core.muasamcong import db_mac_dinh
+
+    return nhap(pkg_dir, db or db_mac_dinh())
 
 
 @mcp.tool()

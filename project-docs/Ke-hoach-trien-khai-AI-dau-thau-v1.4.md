@@ -74,7 +74,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [ ] 1.13 Golden set 10 HSMT, đo cổng 1
 - [ ] 1.14 HSMT sửa đổi, văn bản làm rõ
 - [~] 1.15 Tải HSMT vào `HSMT-HSDT/<IB>/` (1/5 mã mẫu)
-- [ ] 1.16 Duyệt qua XLSX hai chiều
+- [~] 1.16 Duyệt qua XLSX hai chiều: code xong (mã dòng, giữ quyết định, `bid duyet-nhap`), chờ phản hồi thật trên 3 HSMT
 - [x] 1.17 Checklist nộp thầu 3 tầng: người dùng chấp nhận tầng C trên 3 gói (03/12/2026)
 - [~] 1.18 Cấu hình chào 2 phần IB2600622367: bản nháp làm tay ở `data/`
 - [!] 1.18 Duyệt bản nháp cấu hình chào để khóa
@@ -169,7 +169,7 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | 1.13 | Mở rộng golden set lên 10 HSMT, `eval/run.py`, đo cổng 1 | 1.1–1.16 | Đạt bảng cổng đo | ⬜ |
 | 1.14 | HSMT sửa đổi, văn bản làm rõ: so khác biệt theo `block_id`, đánh dấu lại yêu cầu và dòng đáp ứng bị ảnh hưởng | 1.3, 1.11 | Trên 2 bộ HSMT có sửa đổi, mọi yêu cầu đổi đều được đánh dấu | ⬜ |
 | 1.15 | **Tải HSMT (làm sớm từ GĐ0):** agent mở trang công khai trên Chrome, bấm tải; `bid hsmt-import` / `msc_hsmt_import` kiểm (PDF đúng mã IB, Excel theo mã IB trong tên), tính sha256, ghi `manifest.json` (URL + thời điểm tải), lưu `HSMT-HSDT/<IB>/`, không ghi đè; không gọi API agent | 0.3, 0.11 | Tải đúng bộ file của 5 mã IB mẫu | 🔄 1/5 (IB2600619054) |
-| 1.16 | Duyệt qua XLSX hai chiều: xuất `needs_review` và bảng đáp ứng, bạn sửa, script nhập lại và ghi nhật ký | 1.3, 1.8 | Phản hồi trên 3 HSMT về được SQLite mà không ai nhập tay | ⬜ |
+| 1.16 | Duyệt qua XLSX hai chiều: xuất `needs_review` và bảng đáp ứng, bạn sửa, script nhập lại và ghi nhật ký | 1.3, 1.8 | Phản hồi trên 3 HSMT về được SQLite mà không ai nhập tay | 🔄 code xong 04/12/2026, chờ phản hồi thật |
 | 1.17 | Checklist nộp thầu 3 tầng (A nộp trước đóng thầu, B đối chiếu và ký hợp đồng, C lỗi loại thẳng) sinh từ yêu cầu đã trích | 1.2, 1.7 | Trên 3 HSMT golden, bạn không phải thêm mục nào thuộc tầng C | ✅ |
 | 1.18 | **Cấu hình chào tối thiểu (đưa vào GĐ1, chốt 01/12/2026):** cây cấu hình chào cho một phần từ catalogue (LLM đề xuất, bạn xác nhận từng dòng), liên kết dòng với yêu cầu HSMT, điền cột "Đề xuất chào" của TSKT_SoSanh, gắn bằng chứng theo thứ tự ưu tiên pháp lý > hãng > báo giá, khóa phiên bản bằng mã băm | 0.9, 1.6, 1.8 | Khóa được cấu hình chào thật cho 2 phần (X-quang di động, monitor 5 thông số của IB2600622367) | 🔄 bản nháp làm tay ở `data/` (không commit), giả định tạm đã chốt; chờ bạn duyệt rồi khóa; code dựng cây chưa viết |
 | 1.19 | Bắt đầu thư viện cấu hình chuẩn hãng: 3–5 model bạn hay chào | 1.18 | 3–5 model "đã xác nhận với catalogue hiện hành" | ⬜ |
