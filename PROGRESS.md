@@ -60,6 +60,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 04/12/2026: 1.6 ranh giới mặt hàng Chương V PDF cho gói nhiều phần (IB2600613384, 9 phần): bỏ mã phần lô và tên lặp ở Mẫu 01A, chịu khoảng trắng chèn giữa chữ, STT nằm riêng một khối, mặt hàng cuối dừng trước "* Ghi chú"/"BIỂU MẪU DỰ THẦU". IB2600613384: 0 → 9/9 mặt hàng, 0 yêu cầu lệch phần LLM gán; IB2600617857 giữ nguyên 73/73.
 - 04/12/2026: 1.12 skill `hsmt-analyze` + trang tóm tắt `TOM_TAT.html`.
 - 04/12/2026: 1.16 phần code: mã dòng ổn định ở `Can_xem`, giữ quyết định khi tạo lại bảng, `bid duyet-nhap` ghi quyết định vào SQLite.
 - 04/12/2026: tra luật thêm Luật Đấu thầu (bản hợp nhất) và Mục E-CDNT Mẫu 4A TT 79; cờ đọc HSMT có thêm căn cứ đã kiểm (xem 1.7). 0.7 xong.

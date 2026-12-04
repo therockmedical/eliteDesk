@@ -14,13 +14,35 @@ import unicodedata
 from .goi import GoiDaParse
 
 _DVT_KL = re.compile(r"\s+\S+\s+[\d.,]+\s*$")  # "... Cái 5.100" ở cuối tên
+# Mẫu 01A gói nhiều phần: "<STT> <Mã phần lô> <Tên phần lô> <Danh mục hàng hóa> ..."; mã PP có thể bị ngắt dòng
+_MA_PHAN = re.compile(r"^PP\d{3,}(?:\s\d{1,6})?\s+")
+_TIEN_TO_PHAN = re.compile(r"^Phần\s+\d+\s*[.:]?\s*", re.IGNORECASE)
 _NHIN_TRUOC = 4
-# mục sau bảng TSKT ("1.3. Các yêu cầu khác", "Mục 2. Bản vẽ"): mặt hàng cuối dừng trước đó
-_HET_BANG = re.compile(r"^\s*(?:1\.[3-9]\.?\s|Mục\s+[2-9]\b)")
+# mục sau bảng TSKT ("1.3. Các yêu cầu khác", "Mục 2. Bản vẽ", "* Ghi chú: ...", "BIỂU MẪU DỰ THẦU VỀ MẶT KỸ THUẬT"):
+# mặt hàng cuối dừng trước đó
+_HET_BANG = re.compile(r"^\s*(?:1\.[3-9]\.?\s|Mục\s+[2-9]\b|\*\s*Ghi\s+chú\b|BIỂU\s+MẪU\s+DỰ\s+THẦU)")
 
 
 def _nfc(s: str) -> str:
     return unicodedata.normalize("NFC", " ".join(s.split()))
+
+
+def _bo_lap(ten: str) -> str:
+    """Tên phần lô và danh mục hàng hóa trùng nhau ("Phần 1. X Phần 1. X <ĐVT>") → giữ một lần.
+
+    Đuôi ĐVT nhiều từ ("Hệ thống 1") có thể chỉ bị cắt một phần, nên so lặp ở đầu tên, không đòi đúng hai nửa.
+    """
+    tu = ten.split()
+    for n in range(len(tu) // 2, 1, -1):
+        if tu[:n] == tu[n:2 * n]:
+            return " ".join(tu[:n])
+    return ten
+
+
+def _mau_tu_dau(ten: str) -> str:
+    """Regex cho từ đầu của tên (bỏ "Phần n."), chịu được khoảng trắng chèn giữa chữ của PDF ("Đ èn")."""
+    goc = _TIEN_TO_PHAN.sub("", ten).split() or ten.split()
+    return r"\s?".join(re.escape(c) for c in goc[0])
 
 
 def danh_muc_pham_vi(goi: GoiDaParse) -> list[dict]:
@@ -39,7 +61,7 @@ def danh_muc_pham_vi(goi: GoiDaParse) -> list[dict]:
             break
         # "12 tháng (Giao hàng...) 12 Chỉ khâu": lấy lần xuất hiện STT cuối cùng trước "Theo quy"
         dau = [x for x in so.finditer(txt, m.start(), het)][-1]
-        ten = _DVT_KL.sub("", txt[dau.end():het]).strip()
+        ten = _bo_lap(_MA_PHAN.sub("", _DVT_KL.sub("", txt[dau.end():het]).strip()))
         out.append({"stt": stt, "ten": ten})
         pos, stt = het, stt + 1
     return out
@@ -55,15 +77,23 @@ def ranh_gioi(goi: GoiDaParse, tai_lieu: str = "CV") -> list[dict]:
         return []
     out: list[dict] = []
     i = 0  # chỉ số mặt hàng đang tìm
+    truoc = None  # khối liền trước
     for k in khoi:
         t = _nfc(k.van_ban)
         pos = 0
+        # STT nằm riêng một khối, tên ở khối sau ("1" | "MÁY X" | "QUANG K..."): mặt hàng bắt đầu từ khối STT
+        if truoc is not None and i < len(dm) and re.fullmatch(rf"0?{dm[i]['stt']}", _nfc(truoc.van_ban)) \
+                and re.match(_mau_tu_dau(dm[i]["ten"]), t, re.IGNORECASE):
+            out.append({"stt": dm[i]["stt"], "ten": dm[i]["ten"], "block_dau": truoc.block_id, "giua_khoi": False,
+                        "vi_tri": 0})
+            i += 1
+        truoc = k
         while i < len(dm):
             # thử mặt hàng đang tìm và vài mặt hàng sau (tên ở Chương V có thể khác Biểu phạm vi: bỏ qua, không đoán)
             tim = []
             for j in range(i, min(i + _NHIN_TRUOC, len(dm))):
-                tu_dau = dm[j]["ten"].split()[0]
-                m = re.compile(rf"(?:^|(?<=\s))0?{dm[j]['stt']}\s+{re.escape(tu_dau)}", re.IGNORECASE).search(t, pos)
+                tu_dau = _mau_tu_dau(dm[j]["ten"])
+                m = re.compile(rf"(?:^|(?<=\s))0?{dm[j]['stt']}\s+{tu_dau}", re.IGNORECASE).search(t, pos)
                 if m:
                     tim.append((m.start(), j, m))
             if not tim:
