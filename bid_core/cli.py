@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -134,6 +134,10 @@ def main(argv: list[str] | None = None) -> int:
     dn = sub.add_parser("duyet-nhap", help="Nhập quyết định ở cột I sheet Can_xem vào nhật ký SQLite")
     dn.add_argument("target", help="Thư mục gói (có _parsed/extract/TSKT_SO_SANH.xlsx)")
     dn.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    dc = sub.add_parser("doi-chieu", help="Kiểm lại nhật ký đối chiếu: bằng chứng đổi/mất thì kết luận cần kiểm lại")
+    dc.add_argument("ma_tbmt", help="Mã IB")
+    dc.add_argument("--goc", default=".", help="Thư mục gốc của đường dẫn file bằng chứng (mặc định thư mục hiện tại)")
+    dc.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
 
     args = p.parse_args(argv)
     if args.cmd.startswith("extract-"):
@@ -150,6 +154,16 @@ def main(argv: list[str] | None = None) -> int:
 
         print(json.dumps(nhap(args.target, args.db or db_mac_dinh()), ensure_ascii=False, indent=1))
         return 0
+    if args.cmd == "doi-chieu":
+        from bid_core.doi_chieu import hien_hanh, kiem_lai
+        from bid_core.muasamcong import db_mac_dinh
+
+        conn = connect(args.db or db_mac_dinh())
+        r = kiem_lai(conn, args.ma_tbmt, args.goc)
+        r["so_tieu_chi"] = len(hien_hanh(conn, args.ma_tbmt))
+        conn.close()
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r["can_kiem_lai_moi"] or r["dang_cho_kiem_lai"] else 0
     if args.cmd == "law":
         from bid_core.law.tra_cuu import get_article
 

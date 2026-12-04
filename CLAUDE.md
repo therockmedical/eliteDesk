@@ -86,6 +86,7 @@ bid law "NĐ 214/2025" 79 3     # tra nguyên văn + trạng thái (cần submod
 bid hsmt-import IB... --url ... # nhận E-HSMT vừa tải trên trình duyệt vào HSMT-HSDT/<IB>/
 bid msc-watchlist list          # chủ đầu tư theo dõi
 bid duyet-nhap HSMT-HSDT/IB...  # nhập quyết định cột I sheet Can_xem vào SQLite
+bid doi-chieu IB... --goc data   # bằng chứng đổi/mất → kết luận "cần kiểm lại"
 ```
 
 `eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).
