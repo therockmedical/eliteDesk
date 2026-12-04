@@ -101,6 +101,13 @@ def _vb_info(vb_id: str) -> dict:
             "ngay_hieu_luc": v.ngay_hieu_luc}
 
 
+def _chu_thich(kho: Kho, d: Dieu, tu: int | None = None, den: int | None = None) -> list[str]:
+    """Chú thích sửa đổi của bản hợp nhất nằm trong Điều (hoặc trong khoảng dòng của khoản/điểm)."""
+    notes = kho.chu_thich.get(d.van_ban, {})
+    return [notes[n] for i, n in d.chu_thich
+            if n in notes and (tu is None or tu <= i <= (den if den is not None else tu))]
+
+
 def check_status(van_ban: str, dieu: str | int, khoan: str | int | None = None, ngay: str | None = None,
                  kho: Kho | None = None) -> dict:
     """Trạng thái hiệu lực theo Điều (và khoản nếu có).
@@ -129,6 +136,11 @@ def check_status(van_ban: str, dieu: str | int, khoan: str | int | None = None, 
     if d is None:
         res["trang_thai"] = "khong_co"
         canh_bao.append(f"Không tìm thấy Điều {dieu} {vb.ten_ngan} trong law-wiki.")
+        return res
+    if d.bai_bo:
+        res["trang_thai"] = "bai_bo"
+        res["chu_thich_sua_doi"] = _chu_thich(kho, d)
+        canh_bao.append(f"Điều {dieu} {vb.ten_ngan} đã bị bãi bỏ. Không trích làm căn cứ.")
         return res
     if khoan is not None and khoan not in d.khoan:
         res["trang_thai"] = "khong_co"
@@ -182,7 +194,7 @@ def get_article(van_ban: str, dieu: str | int, khoan: str | int | None = None, d
     """Nguyên văn Điều/khoản/điểm + vị trí + trạng thái + nguyên văn phần sửa đổi (nếu có)."""
     kho = kho or load_kho()
     st = check_status(van_ban, dieu, khoan, ngay=ngay, kho=kho)
-    if st["trang_thai"] in ("superseded", "khong_co"):
+    if st["trang_thai"] in ("superseded", "khong_co", "bai_bo"):
         return {**st, "nguyen_van": None}
     vb_id = st["van_ban"]["id"]
     d = kho.get(vb_id, str(dieu))
@@ -207,6 +219,9 @@ def get_article(van_ban: str, dieu: str | int, khoan: str | int | None = None, d
         "vi_tri": {"file": d.file, "dong": node.dong, "dong_cuoi": node.dong_cuoi, "anchor": anchor},
         "nguyen_van_sua_doi": [],
     }
+    ct = _chu_thich(kho, d, *((node.dong, node.dong_cuoi) if node is not d else (None, None)))
+    if ct:
+        out["chu_thich_sua_doi"] = ct  # bản hợp nhất: nguyen_van đã gồm phần sửa đổi
     for sd in amendments_of(vb_id, d.so, kho):
         dsd = kho.get(sd.van_ban, sd.dieu)
         parts = None

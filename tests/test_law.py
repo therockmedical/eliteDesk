@@ -113,3 +113,45 @@ def test_verify_quote():
     assert verify_quote("nd-214-2025", 26, sai, khoan=9)["khop"] is False
     r = verify_quote("nd-214-2025", 79, "chủ đầu tư không bắt buộc phải thẩm định hồ sơ yêu cầu", khoan=3)
     assert r["khop_voi"] in ("goc", "sua_doi")
+
+
+def test_split_ban_hop_nhat_chu_thich_va_gach_ngang():
+    text = ("## Điều 1. A\n\n1[[1]](#footnote-1). Khoản một.\n\n~~2~~[[2]](#footnote-2)~~. Đã bỏ.~~\n\n3. Khoản ba.\n\n"
+            "## Điều 2[[3]](#footnote-3). B có chú thích\n\n1. Nội dung.\n\n"
+            "## ~~Điều 3~~[[4]](#footnote-4). ~~Bãi bỏ~~\n\n~~1. Hết.~~\n")
+    from bid_core.law.corpus import tach_chu_thich
+    body, notes = tach_chu_thich(text + "\n1. Khoản này được sửa đổi. [↑](#footnote-ref-1)\n")
+    assert notes == {"1": "Khoản này được sửa đổi."}
+    ds = {d.so: d for d in split_articles(body, "x", "f")}
+    assert list(ds) == ["1", "2", "3"]
+    assert list(ds["1"].khoan) == ["1", "3"] and "[[" not in ds["1"].nguyen_van
+    assert ds["2"].tieu_de == "B có chú thích" and not ds["2"].bai_bo
+    assert ds["3"].bai_bo and ds["3"].nguyen_van == ""
+
+
+@needs_wiki
+def test_luat_dau_thau_hop_nhat():
+    from bid_core.law.tra_cuu import get_article
+
+    assert resolve_van_ban("Luật Đấu thầu").id == "luat-22-2023"
+    a = get_article("Luật Đấu thầu", "64", "1")
+    assert a["trang_thai"] == "active" and a["nguyen_van"].startswith("1. Hợp đồng trọn gói")
+    a = get_article("Luật Đấu thầu", "44", "2")  # tiêu đề Điều có dấu chú thích
+    assert "xuất xứ theo nhóm nước" in a["nguyen_van"]
+    a = get_article("Luật Đấu thầu", "16", "6", "i")
+    assert "nhãn hiệu, xuất xứ" in a["nguyen_van"]
+    a = get_article("Luật Đấu thầu", "4", "1")
+    assert a["chu_thich_sua_doi"] and "90/2025/QH15" in a["chu_thich_sua_doi"][0]
+    a = get_article("Luật Đấu thầu", "90")
+    assert a["trang_thai"] == "bai_bo" and a["nguyen_van"] is None
+
+
+@needs_wiki
+def test_muc_e_cdnt_mau_4a():
+    from bid_core.law.mau import get_muc
+
+    r = get_muc("4A", 18, 8)
+    assert r["trang_thai"] == "active" and "nhỏ hơn 50 triệu đồng" in r["nguyen_van"]
+    assert r["trich_dan"] == "Mục 18.8 E-CDNT Mẫu số 4A TT 79/2025"
+    assert get_muc("4A", 15, 10)["nguyen_van"].startswith("15.10.")
+    assert get_muc("4A", 99)["trang_thai"] == "khong_co"

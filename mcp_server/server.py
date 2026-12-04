@@ -19,14 +19,15 @@ mcp = FastMCP("sidecar-doc")
 def bid_status() -> dict:
     """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
     return {"version": __version__, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "law_get_article", "law_check_status", "law_verify_quote", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
 @mcp.tool()
 def law_get_article(van_ban: str, dieu: str, khoan: str | None = None, diem: str | None = None,
                     ngay: str | None = None) -> dict:
-    """Nguyên văn Điều/khoản/điểm của NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 (đọc thẳng law-wiki,
+    """Nguyên văn Điều/khoản/điểm của Luật Đấu thầu (bản hợp nhất), NĐ 214/2025, NĐ 349/2026, TT 79/2025,
+    TT 134/2026 (đọc thẳng law-wiki,
     không RAG), kèm vị trí, trạng thái hiệu lực và nguyên văn phần sửa đổi. van_ban nhận 'NĐ 214/2025',
     '214/2025/NĐ-CP' hoặc 'nd-214-2025'. ngay (YYYY-MM-DD) là mốc gói thầu để cảnh báo chuyển tiếp."""
     return tra_cuu.get_article(van_ban, dieu, khoan, diem, ngay=ngay)
@@ -42,6 +43,15 @@ def law_check_status(van_ban: str, dieu: str, khoan: str | None = None, ngay: st
 def law_verify_quote(van_ban: str, dieu: str, quote: str, khoan: str | None = None, diem: str | None = None) -> dict:
     """Kiểm một trích dẫn có đúng nguyên văn Điều/khoản không (khớp mờ >= 0,95, xét cả nội dung sửa đổi)."""
     return tra_cuu.verify_quote(van_ban, dieu, quote, khoan, diem)
+
+
+@mcp.tool()
+def law_get_mau(mau: str, muc: str, tieu_muc: str | None = None) -> dict:
+    """Nguyên văn Mục E-CDNT (Chương I, Chỉ dẫn nhà thầu, không được sửa) của mẫu E-HSMT TT 79/2025.
+    mau: '4A' (hàng hóa, một giai đoạn một túi). Ví dụ muc='18', tieu_muc='8' → Mục 18.8."""
+    from bid_core.law.mau import get_muc
+
+    return get_muc(mau, muc, tieu_muc)
 
 
 @mcp.tool()
