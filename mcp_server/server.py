@@ -32,7 +32,7 @@ def bid_status() -> dict:
         canh_bao.append(f"Không thấy law-wiki ở {law_wiki_dir()}: đặt BID_LAW_WIKI_DIR, công cụ law_* chưa dùng được.")
     return {"version": __version__, "bid_home": str(bid_home()), "bid_home_dat": bool(os.environ.get(HOME_ENV)),
             "law_wiki": str(law_wiki_dir()), "canh_bao": canh_bao, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "cap_nhap_bang_ke", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -140,6 +140,37 @@ def hsmt_duyet_nhap(pkg_dir: str, db: str = "") -> dict:
     from bid_core.muasamcong import db_mac_dinh
 
     return nhap(pkg_dir, db or db_mac_dinh())
+
+
+@mcp.tool()
+def cap_nhap_bang_ke(xlsx: str, db: str = "") -> dict:
+    """Nhập bảng kê năng lực (Excel theo mẫu TT 79 Mẫu 4A: sheet 05A, 07, 08) vào kho năng lực SQLite. Không đọc
+    sheet nhân sự. Bảng kê là tài liệu tự soạn: kết luận dựa trên nó có bằng chứng "chưa đủ"."""
+    from bid_core.db import connect
+    from bid_core.muasamcong import db_mac_dinh
+    from bid_core.nang_luc import nhap
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return nhap(conn, xlsx)
+    finally:
+        conn.close()
+
+
+@mcp.tool()
+def rules_nlkn(pkg_dir: str, phan: list[str] | None = None, ghi: bool = False, ghi_de: str = "", db: str = "") -> dict:
+    """Tự kiểm năng lực, kinh nghiệm theo Bảng số 01 Chương III: ngưỡng đọc từ HSMT bằng code (kèm block_id +
+    quote), số liệu từ kho năng lực. Kết quả từng tiêu chí: dat / khong_dat / thieu_du_lieu / can_xem. `phan` = mã
+    phần dự thầu (gói nhiều phần). `ghi` = ghi vào nhật ký đối chiếu. Không phải kết luận của tổ chuyên gia."""
+    from bid_core.db import connect
+    from bid_core.muasamcong import db_mac_dinh
+    from bid_core.rules_nlkn import chay
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return chay(pkg_dir, conn, phan, ghi, ghi_de or None)
+    finally:
+        conn.close()
 
 
 @mcp.tool()
