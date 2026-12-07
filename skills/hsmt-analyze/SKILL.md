@@ -8,7 +8,11 @@ description: Đọc trọn một E-HSMT thiết bị y tế bằng một lệnh:
 Gọi: `/hsmt-analyze <mã IB hoặc HSMT-HSDT/<IB>>`. Quy tắc bắt buộc ở `CLAUDE.md`; cách trích từng lô ở
 `references/trich-yeu-cau.md` (đọc trước khi trích). Mọi đầu ra là bản dự thảo.
 
-Dùng MCP `sidecar-doc` nếu có (`hsmt_*`), không thì CLI `bid` tương ứng.
+Dùng MCP `sidecar-doc` nếu có (`hsmt_*`), không thì CLI `bid` tương ứng. Đường dẫn `references/...`, `eval/...` tính từ
+gốc plugin (hai cấp trên thư mục skill này); `HSMT-HSDT/<IB>` tính từ `BID_HOME`.
+
+0. **Kiểm môi trường:** `bid_status`. Có `canh_bao` (chưa đặt `BID_HOME`, không thấy law-wiki) thì báo người dùng và
+   dừng, vì kết quả sẽ ghi sai chỗ hoặc cờ thiếu căn cứ.
 
 1. **Có HSMT chưa.** Thư mục `HSMT-HSDT/<IB>/` phải có PDF E-HSMT (và Excel/zip nếu có). Chưa có thì tải theo
    `references/tai-hsmt.md` (người dùng tự đăng nhập/xử lý reCAPTCHA nếu gặp), nhận file bằng `msc_hsmt_import`.

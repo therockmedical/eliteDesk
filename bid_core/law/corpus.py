@@ -17,20 +17,13 @@ Không có LLM ở đây: tách bằng quy tắc tất định trên dòng tiêu
 
 from __future__ import annotations
 
-import os
 import re
 import subprocess
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_LAW_WIKI = ROOT / "vendor" / "law-wiki-bidding-v2"
-
-
-def law_wiki_dir() -> Path:
-    return Path(os.environ.get("BID_LAW_WIKI_DIR", DEFAULT_LAW_WIKI))
-
+from bid_core.paths import law_wiki_dir
 
 # ---------------------------------------------------------------- văn bản
 
@@ -408,7 +401,8 @@ def load_kho(root: str | None = None) -> Kho:
     base = Path(root) if root else law_wiki_dir()
     if not (base / "wiki").is_dir():
         raise FileNotFoundError(
-            f"Không thấy law-wiki ở {base}. Chạy: git submodule update --init vendor/law-wiki-bidding-v2"
+            f"Không thấy law-wiki ở {base}. Đặt BID_LAW_WIKI_DIR (hoặc BID_HOME có vendor/law-wiki-bidding-v2), "
+            "hoặc chạy: git submodule update --init vendor/law-wiki-bidding-v2"
         )
     dieu: dict[tuple[str, str], Dieu] = {}
     chu_thich: dict[str, dict[str, str]] = {}

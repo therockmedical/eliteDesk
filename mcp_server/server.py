@@ -17,8 +17,21 @@ mcp = FastMCP("sidecar-doc")
 
 @mcp.tool()
 def bid_status() -> dict:
-    """Trạng thái lõi bid-assistant (phiên bản, công cụ đã có)."""
-    return {"version": __version__, "tools": [
+    """Trạng thái lõi bid-assistant: phiên bản, thư mục dữ liệu (BID_HOME), law-wiki, công cụ đã có.
+    Gọi đầu tiên khi chạy từ plugin: `bid_home_dat = false` nghĩa là dữ liệu đang ghi vào thư mục plugin
+    (mất khi cập nhật), phải đặt biến môi trường BID_HOME."""
+    import os
+
+    from bid_core.paths import HOME_ENV, bid_home, law_wiki_dir
+
+    canh_bao = []
+    if not os.environ.get(HOME_ENV):
+        canh_bao.append("Chưa đặt BID_HOME: dữ liệu ghi vào thư mục mã nguồn. Khi chạy từ plugin, đặt BID_HOME "
+                        "trỏ tới thư mục làm việc (vd E:\\bidding-AI-assist) rồi mở lại Claude Code.")
+    if not law_wiki_dir().is_dir():
+        canh_bao.append(f"Không thấy law-wiki ở {law_wiki_dir()}: đặt BID_LAW_WIKI_DIR, công cụ law_* chưa dùng được.")
+    return {"version": __version__, "bid_home": str(bid_home()), "bid_home_dat": bool(os.environ.get(HOME_ENV)),
+            "law_wiki": str(law_wiki_dir()), "canh_bao": canh_bao, "tools": [
         "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
@@ -174,6 +187,13 @@ def msc_hsmt_import(code: str, src: str = "", url: str = "", max_age_h: float = 
 
 
 def main() -> None:
+    import os
+
+    from bid_core.paths import HOME_ENV, bid_home
+
+    # Đường dẫn tương đối (HSMT-HSDT/<IB>, goc=".", data/...) tính từ thư mục dữ liệu, không từ thư mục plugin.
+    if os.environ.get(HOME_ENV) and bid_home().is_dir():
+        os.chdir(bid_home())
     mcp.run()
 
 

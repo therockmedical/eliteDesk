@@ -23,7 +23,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-REPO_ROOT = Path(__file__).resolve().parents[1]
+from bid_core.paths import bid_home
+
 DB_ENV = "BID_DB"
 HSMT_ENV = "BID_HSMT_DIR"
 DATA_ENV = "BID_DATA_DIR"
@@ -62,11 +63,11 @@ def _bad(tool: str, msg: str) -> Result:
 
 
 def _hsmt_root() -> Path:
-    return Path(os.environ.get(HSMT_ENV) or REPO_ROOT / "HSMT-HSDT")
+    return Path(os.environ.get(HSMT_ENV) or bid_home() / "HSMT-HSDT")
 
 
 def _data_root() -> Path:
-    return Path(os.environ.get(DATA_ENV) or REPO_ROOT / "data")
+    return Path(os.environ.get(DATA_ENV) or bid_home() / "data")
 
 
 def db_mac_dinh() -> Path:

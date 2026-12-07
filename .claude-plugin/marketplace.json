@@ -1,0 +1,13 @@
+{
+  "name": "elitedesk",
+  "owner": {
+    "name": "therockmedical"
+  },
+  "plugins": [
+    {
+      "name": "bid-assistant",
+      "source": "./",
+      "description": "Đọc E-HSMT thiết bị y tế, trích yêu cầu, cờ pháp lý, bảng đáp ứng nháp (bản dự thảo)."
+    }
+  ]
+}

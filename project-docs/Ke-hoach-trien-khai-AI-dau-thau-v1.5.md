@@ -99,7 +99,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 | --- | --- | --- |
 | `.claude-plugin/plugin.json` | Khai báo plugin (tên `bid-assistant`, phiên bản, mô tả) | Repo eliteDesk đồng thời là marketplace riêng (`.claude-plugin/marketplace.json`): cài bằng `/plugin marketplace add therockmedical/eliteDesk` rồi `/plugin install bid-assistant`. Repo riêng tư nên máy cần đăng nhập Git (đã có từ 04/12/2026) |
 | `skills/` | Các skill bên dưới, mỗi skill một thư mục: `SKILL.md` ngắn, `references/` chi tiết, `scripts/` Python sinh file | Chuyển từ `.claude/skills/` và `SKILL.md` gốc |
-| `.mcp.json` | Khởi động MCP `sidecar-doc` (lõi `bid_core`) | Chạy bằng `uv run` trong thư mục plugin để tự cài môi trường Python (chạy được trên Windows, không phụ thuộc `.venv` cố định) |
+| `mcpServers` trong `plugin.json` | Khởi động MCP `sidecar-doc` (lõi `bid_core`) | Chạy bằng `uv run` trong thư mục plugin để tự cài môi trường Python (chạy được trên Windows, không phụ thuộc `.venv` cố định) |
 | Dữ liệu | **Không nằm trong plugin**: `HSMT-HSDT/<IB>/`, `data/` (năng lực, cấu hình, catalogue), SQLite | Thư mục plugin bị thay mỗi lần cập nhật. Dữ liệu ở thư mục làm việc của bạn (`E:\bidding-AI-assist`), chỉ ra bằng biến `BID_HOME` (mặc định: thư mục đang mở) |
 | Nguồn luật | law-wiki-bidding-v2, ghim `815241c` | Plugin cài từ git có thể không kéo submodule: MCP tìm law-wiki theo `BID_LAW_WIKI`, không có thì báo cách clone đúng commit ghim |
 
@@ -130,8 +130,8 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 
 | Mã | Hạng mục | Phụ thuộc | Xong khi | Trạng thái |
 | --- | --- | --- | --- | --- |
-| P.1 | Khung plugin: `plugin.json`, `marketplace.json`, `.mcp.json` (`uv run`), chuyển `hsmt-analyze` và skill gốc vào `skills/`; CI kiểm cấu trúc plugin | 1.12 | `claude plugin validate` qua; repo phát triển vẫn chạy được `pytest`, `bid` CLI | ⬜ |
-| P.2 | Tách dữ liệu khỏi plugin: `BID_HOME` cho `HSMT-HSDT/`, `data/`, SQLite; `BID_LAW_WIKI` cho law-wiki | P.1 | Cập nhật plugin không mất dữ liệu; thiếu law-wiki thì báo rõ cách lấy | ⬜ |
+| P.1 | Khung plugin: `plugin.json`, `marketplace.json`, `.mcp.json` (`uv run`), chuyển `hsmt-analyze` và skill gốc vào `skills/`; CI kiểm cấu trúc plugin | 1.12 | `claude plugin validate` qua; repo phát triển vẫn chạy được `pytest`, `bid` CLI | ✅ 07/12/2026 (MCP khai báo trong `plugin.json`) |
+| P.2 | Tách dữ liệu khỏi plugin: `BID_HOME` cho `HSMT-HSDT/`, `data/`, SQLite; `BID_LAW_WIKI` cho law-wiki | P.1 | Cập nhật plugin không mất dữ liệu; thiếu law-wiki thì báo rõ cách lấy | ✅ 07/12/2026 (`bid_core/paths.py`, `bid_status`) |
 | P.3 | Cài thật trên máy bạn từ marketplace, chạy `/hsmt-analyze` trên 1 gói mới | P.1, P.2 | Chạy trọn luồng từ plugin đã cài, không dùng bản clone phát triển | ⬜ |
 | P.4 | Skill `muasamcong` (gộp tra cứu + tải) | P.1 | Tra và tải đúng 5 mã mẫu (gộp với cổng 0.3/1.15) | ⬜ |
 | P.5 | MCP `med_*` + skill `tskt-dap-ung` bản đầu (cấu hình chào 2 phần IB2600622367, xuất Mẫu 21C) | P.1, 1.18 | Bạn khóa được cấu hình chào thật cho 2 phần; bảng đáp ứng không phải gõ lại | ⬜ |
