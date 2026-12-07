@@ -16,7 +16,7 @@ Hiện trạng: xem **`PROGRESS.md`** (theo dõi từng hạng mục plan; cập
 |---|---|
 | `PROGRESS.md` | Tiến độ theo hạng mục plan, việc chờ người dùng, nhật ký |
 | `project-docs/y-tuong-ai-dau-thau-lightrag-v2.10.md` | Spec hiện hành (thiết kế, luồng 0–3, mô-đun thiết bị y tế, rủi ro) |
-| `project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.4.md` | Plan hiện hành (v1.4): 6 giai đoạn, hạng mục + trạng thái, cổng đo, golden set, repo phụ trợ |
+| `project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.5.md` | Plan hiện hành (v1.5): 6 giai đoạn, hạng mục + trạng thái, cổng đo, golden set, repo phụ trợ, đóng gói plugin |
 | `project-docs/schema/Schema-du-thao-v0.2.md` | Schema dữ liệu đã chốt (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình) |
 | `project-docs/boc-tach-hsmt/` | Quy chuẩn chia 6 chunk E-HSMT + `split_ehsmt.py` (nền cho parser 1.1 và bộ cờ 1.7) |
 | `project-docs/docs-reverse-egp-agent/` | Báo cáo về VNeGP Client Agent (ký số, tải/upload hồ sơ trên muasamcong); chỉ có ở máy người dùng, không commit |
@@ -27,7 +27,7 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 
 - **Lõi Python thuần** (`bid_core/`): parser, trích xuất, so sánh cấu hình, rules engine, exporter. Chạy được bằng CLI và pytest, không cần Claude Code.
 - **MCP server `sidecar-doc`** (`mcp_server/`): wrapper mỏng bọc lõi thành các nhóm công cụ `msc_*`, `law_*`, `hsmt_*`, `cap_*`, `med_*`, `rules_*`, `export_*`.
-- **Skill** `bid-assistant` (`SKILL.md` ngắn; chi tiết ở `references/`; việc tất định ở `scripts/`). Skill con: `hsmt-analyze`, `hsdt-review`, `hsdt-draft`, `tbyt-config`, `bid-pdca`.
+- **Plugin Claude Code** `bid-assistant` (từ plan v1.5): skill `muasamcong`, `hsmt-analyze`, `tskt-dap-ung`, `hsdt-draft`, `hsdt-review`, `bid-pdca` (`SKILL.md` ngắn; chi tiết ở `references/`; script sinh file ở `scripts/`) + MCP `sidecar-doc`. Dữ liệu ở thư mục làm việc (`BID_HOME`), không nằm trong plugin; `msc` không đưa vào plugin.
 - **Nguồn ngoài** (submodule trong `vendor/`, ghim commit):
   - `phongsun01/msc`: chỉ để tham khảo, **không chạy** (02/12/2026): script tra cứu/lấy token của nó lách chặn bot của cổng. Tra cứu muasamcong đi qua trình duyệt trên trang công khai (`references/tra-cuu-muasamcong.md`).
   - `phongsun01/law-wiki-bidding-v2`: nguồn luật có trạng thái hiệu lực (ghim commit `815241c`, v2.4.2).
