@@ -773,7 +773,7 @@ Lõi gồm `sidecar-doc` (Python) và các skill. Làm xong, chạy thử trên 
 
 **Nguyên tắc thứ tự (đã chốt 28/11/2026): lõi là skill + MCP trước; xong lõi mới làm ứng dụng desktop.**
 
-> Từ v2.10: hạng mục, tuần và cổng đo chi tiết nằm ở plan `Ke-hoach-trien-khai-AI-dau-thau-v1.4.md` (trước v1.4 tên file là `-v1.1.md`) (giai đoạn 1 tách 1a/1b, cổng đo theo giai đoạn). Phần dưới chỉ là tóm tắt; khi lệch nhau, theo plan.
+> Từ v2.10: hạng mục, tuần và cổng đo chi tiết nằm ở plan `Ke-hoach-trien-khai-AI-dau-thau-v1.5.md` (tên file đổi theo phiên bản; trước v1.4 là `-v1.1.md`) (giai đoạn 1 tách 1a/1b, cổng đo theo giai đoạn). Phần dưới chỉ là tóm tắt; khi lệch nhau, theo plan.
 
 **Giai đoạn 0: Khung lõi và ghép nguồn sẵn có (khoảng 2-3 tuần)**
 - Dựng khung repo `bid-assistant` (mục 12.1) và MCP server ban đầu.

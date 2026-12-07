@@ -1,6 +1,6 @@
 # Tiến độ — AI hỗ trợ đấu thầu thiết bị y tế
 
-Cập nhật: 03/12/2026. Theo plan v1.4 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.4.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
+Cập nhật: 07/12/2026. Theo plan v1.5 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.5.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
 
 Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa bắt đầu · ⏸ hoãn
 
@@ -54,6 +54,16 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | 🔄 | Bản nháp làm tay ở `data/cau-hinh/` trên máy (không commit vì là nội dung HSDT). Các giả định tạm đã được người dùng chốt; bằng chứng xếp theo pháp lý > hãng > báo giá. Chờ người dùng duyệt rồi mới khóa; code dựng cây cấu hình chưa viết |
 | 1.19 | Thư viện cấu hình chuẩn hãng (3–5 model) | ⬜ | Catalogue ở `data/medical-data/` (không commit) |
 
+## Đóng gói plugin (plan v1.5)
+
+| # | Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|---|
+| P.1 | Khung plugin `bid-assistant` (`plugin.json`, `marketplace.json`, `.mcp.json`, skill vào `skills/`) | ⬜ | |
+| P.2 | Dữ liệu ngoài plugin (`BID_HOME`, `BID_LAW_WIKI`) | ⬜ | |
+| P.3 | Cài thật trên máy người dùng, chạy `/hsmt-analyze` | ⬜ | |
+| P.4 | Skill `muasamcong` (tra cứu + tải) | ⬜ | Gộp với 0.3, 1.15 |
+| P.5 | MCP `med_*` + skill `tskt-dap-ung` bản đầu | ⬜ | Gộp với 1.18 |
+
 ## Chờ người dùng
 
 - Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
@@ -61,6 +71,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 07/12/2026: plan lên v1.5 (đổi tên file `-v1.4.md` → `-v1.5.md`): đóng gói thành plugin Claude Code `bid-assistant`; skill cho quy trình (`muasamcong`, `hsmt-analyze`, `tskt-dap-ung`, `hsdt-draft`, `hsdt-review`, `bid-pdca`), MCP cho dữ liệu (thêm `med_*` kho catalogue); `msc` không vào plugin, xlvp không đóng gói; thêm P.1–P.5.
 - 04/12/2026: 1.11 xong (nhật ký đối chiếu, đánh dấu kiểm lại khi file bằng chứng đổi). Dùng lại bảng `nhat_ky` sẵn có, không đổi schema nên CSDL đã tạo trên máy dùng được ngay.
 - 04/12/2026: 1.6 ranh giới mặt hàng Chương V PDF cho gói nhiều phần (IB2600613384, 9 phần): bỏ mã phần lô và tên lặp ở Mẫu 01A, chịu khoảng trắng chèn giữa chữ, STT nằm riêng một khối, mặt hàng cuối dừng trước "* Ghi chú"/"BIỂU MẪU DỰ THẦU". IB2600613384: 0 → 9/9 mặt hàng, 0 yêu cầu lệch phần LLM gán; IB2600617857 giữ nguyên 73/73.
 - 04/12/2026: 1.12 skill `hsmt-analyze` + trang tóm tắt `TOM_TAT.html`.

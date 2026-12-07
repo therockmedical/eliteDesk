@@ -1,7 +1,9 @@
-# Kế hoạch triển khai AI đấu thầu thiết bị y tế — v1.4
+# Kế hoạch triển khai AI đấu thầu thiết bị y tế — v1.5
 
-02/12/2026 · @KIEN DAO
+07/12/2026 · @KIEN DAO
 
+> v1.5 (07/12/2026): **đóng gói hệ thống thành plugin Claude Code `bid-assistant`** (mục mới "Đóng gói thành plugin Claude Code"). Skill cho quy trình: `muasamcong`, `hsmt-analyze`, `tskt-dap-ung` (lập bảng thông số kỹ thuật đáp ứng, thay `tbyt-config`), `hsdt-draft` (lập HSDT), `hsdt-review` (soát HSDT), `bid-pdca`; skill dùng script Python đi kèm để sinh xlsx/docx. MCP `sidecar-doc` làm cầu nối dữ liệu: tra luật nguyên văn (law-wiki), HSMT, kho catalogue thiết bị (`med_*`, mới), kho năng lực, xuất file. Dữ liệu không nằm trong plugin (`BID_HOME`). `msc` không đưa vào plugin; xlvp không đóng gói, chỉ là công cụ phụ cho OCR hồ sơ năng lực và soát DOCX. Thêm hạng mục P.1–P.5 chen vào 1b, không đổi cổng. Giữ các chốt: không API key, không tự upload, không tự nộp, không tự ký. Đổi tên file `-v1.4.md` → `-v1.5.md`.
+>
 > v1.4, cập nhật 03/12/2026: thay mục "Hiện trạng" bằng **Checklist tiến độ** (theo giai đoạn, đánh dấu đã xong / đang làm / chờ bạn / chưa làm); cập nhật trạng thái sau PR #14–#17: trích yêu cầu chạy thật trên 2 HSMT (IB2600622367, IB2600622133), golden IB2600622367 đã duyệt. **Bỏ bước baseline làm tay có bấm giờ (0.12)**: mốc so sánh dùng số bạn đưa, mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày (giai đoạn 3 cần giảm ≥ 50%, tức còn khoảng 1,5–2,5 ngày).
 >
 > v1.4.1 (03/12/2026): 1.5 và 1.6 xong. 1.5 làm bằng code (không cần bước LLM) vì E-BDL do Hệ thống sinh có dòng cố định cho phương pháp đánh giá. 1.6 dùng bảng đơn vị riêng thay cho `pint` (cần bí danh tiếng Việt như giờ, nhịp/phút, điểm ảnh và đơn vị ngoài SI như mAs, HU, lp/mm). Toán tử danh sách: phải có đủ các giá trị liệt kê → `co`; chọn một trong → `thuoc_danh_sach`; dải đo → `bao_phu`.
@@ -84,6 +86,57 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 
 - [-] Parser gói chào giá trực tuyến rút gọn (Mẫu 12C)
 - [-] Chấm điểm kỹ thuật; OCR HSMT scan
+
+## Đóng gói thành plugin Claude Code (từ v1.5)
+
+**Mục tiêu:** cài cả hệ thống vào Claude Code (CLI hoặc Desktop) trên máy bạn bằng một lệnh, rồi gọi từng việc bằng lệnh `/`. Plugin là hình thức phân phối cho đến khi có app `eliteDesk` (giai đoạn 5); app sau này gọi cùng lõi và cùng MCP, nên không phải làm lại.
+
+**Nguyên tắc chia:** việc **cần đọc hiểu và viết** (đọc HSMT, đọc catalogue, ghép thuyết minh) là **skill**, chạy trong phiên Claude Code theo gói đăng ký. Việc **tất định** (parse, kiểm `quote`, so thông số theo toán tử, khóa cấu hình bằng mã băm, kiểm file nộp, sinh xlsx/docx) là **code Python** trong `bid_core`, skill gọi qua MCP `sidecar-doc` hoặc qua script đi kèm skill. LLM không tự tính số, không tự chọn khi hai nguồn bằng chứng lệch nhau (giữ quy tắc trong `CLAUDE.md`).
+
+### Thành phần plugin `bid-assistant`
+
+| Thành phần | Là gì | Ghi chú |
+| --- | --- | --- |
+| `.claude-plugin/plugin.json` | Khai báo plugin (tên `bid-assistant`, phiên bản, mô tả) | Repo eliteDesk đồng thời là marketplace riêng (`.claude-plugin/marketplace.json`): cài bằng `/plugin marketplace add therockmedical/eliteDesk` rồi `/plugin install bid-assistant`. Repo riêng tư nên máy cần đăng nhập Git (đã có từ 04/12/2026) |
+| `skills/` | Các skill bên dưới, mỗi skill một thư mục: `SKILL.md` ngắn, `references/` chi tiết, `scripts/` Python sinh file | Chuyển từ `.claude/skills/` và `SKILL.md` gốc |
+| `.mcp.json` | Khởi động MCP `sidecar-doc` (lõi `bid_core`) | Chạy bằng `uv run` trong thư mục plugin để tự cài môi trường Python (chạy được trên Windows, không phụ thuộc `.venv` cố định) |
+| Dữ liệu | **Không nằm trong plugin**: `HSMT-HSDT/<IB>/`, `data/` (năng lực, cấu hình, catalogue), SQLite | Thư mục plugin bị thay mỗi lần cập nhật. Dữ liệu ở thư mục làm việc của bạn (`E:\bidding-AI-assist`), chỉ ra bằng biến `BID_HOME` (mặc định: thư mục đang mở) |
+| Nguồn luật | law-wiki-bidding-v2, ghim `815241c` | Plugin cài từ git có thể không kéo submodule: MCP tìm law-wiki theo `BID_LAW_WIKI`, không có thì báo cách clone đúng commit ghim |
+
+**Không đưa vào plugin:** `msc` (lách chặn bot của cổng; chỉ còn tham khảo trong repo phát triển). xlvp (phần mã của tác giả chưa có giấy phép): không đóng gói; skill chỉ gợi ý dùng nếu bạn cài riêng, và chỉ cho OCR hồ sơ năng lực scan và soát định dạng DOCX khi xuất HSDT, không thay parser HSMT. Không có API key, không tự upload, không tự nộp, không tự ký HSDT.
+
+### Skill (quy trình) và MCP (cầu nối dữ liệu)
+
+| Skill | Lệnh | Làm gì | Dùng công cụ | Hạng mục | Trạng thái |
+| --- | --- | --- | --- | --- | --- |
+| `muasamcong` | `/muasamcong <IB>` | Tra TBMT, biên bản mở thầu, KQLCNT trên trang công khai qua trình duyệt; tải E-HSMT, nhận vào `HSMT-HSDT/<IB>/` | `msc_luu_tra_cuu`, `msc_hsmt_import` (chỉ lưu file cục bộ, không gọi mạng) | 0.3, 1.15 | 🔄 quy trình có ở `references/tra-cuu-muasamcong.md`, `tai-hsmt.md`; chưa thành skill |
+| `hsmt-analyze` | `/hsmt-analyze <IB>` | Đọc HSMT: parse, trích yêu cầu từng lô, kiểm `quote`, độ phủ, cờ có căn cứ, checklist 3 tầng, `TSKT_SO_SANH.xlsx`, `TOM_TAT.html` | `hsmt_*`, `law_*`, `rules_doi_chieu_*` | 1.1–1.8, 1.12, 1.16, 1.17 | ✅ có (`.claude/skills/hsmt-analyze/`), chuyển vào plugin |
+| `tskt-dap-ung` | `/tskt-dap-ung <IB> <phần>` | **Lập bảng thông số kỹ thuật đáp ứng**: dựng cấu hình chào từ catalogue (bạn xác nhận từng dòng), so từng thông số với yêu cầu HSMT theo toán tử, gắn bằng chứng (pháp lý > hãng > báo giá; trống ghi "chưa có bằng chứng"), khóa cấu hình bằng mã băm, xuất bảng đáp ứng theo mẫu HSMT (vd Mẫu 21C) hoặc `TSKT_SO_SANH.xlsx` cột "Đề xuất chào" | `med_*` (kho catalogue, mới), `cap_*`, script sinh xlsx | 1.18, 1.19, 2.1–2.6 | ⬜ bản nháp làm tay 1.18; thay skill `tbyt-config` cũ |
+| `hsdt-draft` | `/hsdt-draft <IB>` | **Lập hồ sơ dự thầu**: ánh xạ yêu cầu → bằng chứng năng lực, thuyết minh kỹ thuật ghép từ đoạn catalogue, dữ liệu nhập webform, danh mục file; xuất DOCX/XLSX bằng script; gói nộp đã kiểm (không upload) | `cap_*`, `med_*`, `export_*` | GĐ3 (1–5) | ⬜ |
+| `hsdt-review` | `/hsdt-review <IB>` | Soát HSDT trước khi bạn nộp: nhất quán chéo model/số lượng giữa bảng cấu hình, bảng giá, catalogue, webform; file mở được, đúng định dạng cổng nhận, đã ký chưa, bảo đảm dự thầu, số lưu hành | `rules_*`, `med_*`, `export_*` | 2.7, 2.9 | ⬜ |
+| `bid-pdca` | `/bid-pdca` | Nạp kết quả mở thầu, chỉ số, chạy lại golden set | `msc_luu_tra_cuu`, `eval` | GĐ4 | ⬜ |
+
+| Nhóm MCP | Cầu nối tới | Trạng thái |
+| --- | --- | --- |
+| `law_*` | law-wiki: nguyên văn Điều/khoản, trạng thái hiệu lực, mẫu TT 79, kiểm `quote` căn cứ | ✅ |
+| `hsmt_*` | HSMT của gói đang làm (đọc toàn văn theo chương, không qua RAG) | ✅ |
+| `rules_*` | Nhật ký đối chiếu, sau là rules engine (1.10) | 🔄 |
+| `med_*` | **Kho catalogue thiết bị** (`data/medical-data/<nhóm>/<loại>/<model>/`): tìm model, lấy đoạn catalogue kèm file + trang + loại nguồn, tra số lưu hành | ⬜ mới |
+| `cap_*` | Kho năng lực (pháp nhân, hợp đồng tương tự, chứng chỉ, bảo lãnh) từ hồ sơ scan | ⬜ chờ hồ sơ (1.9) |
+| `export_*` | Sinh và kiểm file xuất (xlsx, docx, gói nộp) | ⬜ |
+| `msc_*` | Chỉ lưu kết quả tra cứu và nhận file tải về; không gọi API cổng | ✅ |
+
+### Hạng mục đóng gói (chen vào 1b, không đổi cổng)
+
+| Mã | Hạng mục | Phụ thuộc | Xong khi | Trạng thái |
+| --- | --- | --- | --- | --- |
+| P.1 | Khung plugin: `plugin.json`, `marketplace.json`, `.mcp.json` (`uv run`), chuyển `hsmt-analyze` và skill gốc vào `skills/`; CI kiểm cấu trúc plugin | 1.12 | `claude plugin validate` qua; repo phát triển vẫn chạy được `pytest`, `bid` CLI | ⬜ |
+| P.2 | Tách dữ liệu khỏi plugin: `BID_HOME` cho `HSMT-HSDT/`, `data/`, SQLite; `BID_LAW_WIKI` cho law-wiki | P.1 | Cập nhật plugin không mất dữ liệu; thiếu law-wiki thì báo rõ cách lấy | ⬜ |
+| P.3 | Cài thật trên máy bạn từ marketplace, chạy `/hsmt-analyze` trên 1 gói mới | P.1, P.2 | Chạy trọn luồng từ plugin đã cài, không dùng bản clone phát triển | ⬜ |
+| P.4 | Skill `muasamcong` (gộp tra cứu + tải) | P.1 | Tra và tải đúng 5 mã mẫu (gộp với cổng 0.3/1.15) | ⬜ |
+| P.5 | MCP `med_*` + skill `tskt-dap-ung` bản đầu (cấu hình chào 2 phần IB2600622367, xuất Mẫu 21C) | P.1, 1.18 | Bạn khóa được cấu hình chào thật cho 2 phần; bảng đáp ứng không phải gõ lại | ⬜ |
+
+Skill `hsdt-review` làm ở giai đoạn 2, `hsdt-draft` ở giai đoạn 3, theo thứ tự và cổng hiện có. Mỗi skill mới thêm vào plugin là một bản phát hành (tăng phiên bản trong `plugin.json`), bạn cập nhật bằng `/plugin update`.
 
 ## Repo phụ trợ
 
@@ -201,7 +254,7 @@ Rủi ro tiến độ: 1.17–1.19 làm 1b nặng thêm khoảng 2 tuần công;
 1. Kho năng lực đầy đủ (nhân sự ẩn danh khi gửi LLM, thiết bị, bảo lãnh, bằng chứng có mã băm); đối chiếu với dữ liệu đã khai trên Hệ thống mạng đấu thầu quốc gia.
 2. Ánh xạ yêu cầu → bằng chứng, gợi ý hợp đồng tương tự; báo cáo khoảng trống có cột "khắc phục được qua làm rõ?" (Điều 30 NĐ 214/2025).
 3. Xuất dữ liệu nhập webform E-HSDT và danh mục file đính kèm; thuyết minh kỹ thuật ghép từ thư viện đoạn catalogue; soát định dạng văn bản Word xuất ra (ứng viên: công cụ soát DOCX của xlvp, nếu giấy phép cho phép).
-4. Skill `hsdt-draft`, `tbyt-config`; artifact ma trận yêu cầu → bằng chứng.
+4. Skill `hsdt-draft` (lập HSDT) và `tskt-dap-ung` (bảng thông số kỹ thuật đáp ứng) trong plugin; artifact ma trận yêu cầu → bằng chứng.
 5. `msc_hsdt_prepare` (gói nộp đã kiểm, **không upload**): thư mục nộp theo danh mục webform, tên file chuẩn, kiểm phần mở rộng, MIME, kích thước, file mở được, PDF đã ký hay chưa, mã băm từng file khớp phiên bản cấu hình đã khóa; xuất checklist để bạn tự upload và ký trên cổng.
 
 **Giai đoạn 4: vòng học (song song từ T8)**
@@ -278,11 +331,14 @@ Khoảng trống: mới 2 bộ thiết bị thuần và 1 bộ giá đánh giá.
 - [ ] Hàng chào thường nhập khẩu hay sản xuất trong nước?
 - [ ] Bộ cấu hình hiện có: nhóm nào ưu tiên số hóa (1.19)?
 - [ ] Có được gửi PR vào repo law-wiki không? (Không chặn: xử lý trong lớp tra luật.)
+- [x] Đóng gói thành plugin Claude Code; bảng TSKT đáp ứng và lập HSDT là skill (07/12/2026).
 
 ## Việc tiếp theo (đến hết giai đoạn 0, 20/12/2026)
 
 Phía phát triển:
 
+- [ ] P.1–P.3: khung plugin, tách dữ liệu, cài thử trên máy bạn.
+- [ ] P.5: MCP `med_*` + skill `tskt-dap-ung` bản đầu cho 2 phần IB2600622367.
 - [x] 1.6: chuẩn hóa thông số và đơn vị, ranh giới mặt hàng Chương V PDF; 1.5: nhận diện phương pháp đánh giá (xong 03/12/2026).
 - [x] 1.8: kiểm giới hạn 30% "chấp nhận được" trên bảng đáp ứng.
 - [x] 1.7: chuyển nốt 8 bộ lọc kiểm toán của quy chuẩn bóc tách (03/12/2026).
