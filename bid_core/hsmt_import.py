@@ -23,8 +23,9 @@ from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from bid_core.paths import bid_home
+
 IB_RE = re.compile(r"^IB\d{8,}$")
-REPO_ROOT = Path(__file__).resolve().parents[1]
 HSMT_ENV = "BID_HSMT_DIR"
 DOWNLOADS_ENV = "BID_DOWNLOADS_DIR"
 DEFAULT_MAX_AGE_H = 24
@@ -47,7 +48,7 @@ class ImportResult:
 
 
 def hsmt_root() -> Path:
-    return Path(os.environ.get(HSMT_ENV) or REPO_ROOT / "HSMT-HSDT")
+    return Path(os.environ.get(HSMT_ENV) or bid_home() / "HSMT-HSDT")
 
 
 def downloads_dir() -> Path:

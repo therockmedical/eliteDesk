@@ -1,0 +1,15 @@
+{
+  "name": "bid-assistant",
+  "version": "0.1.0",
+  "description": "Hỗ trợ nhà thầu thiết bị y tế: đọc E-HSMT, trích yêu cầu có trích dẫn đã kiểm, cờ pháp lý, bảng đáp ứng nháp. Mọi đầu ra là bản dự thảo; không tự nộp, không tự ký HSDT.",
+  "author": {
+    "name": "therockmedical"
+  },
+  "repository": "https://github.com/therockmedical/eliteDesk",
+  "mcpServers": {
+    "sidecar-doc": {
+      "command": "uv",
+      "args": ["run", "--quiet", "--directory", "${CLAUDE_PLUGIN_ROOT}", "--extra", "mcp", "python", "-m", "mcp_server.server"]
+    }
+  }
+}
