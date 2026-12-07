@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -134,6 +134,15 @@ def main(argv: list[str] | None = None) -> int:
     dn = sub.add_parser("duyet-nhap", help="Nhập quyết định ở cột I sheet Can_xem vào nhật ký SQLite")
     dn.add_argument("target", help="Thư mục gói (có _parsed/extract/TSKT_SO_SANH.xlsx)")
     dn.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    nn = sub.add_parser("nang-luc-nhap", help="Nhập bảng kê năng lực (mẫu TT 79 Mẫu 4A, Excel) vào kho SQLite")
+    nn.add_argument("xlsx")
+    nn.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    nl = sub.add_parser("nlkn", help="Tự kiểm năng lực, kinh nghiệm (Bảng số 01) của gói với kho năng lực")
+    nl.add_argument("target", help="Thư mục gói đã parse")
+    nl.add_argument("--phan", default="", help="Mã phần dự thầu, cách nhau dấu phẩy (gói nhiều phần)")
+    nl.add_argument("--ghi-de", help="File JSON ghi đè ngưỡng khi code không đọc được")
+    nl.add_argument("--ghi", action="store_true", help="Ghi kết quả vào nhật ký đối chiếu")
+    nl.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
     dc = sub.add_parser("doi-chieu", help="Kiểm lại nhật ký đối chiếu: bằng chứng đổi/mất thì kết luận cần kiểm lại")
     dc.add_argument("ma_tbmt", help="Mã IB")
     dc.add_argument("--goc", default=".", help="Thư mục gốc của đường dẫn file bằng chứng (mặc định thư mục hiện tại)")
@@ -154,6 +163,21 @@ def main(argv: list[str] | None = None) -> int:
 
         print(json.dumps(nhap(args.target, args.db or db_mac_dinh()), ensure_ascii=False, indent=1))
         return 0
+    if args.cmd in ("nang-luc-nhap", "nlkn"):
+        from bid_core.muasamcong import db_mac_dinh
+
+        conn = connect(args.db or db_mac_dinh())
+        if args.cmd == "nang-luc-nhap":
+            from bid_core.nang_luc import nhap as nhap_nl
+
+            r = nhap_nl(conn, args.xlsx)
+        else:
+            from bid_core.rules_nlkn import chay
+
+            r = chay(args.target, conn, [x.strip() for x in args.phan.split(",") if x.strip()], args.ghi, args.ghi_de)
+        conn.close()
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if "loi" in r else 0
     if args.cmd == "doi-chieu":
         from bid_core.doi_chieu import hien_hanh, kiem_lai
         from bid_core.muasamcong import db_mac_dinh

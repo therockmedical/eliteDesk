@@ -87,6 +87,8 @@ bid hsmt-import IB... --url ... # nhận E-HSMT vừa tải trên trình duyệt
 bid msc-watchlist list          # chủ đầu tư theo dõi
 bid duyet-nhap HSMT-HSDT/IB...  # nhập quyết định cột I sheet Can_xem vào SQLite
 bid doi-chieu IB... --goc data   # bằng chứng đổi/mất → kết luận "cần kiểm lại"
+bid nang-luc-nhap data/bang-ke.xlsx  # nhập bảng kê năng lực (mẫu references/mau-bang-ke-nang-luc-tt79-4a.xlsx)
+bid nlkn HSMT-HSDT/IB... --phan PP...  # tự kiểm năng lực Bảng số 01 (ngưỡng đọc từ HSMT)
 ```
 
 `eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).
