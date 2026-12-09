@@ -128,7 +128,7 @@ def main(argv: list[str] | None = None) -> int:
     es.add_argument("json_file", help="File JSON theo references/hsmt_extract.schema.json")
     ec = sub.add_parser("extract-check", help="Gộp các lô, kiểm quote, độ phủ, cờ + căn cứ, xuất bảng đáp ứng")
     ec.add_argument("target")
-    kc = sub.add_parser("kiem-chap-nhan", help="Đếm 'Chấp nhận được' trên TSKT_SO_SANH.xlsx đã điền, so ngưỡng % của HSMT")
+    kc = sub.add_parser("kiem-chap-nhan", help="Đếm 'Chấp nhận được' trên TSKT_SO_SANH.xlsx đã điền, so ngưỡng %% của HSMT")
     kc.add_argument("target", help="Thư mục gói (có _parsed/extract/ket_qua.json)")
     kc.add_argument("--file", help="Bảng đã điền (mặc định _parsed/extract/TSKT_SO_SANH.xlsx)")
     dn = sub.add_parser("duyet-nhap", help="Nhập quyết định ở cột I sheet Can_xem vào nhật ký SQLite")

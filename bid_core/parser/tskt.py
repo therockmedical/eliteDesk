@@ -31,6 +31,8 @@ _LOT_HEAD_RE = re.compile(r"^(?:Phần|Lô|PHẦN|LÔ)\s*(?:số\s*)?(?P<n>\d{1,
 # "Phần 2. YÊU CẦU VỀ KỸ THUẬT", "Phần 1. Chỉ dẫn..." là phần của HSMT, không phải phần (lô)
 _HSMT_PART_RE = re.compile(r"(?:yêu cầu|chỉ dẫn|thủ tục|biểu mẫu|điều kiện|tiêu chuẩn|bảng dữ liệu)\b", re.IGNORECASE)
 _INLINE_BULLET_RE = re.compile(r"\s(?=[\-\+•]\s+[A-ZĐÀ-Ỹ])")
+# Ô thông số gộp cả danh sách trong một đoạn (ngắt dòng mềm): tách trước gạch đầu dòng, "II.", "1."
+_CELL_LINE_RE = re.compile(r"\s(?=(?:[\-\+•]|[IVX]{1,4}\.|\d{1,2}\.)\s+[A-ZĐÀ-Ỹ])")
 _OP_RE = re.compile(r"≥|≤|>=|<=|(?<![-=])>|<(?![-=])|±")
 _GROUP_KEYS = (
     ("cau_hinh", re.compile(r"cấu hình", re.IGNORECASE)),
@@ -414,5 +416,14 @@ def extract_spec_rows(
                         nxt = body[k + 1].van_ban if k + 1 < len(body) else ""
                         _emit(st, b, b.van_ban, doc, out, selected, nxt)
                 else:
-                    _emit(st, body[0], " | ".join(b.van_ban for b in body), doc, out, selected)
+                    lb = [(b, x.strip()) for b in cells[body_cols[-1]] for x in _CELL_LINE_RE.split(b.van_ban)
+                          if x.strip()]
+                    if len(lb) >= 3:  # "Hạng mục | Tên hàng hóa | Thông số (cả danh sách trong một ô)"
+                        ten = st.bo_phan = " ".join(b.van_ban for c in body_cols[:-1] for b in cells[c])
+                        for k, (b, x) in enumerate(lb):
+                            st.bo_phan = st.bo_phan or ten  # "II. YÊU CẦU ..." (nhóm) xóa bộ phận: lấy lại tên hàng
+                            _emit(st, b, x, doc, out, selected, lb[k + 1][1] if k + 1 < len(lb) else "")
+                        st.bo_phan = ""
+                    else:
+                        _emit(st, body[0], " | ".join(b.van_ban for b in body), doc, out, selected)
     return out
