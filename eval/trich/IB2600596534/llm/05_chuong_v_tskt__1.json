@@ -1,0 +1,4420 @@
+{
+ "ma_tbmt": "IB2600596534",
+ "lo": "05_chuong_v_tskt__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "CV:36",
+  "CV:37",
+  "CV:38",
+  "CV:39",
+  "CV:40",
+  "CV:41",
+  "CV:42",
+  "CV:43",
+  "CV:44",
+  "CV:45",
+  "CV:46",
+  "CV:47",
+  "CV:48",
+  "CV:49",
+  "CV:50",
+  "CV:51",
+  "CV:52",
+  "CV:53",
+  "CV:54",
+  "CV:55",
+  "CV:56",
+  "CV:57",
+  "CV:58",
+  "CV:59",
+  "CV:60",
+  "CV:61",
+  "CV:62",
+  "CV:63",
+  "CV:64",
+  "CV:65",
+  "CV:66",
+  "CV:67",
+  "CV:68",
+  "CV:69",
+  "CV:70",
+  "CV:71",
+  "CV:72",
+  "CV:73",
+  "CV:74",
+  "CV:75",
+  "CV:76",
+  "CV:77",
+  "CV:78",
+  "CV:79",
+  "CV:80",
+  "CV:81",
+  "CV:82",
+  "CV:83",
+  "CV:84",
+  "CV:85",
+  "CV:86",
+  "CV:87",
+  "CV:88",
+  "CV:89",
+  "CV:90",
+  "CV:91",
+  "CV:92",
+  "CV:93",
+  "CV:94",
+  "CV:95",
+  "CV:96",
+  "CV:97",
+  "CV:98",
+  "CV:99",
+  "CV:100",
+  "CV:101",
+  "CV:102",
+  "CV:103",
+  "CV:104",
+  "CV:105",
+  "CV:106",
+  "CV:107",
+  "CV:108",
+  "CV:109",
+  "CV:110",
+  "CV:111",
+  "CV:112",
+  "CV:113",
+  "CV:114",
+  "CV:115",
+  "CV:116",
+  "CV:117",
+  "CV:118",
+  "CV:119",
+  "CV:120",
+  "CV:121",
+  "CV:122",
+  "CV:123",
+  "CV:124",
+  "CV:125",
+  "CV:126",
+  "CV:127",
+  "CV:128",
+  "CV:129",
+  "CV:130",
+  "CV:131",
+  "CV:132",
+  "CV:133",
+  "CV:134",
+  "CV:135",
+  "CV:136",
+  "CV:137",
+  "CV:138",
+  "CV:139",
+  "CV:140",
+  "CV:141",
+  "CV:142",
+  "CV:143",
+  "CV:144",
+  "CV:145",
+  "CV:146",
+  "CV:147",
+  "CV:148",
+  "CV:149",
+  "CV:150",
+  "CV:151",
+  "CV:152",
+  "CV:153",
+  "CV:154",
+  "CV:155",
+  "CV:156",
+  "CV:157",
+  "CV:158",
+  "CV:159",
+  "CV:160",
+  "CV:161",
+  "CV:162",
+  "CV:163",
+  "CV:164",
+  "CV:165",
+  "CV:166",
+  "CV:167",
+  "CV:168",
+  "CV:169",
+  "CV:170",
+  "CV:171",
+  "CV:172",
+  "CV:173",
+  "CV:174",
+  "CV:175",
+  "CV:176",
+  "CV:177",
+  "CV:178",
+  "CV:179",
+  "CV:180",
+  "CV:181",
+  "CV:182",
+  "CV:183",
+  "CV:184",
+  "CV:185",
+  "CV:186",
+  "CV:187",
+  "CV:188",
+  "CV:189",
+  "CV:190",
+  "CV:191",
+  "CV:192",
+  "CV:193",
+  "CV:194",
+  "CV:195",
+  "CV:196",
+  "CV:197",
+  "CV:198",
+  "CV:199",
+  "CV:200",
+  "CV:201",
+  "CV:202",
+  "CV:203",
+  "CV:204",
+  "CV:205",
+  "CV:206",
+  "CV:207",
+  "CV:208",
+  "CV:209",
+  "CV:210",
+  "CV:211",
+  "CV:212",
+  "CV:213",
+  "CV:214",
+  "CV:215",
+  "CV:216",
+  "CV:217",
+  "CV:218",
+  "CV:219",
+  "CV:220",
+  "CV:221",
+  "CV:222",
+  "CV:223",
+  "CV:224",
+  "CV:225",
+  "CV:226",
+  "CV:227",
+  "CV:228",
+  "CV:229",
+  "CV:230",
+  "CV:231",
+  "CV:232",
+  "CV:233",
+  "CV:234",
+  "CV:235",
+  "CV:236",
+  "CV:237",
+  "CV:238",
+  "CV:239",
+  "CV:240",
+  "CV:241",
+  "CV:242",
+  "CV:243",
+  "CV:244",
+  "CV:245",
+  "CV:246",
+  "CV:247",
+  "CV:248",
+  "CV:249",
+  "CV:250",
+  "CV:251",
+  "CV:252",
+  "CV:253",
+  "CV:254",
+  "CV:255",
+  "CV:256",
+  "CV:257",
+  "CV:258",
+  "CV:259",
+  "CV:260",
+  "CV:261",
+  "CV:262",
+  "CV:263",
+  "CV:264",
+  "CV:265",
+  "CV:266",
+  "CV:267",
+  "CV:268",
+  "CV:269",
+  "CV:270",
+  "CV:271",
+  "CV:272",
+  "CV:273",
+  "CV:274",
+  "CV:275",
+  "CV:276",
+  "CV:277",
+  "CV:278"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:42",
+   "quote": "Thiết bị sản xuất năm 2026 trở về sau.",
+   "noi_dung": "Năm sản xuất: 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Thiết bị sản xuất năm 2026 trở về sau.",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:43",
+   "quote": "Chất lượng mới 100%.",
+   "noi_dung": "Chất lượng: mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất lượng",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%",
+     "don_vi": null,
+     "quote": "Chất lượng mới 100%.",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:44",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn quản lý chất lượng ISO 13485 hoặc tương đương (đối với thiết bị y tế) cho máy chính",
+   "noi_dung": "Tiêu chuẩn nhà sản xuất máy chính: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn nhà sản xuất máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn quản lý chất lượng ISO 13485 hoặc tương đương (đối với thiết bị y tế) cho máy chính",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:45",
+   "quote": "Đạt chứng nhận FDA (Mỹ) hoặc MHLW/PMDA (Nhật Bản) hoặc tương đương (đối với máy chính)",
+   "noi_dung": "Chứng nhận máy chính: FDA (Mỹ) hoặc MHLW/PMDA (Nhật Bản) hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chứng nhận máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "FDA (Mỹ) hoặc MHLW/PMDA (Nhật Bản) hoặc tương đương",
+     "don_vi": null,
+     "quote": "Đạt chứng nhận FDA (Mỹ) hoặc MHLW/PMDA (Nhật Bản) hoặc tương đương (đối với máy chính)",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:46",
+   "quote": "Nguồn điện sử dụng phù hợp với lưới điện Việt Nam",
+   "noi_dung": "Nguồn điện: phù hợp lưới điện Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn điện",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp lưới điện Việt Nam",
+     "don_vi": null,
+     "quote": "Nguồn điện sử dụng phù hợp với lưới điện Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:48",
+   "quote": "Nhiệt độ tối đa: ≥ 24 độ C",
+   "noi_dung": "Nhiệt độ hoạt động tối đa: 24 độ C",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ hoạt động tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "24",
+     "don_vi": "độ C",
+     "quote": "Nhiệt độ tối đa: ≥ 24 độ C",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:49",
+   "quote": "Độ ẩm tối đa: ≥ 60%",
+   "noi_dung": "Độ ẩm hoạt động tối đa: 60%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm hoạt động tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "60%",
+     "don_vi": null,
+     "quote": "Độ ẩm tối đa: ≥ 60%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:52",
+   "quote": "Khoang máy: 01 bộ",
+   "noi_dung": "Khoang máy: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khoang máy",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Khoang máy: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Bóng phát tia X: 01 bộ",
+   "noi_dung": "Bóng phát tia X: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bóng phát tia X",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bóng phát tia X: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:54",
+   "quote": "Đầu thu: 01 bộ",
+   "noi_dung": "Đầu thu: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đầu thu",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Đầu thu: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:55",
+   "quote": "Bàn bệnh nhân: 01 bộ",
+   "noi_dung": "Bàn bệnh nhân: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bàn bệnh nhân",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bàn bệnh nhân: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:56",
+   "quote": "Tủ điện cao thế: 01 bộ",
+   "noi_dung": "Tủ điện cao thế: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tủ điện cao thế",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tủ điện cao thế: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:57",
+   "quote": "Bộ điều khiển, tái tạo, xử lý và hiển thị hình: 01 bộ",
+   "noi_dung": "Bộ điều khiển, tái tạo, xử lý và hiển thị hình: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ điều khiển, tái tạo, xử lý và hiển thị hình",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bộ điều khiển, tái tạo, xử lý và hiển thị hình: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:60",
+   "quote": "Phần mềm/ chức năng tái tạo ảnh lặp trên dữ liệu thô giảm liều tia",
+   "noi_dung": "Phần mềm/ chức năng tái tạo ảnh lặp trên dữ liệu thô giảm liều tia: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng tái tạo ảnh lặp trên dữ liệu thô giảm liều tia",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng tái tạo ảnh lặp trên dữ liệu thô giảm liều tia",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:61",
+   "quote": "Phần mềm/ chức năng chụp xóa xương tự động",
+   "noi_dung": "Phần mềm/ chức năng chụp xóa xương tự động: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng chụp xóa xương tự động",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng chụp xóa xương tự động",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:62",
+   "quote": "Phần mềm/ chức năng phân tích mạch máu nâng cao",
+   "noi_dung": "Phần mềm/ chức năng phân tích mạch máu nâng cao: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng phân tích mạch máu nâng cao",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng phân tích mạch máu nâng cao",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D",
+   "noi_dung": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:64",
+   "quote": "Phần mềm/ chức năng nội soi ảo",
+   "noi_dung": "Phần mềm/ chức năng nội soi ảo: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng nội soi ảo",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng nội soi ảo",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:65",
+   "quote": "Phần mềm/ chức năng tạo hình ảnh đa mặt phẳng (MPR) và cong",
+   "noi_dung": "Phần mềm/ chức năng tạo hình ảnh đa mặt phẳng (MPR) và cong: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng tạo hình ảnh đa mặt phẳng (MPR) và cong",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng tạo hình ảnh đa mặt phẳng (MPR) và cong",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:66",
+   "quote": "Phần mềm/ chức năng chụp cấp cứu",
+   "noi_dung": "Phần mềm/ chức năng chụp cấp cứu: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng chụp cấp cứu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng chụp cấp cứu",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:67",
+   "quote": "Phần mềm/ chức năng giảm liều tia trong quá trình quét",
+   "noi_dung": "Phần mềm/ chức năng giảm liều tia trong quá trình quét: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng giảm liều tia trong quá trình quét",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng giảm liều tia trong quá trình quét",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "Phần mềm/ chức năng chụp cho trẻ nhỏ",
+   "noi_dung": "Phần mềm/ chức năng chụp cho trẻ nhỏ: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng chụp cho trẻ nhỏ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng chụp cho trẻ nhỏ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:69",
+   "quote": "Cổng và chuẩn kết nối DICOM 3.0",
+   "noi_dung": "Cổng và chuẩn kết nối DICOM 3.0: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cổng và chuẩn kết nối DICOM 3.0",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Cổng và chuẩn kết nối DICOM 3.0",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:70",
+   "quote": "Phần mềm/ chức năng ghi hình chuẩn DICOM ra CD/DVD",
+   "noi_dung": "Phần mềm/ chức năng ghi hình chuẩn DICOM ra CD/DVD: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng ghi hình chuẩn DICOM ra CD/DVD",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng ghi hình chuẩn DICOM ra CD/DVD",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:71",
+   "quote": "Phần mềm/ chức năng chẩn đoán hỏng và sửa máy từ xa",
+   "noi_dung": "Phần mềm/ chức năng chẩn đoán hỏng và sửa máy từ xa: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng chẩn đoán hỏng và sửa máy từ xa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng chẩn đoán hỏng và sửa máy từ xa",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:72",
+   "quote": "Phần mềm/chức năng chụp đồng bộ với thuốc cản quang",
+   "noi_dung": "Phần mềm/chức năng chụp đồng bộ với thuốc cản quang: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/chức năng chụp đồng bộ với thuốc cản quang",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/chức năng chụp đồng bộ với thuốc cản quang",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "Chụp xóa nền thần kinh, sọ não",
+   "noi_dung": "Chụp xóa nền thần kinh, sọ não: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chụp xóa nền thần kinh, sọ não",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chụp xóa nền thần kinh, sọ não",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:74",
+   "quote": "Phần mềm/ chức năng chụp nha khoa",
+   "noi_dung": "Phần mềm/ chức năng chụp nha khoa: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng chụp nha khoa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng chụp nha khoa",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:75",
+   "quote": "Phần mềm/ chức năng phân tích hai mức năng lượng",
+   "noi_dung": "Phần mềm/ chức năng phân tích hai mức năng lượng: có",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng phân tích hai mức năng lượng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng phân tích hai mức năng lượng",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:78",
+   "quote": "Phantom và giá đỡ phantom cân chỉnh máy: 01 bộ",
+   "noi_dung": "Phantom và giá đỡ phantom: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phantom và giá đỡ phantom",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Phantom và giá đỡ phantom cân chỉnh máy: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:79",
+   "quote": "Bộ bàn ghế cho nhân viên vận hành máy: 01 bộ",
+   "noi_dung": "Bộ bàn ghế nhân viên vận hành: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ bàn ghế nhân viên vận hành",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bộ bàn ghế cho nhân viên vận hành máy: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:80",
+   "quote": "Bộ đệm định vị bệnh nhân, đệm mặt bàn, đai bệnh nhân: 01 bộ",
+   "noi_dung": "Bộ đệm định vị, đệm mặt bàn, đai bệnh nhân: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ đệm định vị, đệm mặt bàn, đai bệnh nhân",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bộ đệm định vị bệnh nhân, đệm mặt bàn, đai bệnh nhân: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:81",
+   "quote": "Đàm thoại nội bộ 2 chiều: 01 bộ",
+   "noi_dung": "Đàm thoại nội bộ 2 chiều: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đàm thoại nội bộ 2 chiều",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Đàm thoại nội bộ 2 chiều: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:82",
+   "quote": "Đèn cảnh báo tia X gắn trước cửa phòng: 01 bộ",
+   "noi_dung": "Đèn cảnh báo tia X: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đèn cảnh báo tia X",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Đèn cảnh báo tia X gắn trước cửa phòng: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:83",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh, tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh, tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh, tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh, tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:84",
+   "quote": "Máy bơm thuốc cản quang 1 nòng: 01 chiếc",
+   "noi_dung": "Máy bơm thuốc cản quang 1 nòng: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy bơm thuốc cản quang 1 nòng",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Máy bơm thuốc cản quang 1 nòng: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:85",
+   "quote": "Áo chì, kính chì, yếm chì: 01 bộ",
+   "noi_dung": "Áo chì, kính chì, yếm chì: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Áo chì, kính chì, yếm chì",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Áo chì, kính chì, yếm chì: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:86",
+   "quote": "Tủ điện cấp nguồn 3 pha vào cho hệ thống máy: 01 bộ",
+   "noi_dung": "Tủ điện cấp nguồn 3 pha: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tủ điện cấp nguồn 3 pha",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tủ điện cấp nguồn 3 pha vào cho hệ thống máy: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:90",
+   "quote": "Đường kính khoang máy: ≥ 65 cm",
+   "noi_dung": "Đường kính khoang máy: 65 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đường kính khoang máy",
+     "toan_tu": ">=",
+     "gia_tri": "65",
+     "don_vi": "cm",
+     "quote": "Đường kính khoang máy: ≥ 65 cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:91",
+   "quote": "Có nghiêng khoang máy kỹ thuật số hoặc vật lý",
+   "noi_dung": "Nghiêng khoang máy kỹ thuật số hoặc vật lý: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nghiêng khoang máy kỹ thuật số hoặc vật lý",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có nghiêng khoang máy kỹ thuật số hoặc vật lý",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:92",
+   "quote": "Trường chụp (scan FOV): ≥ 43 cm",
+   "noi_dung": "Trường chụp (scan FOV): 43 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Trường chụp (scan FOV)",
+     "toan_tu": ">=",
+     "gia_tri": "43",
+     "don_vi": "cm",
+     "quote": "Trường chụp (scan FOV): ≥ 43 cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "Khoảng cách từ tiêu điểm tới đầu thu: ≥ 945mm",
+   "noi_dung": "Khoảng cách tiêu điểm tới đầu thu: 945 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khoảng cách tiêu điểm tới đầu thu",
+     "toan_tu": ">=",
+     "gia_tri": "945",
+     "don_vi": "mm",
+     "quote": "Khoảng cách từ tiêu điểm tới đầu thu: ≥ 945mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:94",
+   "quote": "Có tích hợp hệ thống laser định vị",
+   "noi_dung": "Laser định vị tích hợp: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Laser định vị tích hợp",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có tích hợp hệ thống laser định vị",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:95",
+   "quote": "Tốc độ quay nhanh nhất: ≤ 01 giây/360o",
+   "noi_dung": "Tốc độ quay nhanh nhất: 01 giây/360o",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ quay nhanh nhất",
+     "toan_tu": "<=",
+     "gia_tri": "01",
+     "don_vi": "giây/360o",
+     "quote": "Tốc độ quay nhanh nhất: ≤ 01 giây/360o",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:97",
+   "quote": "Dung lượng trữ nhiệt anode: ≥ 2,0 MHU",
+   "noi_dung": "Dung lượng trữ nhiệt anode: 2,0 MHU",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dung lượng trữ nhiệt anode",
+     "toan_tu": ">=",
+     "gia_tri": "2,0",
+     "don_vi": "MHU",
+     "quote": "Dung lượng trữ nhiệt anode: ≥ 2,0 MHU",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:99",
+   "quote": "Kích thước tiêu điểm nhỏ nhất ≤ 0,6 mm x ≤ 0,8 mm",
+   "noi_dung": "Bóng 1 tiêu điểm: tiêu điểm nhỏ nhất: 0,6 mm x 0,8 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bóng 1 tiêu điểm: tiêu điểm nhỏ nhất",
+     "toan_tu": "<=",
+     "gia_tri": "0,6 mm x 0,8 mm",
+     "don_vi": null,
+     "quote": "Kích thước tiêu điểm nhỏ nhất ≤ 0,6 mm x ≤ 0,8 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:100",
+   "quote": "Tốc độ tản nhiệt tối đa: ≥ 500 kHU/phút",
+   "noi_dung": "Bóng 1 tiêu điểm: tốc độ tản nhiệt: 500 kHU/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bóng 1 tiêu điểm: tốc độ tản nhiệt",
+     "toan_tu": ">=",
+     "gia_tri": "500",
+     "don_vi": "kHU/phút",
+     "quote": "Tốc độ tản nhiệt tối đa: ≥ 500 kHU/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:102",
+   "quote": "Kích thước tiêu điểm nhỏ nhất ≤ 0,7 mm x ≤ 0,8 mm",
+   "noi_dung": "Bóng 2 tiêu điểm: tiêu điểm nhỏ nhất: 0,7 mm x 0,8 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bóng 2 tiêu điểm: tiêu điểm nhỏ nhất",
+     "toan_tu": "<=",
+     "gia_tri": "0,7 mm x 0,8 mm",
+     "don_vi": null,
+     "quote": "Kích thước tiêu điểm nhỏ nhất ≤ 0,7 mm x ≤ 0,8 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Kích thước tiêu điểm lớn nhất ≤ 1,2 mm x ≤ 1,4 mm",
+   "noi_dung": "Bóng 2 tiêu điểm: tiêu điểm lớn nhất: 1,2 mm x 1,4 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bóng 2 tiêu điểm: tiêu điểm lớn nhất",
+     "toan_tu": "<=",
+     "gia_tri": "1,2 mm x 1,4 mm",
+     "don_vi": null,
+     "quote": "Kích thước tiêu điểm lớn nhất ≤ 1,2 mm x ≤ 1,4 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:104",
+   "quote": "Tốc độ tản nhiệt tối đa: ≥ 745 kHU/phút",
+   "noi_dung": "Bóng 2 tiêu điểm: tốc độ tản nhiệt: 745 kHU/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bóng 2 tiêu điểm: tốc độ tản nhiệt",
+     "toan_tu": ">=",
+     "gia_tri": "745",
+     "don_vi": "kHU/phút",
+     "quote": "Tốc độ tản nhiệt tối đa: ≥ 745 kHU/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:106",
+   "quote": "Số lát cắt: ≥ 32 lát cắt/vòng quay",
+   "noi_dung": "Số lát cắt: 32 lát cắt/vòng quay",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số lát cắt",
+     "toan_tu": ">=",
+     "gia_tri": "32",
+     "don_vi": "lát cắt/vòng quay",
+     "quote": "Số lát cắt: ≥ 32 lát cắt/vòng quay",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:107",
+   "quote": "Số dãy: ≥ 16 dãy",
+   "noi_dung": "Số dãy: 16 dãy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số dãy",
+     "toan_tu": ">=",
+     "gia_tri": "16",
+     "don_vi": "dãy",
+     "quote": "Số dãy: ≥ 16 dãy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "Độ rộng tối đa đầu thu: ≥ 20 mm",
+   "noi_dung": "Độ rộng tối đa đầu thu: 20 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ rộng tối đa đầu thu",
+     "toan_tu": ">=",
+     "gia_tri": "20",
+     "don_vi": "mm",
+     "quote": "Độ rộng tối đa đầu thu: ≥ 20 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:109",
+   "quote": "Tổng số phần tử đầu thu: ≥ 10000",
+   "noi_dung": "Tổng số phần tử đầu thu: 10000",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tổng số phần tử đầu thu",
+     "toan_tu": ">=",
+     "gia_tri": "10000",
+     "don_vi": null,
+     "quote": "Tổng số phần tử đầu thu: ≥ 10000",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:110",
+   "quote": "Bề dày lát cắt nhỏ nhất ≤ 0,625 mm",
+   "noi_dung": "Bề dày lát cắt nhỏ nhất: 0,625 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bề dày lát cắt nhỏ nhất",
+     "toan_tu": "<=",
+     "gia_tri": "0,625",
+     "don_vi": "mm",
+     "quote": "Bề dày lát cắt nhỏ nhất ≤ 0,625 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:112",
+   "quote": "Tốc độ di chuyển bàn lớn nhất: ≥ 100 mm/s",
+   "noi_dung": "Tốc độ di chuyển bàn lớn nhất: 100 mm/s",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ di chuyển bàn lớn nhất",
+     "toan_tu": ">=",
+     "gia_tri": "100",
+     "don_vi": "mm/s",
+     "quote": "Tốc độ di chuyển bàn lớn nhất: ≥ 100 mm/s",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:113",
+   "quote": "Tải trọng tối đa: ≥ 180kg",
+   "noi_dung": "Tải trọng bàn tối đa: 180 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tải trọng bàn tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "180",
+     "don_vi": "kg",
+     "quote": "Tải trọng tối đa: ≥ 180kg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:114",
+   "quote": "Dải quét tối đa: ≥ 135 cm",
+   "noi_dung": "Dải quét tối đa: 135 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dải quét tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "135",
+     "don_vi": "cm",
+     "quote": "Dải quét tối đa: ≥ 135 cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:115",
+   "quote": "Khoảng di chuyển bàn lên xuống: ≤ 460 - ≥ 900 mm",
+   "noi_dung": "Khoảng di chuyển bàn lên xuống: ≤ 460 - ≥ 900 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khoảng di chuyển bàn lên xuống",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 460 - ≥ 900",
+     "don_vi": "mm",
+     "quote": "Khoảng di chuyển bàn lên xuống: ≤ 460 - ≥ 900 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:117",
+   "quote": "Khoảng dòng qua bóng tối đa khi chụp: ≥ 200 mA",
+   "noi_dung": "Dòng qua bóng tối đa: 200 mA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dòng qua bóng tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "200",
+     "don_vi": "mA",
+     "quote": "Khoảng dòng qua bóng tối đa khi chụp: ≥ 200 mA",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:118",
+   "quote": "Công suất tối đa tủ phát tia: ≥ 24 kW",
+   "noi_dung": "Công suất tối đa tủ phát tia: 24 kW",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất tối đa tủ phát tia",
+     "toan_tu": ">=",
+     "gia_tri": "24",
+     "don_vi": "kW",
+     "quote": "Công suất tối đa tủ phát tia: ≥ 24 kW",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:119",
+   "quote": "Khoảng kV: lựa chọn ≥ 3 mức trong khoảng ≤ 80 - ≥ 130 kV",
+   "noi_dung": "Khoảng kV: ≥ 3 mức trong khoảng ≤ 80 - ≥ 130 kV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khoảng kV",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≥ 3 mức trong khoảng ≤ 80 - ≥ 130 kV",
+     "don_vi": null,
+     "quote": "Khoảng kV: lựa chọn ≥ 3 mức trong khoảng ≤ 80 - ≥ 130 kV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:121",
+   "quote": "Màn hình màu LCD: ≥ 21”.",
+   "noi_dung": "Màn hình màu LCD: 21 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Màn hình màu LCD",
+     "toan_tu": ">=",
+     "gia_tri": "21",
+     "don_vi": "inch",
+     "quote": "Màn hình màu LCD: ≥ 21”.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:122",
+   "quote": "Độ phân giải màn hình: ≥ [1920 x 1080]",
+   "noi_dung": "Độ phân giải màn hình: 1920 x 1080",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải màn hình",
+     "toan_tu": ">=",
+     "gia_tri": "1920 x 1080",
+     "don_vi": null,
+     "quote": "Độ phân giải màn hình: ≥ [1920 x 1080]",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "Bộ vi xử lý trung tâm: CPU Xeon 2,5GHz hoặc tương đương hoặc cao hơn (xác định theo tần số của CPU)",
+   "noi_dung": "Bộ vi xử lý trung tâm: CPU Xeon 2,5GHz hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ vi xử lý trung tâm",
+     "toan_tu": ">=",
+     "gia_tri": "CPU Xeon 2,5GHz hoặc tương đương",
+     "don_vi": null,
+     "quote": "Bộ vi xử lý trung tâm: CPU Xeon 2,5GHz hoặc tương đương hoặc cao hơn (xác định theo tần số của CPU)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:124",
+   "quote": "Dung lượng bộ nhớ RAM: ≥ 16 GB",
+   "noi_dung": "RAM: 16 GB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "RAM",
+     "toan_tu": ">=",
+     "gia_tri": "16",
+     "don_vi": "GB",
+     "quote": "Dung lượng bộ nhớ RAM: ≥ 16 GB",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:125",
+   "quote": "Dung lượng đĩa cứng: ≥ 960 GB",
+   "noi_dung": "Đĩa cứng: 960 GB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đĩa cứng",
+     "toan_tu": ">=",
+     "gia_tri": "960",
+     "don_vi": "GB",
+     "quote": "Dung lượng đĩa cứng: ≥ 960 GB",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:126",
+   "quote": "Kết nối DICOM",
+   "noi_dung": "Kết nối DICOM: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kết nối DICOM",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Kết nối DICOM",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:127",
+   "quote": "Tốc độ tái tạo ảnh: ≥ 15 ảnh/giây",
+   "noi_dung": "Tốc độ tái tạo ảnh: 15 ảnh/giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ tái tạo ảnh",
+     "toan_tu": ">=",
+     "gia_tri": "15",
+     "don_vi": "ảnh/giây",
+     "quote": "Tốc độ tái tạo ảnh: ≥ 15 ảnh/giây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:128",
+   "quote": "Chế độ quét ảnh: Quét xoắn ốc và Quét theo trục",
+   "noi_dung": "Chế độ quét: Quét xoắn ốc và Quét theo trục",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ quét",
+     "toan_tu": "bao_phu",
+     "gia_tri": "Quét xoắn ốc và Quét theo trục",
+     "don_vi": null,
+     "quote": "Chế độ quét ảnh: Quét xoắn ốc và Quét theo trục",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:129",
+   "quote": "Pitch: ≥ 1,56",
+   "noi_dung": "Pitch: 1,56",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Pitch",
+     "toan_tu": ">=",
+     "gia_tri": "1,56",
+     "don_vi": null,
+     "quote": "Pitch: ≥ 1,56",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:130",
+   "quote": "Ma trận tái tạo hình ảnh: ≥ [512 x 512]",
+   "noi_dung": "Ma trận tái tạo: 512 x 512",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ma trận tái tạo",
+     "toan_tu": ">=",
+     "gia_tri": "512 x 512",
+     "don_vi": null,
+     "quote": "Ma trận tái tạo hình ảnh: ≥ [512 x 512]",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:133",
+   "quote": "Phần mềm/chức năng quản lý hệ thống, chụp, tái tạo ảnh",
+   "noi_dung": "Phần mềm/chức năng quản lý hệ thống, chụp, tái tạo ảnh: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/chức năng quản lý hệ thống, chụp, tái tạo ảnh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/chức năng quản lý hệ thống, chụp, tái tạo ảnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:134",
+   "quote": "Phân tích, xử lý ảnh 2D, bao gồm tính năng: phóng to, di chuyển, lật, xoay, ROI, tăng thang xám, chú thích ảnh, đo khoảng cách",
+   "noi_dung": "Phân tích, xử lý ảnh 2D, bao gồm tính năng: phóng to, di chuyển, lật, xoay, ROI, tăng thang xám, chú thích ảnh, đo khoảng cách: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phân tích, xử lý ảnh 2D, bao gồm tính năng: phóng to, di chuyển, lật, xoay, ROI, tăng thang xám, chú thích ảnh, đo khoảng cách",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phân tích, xử lý ảnh 2D, bao gồm tính năng: phóng to, di chuyển, lật, xoay, ROI, tăng thang xám, chú thích ảnh, đo khoảng cách",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:135",
+   "quote": "Tính năng hỗ trợ gửi thông tin thực hiện thăm khám tới hệ thống RIS (kết nối tới HIS) của bệnh viện",
+   "noi_dung": "Tính năng hỗ trợ gửi thông tin thực hiện thăm khám tới hệ thống RIS (kết nối tới HIS) của bệnh viện: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tính năng hỗ trợ gửi thông tin thực hiện thăm khám tới hệ thống RIS (kết nối tới HIS) của bệnh viện",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Tính năng hỗ trợ gửi thông tin thực hiện thăm khám tới hệ thống RIS (kết nối tới HIS) của bệnh viện",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:136",
+   "quote": "Kết nối chuẩn DICOM bao gồm bộ DICOM Storage, DICOM query/retrieve, DICOM Print, DICOM CD viewer, DICOM Worklist và DICOM MPPS (danh mục làm việc phòng chức năng)",
+   "noi_dung": "Kết nối chuẩn DICOM bao gồm bộ DICOM Storage, DICOM query/retrieve, DICOM Print, DICOM CD viewer, DICOM Worklist và DICOM MPPS (danh mục làm việc phòng chức năng): có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kết nối chuẩn DICOM bao gồm bộ DICOM Storage, DICOM query/retrieve, DICOM Print, DICOM CD viewer, DICOM Worklist và DICOM MPPS (danh mục làm việc phòng chức năng)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Kết nối chuẩn DICOM bao gồm bộ DICOM Storage, DICOM query/retrieve, DICOM Print, DICOM CD viewer, DICOM Worklist và DICOM MPPS (danh mục làm việc phòng chức năng)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:138",
+   "quote": "Tái tạo lặp, giảm liều tia và tăng cường chất lượng ảnh",
+   "noi_dung": "Tái tạo lặp, giảm liều tia và tăng cường chất lượng ảnh: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tái tạo lặp, giảm liều tia và tăng cường chất lượng ảnh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Tái tạo lặp, giảm liều tia và tăng cường chất lượng ảnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:139",
+   "quote": "Điều biến liều tia theo cấu trúc cơ thể",
+   "noi_dung": "Điều biến liều tia theo cấu trúc cơ thể: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều biến liều tia theo cấu trúc cơ thể",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Điều biến liều tia theo cấu trúc cơ thể",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:140",
+   "quote": "Chức năng báo cáo liều tia: Liều tia được hiển thị theo CTDIvol và DLP",
+   "noi_dung": "Chức năng báo cáo liều tia: Liều tia được hiển thị theo CTDIvol và DLP: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng báo cáo liều tia: Liều tia được hiển thị theo CTDIvol và DLP",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng báo cáo liều tia: Liều tia được hiển thị theo CTDIvol và DLP",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:141",
+   "quote": "Chương trình chụp và hiển thị theo thời gian thực",
+   "noi_dung": "Chương trình chụp và hiển thị theo thời gian thực: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chương trình chụp và hiển thị theo thời gian thực",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chương trình chụp và hiển thị theo thời gian thực",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:142",
+   "quote": "Chương trình chụp cho trẻ em",
+   "noi_dung": "Chương trình chụp cho trẻ em: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chương trình chụp cho trẻ em",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chương trình chụp cho trẻ em",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:143",
+   "quote": "Có chức năng tối ưu hóa liều chụp theo kích cỡ của trẻ",
+   "noi_dung": "Có chức năng tối ưu hóa liều chụp theo kích cỡ của trẻ: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Có chức năng tối ưu hóa liều chụp theo kích cỡ của trẻ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng tối ưu hóa liều chụp theo kích cỡ của trẻ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:144",
+   "quote": "Chế độ chụp cấp cứu",
+   "noi_dung": "Chế độ chụp cấp cứu: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ chụp cấp cứu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chế độ chụp cấp cứu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:145",
+   "quote": "Tự động điền thông tin hoặc bỏ qua bước điền thông tin để chụp nhanh",
+   "noi_dung": "Tự động điền thông tin hoặc bỏ qua bước điền thông tin để chụp nhanh: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tự động điền thông tin hoặc bỏ qua bước điền thông tin để chụp nhanh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Tự động điền thông tin hoặc bỏ qua bước điền thông tin để chụp nhanh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:146",
+   "quote": "Có chức năng giảm nhiễu ảnh (streak artifact)",
+   "noi_dung": "Có chức năng giảm nhiễu ảnh (streak artifact): có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Có chức năng giảm nhiễu ảnh (streak artifact)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng giảm nhiễu ảnh (streak artifact)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:147",
+   "quote": "Có chức năng lập kế hoạch quét (thông số quét) theo bộ phận cơ thể",
+   "noi_dung": "Có chức năng lập kế hoạch quét (thông số quét) theo bộ phận cơ thể: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Có chức năng lập kế hoạch quét (thông số quét) theo bộ phận cơ thể",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng lập kế hoạch quét (thông số quét) theo bộ phận cơ thể",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:148",
+   "quote": "Chức năng hỗ trợ chụp ngấm thuốc",
+   "noi_dung": "Chức năng hỗ trợ chụp ngấm thuốc: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng hỗ trợ chụp ngấm thuốc",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng hỗ trợ chụp ngấm thuốc",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:149",
+   "quote": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D",
+   "noi_dung": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm/ chức năng tái tạo và xử lý ảnh 3D",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:151",
+   "quote": "Chức năng tái tạo định dạng ảnh đa mặt phẳng",
+   "noi_dung": "Chức năng tái tạo định dạng ảnh đa mặt phẳng: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng tái tạo định dạng ảnh đa mặt phẳng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng tái tạo định dạng ảnh đa mặt phẳng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:152",
+   "quote": "Hiển thị hướng chiếu cường độ tối đa (MIP)",
+   "noi_dung": "Hiển thị hướng chiếu cường độ tối đa (MIP): có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị hướng chiếu cường độ tối đa (MIP)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Hiển thị hướng chiếu cường độ tối đa (MIP)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:153",
+   "quote": "Hiển thị hướng chiếu cường độ tối thiểu (MinIP)",
+   "noi_dung": "Hiển thị hướng chiếu cường độ tối thiểu (MinIP): có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị hướng chiếu cường độ tối thiểu (MinIP)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Hiển thị hướng chiếu cường độ tối thiểu (MinIP)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:154",
+   "quote": "Phần mềm biểu diễn thể tích theo hình chiếu (3D Volume Rendering)",
+   "noi_dung": "Phần mềm biểu diễn thể tích theo hình chiếu (3D Volume Rendering): có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm biểu diễn thể tích theo hình chiếu (3D Volume Rendering)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phần mềm biểu diễn thể tích theo hình chiếu (3D Volume Rendering)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:155",
+   "quote": "So ảnh giữa các hình ảnh khác nhau",
+   "noi_dung": "So ảnh giữa các hình ảnh khác nhau: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "So ảnh giữa các hình ảnh khác nhau",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "So ảnh giữa các hình ảnh khác nhau",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:157",
+   "quote": "Thay đổi giá trị cửa sổ, phóng to/ nhỏ, trượt ảnh, xoay ảnh",
+   "noi_dung": "Thay đổi giá trị cửa sổ, phóng to/ nhỏ, trượt ảnh, xoay ảnh: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thay đổi giá trị cửa sổ, phóng to/ nhỏ, trượt ảnh, xoay ảnh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Thay đổi giá trị cửa sổ, phóng to/ nhỏ, trượt ảnh, xoay ảnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:158",
+   "quote": "Lưu giá trị cửa sổ đặt trước",
+   "noi_dung": "Lưu giá trị cửa sổ đặt trước: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lưu giá trị cửa sổ đặt trước",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Lưu giá trị cửa sổ đặt trước",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:160",
+   "quote": "Chức năng phân tích mạch máu",
+   "noi_dung": "Chức năng phân tích mạch máu: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng phân tích mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng phân tích mạch máu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:161",
+   "quote": "Phân tích cấu trúc và bệnh lý mạch máu, hỗ trợ xác định hướng điều trị",
+   "noi_dung": "Phân tích cấu trúc và bệnh lý mạch máu, hỗ trợ xác định hướng điều trị: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phân tích cấu trúc và bệnh lý mạch máu, hỗ trợ xác định hướng điều trị",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phân tích cấu trúc và bệnh lý mạch máu, hỗ trợ xác định hướng điều trị",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:162",
+   "quote": "Chức năng xóa xương",
+   "noi_dung": "Chức năng xóa xương: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng xóa xương",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng xóa xương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:163",
+   "quote": "Phân đoạn cấu trúc xương và canxi cho các ca chụp mạch máu",
+   "noi_dung": "Phân đoạn cấu trúc xương và canxi cho các ca chụp mạch máu: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phân đoạn cấu trúc xương và canxi cho các ca chụp mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Phân đoạn cấu trúc xương và canxi cho các ca chụp mạch máu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:164",
+   "quote": "Chức năng xóa nền thần kinh sọ não",
+   "noi_dung": "Chức năng xóa nền thần kinh sọ não: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng xóa nền thần kinh sọ não",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng xóa nền thần kinh sọ não",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:165",
+   "quote": "Cho phép xóa nền hình ảnh thu được từ 2 ảnh có và không có thuốc cản quang",
+   "noi_dung": "Cho phép xóa nền hình ảnh thu được từ 2 ảnh có và không có thuốc cản quang: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cho phép xóa nền hình ảnh thu được từ 2 ảnh có và không có thuốc cản quang",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Cho phép xóa nền hình ảnh thu được từ 2 ảnh có và không có thuốc cản quang",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:166",
+   "quote": "Chức năng chụp nha khoa",
+   "noi_dung": "Chức năng chụp nha khoa: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng chụp nha khoa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng chụp nha khoa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:167",
+   "quote": "Cung cấp thông tin chi tiết về răng và các cấu trúc xương xung quanh",
+   "noi_dung": "Cung cấp thông tin chi tiết về răng và các cấu trúc xương xung quanh: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cung cấp thông tin chi tiết về răng và các cấu trúc xương xung quanh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Cung cấp thông tin chi tiết về răng và các cấu trúc xương xung quanh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:168",
+   "quote": "Chức năng nội soi ảo",
+   "noi_dung": "Chức năng nội soi ảo: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng nội soi ảo",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng nội soi ảo",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:169",
+   "quote": "Quan sát cấu trúc giải phẫu bên trong lòng đường khí, xoang hoặc mạch máu",
+   "noi_dung": "Quan sát cấu trúc giải phẫu bên trong lòng đường khí, xoang hoặc mạch máu: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Quan sát cấu trúc giải phẫu bên trong lòng đường khí, xoang hoặc mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Quan sát cấu trúc giải phẫu bên trong lòng đường khí, xoang hoặc mạch máu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:170",
+   "quote": "Chức năng phân tích hai mức năng lượng",
+   "noi_dung": "Chức năng phân tích hai mức năng lượng: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng phân tích hai mức năng lượng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng phân tích hai mức năng lượng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:172",
+   "quote": "Bơm tiêm cản quang 1 nòng",
+   "noi_dung": "Bơm tiêm cản quang: 1 nòng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bơm tiêm cản quang",
+     "toan_tu": "=",
+     "gia_tri": "1 nòng",
+     "don_vi": null,
+     "quote": "Bơm tiêm cản quang 1 nòng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:173",
+   "quote": "Tốc độ tiêm: Từ 0,1 đến 10,0 ml/giây",
+   "noi_dung": "Tốc độ tiêm: 0,1 đến 10,0 ml/giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ tiêm",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0,1 đến 10,0",
+     "don_vi": "ml/giây",
+     "quote": "Tốc độ tiêm: Từ 0,1 đến 10,0 ml/giây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:174",
+   "quote": "Giới hạn áp suất: từ ≤ 50 đến ≥ 300 psi",
+   "noi_dung": "Giới hạn áp suất: ≤ 50 đến ≥ 300 psi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Giới hạn áp suất",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 50 đến ≥ 300",
+     "don_vi": "psi",
+     "quote": "Giới hạn áp suất: từ ≤ 50 đến ≥ 300 psi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:175",
+   "quote": "Dung tích tiêm: Từ 1 ml đến hết dung tích xilanh 200ml",
+   "noi_dung": "Dung tích tiêm: 1 ml đến hết dung tích xilanh 200ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dung tích tiêm",
+     "toan_tu": "bao_phu",
+     "gia_tri": "1 ml đến hết dung tích xilanh 200ml",
+     "don_vi": null,
+     "quote": "Dung tích tiêm: Từ 1 ml đến hết dung tích xilanh 200ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:178",
+   "quote": "Thời gian bảo hành ≥ 12 tháng kể từ khi nghiệm thu thiết bị đưa vào sử dụng (điều kiện bảo hành bao gồm thay bóng chụp; không có điều kiện hạn chế số ca chụp, thời gian phát tia hoặc thời gian sử dụng)",
+   "noi_dung": "Bảo hành (gồm thay bóng, không giới hạn ca chụp): 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bảo hành (gồm thay bóng, không giới hạn ca chụp)",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành ≥ 12 tháng kể từ khi nghiệm thu thiết bị đưa vào sử dụng (điều kiện bảo hành bao gồm thay bóng chụp; không có điều kiện hạn chế số ca chụp, thời gian phát tia hoặc thời gian sử dụng)",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:179",
+   "quote": "Có cam kết thực hiện bảo trì định kỳ trong thời gian bảo hành theo quy định của nhà sản xuất",
+   "noi_dung": "Cam kết bảo trì định kỳ trong bảo hành: có",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cam kết bảo trì định kỳ trong bảo hành",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có cam kết thực hiện bảo trì định kỳ trong thời gian bảo hành theo quy định của nhà sản xuất",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:180",
+   "quote": "Có cam kết chịu trách nhiệm lắp đặt, chạy thử, bàn giao và hướng dẫn vận hành cho người sử dụng, hướng dẫn việc bảo quản và sửa chữa cho nhân viên kỹ thuật tại nơi sử dụng",
+   "noi_dung": "Cam kết lắp đặt, chạy thử, bàn giao, hướng dẫn: có",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cam kết lắp đặt, chạy thử, bàn giao, hướng dẫn",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có cam kết chịu trách nhiệm lắp đặt, chạy thử, bàn giao và hướng dẫn vận hành cho người sử dụng, hướng dẫn việc bảo quản và sửa chữa cho nhân viên kỹ thuật tại nơi sử dụng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:181",
+   "quote": "Có cam kết hỗ trợ kết nối thiết bị và hệ thống thông tin y tế bệnh viện miễn phí",
+   "noi_dung": "Cam kết hỗ trợ kết nối HIS miễn phí: có",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cam kết hỗ trợ kết nối HIS miễn phí",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có cam kết hỗ trợ kết nối thiết bị và hệ thống thông tin y tế bệnh viện miễn phí",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:182",
+   "quote": "Có cam kết bảo trì sau bảo hành và cung cấp các phụ tùng thay thế trong thời gian ít nhất là 8 năm kể từ ngày bàn giao",
+   "noi_dung": "Bảo trì sau bảo hành, cung cấp phụ tùng: 8 năm",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bảo trì sau bảo hành, cung cấp phụ tùng",
+     "toan_tu": ">=",
+     "gia_tri": "8",
+     "don_vi": "năm",
+     "quote": "Có cam kết bảo trì sau bảo hành và cung cấp các phụ tùng thay thế trong thời gian ít nhất là 8 năm kể từ ngày bàn giao",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:183",
+   "quote": "Có bản chào giá bảo trì và các phụ tùng thay thế theo giá Việt Nam đồng",
+   "noi_dung": "Bản chào giá bảo trì và phụ tùng bằng VND: có",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bản chào giá bảo trì và phụ tùng bằng VND",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có bản chào giá bảo trì và các phụ tùng thay thế theo giá Việt Nam đồng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:184",
+   "quote": "Có giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất hoặc của đại lý phân phối hoặc giấy chứng nhận quan hệ đối tác hoặc giấy cam kết hỗ trợ kỹ thuật, bảo hành của nhà sản xuất hoặc của đại lý phân phối hoặc tài liệu khác có giá trị tương đương",
+   "noi_dung": "Giấy phép bán hàng/ủy quyền của nhà sản xuất hoặc tương đương: có",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp cắt lớp vi tính (CT Scanner)",
+   "phan_lo": "PP2600471418",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Giấy phép bán hàng/ủy quyền của nhà sản xuất hoặc tương đương",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất hoặc của đại lý phân phối hoặc giấy chứng nhận quan hệ đối tác hoặc giấy cam kết hỗ trợ kỹ thuật, bảo hành của nhà sản xuất hoặc của đại lý phân phối hoặc tài liệu khác có giá trị tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:189",
+   "quote": "Thiết bị mới 100%",
+   "noi_dung": "Tình trạng: mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%",
+     "don_vi": null,
+     "quote": "Thiết bị mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:190",
+   "quote": "Năm sản xuất: 2026 trở về sau",
+   "noi_dung": "Năm sản xuất: 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:191",
+   "quote": "Tiêu chuẩn chất lượng: ISO 9001, ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng: ISO 9001, ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001, ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Tiêu chuẩn chất lượng: ISO 9001, ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:194",
+   "quote": "Máy chính : 1 máy",
+   "noi_dung": "Máy chính: 1 máy",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "máy",
+     "quote": "Máy chính : 1 máy",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:195",
+   "quote": "Hướng dẫn sử dụng anh, việt : 01 bộ",
+   "noi_dung": "HDSD Anh, Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "HDSD Anh, Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Hướng dẫn sử dụng anh, việt : 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:198",
+   "quote": "Số nồi sắc: ≥ 2 nồi",
+   "noi_dung": "Số nồi sắc: 2 nồi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số nồi sắc",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "nồi",
+     "quote": "Số nồi sắc: ≥ 2 nồi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:199",
+   "quote": "Là loại máy sắc thuốc kết hợp đóng gói nhỏ gọn và tiết kiệm không gian",
+   "noi_dung": "Máy sắc kết hợp đóng gói nhỏ gọn: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy sắc kết hợp đóng gói nhỏ gọn",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Là loại máy sắc thuốc kết hợp đóng gói nhỏ gọn và tiết kiệm không gian",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:200",
+   "quote": "Dung lượng bao gói lớn nhất (ml): ≤ 50 đến ≥250",
+   "noi_dung": "Dung lượng bao gói lớn nhất: ≤ 50 đến ≥250 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dung lượng bao gói lớn nhất",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 50 đến ≥250",
+     "don_vi": "ml",
+     "quote": "Dung lượng bao gói lớn nhất (ml): ≤ 50 đến ≥250",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:201",
+   "quote": "Dung lượng nồi sắc (ml): ≥ 20.000 x 2",
+   "noi_dung": "Dung lượng nồi sắc: 20.000 x 2 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dung lượng nồi sắc",
+     "toan_tu": ">=",
+     "gia_tri": "20.000 x 2",
+     "don_vi": "ml",
+     "quote": "Dung lượng nồi sắc (ml): ≥ 20.000 x 2",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:202",
+   "quote": "Số lượng sắc (thang/lần): từ ≤ 16 đến ≥ 24",
+   "noi_dung": "Số lượng sắc: ≤ 16 đến ≥ 24 thang/lần",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số lượng sắc",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 16 đến ≥ 24",
+     "don_vi": "thang/lần",
+     "quote": "Số lượng sắc (thang/lần): từ ≤ 16 đến ≥ 24",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:203",
+   "quote": "Điện áp (V): 220V",
+   "noi_dung": "Điện áp: 220 V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp",
+     "toan_tu": "=",
+     "gia_tri": "220",
+     "don_vi": "V",
+     "quote": "Điện áp (V): 220V",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:204",
+   "quote": "Công suất nồi sắc (W): ≥ 3600",
+   "noi_dung": "Công suất nồi sắc: 3600 W",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất nồi sắc",
+     "toan_tu": ">=",
+     "gia_tri": "3600",
+     "don_vi": "W",
+     "quote": "Công suất nồi sắc (W): ≥ 3600",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:205",
+   "quote": "Tự động chuyển đổi giữa lửa to và nhỏ",
+   "noi_dung": "Tự động chuyển lửa to/nhỏ: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tự động chuyển lửa to/nhỏ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Tự động chuyển đổi giữa lửa to và nhỏ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:206",
+   "quote": "Nồi sắc chất liệu thủy tinh, quá trình sắc thuốc dễ dàng quan sát",
+   "noi_dung": "Chất liệu nồi sắc: thủy tinh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu nồi sắc",
+     "toan_tu": "=",
+     "gia_tri": "thủy tinh",
+     "don_vi": null,
+     "quote": "Nồi sắc chất liệu thủy tinh, quá trình sắc thuốc dễ dàng quan sát",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:209",
+   "quote": "Bảo hành ≥12 tháng kể từ ngày ký biên bản bàn giao, nghiệm thu",
+   "noi_dung": "Bảo hành: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy sắc thuốc đóng túi tự động",
+   "phan_lo": "PP2600471419",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Bảo hành ≥12 tháng kể từ ngày ký biên bản bàn giao, nghiệm thu",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:214",
+   "quote": "Hàng mới 100%, sản xuất năm 2026 trở về sau.",
+   "noi_dung": "Tình trạng, năm sản xuất: mới 100%, sản xuất từ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng, năm sản xuất",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, sản xuất từ 2026",
+     "don_vi": null,
+     "quote": "Hàng mới 100%, sản xuất năm 2026 trở về sau.",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:215",
+   "quote": "Máy chính đạt chứng chỉ chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "Chứng chỉ máy chính: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chứng chỉ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Máy chính đạt chứng chỉ chất lượng ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:216",
+   "quote": "Nguồn điện: AC 100~240V, 50Hz phù hợp điện áp tại Việt Nam.",
+   "noi_dung": "Nguồn điện: AC 100~240V, 50Hz",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn điện",
+     "toan_tu": "=",
+     "gia_tri": "AC 100~240V, 50Hz",
+     "don_vi": null,
+     "quote": "Nguồn điện: AC 100~240V, 50Hz phù hợp điện áp tại Việt Nam.",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:219",
+   "quote": "Camera: 01 cái",
+   "noi_dung": "Camera: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Camera",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Camera: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:220",
+   "quote": "Nguồn sáng: 01 cái",
+   "noi_dung": "Nguồn sáng: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn sáng",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Nguồn sáng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:221",
+   "quote": "Màn hình: 01 cái",
+   "noi_dung": "Màn hình: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Màn hình",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Màn hình: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:222",
+   "quote": "Optic 0° người lớn: 01 cái",
+   "noi_dung": "Optic 0° người lớn: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Optic 0° người lớn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Optic 0° người lớn: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:223",
+   "quote": "Optic 70° soi họng: 01 cái",
+   "noi_dung": "Optic 70° soi họng: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Optic 70° soi họng",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Optic 70° soi họng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:224",
+   "quote": "Dây dẫn sáng: 01 cái",
+   "noi_dung": "Dây dẫn sáng: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây dẫn sáng",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Dây dẫn sáng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:225",
+   "quote": "Xe đẩy hệ thống: 01 cái",
+   "noi_dung": "Xe đẩy hệ thống: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy hệ thống",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Xe đẩy hệ thống: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:226",
+   "quote": "Ghế khám điện tử: 01 cái",
+   "noi_dung": "Ghế khám điện tử: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám điện tử",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Ghế khám điện tử: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:227",
+   "quote": "Hướng dẫn sử dụng: 01 bộ",
+   "noi_dung": "Hướng dẫn sử dụng: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hướng dẫn sử dụng",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Hướng dẫn sử dụng: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:231",
+   "quote": "Độ phân giải đầu ra: ≥ 1920 x 1080, ≥ 60 khung hình",
+   "noi_dung": "Camera: độ phân giải đầu ra: 1920 x 1080, 60 khung hình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Camera: độ phân giải đầu ra",
+     "toan_tu": ">=",
+     "gia_tri": "1920 x 1080, 60 khung hình",
+     "don_vi": null,
+     "quote": "Độ phân giải đầu ra: ≥ 1920 x 1080, ≥ 60 khung hình",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:232",
+   "quote": "Có chức năng chụp và chia 1/2/4 hình, dừng hình chụp bằng bàn đạp chân",
+   "noi_dung": "Chụp, chia 1/2/4 hình, dừng hình bằng bàn đạp: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chụp, chia 1/2/4 hình, dừng hình bằng bàn đạp",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng chụp và chia 1/2/4 hình, dừng hình chụp bằng bàn đạp chân",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:233",
+   "quote": "Có khả năng cân bằng lại màu tự động",
+   "noi_dung": "Cân bằng màu tự động: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cân bằng màu tự động",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có khả năng cân bằng lại màu tự động",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:234",
+   "quote": "Tỷ lệ màn hình: 16:9",
+   "noi_dung": "Tỷ lệ màn hình: 16:9",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tỷ lệ màn hình",
+     "toan_tu": "=",
+     "gia_tri": "16:9",
+     "don_vi": null,
+     "quote": "Tỷ lệ màn hình: 16:9",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:236",
+   "quote": "Nguồn sáng LED, có thấu kính tụ sáng, hỗ trợ quan sát mạch máu dưới niêm mạc",
+   "noi_dung": "Nguồn sáng LED có thấu kính tụ sáng, hỗ trợ quan sát mạch máu: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn sáng LED có thấu kính tụ sáng, hỗ trợ quan sát mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Nguồn sáng LED, có thấu kính tụ sáng, hỗ trợ quan sát mạch máu dưới niêm mạc",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:237",
+   "quote": "Công suất ≥ 100W",
+   "noi_dung": "Công suất nguồn sáng: 100 W",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất nguồn sáng",
+     "toan_tu": ">=",
+     "gia_tri": "100",
+     "don_vi": "W",
+     "quote": "Công suất ≥ 100W",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:238",
+   "quote": "Nhiệt độ màu ≥ 6500K",
+   "noi_dung": "Nhiệt độ màu: 6500 K",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ màu",
+     "toan_tu": ">=",
+     "gia_tri": "6500",
+     "don_vi": "K",
+     "quote": "Nhiệt độ màu ≥ 6500K",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:239",
+   "quote": "Tuổi thọ bóng ≥ 50,000 giờ",
+   "noi_dung": "Tuổi thọ bóng: 50,000 giờ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tuổi thọ bóng",
+     "toan_tu": ">=",
+     "gia_tri": "50,000",
+     "don_vi": "giờ",
+     "quote": "Tuổi thọ bóng ≥ 50,000 giờ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:240",
+   "quote": "Có chức năng cân bằng trắng",
+   "noi_dung": "Cân bằng trắng: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cân bằng trắng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng cân bằng trắng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:241",
+   "quote": "Có chức năng hiển thị cường độ sáng",
+   "noi_dung": "Hiển thị cường độ sáng: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị cường độ sáng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng hiển thị cường độ sáng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:242",
+   "quote": "Có chức năng điều chỉnh cường độ sáng",
+   "noi_dung": "Điều chỉnh cường độ sáng: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh cường độ sáng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng điều chỉnh cường độ sáng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:243",
+   "quote": "Chuẩn đầu cắm sáng: Storz /Wolf hoặc tương đương",
+   "noi_dung": "Chuẩn đầu cắm sáng: Storz /Wolf hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chuẩn đầu cắm sáng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Storz /Wolf hoặc tương đương",
+     "don_vi": null,
+     "quote": "Chuẩn đầu cắm sáng: Storz /Wolf hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:245",
+   "quote": "Kích thước: ≥ 27 inch",
+   "noi_dung": "Màn hình: kích thước: 27 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Màn hình: kích thước",
+     "toan_tu": ">=",
+     "gia_tri": "27",
+     "don_vi": "inch",
+     "quote": "Kích thước: ≥ 27 inch",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:246",
+   "quote": "Độ phân giải full HD: ≥ 1920x1080",
+   "noi_dung": "Màn hình: độ phân giải: 1920x1080",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Màn hình: độ phân giải",
+     "toan_tu": ">=",
+     "gia_tri": "1920x1080",
+     "don_vi": null,
+     "quote": "Độ phân giải full HD: ≥ 1920x1080",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:247",
+   "quote": "Độ sáng ≥ 350 cd/m2",
+   "noi_dung": "Màn hình: độ sáng: 350 cd/m2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Màn hình: độ sáng",
+     "toan_tu": ">=",
+     "gia_tri": "350",
+     "don_vi": "cd/m2",
+     "quote": "Độ sáng ≥ 350 cd/m2",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:248",
+   "quote": "Có cổng HDMI",
+   "noi_dung": "Cổng HDMI: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cổng HDMI",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có cổng HDMI",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:250",
+   "quote": "Ống nội soi 70°, Kích thước: Ø4mm, dài ≥ 175mm",
+   "noi_dung": "Ống nội soi 70°: Ø4mm, dài ≥ 175mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống nội soi 70°",
+     "toan_tu": "=",
+     "gia_tri": "Ø4mm, dài ≥ 175mm",
+     "don_vi": null,
+     "quote": "Ống nội soi 70°, Kích thước: Ø4mm, dài ≥ 175mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:251",
+   "quote": "Ống nội soi 0°, Kích thước: Ø3mm, dài ≥ 110mm",
+   "noi_dung": "Ống nội soi 0°: Ø3mm, dài ≥ 110mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống nội soi 0°",
+     "toan_tu": "=",
+     "gia_tri": "Ø3mm, dài ≥ 110mm",
+     "don_vi": null,
+     "quote": "Ống nội soi 0°, Kích thước: Ø3mm, dài ≥ 110mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:253",
+   "quote": "Chất liệu: Nhôm hoặc hợp kim sơn tĩnh điện hoặc tốt hơn",
+   "noi_dung": "Xe đẩy: chất liệu: Nhôm hoặc hợp kim sơn tĩnh điện hoặc tốt hơn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy: chất liệu",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Nhôm hoặc hợp kim sơn tĩnh điện hoặc tốt hơn",
+     "don_vi": null,
+     "quote": "Chất liệu: Nhôm hoặc hợp kim sơn tĩnh điện hoặc tốt hơn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:254",
+   "quote": "Có ≥ 3 giá đỡ để máy/dụng cụ",
+   "noi_dung": "Xe đẩy: giá đỡ: 3",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy: giá đỡ",
+     "toan_tu": ">=",
+     "gia_tri": "3",
+     "don_vi": null,
+     "quote": "Có ≥ 3 giá đỡ để máy/dụng cụ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:255",
+   "quote": "Có ≥ 1 giá treo camera và optic",
+   "noi_dung": "Xe đẩy: giá treo camera và optic: 1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy: giá treo camera và optic",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "Có ≥ 1 giá treo camera và optic",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:256",
+   "quote": "Có ≥ 1 ngăn kéo để đồ",
+   "noi_dung": "Xe đẩy: ngăn kéo: 1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy: ngăn kéo",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "Có ≥ 1 ngăn kéo để đồ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:257",
+   "quote": "Có 4 bánh xe có khóa, đường kính ≥ 100mm",
+   "noi_dung": "Xe đẩy: bánh xe có khóa: 4 bánh, đường kính 100mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy: bánh xe có khóa",
+     "toan_tu": ">=",
+     "gia_tri": "4 bánh, đường kính 100mm",
+     "don_vi": null,
+     "quote": "Có 4 bánh xe có khóa, đường kính ≥ 100mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:258",
+   "quote": "Có ≥ 3 ổ cấp điện, có công tắc",
+   "noi_dung": "Xe đẩy: ổ cấp điện có công tắc: 3",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy: ổ cấp điện có công tắc",
+     "toan_tu": ">=",
+     "gia_tri": "3",
+     "don_vi": null,
+     "quote": "Có ≥ 3 ổ cấp điện, có công tắc",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:260",
+   "quote": "Nguồn điện phù hợp điện áp tại Việt Nam",
+   "noi_dung": "Ghế khám: nguồn điện: phù hợp điện áp Việt Nam",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: nguồn điện",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Nguồn điện phù hợp điện áp tại Việt Nam",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:261",
+   "quote": "Công suất tiêu thụ ≥ 360W",
+   "noi_dung": "Ghế khám: công suất tiêu thụ: 360 W",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: công suất tiêu thụ",
+     "toan_tu": ">=",
+     "gia_tri": "360",
+     "don_vi": "W",
+     "quote": "Công suất tiêu thụ ≥ 360W",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:262",
+   "quote": "Tải trọng ≥ 350kg",
+   "noi_dung": "Ghế khám: tải trọng: 350 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: tải trọng",
+     "toan_tu": ">=",
+     "gia_tri": "350",
+     "don_vi": "kg",
+     "quote": "Tải trọng ≥ 350kg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:263",
+   "quote": "Tốc lên xuống tối đa ≥ 18mm/s",
+   "noi_dung": "Ghế khám: tốc độ lên xuống tối đa: 18 mm/s",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: tốc độ lên xuống tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "18",
+     "don_vi": "mm/s",
+     "quote": "Tốc lên xuống tối đa ≥ 18mm/s",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:264",
+   "quote": "Phần ngồi ≥ (430x450)mm",
+   "noi_dung": "Ghế khám: phần ngồi: 430x450 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: phần ngồi",
+     "toan_tu": ">=",
+     "gia_tri": "430x450",
+     "don_vi": "mm",
+     "quote": "Phần ngồi ≥ (430x450)mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:265",
+   "quote": "Tựa lưng ≥ (430x540)mm",
+   "noi_dung": "Ghế khám: tựa lưng: 430x540 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: tựa lưng",
+     "toan_tu": ">=",
+     "gia_tri": "430x540",
+     "don_vi": "mm",
+     "quote": "Tựa lưng ≥ (430x540)mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:266",
+   "quote": "Kích thước tổng thể ngả ≥ (1750x450)mm",
+   "noi_dung": "Ghế khám: kích thước tổng thể ngả: 1750x450 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: kích thước tổng thể ngả",
+     "toan_tu": ">=",
+     "gia_tri": "1750x450",
+     "don_vi": "mm",
+     "quote": "Kích thước tổng thể ngả ≥ (1750x450)mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:267",
+   "quote": "Góc ngả gập từ ≤ 85° đến ≥ 180°",
+   "noi_dung": "Ghế khám: góc ngả gập: ≤ 85° đến ≥ 180°",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: góc ngả gập",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 85° đến ≥ 180°",
+     "don_vi": null,
+     "quote": "Góc ngả gập từ ≤ 85° đến ≥ 180°",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:268",
+   "quote": "Khoảng chuyển động ≥ 220mm.",
+   "noi_dung": "Ghế khám: khoảng chuyển động: 220 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: khoảng chuyển động",
+     "toan_tu": ">=",
+     "gia_tri": "220",
+     "don_vi": "mm",
+     "quote": "Khoảng chuyển động ≥ 220mm.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:269",
+   "quote": "Vị trí ngồi thấp nhất ≤ 520mm ±5mm",
+   "noi_dung": "Ghế khám: vị trí ngồi thấp nhất: 520 ±5 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: vị trí ngồi thấp nhất",
+     "toan_tu": "<=",
+     "gia_tri": "520 ±5",
+     "don_vi": "mm",
+     "quote": "Vị trí ngồi thấp nhất ≤ 520mm ±5mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:270",
+   "quote": "Vị trí ngồi cao nhất ≥ 740mm ±5mm",
+   "noi_dung": "Ghế khám: vị trí ngồi cao nhất: 740 ±5 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: vị trí ngồi cao nhất",
+     "toan_tu": ">=",
+     "gia_tri": "740 ±5",
+     "don_vi": "mm",
+     "quote": "Vị trí ngồi cao nhất ≥ 740mm ±5mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:271",
+   "quote": "Góc xoay ghế: 360 độ",
+   "noi_dung": "Ghế khám: góc xoay: 360 độ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ghế khám: góc xoay",
+     "toan_tu": "=",
+     "gia_tri": "360 độ",
+     "don_vi": null,
+     "quote": "Góc xoay ghế: 360 độ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:272",
+   "quote": "Đế chân mặt cao su có thể gấp gọn 90°",
+   "noi_dung": "Đế chân cao su gấp gọn 90°: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đế chân cao su gấp gọn 90°",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Đế chân mặt cao su có thể gấp gọn 90°",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:273",
+   "quote": "Điều khiển điện tử có các chức năng tối thiểu gồm: Lên-xuống-ngả-gập-Reset về vị trí ban đầu.",
+   "noi_dung": "Điều khiển điện tử: Lên-xuống-ngả-gập-Reset",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều khiển điện tử",
+     "toan_tu": "bao_phu",
+     "gia_tri": "Lên-xuống-ngả-gập-Reset",
+     "don_vi": null,
+     "quote": "Điều khiển điện tử có các chức năng tối thiểu gồm: Lên-xuống-ngả-gập-Reset về vị trí ban đầu.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:274",
+   "quote": "Điều khiển cơ học có các chức năng tối thiểu gồm: Tựa đầu, để tay, xoay đế, để chân",
+   "noi_dung": "Điều khiển cơ học: Tựa đầu, để tay, xoay đế, để chân",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều khiển cơ học",
+     "toan_tu": "bao_phu",
+     "gia_tri": "Tựa đầu, để tay, xoay đế, để chân",
+     "don_vi": null,
+     "quote": "Điều khiển cơ học có các chức năng tối thiểu gồm: Tựa đầu, để tay, xoay đế, để chân",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:275",
+   "quote": "Đường kính chân đế ≥ ф 580mm",
+   "noi_dung": "Đường kính chân đế: 580 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đường kính chân đế",
+     "toan_tu": ">=",
+     "gia_tri": "580",
+     "don_vi": "mm",
+     "quote": "Đường kính chân đế ≥ ф 580mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:276",
+   "quote": "Chất liệu bọc da PU hoặc tương đương",
+   "noi_dung": "Chất liệu bọc: da PU hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu bọc",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "da PU hoặc tương đương",
+     "don_vi": null,
+     "quote": "Chất liệu bọc da PU hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:278",
+   "quote": "Bảo hành ≥12 tháng kể từ ngày ký biên bản bàn giao, nghiệm thu",
+   "noi_dung": "Bảo hành: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống nội soi tai mũi họng",
+   "phan_lo": "PP2600471417",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Bảo hành ≥12 tháng kể từ ngày ký biên bản bàn giao, nghiệm thu",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:45",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Đạt chứng nhận FDA (Mỹ) hoặc MHLW/PMDA (Nhật Bản) hoặc tương đương (đối với máy chính)",
+   "giai_thich": "Yêu cầu chứng nhận FDA hoặc MHLW/PMDA cho máy CT, gắn với thị trường Mỹ/Nhật; có cụm 'hoặc tương đương' nhưng chưa nêu tiêu chí tương đương (CE có được chấp nhận không).",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ chứng nhận CE (MDR) có được coi là tương đương không."
+  },
+  {
+   "block_id": "CV:42",
+   "loai_co": "khac",
+   "quote": "Thiết bị sản xuất năm 2026 trở về sau.",
+   "giai_thich": "Yêu cầu năm sản xuất 2026 trở về sau (cả 3 phần), trong khi thời điểm mời thầu là quý IV/2026; hàng tồn kho sản xuất 2025 bị loại.",
+   "de_xuat_lam_ro": "Kiểm tra năm sản xuất của hàng chào trước khi nộp."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:36",
+  "CV:37",
+  "CV:38",
+  "CV:39",
+  "CV:40",
+  "CV:41",
+  "CV:47",
+  "CV:50",
+  "CV:51",
+  "CV:58",
+  "CV:59",
+  "CV:76",
+  "CV:77",
+  "CV:87",
+  "CV:88",
+  "CV:89",
+  "CV:96",
+  "CV:98",
+  "CV:101",
+  "CV:105",
+  "CV:111",
+  "CV:116",
+  "CV:120",
+  "CV:131",
+  "CV:132",
+  "CV:137",
+  "CV:150",
+  "CV:156",
+  "CV:159",
+  "CV:171",
+  "CV:176",
+  "CV:177",
+  "CV:185",
+  "CV:186",
+  "CV:187",
+  "CV:188",
+  "CV:192",
+  "CV:193",
+  "CV:196",
+  "CV:197",
+  "CV:207",
+  "CV:208",
+  "CV:210",
+  "CV:211",
+  "CV:212",
+  "CV:213",
+  "CV:217",
+  "CV:218",
+  "CV:228",
+  "CV:229",
+  "CV:230",
+  "CV:235",
+  "CV:244",
+  "CV:249",
+  "CV:252",
+  "CV:259",
+  "CV:277"
+ ]
+}

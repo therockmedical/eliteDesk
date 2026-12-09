@@ -1,0 +1,5561 @@
+{
+ "ma_tbmt": "IB2600607612",
+ "lo": "04_chuong_v_yeu_cau_chung__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "CV:1.1",
+  "CV:1.2",
+  "CV:1.3",
+  "CV:1.4",
+  "CV:1.5",
+  "CV:1.6",
+  "CV:1.7",
+  "CV:1.8",
+  "CV:1.9",
+  "CV:1.10",
+  "CV:1.11",
+  "CV:1.12",
+  "CV:1.13",
+  "CV:1.14",
+  "CV:1.15",
+  "CV:1.16",
+  "CV:1.17",
+  "CV:1.18",
+  "CV:1.19",
+  "CV:1.20",
+  "CV:1.21",
+  "CV:1.22",
+  "CV:1.23",
+  "CV:1.24",
+  "CV:1.25",
+  "CV:1.26",
+  "CV:2.1",
+  "CV:2.2",
+  "CV:2.3",
+  "CV:2.4",
+  "CV:2.5",
+  "CV:2.6",
+  "CV:2.7",
+  "CV:2.8",
+  "CV:2.9",
+  "CV:2.10",
+  "CV:2.11",
+  "CV:2.12",
+  "CV:2.13",
+  "CV:2.14",
+  "CV:2.15",
+  "CV:2.16",
+  "CV:2.17",
+  "CV:2.18",
+  "CV:2.19",
+  "CV:2.20",
+  "CV:2.21",
+  "CV:2.22",
+  "CV:2.23",
+  "CV:2.24",
+  "CV:2.25",
+  "CV:2.26",
+  "CV:2.27",
+  "CV:2.28",
+  "CV:2.29",
+  "CV:2.30",
+  "CV:2.31",
+  "CV:3.1",
+  "CV:3.2",
+  "CV:3.3",
+  "CV:3.4",
+  "CV:3.5",
+  "CV:3.6",
+  "CV:3.7",
+  "CV:3.8",
+  "CV:3.9",
+  "CV:3.10",
+  "CV:3.11",
+  "CV:3.12",
+  "CV:3.13",
+  "CV:3.14",
+  "CV:3.15",
+  "CV:3.16",
+  "CV:3.17",
+  "CV:4.1",
+  "CV:4.2",
+  "CV:4.3",
+  "CV:4.4",
+  "CV:4.5",
+  "CV:4.6",
+  "CV:4.22",
+  "CV:4.25",
+  "CV:5.2",
+  "CV:5.3",
+  "CV:5.7",
+  "CV:6.1",
+  "CV:6.4",
+  "CV:6.8",
+  "CV:6.11",
+  "CV:6.13",
+  "CV:6.14",
+  "CV:6.15",
+  "CV:7.1",
+  "CV:7.2",
+  "CV:7.3",
+  "CV:7.4",
+  "CV:7.5",
+  "CV:7.15",
+  "CV:7.23",
+  "CV:7.27",
+  "CV:8.1",
+  "CV:8.9",
+  "CV:8.10",
+  "CV:8.11",
+  "CV:8.12",
+  "CV:8.13",
+  "CV:8.14",
+  "CV:8.15",
+  "CV:9.1",
+  "CV:9.8",
+  "CV:9.9",
+  "CV:9.10",
+  "CV:9.11",
+  "CV:9.12",
+  "CV:9.13",
+  "CV:9.14",
+  "CV:9.19",
+  "CV:10.1",
+  "CV:10.9",
+  "CV:10.11",
+  "CV:10.12",
+  "CV:10.13",
+  "CV:10.14",
+  "CV:10.15",
+  "CV:10.16",
+  "CV:10.17",
+  "CV:11.1",
+  "CV:11.3",
+  "CV:11.4",
+  "CV:11.5",
+  "CV:11.6",
+  "CV:11.7",
+  "CV:11.8",
+  "CV:11.9",
+  "CV:11.10",
+  "CV:12.1",
+  "CV:12.10",
+  "CV:12.15",
+  "CV:12.22",
+  "CV:12.23",
+  "CV:12.25",
+  "CV:12.26",
+  "CV:12.27",
+  "CV:12.28",
+  "CV:13.1",
+  "CV:13.2",
+  "CV:13.3",
+  "CV:13.15",
+  "CV:13.17",
+  "CV:13.18",
+  "CV:14.1",
+  "CV:14.2",
+  "CV:14.3",
+  "CV:14.4",
+  "CV:14.5",
+  "CV:14.6",
+  "CV:14.7",
+  "CV:14.8",
+  "CV:14.9",
+  "CV:14.10",
+  "CV:15.1",
+  "CV:15.2",
+  "CV:15.3",
+  "CV:15.5",
+  "CV:15.6",
+  "CV:15.7",
+  "CV:15.8",
+  "CV:15.9",
+  "CV:15.10",
+  "CV:15.13",
+  "CV:16.1",
+  "CV:16.16",
+  "CV:16.17",
+  "CV:16.18",
+  "CV:16.19",
+  "CV:16.20",
+  "CV:16.21",
+  "CV:16.23",
+  "CV:17.1",
+  "CV:17.8",
+  "CV:17.9",
+  "CV:17.20",
+  "CV:17.22",
+  "CV:17.34",
+  "CV:17.37",
+  "CV:18.1",
+  "CV:18.26",
+  "CV:18.28",
+  "CV:19.1",
+  "CV:19.2",
+  "CV:19.3",
+  "CV:19.4",
+  "CV:19.5",
+  "CV:19.6",
+  "CV:19.7",
+  "CV:19.8",
+  "CV:19.9",
+  "CV:20.1",
+  "CV:20.7",
+  "CV:20.8",
+  "CV:20.9",
+  "CV:20.10",
+  "CV:20.11",
+  "CV:20.12",
+  "CV:20.13",
+  "CV:20.22",
+  "CV:21.1",
+  "CV:21.2",
+  "CV:21.3",
+  "CV:21.4",
+  "CV:21.5",
+  "CV:21.6",
+  "CV:21.7",
+  "CV:21.19",
+  "CV:21.20",
+  "CV:21.21",
+  "CV:22.1",
+  "CV:22.2",
+  "CV:22.3",
+  "CV:22.4",
+  "CV:22.5",
+  "CV:22.6",
+  "CV:22.7",
+  "CV:22.8",
+  "CV:22.9",
+  "CV:22.10",
+  "CV:22.11",
+  "CV:22.12",
+  "CV:22.13",
+  "CV:22.14",
+  "CV:22.15",
+  "CV:22.16",
+  "CV:22.17",
+  "CV:22.18",
+  "CV:22.19",
+  "CV:22.20",
+  "CV:22.21",
+  "CV:22.22",
+  "CV:22.24",
+  "CV:23.1",
+  "CV:23.2",
+  "CV:23.3",
+  "CV:23.4",
+  "CV:23.5",
+  "CV:23.6",
+  "CV:23.7"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:1.15",
+   "quote": "Thời gian thực hiện hợp đồng: 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước.",
+   "noi_dung": "Thời gian thực hiện hợp đồng 30 ngày hoặc trước 31/12/2026",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.20",
+   "quote": "Nhà thầu phải chào rõ các thông tin về hàng hóa dự thầu, bao gồm: Ký mã hiệu/Nhãn mác hàng hóa, Hãng sản xuất, Xuất xứ.",
+   "noi_dung": "Chào rõ ký mã hiệu/nhãn mác, hãng sản xuất, xuất xứ hàng hóa",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.21",
+   "quote": "2. Nhà sản xuất đạt một trong các tiêu chuẩn sau: ISO 13485 ... hoặc tương đương.",
+   "noi_dung": "Nhà sản xuất đạt ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Chứng chỉ ISO 13485"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:1.23",
+   "quote": "Giấy chứng nhận lưu hành tự do (CFS) do cơ quan có thẩm quyền nước sản xuất hàng hóa cấp đối với hàng hóa nhập khẩu.",
+   "noi_dung": "Hàng nhập khẩu phải có CFS do cơ quan có thẩm quyền nước sản xuất cấp",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "CFS"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.23",
+   "quote": "Có hợp pháp hóa lãnh sự quán",
+   "noi_dung": "CFS phải hợp pháp hóa lãnh sự hoặc có chứng nhận Apostille",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "CFS hợp pháp hóa lãnh sự/Apostille"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:1.25",
+   "quote": "Nhà thầu tham dự thầu phải cung cấp giấy phép bán hàng của nhà sản xuất hoặc giấy chứng nhận quan hệ đối tác hoặc tài liệu khác có giá trị tương đương của các mặt hàng sau:",
+   "noi_dung": "Cung cấp giấy phép bán hàng của nhà sản xuất/chứng nhận đối tác cho các mặt hàng 1–7 và 11",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Giấy phép bán hàng của nhà sản xuất"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.8",
+   "quote": "Giấy phép bán hàng của nhà sản xuất phải được hợp pháp hóa lãnh sự quán",
+   "noi_dung": "Giấy phép bán hàng của nhà sản xuất phải hợp pháp hóa lãnh sự",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Giấy phép bán hàng hợp pháp hóa lãnh sự"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.8",
+   "quote": "Quy định thiết bị y tế tham dự thầu phải được cung cấp bởi một trong các tổ chức, cá nhân sau đây:",
+   "noi_dung": "TBYT dự thầu phải do chủ sở hữu số lưu hành, người được ủy quyền hoặc người đứng tên giấy phép nhập khẩu (và người được họ ủy quyền) cung cấp",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:2.17",
+   "quote": "Việc ủy quyền phải tuân thủ quy định của pháp luật về dân sự.",
+   "noi_dung": "Việc ủy quyền tuân thủ pháp luật dân sự",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:2.19",
+   "quote": "Nhà thầu phải có cam kết: Hàng hóa mới 100%, sản xuất năm 2025 trở về sau.",
+   "noi_dung": "Cam kết hàng hóa mới 100%, sản xuất từ năm 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.20",
+   "quote": "Hàng hóa phải có đầy đủ bao bì, còn nguyên đai nguyên kiện",
+   "noi_dung": "Hàng hóa đủ bao bì, nguyên đai nguyên kiện",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:2.21",
+   "quote": "Bản sao Chứng nhận đủ điều kiện sản xuất hoặc kinh doanh thiết bị y tế theo yêu cầu của Nghị định 98/2021/NĐ-CP ngày 08/11/2021.",
+   "noi_dung": "Bản sao chứng nhận đủ điều kiện sản xuất/kinh doanh TBYT theo NĐ 98/2021",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Công bố đủ điều kiện mua bán TBYT"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.22",
+   "quote": "7. Bảng phân loại thiết bị y tế",
+   "noi_dung": "Nộp bảng phân loại thiết bị y tế",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Bảng phân loại TBYT"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.23",
+   "quote": "Nhà thầu cung cấp số lưu hành thiết bị y tế",
+   "noi_dung": "Cung cấp số lưu hành TBYT (số công bố loại A, B; số đăng ký lưu hành loại C, D)",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Số công bố/giấy chứng nhận đăng ký lưu hành"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.26",
+   "quote": "Thiết bị y tế dự thầu phải đáp ứng điều kiện lưu hành đối với thiết bị y tế như quy định tại điểm a, khoản 1, Điều 22 Nghị định 98/2021/NĐ-CP",
+   "noi_dung": "TBYT đáp ứng điều kiện lưu hành điểm a khoản 1 Điều 22 NĐ 98/2021",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:2.27",
+   "quote": "Chủ sở hữu số lưu hành chịu trách nhiệm bảo đảm các giấy tờ sau luôn có hiệu lực trong thời gian số lưu hành còn giá trị: (nhà thầu có cam kết)",
+   "noi_dung": "Cam kết CFS, giấy ủy quyền, giấy xác nhận đủ điều kiện bảo hành, ISO 13485 luôn có hiệu lực trong thời gian số lưu hành còn giá trị",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:2.30",
+   "quote": "Các tài liệu đính kèm trong E-HSDT nếu là ngôn ngữ khác thì phải được đính kèm bản dịch Tiếng Việt",
+   "noi_dung": "Tài liệu tiếng nước ngoài phải kèm bản dịch tiếng Việt",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.2",
+   "quote": "Trường hợp cần thiết chủ đầu tư yêu cầu nhà thầu cung cấp bản gốc của các tài liệu nêu trên để đối chiếu làm căn cứ xét thầu.",
+   "noi_dung": "Cung cấp bản gốc tài liệu để đối chiếu khi chủ đầu tư yêu cầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:3.4",
+   "quote": "Có bảng kê khai giá đối với các mặt hàng phải áp dụng kê khai gia theo Thông tư 29/2024/TT-BYT",
+   "noi_dung": "Có bảng kê khai giá đối với mặt hàng phải kê khai giá theo TT 29/2024/TT-BYT",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Bảng kê khai giá TBYT"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:3.6",
+   "quote": "Nhà thầu phải cung cấp đầy đủ Catalogue và các tài liệu có liên quan như: Tài liệu kỹ thuật, hướng dẫn sử dụng…",
+   "noi_dung": "Cung cấp đầy đủ catalogue, tài liệu kỹ thuật, HDSD cho toàn bộ hàng hóa",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Catalogue",
+    "Tài liệu kỹ thuật",
+    "Hướng dẫn sử dụng"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.7",
+   "quote": "Các tiêu chuẩn kỹ thuật của các nhà thầu nêu trong E-HSDT phải thể hiện trên catalogue và tài liệu kỹ thuật bản gốc tiếng anh và bản dịch tiếng việt.",
+   "noi_dung": "Thông số chào phải thể hiện trên catalogue/tài liệu kỹ thuật bản gốc tiếng Anh kèm bản dịch tiếng Việt",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.7",
+   "quote": "Nhà thầu chào các TSKT của hàng hóa ghi rõ thông số kỹ thuật tham chiếu tại trang nào của catalogue hay tài liệu kỹ thuật.",
+   "noi_dung": "Ghi rõ trang tham chiếu catalogue/tài liệu kỹ thuật cho từng thông số",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.9",
+   "quote": "Hàng hóa phải đáp ứng các yêu cầu về cấu hình, đặc tính, thông số kỹ thuật và các yêu cầu khác như quy định dưới đây và là mức yêu cầu tối thiểu phải đạt hoặc chấp nhận được.",
+   "noi_dung": "Cấu hình, thông số kỹ thuật trong Chương V là mức tối thiểu phải đạt",
+   "nhom": "ky_thuat",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:22.3",
+   "quote": "Để chưng minh sự tương đương nhà thầu phải có bảng so sánh chi tiết về thông số kỹ thuật, đặc tính sử dụng cùng các tài liệu kỹ thuật kèm theo để chứng minh.",
+   "noi_dung": "Chào hàng tương đương phải có bảng so sánh chi tiết thông số kèm tài liệu kỹ thuật",
+   "nhom": "ky_thuat",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:22.6",
+   "quote": "Nhà thầu phải có bảng đáp ứng về kỹ thuật của hàng hóa chào thầu theo mẫu sau:",
+   "noi_dung": "Lập bảng đáp ứng kỹ thuật theo mẫu 2.3.1 Chương V",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "tai_lieu_yeu_cau": [
+    "Bảng đáp ứng kỹ thuật"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:22.15",
+   "quote": "Tên thương mại: ghi tên theo tên trên số lưu hành ( nếu có)",
+   "noi_dung": "Bảng đáp ứng ghi tên thương mại theo số lưu hành (nếu có)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:22.21",
+   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu",
+   "noi_dung": "Bảng đáp ứng ghi rõ tên tài liệu, số trang và trích dẫn nội dung tham chiếu cho từng yêu cầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:23.1",
+   "quote": "Tài liệu kỹ thuật phải được dùng công cụ đánh dấu (highlight)",
+   "noi_dung": "Tài liệu kỹ thuật tham chiếu phải được highlight",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Năm sản xuất máy chính và đầu dò: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất máy chính và đầu dò: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Điện áp làm việc: Phù hợp với điện áp Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: Phù hợp với điện áp Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Xuất xứ máy chính: Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
+   "noi_dung": "Xuất xứ máy chính: nước OECD hoặc G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "nước OECD hoặc G7",
+     "don_vi": null,
+     "quote": "Xuất xứ máy chính: Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Máy chính: 01 Máy",
+   "noi_dung": "Máy chính: 01 máy",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "máy",
+     "quote": "Máy chính: 01 Máy",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Đầu dò Convex đa tần: 01 Chiếc",
+   "noi_dung": "Đầu dò Convex đa tần: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò Convex đa tần",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Đầu dò Convex đa tần: 01 Chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Đầu dò Linear đa tần: 01 chiếc",
+   "noi_dung": "Đầu dò Linear đa tần: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò Linear đa tần",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Đầu dò Linear đa tần: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "Đầu dò tim đa tần: 01 chiếc",
+   "noi_dung": "Đầu dò tim đa tần: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò tim đa tần",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Đầu dò tim đa tần: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.1",
+   "quote": "Đầu dò khối 4D đa tần: 01 Chiếc",
+   "noi_dung": "Đầu dò khối 4D đa tần: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò khối 4D đa tần",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Đầu dò khối 4D đa tần: 01 Chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.2",
+   "quote": "Phần mềm siêu âm 4D: 01 gói",
+   "noi_dung": "Phần mềm siêu âm 4D: 01 gói",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm siêu âm 4D",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "gói",
+     "quote": "Phần mềm siêu âm 4D: 01 gói",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.3",
+   "quote": "Phần mềm siêu âm hiệu ứng đèn rọi khối 3D cho hình ảnh 3D/4D: 01 gói",
+   "noi_dung": "Phần mềm hiệu ứng đèn rọi khối 3D: 01 gói",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm hiệu ứng đèn rọi khối 3D",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "gói",
+     "quote": "Phần mềm siêu âm hiệu ứng đèn rọi khối 3D cho hình ảnh 3D/4D: 01 gói",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.4",
+   "quote": "Phần mềm siêu âm Doppler liên tục: 01 gói",
+   "noi_dung": "Phần mềm Doppler liên tục: 01 gói",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm Doppler liên tục",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "gói",
+     "quote": "Phần mềm siêu âm Doppler liên tục: 01 gói",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.4",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.2",
+   "quote": "B-mode, Hòa âm mô mã hóa hoặc đảo xung, M-mode, Mode dòng màu, Mode Doppler năng lượng, Mode Doppler xung, Mode Doppler liên tục",
+   "noi_dung": "Các mode hoạt động: B-mode, Hòa âm mô mã hóa hoặc đảo xung, M-mode, Mode dòng màu, Mode Doppler năng lượng, Mode Doppler xung, Mode Doppler liên tục",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Các mode hoạt động",
+     "toan_tu": "bao_phu",
+     "gia_tri": "B-mode, Hòa âm mô mã hóa hoặc đảo xung, M-mode, Mode dòng màu, Mode Doppler năng lượng, Mode Doppler xung, Mode Doppler liên tục",
+     "don_vi": null,
+     "quote": "B-mode, Hòa âm mô mã hóa hoặc đảo xung, M-mode, Mode dòng màu, Mode Doppler năng lượng, Mode Doppler xung, Mode Doppler liên tục",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.7",
+   "quote": "Có chức năng điều chỉnh được độ khuếch đại",
+   "noi_dung": "Mode B: điều chỉnh độ khuếch đại: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Mode B: điều chỉnh độ khuếch đại",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng điều chỉnh được độ khuếch đại",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.7",
+   "quote": "Có chức năng điều chỉnh được tốc độ quét",
+   "noi_dung": "Mode B: điều chỉnh tốc độ quét: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Mode B: điều chỉnh tốc độ quét",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chức năng điều chỉnh được tốc độ quét",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "Thay đổi đường nền: Có",
+   "noi_dung": "Mode dòng màu: thay đổi đường nền: Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Mode dòng màu: thay đổi đường nền",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Thay đổi đường nền: Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Các phép đo cơ bản: khoảng cách, chu vi, thể tích, diện tích, nhịp tim…",
+   "noi_dung": "Phép đo cơ bản: khoảng cách, chu vi, thể tích, diện tích, nhịp tim…",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phép đo cơ bản",
+     "toan_tu": "bao_phu",
+     "gia_tri": "khoảng cách, chu vi, thể tích, diện tích, nhịp tim…",
+     "don_vi": null,
+     "quote": "Các phép đo cơ bản: khoảng cách, chu vi, thể tích, diện tích, nhịp tim…",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Đo đạc/ tính toán trong siêu âm tim",
+   "noi_dung": "Đo đạc/tính toán siêu âm tim: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán siêu âm tim",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Đo đạc/ tính toán trong siêu âm tim",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Đo đạc/ Tính toán sản khoa",
+   "noi_dung": "Đo đạc/tính toán sản khoa: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán sản khoa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Đo đạc/ Tính toán sản khoa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Đo đạc/ Tính toán mạch máu",
+   "noi_dung": "Đo đạc/tính toán mạch máu: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Đo đạc/ Tính toán mạch máu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Đo đạc/ tính toán phụ khoa",
+   "noi_dung": "Đo đạc/tính toán phụ khoa: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán phụ khoa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Đo đạc/ tính toán phụ khoa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Đo đạc/ Tính toán niệu khoa",
+   "noi_dung": "Đo đạc/tính toán niệu khoa: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/tính toán niệu khoa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Đo đạc/ Tính toán niệu khoa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Có phần mềm chuyên về vú (tự động viền và tự động đo đạc…) hoặc phần mềm tự động nhận diện và đánh dấu marker cơ thể",
+   "noi_dung": "Phần mềm chuyên về vú hoặc tự động đánh dấu marker cơ thể: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phần mềm chuyên về vú hoặc tự động đánh dấu marker cơ thể",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có phần mềm chuyên về vú (tự động viền và tự động đo đạc…) hoặc phần mềm tự động nhận diện và đánh dấu marker cơ thể",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "Có phần mềm tự động định vị và lái hộp ROI trong doppler màu, Tự động điều chỉnh góc doppler trong mode doppler xung",
+   "noi_dung": "Tự động định vị hộp ROI và điều chỉnh góc Doppler: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tự động định vị hộp ROI và điều chỉnh góc Doppler",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có phần mềm tự động định vị và lái hộp ROI trong doppler màu, Tự động điều chỉnh góc doppler trong mode doppler xung",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.11",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.11",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.11",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.11",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.13",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.5",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy thở HFNC",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.5",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy thở HFNC",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.5",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy thở HFNC",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.5",
+   "quote": "Điện áp làm việc: Phù hợp với điện áp Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy thở HFNC",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: Phù hợp với điện áp Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.5",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy thở HFNC",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Điện áp làm việc: Phù hợp với điện áp Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: Phù hợp với điện áp Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+   "noi_dung": "Xuất xứ máy chính: các nước khối G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước khối G7",
+     "don_vi": null,
+     "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Máy chính: 01 cái",
+   "noi_dung": "Máy chính: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Máy chính: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Phụ kiện tiêu chuẩn kèm theo: 01 bộ",
+   "noi_dung": "Phụ kiện tiêu chuẩn: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phụ kiện tiêu chuẩn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Phụ kiện tiêu chuẩn kèm theo: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Máy in nhiệt: 01 chiếc",
+   "noi_dung": "Máy in nhiệt: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy in nhiệt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Máy in nhiệt: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Máy trộn: 01 chiếc",
+   "noi_dung": "Máy trộn: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy trộn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Máy trộn: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh + tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh + tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.8",
+   "quote": "- Lắp đặt hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "- Lắp đặt hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Điện áp làm việc: Phù hợp với điện áp của Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: Phù hợp với điện áp của Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Máy chính: 01 Máy",
+   "noi_dung": "Máy chính: 01 máy",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "máy",
+     "quote": "Máy chính: 01 Máy",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Miếng điện cực dùng 1 lần: 01 Bộ",
+   "noi_dung": "Miếng điện cực dùng 1 lần: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Miếng điện cực dùng 1 lần",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Miếng điện cực dùng 1 lần: 01 Bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Pin tích hợp: 01 Bộ",
+   "noi_dung": "Pin tích hợp: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Pin tích hợp",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Pin tích hợp: 01 Bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Dây nguồn: 01 Bộ",
+   "noi_dung": "Dây nguồn: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây nguồn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Dây nguồn: 01 Bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Hướng dẫn sử dụng Tiếng Anh – Tiếng Việt: 01 Bộ",
+   "noi_dung": "HDSD tiếng Anh – tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "HDSD tiếng Anh – tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Hướng dẫn sử dụng Tiếng Anh – Tiếng Việt: 01 Bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.9",
+   "quote": "Xuất dữ liệu: thông qua bộ nhớ flash USB",
+   "noi_dung": "Xuất dữ liệu: qua bộ nhớ flash USB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất dữ liệu",
+     "toan_tu": "co",
+     "gia_tri": "qua bộ nhớ flash USB",
+     "don_vi": null,
+     "quote": "Xuất dữ liệu: thông qua bộ nhớ flash USB",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.9",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.9",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.9",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.9",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.11",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+   "noi_dung": "Xuất xứ máy chính: các nước khối G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước khối G7",
+     "don_vi": null,
+     "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Máy chính kèm phụ kiện: 01 bộ",
+   "noi_dung": "Máy chính kèm phụ kiện: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính kèm phụ kiện",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Máy chính kèm phụ kiện: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Bình đựng dịch 2000ml: 02 cái",
+   "noi_dung": "Bình đựng dịch 2000ml: 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bình đựng dịch 2000ml",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Bình đựng dịch 2000ml: 02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Ống dây silicon: 01cái",
+   "noi_dung": "Ống dây silicon: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống dây silicon",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Ống dây silicon: 01cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Bộ lọc kháng khuẩn, chống nước: 01 cái",
+   "noi_dung": "Bộ lọc kháng khuẩn, chống nước: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ lọc kháng khuẩn, chống nước",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Bộ lọc kháng khuẩn, chống nước: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Dây nguồn có phích cắm: 01 cái",
+   "noi_dung": "Dây nguồn có phích cắm: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây nguồn có phích cắm",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Dây nguồn có phích cắm: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Động cơ có thể hoạt động liên tục không gián đoạn",
+   "noi_dung": "Động cơ hoạt động liên tục: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Động cơ hoạt động liên tục",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Động cơ có thể hoạt động liên tục không gián đoạn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Cho phép người vận hành chuyển sang bình chứa tiếp theo mà không cần ngắt quá trình hút dịch",
+   "noi_dung": "Chuyển bình chứa không ngắt quá trình hút: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chuyển bình chứa không ngắt quá trình hút",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Cho phép người vận hành chuyển sang bình chứa tiếp theo mà không cần ngắt quá trình hút dịch",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Trang bị ≥ 03 hệ thống bảo vệ chống hiện tượng dịch chảy ngược vào bên trong thiết bị",
+   "noi_dung": "Hệ thống bảo vệ chống chảy ngược: 03 hệ thống",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hệ thống bảo vệ chống chảy ngược",
+     "toan_tu": ">=",
+     "gia_tri": "03",
+     "don_vi": "hệ thống",
+     "quote": "Trang bị ≥ 03 hệ thống bảo vệ chống hiện tượng dịch chảy ngược vào bên trong thiết bị",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Bơm piston không dầu hoặc tốt hơn",
+   "noi_dung": "Loại bơm: piston không dầu hoặc tốt hơn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Loại bơm",
+     "toan_tu": "=",
+     "gia_tri": "piston không dầu hoặc tốt hơn",
+     "don_vi": null,
+     "quote": "Bơm piston không dầu hoặc tốt hơn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Cấp nguồn: 230V/50Hz",
+   "noi_dung": "Cấp nguồn: 230V/50Hz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cấp nguồn",
+     "toan_tu": "=",
+     "gia_tri": "230V/50Hz",
+     "don_vi": null,
+     "quote": "Cấp nguồn: 230V/50Hz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Độ chân không tối đa: ≥ -0.90Bar; ≥ -90kPa; ≥ -675mmHg",
+   "noi_dung": "Độ chân không tối đa: -0.90Bar; -90kPa; -675mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ chân không tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "-0.90Bar; -90kPa; -675mmHg",
+     "don_vi": null,
+     "quote": "Độ chân không tối đa: ≥ -0.90Bar; ≥ -90kPa; ≥ -675mmHg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Tốc độ lưu thông khí tự do tối đa ≥ 60 lít/phút",
+   "noi_dung": "Tốc độ lưu thông khí tự do tối đa: 60 lít/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ lưu thông khí tự do tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "60",
+     "don_vi": "lít/phút",
+     "quote": "Tốc độ lưu thông khí tự do tối đa ≥ 60 lít/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Độ ồn: ≤ 51,7 dBA",
+   "noi_dung": "Độ ồn: 51,7 dBA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ ồn",
+     "toan_tu": "<=",
+     "gia_tri": "51,7",
+     "don_vi": "dBA",
+     "quote": "Độ ồn: ≤ 51,7 dBA",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.3",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+   "noi_dung": "Xuất xứ máy chính: các nước khối G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước khối G7",
+     "don_vi": null,
+     "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "Máy chính kèm phụ kiện tiêu chuẩn: 01 cái",
+   "noi_dung": "Máy chính kèm phụ kiện tiêu chuẩn: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính kèm phụ kiện tiêu chuẩn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Máy chính kèm phụ kiện tiêu chuẩn: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.9",
+   "quote": "Bộ sensor đếm giọt: 01 cái",
+   "noi_dung": "Bộ sensor đếm giọt: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ sensor đếm giọt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Bộ sensor đếm giọt: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.9",
+   "quote": "Giá đỡ kẹp cọc truyền: 01 cái",
+   "noi_dung": "Giá đỡ kẹp cọc truyền: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Giá đỡ kẹp cọc truyền",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Giá đỡ kẹp cọc truyền: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.9",
+   "quote": "Pin sạc: 01 bộ",
+   "noi_dung": "Pin sạc: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Pin sạc",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Pin sạc: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.9",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.23",
+   "quote": "Có chế độ chờ. Cài đặt được thời gian chờ trong chế độ, điều chỉnh âm lượng chuông báo động, có thể cài đặt ngày giờ",
+   "noi_dung": "Chế độ chờ, chỉnh âm lượng báo động, cài ngày giờ: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ chờ, chỉnh âm lượng báo động, cài ngày giờ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Có chế độ chờ. Cài đặt được thời gian chờ trong chế độ, điều chỉnh âm lượng chuông báo động, có thể cài đặt ngày giờ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.23",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.23",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.23",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.23",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.25",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+   "noi_dung": "Xuất xứ máy chính: các nước khối G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước khối G7",
+     "don_vi": null,
+     "quote": "Xuất xứ máy chính: Thuộc một trong các nước khối G7",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Máy chính và đầy đủ các phụ kiện tiêu chuẩn: 01 cái",
+   "noi_dung": "Máy chính và phụ kiện tiêu chuẩn: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính và phụ kiện tiêu chuẩn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Máy chính và đầy đủ các phụ kiện tiêu chuẩn: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Kẹp cọc truyền: 01 cái",
+   "noi_dung": "Kẹp cọc truyền: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kẹp cọc truyền",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Kẹp cọc truyền: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Dây nguồn: 01 cái",
+   "noi_dung": "Dây nguồn: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây nguồn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Dây nguồn: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.2",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.15",
+   "quote": "Cho phép cài đặt hạn chế dải tốc độ tiêm",
+   "noi_dung": "Cài đặt hạn chế dải tốc độ tiêm: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cài đặt hạn chế dải tốc độ tiêm",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Cho phép cài đặt hạn chế dải tốc độ tiêm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.15",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.15",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.15",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.15",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.17",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Giường 2 tay quay: 01 cái",
+   "noi_dung": "Giường 2 tay quay: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Giường 2 tay quay",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Giường 2 tay quay: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Đệm: 01 cái",
+   "noi_dung": "Đệm: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đệm",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Đệm: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Bàn ăn trên giường: 01 cái",
+   "noi_dung": "Bàn ăn trên giường: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bàn ăn trên giường",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Bàn ăn trên giường: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Móc treo truyền dịch: 4 cái",
+   "noi_dung": "Móc treo truyền dịch: 4 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Móc treo truyền dịch",
+     "toan_tu": ">=",
+     "gia_tri": "4",
+     "don_vi": "cái",
+     "quote": "Móc treo truyền dịch: 4 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.5",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Kích thước giường ≥ 2080 x 960 x 500 mm",
+   "noi_dung": "Kích thước giường: 2080 x 960 x 500 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước giường",
+     "toan_tu": ">=",
+     "gia_tri": "2080 x 960 x 500",
+     "don_vi": "mm",
+     "quote": "Kích thước giường ≥ 2080 x 960 x 500 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Kích thước sử dụng ≥ 1960 x 900 mm",
+   "noi_dung": "Kích thước sử dụng: 1960 x 900 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước sử dụng",
+     "toan_tu": ">=",
+     "gia_tri": "1960 x 900",
+     "don_vi": "mm",
+     "quote": "Kích thước sử dụng ≥ 1960 x 900 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Góc tựa lưng 0 – 75° (±5°)",
+   "noi_dung": "Góc tựa lưng: 0 – 75° (±5°)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Góc tựa lưng",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "0 – 75° (±5°)",
+     "don_vi": null,
+     "quote": "Góc tựa lưng 0 – 75° (±5°)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Tải trọng ≥ 200 kg",
+   "noi_dung": "Tải trọng: 200 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tải trọng",
+     "toan_tu": ">=",
+     "gia_tri": "200",
+     "don_vi": "kg",
+     "quote": "Tải trọng ≥ 200 kg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "4 bánh xe đường kính 125mm (sai số ± 2mm) có phanh",
+   "noi_dung": "Bánh xe: 4 bánh đường kính 125mm (± 2mm) có phanh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bánh xe",
+     "toan_tu": "=",
+     "gia_tri": "4 bánh đường kính 125mm (± 2mm) có phanh",
+     "don_vi": null,
+     "quote": "4 bánh xe đường kính 125mm (sai số ± 2mm) có phanh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Chức năng: nâng nửa người thân trên và nâng chân bằng 2 tay quay cơ",
+   "noi_dung": "Chức năng nâng lưng, nâng chân bằng 2 tay quay: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng nâng lưng, nâng chân bằng 2 tay quay",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Chức năng: nâng nửa người thân trên và nâng chân bằng 2 tay quay cơ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Khung thép sơn tĩnh điện chống gỉ; lỗ cắm cọc truyền dịch hai bên",
+   "noi_dung": "Khung giường: thép sơn tĩnh điện chống gỉ; lỗ cắm cọc truyền hai bên",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khung giường",
+     "toan_tu": "=",
+     "gia_tri": "thép sơn tĩnh điện chống gỉ; lỗ cắm cọc truyền hai bên",
+     "don_vi": null,
+     "quote": "Khung thép sơn tĩnh điện chống gỉ; lỗ cắm cọc truyền dịch hai bên",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Tấm đầu/chân bằng nhựa ABS cao cấp",
+   "noi_dung": "Tấm đầu/chân: nhựa ABS cao cấp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tấm đầu/chân",
+     "toan_tu": "=",
+     "gia_tri": "nhựa ABS cao cấp",
+     "don_vi": null,
+     "quote": "Tấm đầu/chân bằng nhựa ABS cao cấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Giát giường thép sơn tĩnh điện",
+   "noi_dung": "Giát giường: thép sơn tĩnh điện",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Giát giường",
+     "toan_tu": "=",
+     "gia_tri": "thép sơn tĩnh điện",
+     "don_vi": null,
+     "quote": "Giát giường thép sơn tĩnh điện",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Lan can chắn 2 bên dài 3/4 thân giường, nâng hạ có chốt hãm, gập gọn",
+   "noi_dung": "Lan can chắn: 2 bên dài 3/4 thân giường, có chốt hãm, gập gọn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lan can chắn",
+     "toan_tu": "=",
+     "gia_tri": "2 bên dài 3/4 thân giường, có chốt hãm, gập gọn",
+     "don_vi": null,
+     "quote": "Lan can chắn 2 bên dài 3/4 thân giường, nâng hạ có chốt hãm, gập gọn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Đệm dày ≥ 8cm, mút PU bọc da thoáng khí",
+   "noi_dung": "Độ dày đệm: 8 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ dày đệm",
+     "toan_tu": ">=",
+     "gia_tri": "8",
+     "don_vi": "cm",
+     "quote": "Đệm dày ≥ 8cm, mút PU bọc da thoáng khí",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.6",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.7",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.2",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.2",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.2",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.2",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.2",
+   "quote": "Tủ đầu giường hoàn chỉnh: 01 cái",
+   "noi_dung": "Tủ đầu giường hoàn chỉnh: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tủ đầu giường hoàn chỉnh",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Tủ đầu giường hoàn chỉnh: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Kích thước tủ ≥ 450 x 420 x 750 mm",
+   "noi_dung": "Kích thước tủ: 450 x 420 x 750 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước tủ",
+     "toan_tu": ">=",
+     "gia_tri": "450 x 420 x 750",
+     "don_vi": "mm",
+     "quote": "Kích thước tủ ≥ 450 x 420 x 750 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Thân tủ bằng nhựa ABS, cánh cửa bằng nhựa PP cao cấp",
+   "noi_dung": "Vật liệu thân, cánh tủ: thân ABS, cánh PP cao cấp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vật liệu thân, cánh tủ",
+     "toan_tu": "=",
+     "gia_tri": "thân ABS, cánh PP cao cấp",
+     "don_vi": null,
+     "quote": "Thân tủ bằng nhựa ABS, cánh cửa bằng nhựa PP cao cấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "4 bánh xe, trong đó 2 bánh có phanh hãm, đường kính bánh xe 40mm",
+   "noi_dung": "Bánh xe: 4 bánh, 2 bánh có phanh, đường kính 40mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bánh xe",
+     "toan_tu": "=",
+     "gia_tri": "4 bánh, 2 bánh có phanh, đường kính 40mm",
+     "don_vi": null,
+     "quote": "4 bánh xe, trong đó 2 bánh có phanh hãm, đường kính bánh xe 40mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Có 03 ngăn, bàn kéo đẩy tiện dụng",
+   "noi_dung": "Số ngăn: 03 ngăn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số ngăn",
+     "toan_tu": "=",
+     "gia_tri": "03",
+     "don_vi": "ngăn",
+     "quote": "Có 03 ngăn, bàn kéo đẩy tiện dụng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Móc treo khăn hai bên hông tủ",
+   "noi_dung": "Móc treo khăn hai bên: có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Móc treo khăn hai bên",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Móc treo khăn hai bên hông tủ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Tải trọng ≥ 80kg",
+   "noi_dung": "Tải trọng: 80 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tải trọng",
+     "toan_tu": ">=",
+     "gia_tri": "80",
+     "don_vi": "kg",
+     "quote": "Tải trọng ≥ 80kg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.3",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.5",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.10",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường massage xoa bóp, bấm huyệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.10",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường massage xoa bóp, bấm huyệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.10",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường massage xoa bóp, bấm huyệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15.10",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường massage xoa bóp, bấm huyệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.16",
+   "quote": "- Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường massage xoa bóp, bấm huyệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "- Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.21",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.21",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.21",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.21",
+   "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "noi_dung": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với điện áp Việt Nam",
+     "don_vi": null,
+     "quote": "Điện áp làm việc: phù hợp với điện áp Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.21",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:18.26",
+   "quote": "Đạt IEC 60601-1, IEC 60601-1-2 và IEC 60601-2-52 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn an toàn: IEC 60601-1, IEC 60601-1-2 và IEC 60601-2-52 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn an toàn",
+     "toan_tu": "bao_phu",
+     "gia_tri": "IEC 60601-1, IEC 60601-1-2 và IEC 60601-2-52 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Đạt IEC 60601-1, IEC 60601-1-2 và IEC 60601-2-52 hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:18.26",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:18.26",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:18.26",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:18.26",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:18.28",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.6",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.6",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.6",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.6",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Thân bàn mổ: 01 bộ",
+   "noi_dung": "Thân bàn mổ: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thân bàn mổ",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Thân bàn mổ: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Đệm: 01 bộ",
+   "noi_dung": "Đệm: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đệm",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Đệm: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Động cơ điện: 04 cụm",
+   "noi_dung": "Động cơ điện: 04 cụm",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Động cơ điện",
+     "toan_tu": ">=",
+     "gia_tri": "04",
+     "don_vi": "cụm",
+     "quote": "Động cơ điện: 04 cụm",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Khung treo màn gây mê: 01 cái",
+   "noi_dung": "Khung treo màn gây mê: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khung treo màn gây mê",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Khung treo màn gây mê: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Khung đỡ tay: 02 cái",
+   "noi_dung": "Khung đỡ tay: 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khung đỡ tay",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Khung đỡ tay: 02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Khung đỡ chân: 02 cái",
+   "noi_dung": "Khung đỡ chân: 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khung đỡ chân",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Khung đỡ chân: 02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Đệm vai: 02 cái",
+   "noi_dung": "Đệm vai: 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đệm vai",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Đệm vai: 02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Đệm eo: 02 cái",
+   "noi_dung": "Đệm eo: 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đệm eo",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Đệm eo: 02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Tay quay cơ: 01 bộ",
+   "noi_dung": "Tay quay cơ: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tay quay cơ",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tay quay cơ: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Bộ điều khiển cầm tay: 01 cái",
+   "noi_dung": "Bộ điều khiển cầm tay: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ điều khiển cầm tay",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Bộ điều khiển cầm tay: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Dây nguồn: 01 cái",
+   "noi_dung": "Dây nguồn: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây nguồn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Dây nguồn: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "Chiều dài: 2020 (±20) mm",
+   "noi_dung": "Chiều dài: 2020 (±20) mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chiều dài",
+     "toan_tu": "=",
+     "gia_tri": "2020 (±20)",
+     "don_vi": "mm",
+     "quote": "Chiều dài: 2020 (±20) mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "Chiều rộng: 500 (±20) mm (không tính ray bên)",
+   "noi_dung": "Chiều rộng (không tính ray bên): 500 (±20) mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chiều rộng (không tính ray bên)",
+     "toan_tu": "=",
+     "gia_tri": "500 (±20)",
+     "don_vi": "mm",
+     "quote": "Chiều rộng: 500 (±20) mm (không tính ray bên)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "Chiều cao điều chỉnh (không tính đệm): 660 ~ 960 mm (bằng điện)",
+   "noi_dung": "Chiều cao điều chỉnh bằng điện: 660 ~ 960 (±20) mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chiều cao điều chỉnh bằng điện",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "660 ~ 960 (±20)",
+     "don_vi": "mm",
+     "quote": "Chiều cao điều chỉnh (không tính đệm): 660 ~ 960 mm (bằng điện)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "nghiêng về phía trước ≥ 16°, nghiêng về phía sau ≥ 20°",
+   "noi_dung": "Góc nghiêng trước/sau (điện): 16° / 20°",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Góc nghiêng trước/sau (điện)",
+     "toan_tu": ">=",
+     "gia_tri": "16° / 20°",
+     "don_vi": null,
+     "quote": "nghiêng về phía trước ≥ 16°, nghiêng về phía sau ≥ 20°",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "Nghiêng trái ≥ 20°, nghiêng phải ≥ 20°",
+   "noi_dung": "Góc nghiêng trái/phải (điện): 20° / 20°",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Góc nghiêng trái/phải (điện)",
+     "toan_tu": ">=",
+     "gia_tri": "20° / 20°",
+     "don_vi": null,
+     "quote": "Nghiêng trái ≥ 20°, nghiêng phải ≥ 20°",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "hướng lên ≥ 30°, hướng xuống ≥ 90°, có thể tháo rời",
+   "noi_dung": "Góc gập tấm đầu (thủ công): lên 30°, xuống 90°, tháo rời",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Góc gập tấm đầu (thủ công)",
+     "toan_tu": ">=",
+     "gia_tri": "lên 30°, xuống 90°, tháo rời",
+     "don_vi": null,
+     "quote": "hướng lên ≥ 30°, hướng xuống ≥ 90°, có thể tháo rời",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "hướng lên ≥ 75°, hướng xuống ≥ 15°",
+   "noi_dung": "Góc gập tấm đỡ lưng (điện): lên 75°, xuống 15°",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Góc gập tấm đỡ lưng (điện)",
+     "toan_tu": ">=",
+     "gia_tri": "lên 75°, xuống 15°",
+     "don_vi": null,
+     "quote": "hướng lên ≥ 75°, hướng xuống ≥ 15°",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "hướng lên ≥ 15°, hướng xuống ≥ 90°, xoay ngang 180°, tháo rời",
+   "noi_dung": "Góc gập tấm đỡ chân (thủ công): lên 15°, xuống 90°, xoay ngang 180°",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Góc gập tấm đỡ chân (thủ công)",
+     "toan_tu": ">=",
+     "gia_tri": "lên 15°, xuống 90°, xoay ngang 180°",
+     "don_vi": null,
+     "quote": "hướng lên ≥ 15°, hướng xuống ≥ 90°, xoay ngang 180°, tháo rời",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "Tải trọng tối đa ≥ 135 kg",
+   "noi_dung": "Tải trọng tối đa: 135 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tải trọng tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "135",
+     "don_vi": "kg",
+     "quote": "Tải trọng tối đa ≥ 135 kg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "Nâng cầu thắt lưng: 120 mm (±10)",
+   "noi_dung": "Nâng cầu thắt lưng: 120 (±10) mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nâng cầu thắt lưng",
+     "toan_tu": "=",
+     "gia_tri": "120 (±10)",
+     "don_vi": "mm",
+     "quote": "Nâng cầu thắt lưng: 120 mm (±10)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "Điện áp đầu vào AC: 220V",
+   "noi_dung": "Điện áp đầu vào: AC 220 V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp đầu vào",
+     "toan_tu": "=",
+     "gia_tri": "AC 220",
+     "don_vi": "V",
+     "quote": "Điện áp đầu vào AC: 220V",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.7",
+   "quote": "- Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "- Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.12",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.12",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.12",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.12",
+   "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+   "noi_dung": "Môi trường làm việc: phù hợp với môi trường Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường làm việc",
+     "toan_tu": "=",
+     "gia_tri": "phù hợp với môi trường Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường làm việc: Phù hợp với môi trường Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.12",
+   "quote": "Bánh xe, khung xe, khung nâng vận hành bằng tay, mặt giường ABS, thanh chắn, đệm, giá đỡ bình oxy, giá truyền dịch",
+   "noi_dung": "Cấu hình giường cấp cứu: bánh xe, khung xe, khung nâng tay, mặt giường ABS, thanh chắn, đệm, giá bình oxy, giá truyền dịch",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cấu hình giường cấp cứu",
+     "toan_tu": "bao_phu",
+     "gia_tri": "bánh xe, khung xe, khung nâng tay, mặt giường ABS, thanh chắn, đệm, giá bình oxy, giá truyền dịch",
+     "don_vi": null,
+     "quote": "Bánh xe, khung xe, khung nâng vận hành bằng tay, mặt giường ABS, thanh chắn, đệm, giá đỡ bình oxy, giá truyền dịch",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.12",
+   "quote": "Hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.22",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.22",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.22",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:20.22",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.1",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.6",
+   "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+   "noi_dung": "Tình trạng hàng hóa: mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "mới 100%, chưa qua sử dụng",
+     "don_vi": null,
+     "quote": "Hàng hóa mới 100%, chưa qua sử dụng",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.6",
+   "quote": "Năm sản xuất: từ 2025 trở về sau",
+   "noi_dung": "Năm sản xuất: 2025",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "Năm sản xuất: từ 2025 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.6",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: ISO 9001 hoặc ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn chất lượng ISO 9001 hoặc ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.6",
+   "quote": "Xe lăn: 01 cái",
+   "noi_dung": "Xe lăn: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xe lăn",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Xe lăn: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.6",
+   "quote": "Đệm xe: 01 cái",
+   "noi_dung": "Đệm xe: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đệm xe",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Đệm xe: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.6",
+   "quote": "Hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "HDSD tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "HDSD tiếng Anh và tiếng Việt",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.19",
+   "quote": "Chiều cao xe lăn ≥ 76 cm",
+   "noi_dung": "Chiều cao xe lăn: 76 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chiều cao xe lăn",
+     "toan_tu": ">=",
+     "gia_tri": "76",
+     "don_vi": "cm",
+     "quote": "Chiều cao xe lăn ≥ 76 cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.19",
+   "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp: 30 ngày hoặc trước 31/12/2026",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<",
+     "gia_tri": "30 ngày hoặc trước 31/12/2026",
+     "don_vi": null,
+     "quote": "Tiến độ cung cấp hàng hóa: < 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.19",
+   "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+   "noi_dung": "Thời gian bảo hành, bảo trì: 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành, bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "Thời gian bảo hành, bảo trì ≥ 12 tháng kể từ ngày bàn giao thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.19",
+   "quote": "Bảo trì 06 tháng một lần",
+   "noi_dung": "Chu kỳ bảo trì: 06 tháng một lần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì",
+     "toan_tu": "=",
+     "gia_tri": "06 tháng một lần",
+     "don_vi": null,
+     "quote": "Bảo trì 06 tháng một lần",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.19",
+   "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+   "noi_dung": "Thời gian cử kỹ sư khắc phục trong bảo hành: 48 tiếng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cử kỹ sư khắc phục trong bảo hành",
+     "toan_tu": "<",
+     "gia_tri": "48",
+     "don_vi": "tiếng",
+     "quote": "Cam kết trong thời gian bảo hành trong vòng < 48 tiếng từ khi nhận được Thông tin của chủ đầu tư phải cử kỹ sư có chuyên môn đến kiểm tra, sửa chữa, khắc phục",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:21.20",
+   "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+   "noi_dung": "Lắp đặt, chuyển giao, hướng dẫn sử dụng: tại Bệnh xá Công an tỉnh Hưng Yên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chuyển giao, hướng dẫn sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "tại Bệnh xá Công an tỉnh Hưng Yên",
+     "don_vi": null,
+     "quote": "Lắt đặt, hoàn thiện, chuyển giao kỹ thuật, hướng dẫn sử dụng cho thành viên tiếp nhận sử dụng, vận hành, khai thác thành thạo máy tại Bệnh xá Công an tỉnh Hưng Yên",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:2.8",
+   "loai_co": "giay_phep_ban_hang",
+   "quote": "Giấy phép bán hàng của nhà sản xuất phải được hợp pháp hóa lãnh sự quán",
+   "giai_thich": "Chương V yêu cầu giấy phép bán hàng của nhà sản xuất cho 8 mặt hàng (CV:1.25–2.8) và phải hợp pháp hóa lãnh sự; E-BDL 16.2 lại cho xuất trình trước ký hợp đồng (WF:37.4). Hai chỗ có thể lệch về thời điểm nộp.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận giấy phép bán hàng nộp cùng E-HSDT hay trước ký hợp đồng, và có bắt buộc hợp pháp hóa lãnh sự không."
+  },
+  {
+   "block_id": "CV:3.17",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Xuất xứ máy chính: Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
+   "giai_thich": "Yêu cầu xuất xứ theo nhóm nước OECD/G7 (siêu âm) và G7 (máu lắng, hút dịch, truyền dịch, bơm tiêm).",
+   "de_xuat_lam_ro": "Đề nghị làm rõ căn cứ yêu cầu xuất xứ theo nhóm nước và việc chấp nhận hàng xuất xứ Việt Nam."
+  },
+  {
+   "block_id": "CV:19.9",
+   "loai_co": "tuong_duong_thieu_noi_ham",
+   "quote": "Chiều dài: 2020 (±20) mm",
+   "giai_thich": "Bàn tiểu phẫu có nhiều thông số dạng giá trị cố định kèm sai số (chiều dài, chiều rộng, nâng cầu thắt lưng 120 mm ±10) thay vì ngưỡng tối thiểu, dễ dẫn đến một model cụ thể.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ có chấp nhận kích thước ngoài khoảng sai số nếu tính năng tương đương hoặc tốt hơn không."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:1.1",
+  "CV:1.2",
+  "CV:1.3",
+  "CV:1.4",
+  "CV:1.5",
+  "CV:1.6",
+  "CV:1.7",
+  "CV:1.8",
+  "CV:1.9",
+  "CV:1.10",
+  "CV:1.11",
+  "CV:1.12",
+  "CV:1.13",
+  "CV:1.14",
+  "CV:1.16",
+  "CV:1.17",
+  "CV:1.18",
+  "CV:1.19",
+  "CV:1.22",
+  "CV:1.24",
+  "CV:2.1",
+  "CV:2.18",
+  "CV:2.31",
+  "CV:3.1",
+  "CV:3.3",
+  "CV:3.5",
+  "CV:3.10",
+  "CV:3.11",
+  "CV:3.12",
+  "CV:3.13",
+  "CV:3.14",
+  "CV:3.15",
+  "CV:3.16",
+  "CV:4.5",
+  "CV:4.6",
+  "CV:4.22",
+  "CV:4.25",
+  "CV:5.3",
+  "CV:6.8",
+  "CV:6.14",
+  "CV:6.15",
+  "CV:7.1",
+  "CV:7.2",
+  "CV:7.3",
+  "CV:7.4",
+  "CV:7.15",
+  "CV:7.23",
+  "CV:7.27",
+  "CV:8.1",
+  "CV:8.9",
+  "CV:8.10",
+  "CV:8.11",
+  "CV:8.12",
+  "CV:8.13",
+  "CV:8.15",
+  "CV:9.1",
+  "CV:9.9",
+  "CV:9.10",
+  "CV:9.11",
+  "CV:9.12",
+  "CV:9.14",
+  "CV:9.19",
+  "CV:10.1",
+  "CV:10.12",
+  "CV:10.13",
+  "CV:10.14",
+  "CV:10.15",
+  "CV:10.17",
+  "CV:11.4",
+  "CV:11.5",
+  "CV:11.6",
+  "CV:11.7",
+  "CV:11.10",
+  "CV:12.1",
+  "CV:12.10",
+  "CV:12.15",
+  "CV:12.22",
+  "CV:12.26",
+  "CV:12.27",
+  "CV:12.28",
+  "CV:13.1",
+  "CV:13.3",
+  "CV:13.18",
+  "CV:14.1",
+  "CV:14.2",
+  "CV:14.3",
+  "CV:14.4",
+  "CV:14.8",
+  "CV:14.9",
+  "CV:14.10",
+  "CV:15.1",
+  "CV:15.6",
+  "CV:15.7",
+  "CV:15.8",
+  "CV:15.9",
+  "CV:15.13",
+  "CV:16.1",
+  "CV:16.17",
+  "CV:16.18",
+  "CV:16.19",
+  "CV:16.20",
+  "CV:16.23",
+  "CV:17.1",
+  "CV:17.8",
+  "CV:17.9",
+  "CV:17.20",
+  "CV:17.22",
+  "CV:17.34",
+  "CV:17.37",
+  "CV:18.1",
+  "CV:19.1",
+  "CV:19.2",
+  "CV:19.3",
+  "CV:19.4",
+  "CV:19.5",
+  "CV:19.8",
+  "CV:20.1",
+  "CV:20.8",
+  "CV:20.9",
+  "CV:20.10",
+  "CV:20.11",
+  "CV:20.13",
+  "CV:21.2",
+  "CV:21.3",
+  "CV:21.4",
+  "CV:21.5",
+  "CV:21.7",
+  "CV:21.21",
+  "CV:22.1",
+  "CV:22.2",
+  "CV:22.4",
+  "CV:22.5",
+  "CV:22.7",
+  "CV:22.8",
+  "CV:22.9",
+  "CV:22.10",
+  "CV:22.11",
+  "CV:22.12",
+  "CV:22.13",
+  "CV:22.14",
+  "CV:22.16",
+  "CV:22.17",
+  "CV:22.18",
+  "CV:22.19",
+  "CV:22.20",
+  "CV:22.22",
+  "CV:22.24",
+  "CV:23.2",
+  "CV:23.3",
+  "CV:23.4",
+  "CV:23.5",
+  "CV:23.6",
+  "CV:23.7"
+ ]
+}
