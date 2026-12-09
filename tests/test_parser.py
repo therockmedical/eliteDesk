@@ -324,6 +324,35 @@ def test_bo_phan_gach_ngang_co_dong_cong_theo_sau(tmp_path):
     assert rows["+ Bộ sạc pin: 01 bộ"].bo_phan == "Máy chính kèm phụ kiện tiêu chuẩn"
 
 
+def test_bang_3_cot_thong_so_gop_mot_o_ngat_dong_mem(tmp_path):
+    """IB2600579327: "Hạng mục | Tên hàng hóa | Thông số", cả danh sách thông số trong một đoạn ngắt bằng <w:br/>."""
+    import docx as _docx
+
+    d = _docx.Document()
+    t = d.add_table(rows=2, cols=3)
+    for c, v in zip(t.rows[0].cells, ("Hạng mục số", "Tên hàng hóa", "Thông số kỹ thuật và các tiêu chuẩn")):
+        c.text = v
+    r = t.rows[1].cells
+    r[0].text, r[1].text = "1", "Tủ ấm (tủ ấm lạnh)"
+    run = r[2].paragraphs[0].add_run("I. YÊU CẦU CHUNG:")
+    for ln in ("- Thiết bị mới 100%, sản xuất từ 2025 trở lại đây", "- Xuất xứ: EU, G7", "II. YÊU CẦU CẤU HÌNH",
+               "- Máy chính: 01 cái", "III. YÊU CẦU KỸ THUẬT", "- Thể tích sử dụng ≥ 150 lít",
+               "- Khoảng nhiệt độ có thể cài đặt từ 8oC đến 40oC"):
+        run.add_break()
+        run.add_text(ln)
+    p = tmp_path / "cv.docx"
+    d.save(str(p))
+    doc = parse_document(p, "CV")
+    rows = extract_spec_rows(doc)
+    assert [x.nguyen_van for x in rows] == [
+        "- Thiết bị mới 100%, sản xuất từ 2025 trở lại đây", "- Xuất xứ: EU, G7", "- Máy chính: 01 cái",
+        "- Thể tích sử dụng ≥ 150 lít", "- Khoảng nhiệt độ có thể cài đặt từ 8oC đến 40oC"]
+    v = {x.nguyen_van: x for x in rows}
+    assert v["- Thể tích sử dụng ≥ 150 lít"].toan_tu == ">=" and v["- Máy chính: 01 cái"].nhom_yc == "cau_hinh"
+    assert {x.bo_phan for x in rows} == {"Tủ ấm (tủ ấm lạnh)"}
+    assert len({x.block_id for x in rows}) == 1  # block_id không đổi: vẫn là một khối ô bảng
+
+
 def test_phu_luc_ky_thuat_xlsx(tmp_path):
     import openpyxl as _ox
 
