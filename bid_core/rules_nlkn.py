@@ -72,10 +72,11 @@ def _doanh_thu(ng, kho, phan) -> dict:
     if not dt:
         return _kq("3.2", ten, "thieu_du_lieu", "Mẫu 08 chưa có doanh thu", nguon)
     bq = sum(t["doanh_thu"] for t in dt) / len(dt)
-    luu_y = None if len(dt) == so_nam else f"Bảng kê có {len(dt)}/{so_nam} năm: bình quân trên số năm có số liệu"
-    return _kq("3.2", ten, "dat" if bq >= nguong else "khong_dat",
-               f"Bình quân {len(dt)} năm ({', '.join(str(t['nam']) for t in dt)}): {_vnd(bq)}; tối thiểu {_vnd(nguong)}",
-               nguon, dt, luu_y)
+    ct = f"Bình quân {len(dt)} năm ({', '.join(str(t['nam']) for t in dt)}): {_vnd(bq)}; tối thiểu {_vnd(nguong)}"
+    if len(dt) < so_nam:  # chỉ nhà thầu mới thành lập mới được bình quân trên số năm có số liệu (ghi chú Mẫu 08)
+        return _kq("3.2", ten, "thieu_du_lieu", f"Bảng kê có {len(dt)}/{so_nam} năm doanh thu. {ct}", nguon, dt,
+                   "Nhà thầu thành lập chưa đủ số năm thì người duyệt xác nhận để tính trên số năm có số liệu")
+    return _kq("3.2", ten, "dat" if bq >= nguong else "khong_dat", ct, nguon, dt)
 
 
 def _hop_dong(ng, kho, phan_ma, quy_mo_ng) -> dict:
@@ -87,6 +88,8 @@ def _hop_dong(ng, kho, phan_ma, quy_mo_ng) -> dict:
         return _kq(tc, ten, "thieu_du_lieu", "Không đọc được thời gian, số lượng hoặc quy mô HĐ tương tự trong HSMT")
     quy_mo = quy_mo_ng["gia_tri"]
     nguon = [ng["hop_dong_tu_nam"], ng["so_hop_dong"], quy_mo_ng]
+    if not kho["hop_dong"]:
+        return _kq(tc, ten, "thieu_du_lieu", "Mẫu 05A chưa kê hợp đồng nào", nguon)
     dat, thieu = [], []
     for h in kho["hop_dong"]:
         if str(h.get("tu_danh_gia") or "").strip().lower().startswith("không"):

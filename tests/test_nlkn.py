@@ -123,6 +123,21 @@ def test_ghi_nhat_ky_va_kiem_lai(tmp_path, monkeypatch):
     conn.close()
 
 
+def test_thieu_nam_va_chua_ke_hop_dong(tmp_path):
+    conn = connect(tmp_path / "bid.sqlite3")
+    p = _bang_ke(tmp_path)
+    wb = load_workbook(p)
+    for r in (7, 8):
+        for c in "ABCDE":
+            wb["05A_HD_tuong_tu"][f"{c}{r}"] = None
+    wb["08_Tai_chinh"]["B6"] = None  # còn 2/3 năm doanh thu
+    wb.save(p)
+    nhap(conn, p)
+    kq = {k["tieu_chi"]: k["ket_qua"] for k in danh_gia(doc_nguong(_goi(KHOI_1)), hien_hanh(conn))}
+    assert kq["3.2"] == "thieu_du_lieu" and kq["4"] == "thieu_du_lieu"
+    conn.close()
+
+
 @pytest.mark.parametrize("v,ky_vong", [("40%", 0.4), (40, 0.4), (0.4, 0.4), (None, None)])
 def test_ty_le(v, ky_vong):
     from bid_core.nang_luc import _ty_le
