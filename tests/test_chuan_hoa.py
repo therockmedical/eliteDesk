@@ -8,9 +8,16 @@ from tests.goi_gia import goi_gia
 
 
 @pytest.mark.parametrize("s,v", [("2.500", 2500), ("5,5", 5.5), ("1.5", 1.5), ("0.025", 0.025),
-                                 ("1.234.567,8", 1234567.8), ("-10", -10), ("01", 1)])
+                                 ("1.234.567,8", 1234567.8), ("-10", -10), ("01", 1),
+                                 ("50,000", 50000), ("0,125", 0.125), ("2,500", 2.5)])
 def test_doc_so_kieu_viet_nam(s, v):
     assert doc_so(s) == v
+
+
+def test_so_song_khong_phai_chieu_dai():
+    """Lệch golden IB2600579327 CV:76: '2,0 cm-1' bị đọc thành 20 mm."""
+    c = chuan_hoa("<=", "2,0 cm-1", None)
+    assert (c["max"], c["don_vi"], c["dai_luong"]) == (2, "cm-1", "so_song")
 
 
 def test_gio_phut_bang_so_thap_phan():
