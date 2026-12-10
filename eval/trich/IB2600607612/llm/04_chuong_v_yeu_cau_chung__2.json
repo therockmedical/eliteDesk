@@ -1,8 +1,114 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "CV:23.11",
+   "quote": "Nhà thầu cam kết và/hoặc cung cấp tài liệu theo yêu cầu.",
+   "noi_dung": "Phần Yêu cầu khác của bảng đáp ứng: cam kết và/hoặc cung cấp tài liệu theo yêu cầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.7,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket"
+  },
+  {
+   "block_id": "CV:23.12",
+   "quote": "2.3.2. Bảng đáp ứng tài liệu chứng minh tư cách hợp lệ của hàng hóa",
+   "noi_dung": "Lập bảng đáp ứng tài liệu chứng minh tư cách hợp lệ của hàng hóa (phân loại, số lưu hành, ủy quyền bán hàng, ISO, CFS, kê khai giá TT29)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng đáp ứng tài liệu hợp lệ hàng hóa"
+   ]
+  },
+  {
+   "block_id": "CV:24.3",
+   "quote": "Việc nhà thầu cố tình kê khai thông tin không đúng với thông số kỹ thuật mà nhà sản xuất đã công bố nhằm mục đích vượt qua bước đánh giá về kỹ thuật được coi là hành vi gian lận",
+   "noi_dung": "Kê khai thông số không đúng công bố của nhà sản xuất để vượt đánh giá kỹ thuật là gian lận (Khoản 4 Điều 16 Luật Đấu thầu)",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang"
+  },
+  {
+   "block_id": "CV:24.6",
+   "quote": "Mục 3. Kiểm tra và thử nghiệm Theo quy định của nhà sản xuất",
+   "noi_dung": "Kiểm tra, thử nghiệm theo quy định của nhà sản xuất",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "CV:24.9",
+   "quote": "1. Thời gian: Trước khi chính thức bàn giao nghiệm thu đưa vào sử dụng.",
+   "noi_dung": "Kiểm tra, thử nghiệm trước khi chính thức bàn giao nghiệm thu",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng"
+  },
+  {
+   "block_id": "CV:24.11",
+   "quote": "Địa điểm: Tại nơi hàng hoá được bàn giao.",
+   "noi_dung": "Địa điểm kiểm tra, thử nghiệm: tại nơi bàn giao hàng hóa",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.7,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:24.13",
+   "quote": "1. Thời gian: Trong khi lắp đặt, chạy thử; trước khi chính thức bàn giao nghiệm thu đưa vào sử dụng.",
+   "noi_dung": "Kiểm tra, thử nghiệm trong khi lắp đặt, chạy thử, trước bàn giao nghiệm thu",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.7,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "CV:24.21",
+   "quote": "Mọi rủi ro và chi phí liên quan do nhà thầu chịu.",
+   "noi_dung": "Nhà thầu không thay thế/điều chỉnh được hàng không đạt thì chủ đầu tư tổ chức thay thế, nhà thầu chịu mọi rủi ro và chi phí",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "CV:24.22",
+   "quote": "Sau khi hoàn thành các nội dung về kiểm tra và thử nghiệm hàng hóa, nhà thầu không được miễn trừ nghĩa vụ bảo hành hay các nghĩa vụ khác theo hợp đồng.",
+   "noi_dung": "Hoàn thành kiểm tra, thử nghiệm không miễn trừ nghĩa vụ bảo hành và nghĩa vụ khác",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "CV:23.10",
+  "CV:23.28",
+  "CV:23.31",
+  "CV:23.32"
+ ],
  "ma_tbmt": "IB2600607612",
- "lo": "04_chuong_v_yeu_cau_chung__2",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "CV:23.8",
   "CV:23.9",
@@ -47,92 +153,6 @@
   "CV:24.21",
   "CV:24.22"
  ],
- "yeu_cau": [
-  {
-   "block_id": "CV:23.12",
-   "quote": "2.3.2. Bảng đáp ứng tài liệu chứng minh tư cách hợp lệ của hàng hóa",
-   "noi_dung": "Lập bảng đáp ứng tài liệu chứng minh tư cách hợp lệ của hàng hóa (mẫu 2.3.2: phân loại, số lưu hành, UQBH, ISO, CFS, kê khai giá)",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Bảng đáp ứng tài liệu hợp lệ hàng hóa (mẫu 2.3.2)"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "CV:24.3",
-   "quote": "Việc nhà thầu cố tình kê khai thông tin không đúng với thông số kỹ thuật mà nhà sản xuất đã công bố nhằm mục đích vượt qua bước đánh giá về kỹ thuật được coi là hành vi gian lận",
-   "noi_dung": "Kê khai thông số khác với công bố của nhà sản xuất bị coi là gian lận (khoản 4 Điều 16 Luật Đấu thầu)",
-   "nhom": "ky_thuat",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "CV:24.9",
-   "quote": "1. Thời gian: Trước khi chính thức bàn giao nghiệm thu đưa vào sử dụng.",
-   "noi_dung": "Kiểm tra, thử nghiệm hàng hóa trước khi bàn giao nghiệm thu, theo quy định của nhà sản xuất, tại nơi bàn giao",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "CV:24.21",
-   "quote": "Mọi rủi ro và chi phí liên quan do nhà thầu chịu.",
-   "noi_dung": "Nhà thầu chịu rủi ro, chi phí khi chủ đầu tư tự tổ chức thay thế hàng không đạt kiểm tra",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "CV:24.22",
-   "quote": "nhà thầu không được miễn trừ nghĩa vụ bảo hành hay các nghĩa vụ khác theo hợp đồng",
-   "noi_dung": "Kiểm tra, thử nghiệm xong không miễn trừ nghĩa vụ bảo hành",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8
-  }
- ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "CV:23.8",
-  "CV:23.9",
-  "CV:23.10",
-  "CV:23.11",
-  "CV:23.13",
-  "CV:23.14",
-  "CV:23.15",
-  "CV:23.16",
-  "CV:23.17",
-  "CV:23.18",
-  "CV:23.19",
-  "CV:23.20",
-  "CV:23.21",
-  "CV:23.22",
-  "CV:23.23",
-  "CV:23.24",
-  "CV:23.25",
-  "CV:23.26",
-  "CV:23.27",
-  "CV:23.28",
-  "CV:23.29",
-  "CV:23.30",
-  "CV:23.31",
-  "CV:23.32",
-  "CV:23.33",
-  "CV:23.34",
-  "CV:23.35",
-  "CV:24.1",
-  "CV:24.5",
-  "CV:24.6",
-  "CV:24.8",
-  "CV:24.10",
-  "CV:24.11",
-  "CV:24.12",
-  "CV:24.13",
-  "CV:24.14",
-  "CV:24.19"
- ]
+ "lo": "04_chuong_v_yeu_cau_chung__2",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }

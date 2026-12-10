@@ -1,8 +1,1446 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:75.3",
+   "quote": "1 PP2600439 071 Tủ ấm (tủ ấm lạnh) Tủ ấm (tủ ấm lạnh) Cái 1",
+   "noi_dung": "Cung cấp 1 cái Tủ ấm (tủ ấm lạnh) theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Tủ ấm (tủ ấm lạnh)",
+   "phan_lo": "PP2600439071",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "1 PP2600439 071 Tủ ấm (tủ ấm lạnh) Tủ ấm (tủ ấm lạnh) Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:75.5",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Tủ ấm (tủ ấm lạnh): xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tủ ấm (tủ ấm lạnh)",
+   "phan_lo": "PP2600439071",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:75.6",
+   "quote": "đảm bảo chất lượng trong thời gian chậm nhất 120",
+   "noi_dung": "Tủ ấm (tủ ấm lạnh): giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tủ ấm (tủ ấm lạnh)",
+   "phan_lo": "PP2600439071",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "đảm bảo chất lượng trong thời gian chậm nhất 120",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:77.2",
+   "quote": "2 PP2600439 072 Tủ ấm Tủ ấm Cái 2",
+   "noi_dung": "Cung cấp 2 cái Tủ ấm theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Tủ ấm",
+   "phan_lo": "PP2600439072",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "cái",
+     "quote": "2 PP2600439 072 Tủ ấm Tủ ấm Cái 2",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:77.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Tủ ấm: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tủ ấm",
+   "phan_lo": "PP2600439072",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:77.5",
+   "quote": "chậm nhất 120 ngày kể từ khi",
+   "noi_dung": "Tủ ấm: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tủ ấm",
+   "phan_lo": "PP2600439072",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:79.2",
+   "quote": "3 PP2600439 073 Tủ lạnh cánh kính Tủ lạnh cánh kính Cái 2",
+   "noi_dung": "Cung cấp 2 cái Tủ lạnh cánh kính theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Tủ lạnh cánh kính",
+   "phan_lo": "PP2600439073",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "cái",
+     "quote": "3 PP2600439 073 Tủ lạnh cánh kính Tủ lạnh cánh kính Cái 2",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:79.5",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu",
+   "noi_dung": "Tủ lạnh cánh kính: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tủ lạnh cánh kính",
+   "phan_lo": "PP2600439073",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:81.2",
+   "quote": "4 PP2600439 074 Nồi hấp tiệt trùng Nồi hấp tiệt trùng Cái 1",
+   "noi_dung": "Cung cấp 1 cái Nồi hấp tiệt trùng theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Nồi hấp tiệt trùng",
+   "phan_lo": "PP2600439074",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "4 PP2600439 074 Nồi hấp tiệt trùng Nồi hấp tiệt trùng Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:81.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Nồi hấp tiệt trùng: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nồi hấp tiệt trùng",
+   "phan_lo": "PP2600439074",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:81.6",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Nồi hấp tiệt trùng: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Nồi hấp tiệt trùng",
+   "phan_lo": "PP2600439074",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:83.1",
+   "quote": "5 PP2600439 075 Điện tim Holter Điện tim Holter Cái 1",
+   "noi_dung": "Cung cấp 1 cái Điện tim Holter theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Điện tim Holter",
+   "phan_lo": "PP2600439075",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "5 PP2600439 075 Điện tim Holter Điện tim Holter Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:83.5",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Điện tim Holter: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Điện tim Holter",
+   "phan_lo": "PP2600439075",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:84.3",
+   "quote": "6 PP2600439 076 Bơm lấy mẫu Bơm lấy mẫu Cái 4",
+   "noi_dung": "Cung cấp 4 cái Bơm lấy mẫu không khí theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Bơm lấy mẫu không khí",
+   "phan_lo": "PP2600439076",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "4",
+     "don_vi": "cái",
+     "quote": "6 PP2600439 076 Bơm lấy mẫu Bơm lấy mẫu Cái 4",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:84.3",
+   "quote": "Theo quy định EU, G7",
+   "noi_dung": "Bơm lấy mẫu không khí: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm lấy mẫu không khí",
+   "phan_lo": "PP2600439076",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "Theo quy định EU, G7",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:85.5",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Bơm lấy mẫu không khí: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bơm lấy mẫu không khí",
+   "phan_lo": "PP2600439076",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:86.3",
+   "quote": "7 PP2600439 077 Chuẩn lưu lượng lấy mẫu Chuẩn lưu lượng lấy mẫu Cái 1",
+   "noi_dung": "Cung cấp 1 cái Chuẩn lưu lượng lấy mẫu không khí theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Chuẩn lưu lượng lấy mẫu không khí",
+   "phan_lo": "PP2600439077",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "7 PP2600439 077 Chuẩn lưu lượng lấy mẫu Chuẩn lưu lượng lấy mẫu Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:87.4",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Chuẩn lưu lượng lấy mẫu không khí: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Chuẩn lưu lượng lấy mẫu không khí",
+   "phan_lo": "PP2600439077",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:88.2",
+   "quote": "8 PP2600439 078 Lò vi sóng phá mẫu Lò vi sóng phá mẫu Cái 1",
+   "noi_dung": "Cung cấp 1 cái Lò vi sóng phá mẫu theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Lò vi sóng phá mẫu",
+   "phan_lo": "PP2600439078",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "8 PP2600439 078 Lò vi sóng phá mẫu Lò vi sóng phá mẫu Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:88.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc",
+   "noi_dung": "Lò vi sóng phá mẫu: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Lò vi sóng phá mẫu",
+   "phan_lo": "PP2600439078",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:89.4",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Lò vi sóng phá mẫu: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Lò vi sóng phá mẫu",
+   "phan_lo": "PP2600439078",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:90.2",
+   "quote": "9 PP2600439 079 Máy cô quay chân không Máy cô quay chân không Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy cô quay chân không theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy cô quay chân không",
+   "phan_lo": "PP2600439079",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "9 PP2600439 079 Máy cô quay chân không Máy cô quay chân không Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:90.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Máy cô quay chân không: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy cô quay chân không",
+   "phan_lo": "PP2600439079",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:91.3",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Máy cô quay chân không: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy cô quay chân không",
+   "phan_lo": "PP2600439079",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:92.2",
+   "quote": "10 PP2600439 080 Bộ chiết mẫu tự động Bộ chiết mẫu tự động Bộ 1",
+   "noi_dung": "Cung cấp 1 bộ Bộ chiết mẫu tự động theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Bộ chiết mẫu tự động",
+   "phan_lo": "PP2600439080",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "bộ",
+     "quote": "10 PP2600439 080 Bộ chiết mẫu tự động Bộ chiết mẫu tự động Bộ 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:92.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Bộ chiết mẫu tự động: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bộ chiết mẫu tự động",
+   "phan_lo": "PP2600439080",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:93.3",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Bộ chiết mẫu tự động: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bộ chiết mẫu tự động",
+   "phan_lo": "PP2600439080",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:94.2",
+   "quote": "11 PP2600439 081 Máy thử độ hòa tan của thuốc viên Máy thử độ hòa tan của thuốc viên Cái 2",
+   "noi_dung": "Cung cấp 2 cái Máy thử độ hòa tan của thuốc viên theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy thử độ hòa tan của thuốc viên",
+   "phan_lo": "PP2600439081",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "cái",
+     "quote": "11 PP2600439 081 Máy thử độ hòa tan của thuốc viên Máy thử độ hòa tan của thuốc viên Cái 2",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:94.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Máy thử độ hòa tan của thuốc viên: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy thử độ hòa tan của thuốc viên",
+   "phan_lo": "PP2600439081",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:95.3",
+   "quote": "nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Máy thử độ hòa tan của thuốc viên: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy thử độ hòa tan của thuốc viên",
+   "phan_lo": "PP2600439081",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:96.2",
+   "quote": "12 PP2600439 082 Máy chuẩn độ điện thế KarlFischer Máy chuẩn độ điện thế KarlFischer Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy chuẩn độ điện thế Karl-Fischer theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy chuẩn độ điện thế Karl-Fischer",
+   "phan_lo": "PP2600439082",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "12 PP2600439 082 Máy chuẩn độ điện thế KarlFischer Máy chuẩn độ điện thế KarlFischer Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:96.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Máy chuẩn độ điện thế Karl-Fischer: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy chuẩn độ điện thế Karl-Fischer",
+   "phan_lo": "PP2600439082",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:96.5",
+   "quote": "chậm nhất 120 ngày kể",
+   "noi_dung": "Máy chuẩn độ điện thế Karl-Fischer: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy chuẩn độ điện thế Karl-Fischer",
+   "phan_lo": "PP2600439082",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:98.2",
+   "quote": "13 PP2600439 083 Máy đo pH cầm tay Máy đo pH cầm tay Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy đo pH cầm tay theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy đo pH cầm tay",
+   "phan_lo": "PP2600439083",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "13 PP2600439 083 Máy đo pH cầm tay Máy đo pH cầm tay Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:98.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Máy đo pH cầm tay: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo pH cầm tay",
+   "phan_lo": "PP2600439083",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:98.5",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng",
+   "noi_dung": "Máy đo pH cầm tay: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo pH cầm tay",
+   "phan_lo": "PP2600439083",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:100.2",
+   "quote": "14 PP2600439 084 Bộ phá mẫu để phân tích nito, Kjeldahl Bộ phá mẫu để phân tích nito, Kjeldahl Bộ 1",
+   "noi_dung": "Cung cấp 1 bộ Bộ phá mẫu để phân tích nito, Kjeldahl theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Bộ phá mẫu để phân tích nito, Kjeldahl",
+   "phan_lo": "PP2600439084",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "bộ",
+     "quote": "14 PP2600439 084 Bộ phá mẫu để phân tích nito, Kjeldahl Bộ phá mẫu để phân tích nito, Kjeldahl Bộ 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:100.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Bộ phá mẫu để phân tích nito, Kjeldahl: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bộ phá mẫu để phân tích nito, Kjeldahl",
+   "phan_lo": "PP2600439084",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:100.6",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Bộ phá mẫu để phân tích nito, Kjeldahl: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Bộ phá mẫu để phân tích nito, Kjeldahl",
+   "phan_lo": "PP2600439084",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:102.2",
+   "quote": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) Hệ thống 1",
+   "noi_dung": "Cung cấp 1 hệ thống Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS)",
+   "phan_lo": "PP2600439085",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "hệ thống",
+     "quote": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) Hệ thống 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:102.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS): xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS)",
+   "phan_lo": "PP2600439085",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:102.6",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS): giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS)",
+   "phan_lo": "PP2600439085",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:104.1",
+   "quote": "16 PP2600439 086 Máy quang phổ UV/ VIS Máy quang phổ UV/ VIS Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy quang phổ UV/VIS theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy quang phổ UV/VIS",
+   "phan_lo": "PP2600439086",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "16 PP2600439 086 Máy quang phổ UV/ VIS Máy quang phổ UV/ VIS Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:104.3",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Máy quang phổ UV/VIS: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy quang phổ UV/VIS",
+   "phan_lo": "PP2600439086",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:104.5",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Máy quang phổ UV/VIS: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy quang phổ UV/VIS",
+   "phan_lo": "PP2600439086",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:105.3",
+   "quote": "17 PP2600439 087 Máy quang Máy quang Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy quang phổ hấp thụ hồng ngoại theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy quang phổ hấp thụ hồng ngoại",
+   "phan_lo": "PP2600439087",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "17 PP2600439 087 Máy quang Máy quang Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:106.5",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Máy quang phổ hấp thụ hồng ngoại: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy quang phổ hấp thụ hồng ngoại",
+   "phan_lo": "PP2600439087",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:107.3",
+   "quote": "18 PP2600439 088 Tủ an toàn sinh học cấp 2 Tủ an toàn sinh học cấp 2 Cái 1",
+   "noi_dung": "Cung cấp 1 cái Tủ an toàn sinh học cấp 2 theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Tủ an toàn sinh học cấp 2",
+   "phan_lo": "PP2600439088",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "18 PP2600439 088 Tủ an toàn sinh học cấp 2 Tủ an toàn sinh học cấp 2 Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:108.4",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Tủ an toàn sinh học cấp 2: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tủ an toàn sinh học cấp 2",
+   "phan_lo": "PP2600439088",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:109.2",
+   "quote": "19 PP2600439 089 Máy đo ánh sáng Máy đo ánh sáng Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy đo ánh sáng theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy đo ánh sáng",
+   "phan_lo": "PP2600439089",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "cái",
+     "quote": "19 PP2600439 089 Máy đo ánh sáng Máy đo ánh sáng Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:109.4",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc",
+   "noi_dung": "Máy đo ánh sáng: xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo ánh sáng",
+   "phan_lo": "PP2600439089",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:110.4",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Máy đo ánh sáng: giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy đo ánh sáng",
+   "phan_lo": "PP2600439089",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:111.6",
+   "quote": "Hệ thống 1 Theo quy định tại",
+   "noi_dung": "Cung cấp 1 hệ thống Hệ thống sắc ký lỏng hiệu năng cao (HPLC) theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Hệ thống sắc ký lỏng hiệu năng cao (HPLC)",
+   "phan_lo": "PP2600439090",
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "hệ thống",
+     "quote": "Hệ thống 1 Theo quy định tại",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:111.8",
+   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "noi_dung": "Hệ thống sắc ký lỏng hiệu năng cao (HPLC): xuất xứ EU, G7 (hoặc Việt Nam); chào sai xuất xứ bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống sắc ký lỏng hiệu năng cao (HPLC)",
+   "phan_lo": "PP2600439090",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "EU; G7",
+     "don_vi": null,
+     "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:112.3",
+   "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Hệ thống sắc ký lỏng hiệu năng cao (HPLC): giao tại CDC Bắc Ninh (cơ sở 1, 2) chậm nhất 120 ngày kể từ hợp đồng có hiệu lực",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống sắc ký lỏng hiệu năng cao (HPLC)",
+   "phan_lo": "PP2600439090",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "chậm nhất 120 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:113.6",
+   "quote": "Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại.",
+   "noi_dung": "Chào hàng không đúng xuất xứ yêu cầu (hoặc không phải xuất xứ Việt Nam) bị loại",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang"
+  },
+  {
+   "block_id": "WF:115.1",
+   "quote": "Yêu cầu dịch vụ liên quan: Không",
+   "noi_dung": "Không yêu cầu dịch vụ liên quan (Mẫu 01D)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:116.1",
+   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
+   "noi_dung": "Không yêu cầu cụ thể vật tư, phụ tùng thay thế (Mẫu 01E)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "M3:18",
+   "quote": "Cam kết tất cả hàng hóa của gói thầu đều phải là chưa qua sử dụng (mới 100%), có năm sản xuất từ năm 2025 trở về sau.",
+   "noi_dung": "Cam kết hàng hóa mới 100%, sản xuất từ năm 2025 trở về sau",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2025",
+     "don_vi": null,
+     "quote": "có năm sản xuất từ năm 2025 trở về sau.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:22",
+   "quote": "Cam kết đảm bảo chất lượng hàng hóa, chịu trách nhiệm về nguồn gốc hợp pháp của các sản phẩm chào thầu và cung cấp hồ sơ tài liệu khi bàn giao thiết bị.",
+   "noi_dung": "Cam kết chất lượng, nguồn gốc hợp pháp, cung cấp hồ sơ tài liệu khi bàn giao",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:26",
+   "quote": "Cam kết thu hồi hàng hóa vô điều kiện kể cả khi hợp đồng đã chấm dứt nếu hàng hóa đã giao không đảm bảo đầy đủ các tiêu chuẩn kỹ thuật như đã chào thầu",
+   "noi_dung": "Cam kết thu hồi hàng hóa vô điều kiện (kể cả sau chấm dứt HĐ), hoàn trả hàng đạt chất lượng và đền bù chi phí",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:30",
+   "quote": "Cam kết tất cả các hàng hóa phải được đóng gói theo yêu cầu tại Mục 18 E-ĐKC và vận chuyển an toàn đến địa điểm thực hiện gói thầu",
+   "noi_dung": "Cam kết đóng gói theo Mục 18 E-ĐKC, vận chuyển an toàn, chịu thiệt hại rủi ro vận chuyển",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:34",
+   "quote": "Cam kết sau khi hoàn thành việc lắp đặt (nếu cần), thực hiện hướng dẫn sử dụng thiết bị cho Bên mua và chịu trách nhiệm hoàn toàn về chi phí lắp đặt",
+   "noi_dung": "Cam kết lắp đặt, hướng dẫn sử dụng, chịu chi phí lắp đặt và an toàn lao động",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:39",
+   "quote": "+ Đối với hàng hóa nhập khẩu: Cung cấp giấy Chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ); Các giấy tờ nhập khẩu và các giấy tờ khác của hàng hóa (nếu có) khi giao hàng.",
+   "noi_dung": "Cam kết hàng nhập khẩu cung cấp CO, CQ, giấy tờ nhập khẩu khi giao hàng",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "CO",
+    "CQ"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:40",
+   "quote": "+ Đối với hàng hóa sản xuất trong nước: Cung cấp giấy chứng nhận chất lượng (CQ) hoặc tương đương và các giấy tờ khác của hàng hóa (nếu có) khi giao hàng",
+   "noi_dung": "Cam kết hàng trong nước cung cấp CQ hoặc tương đương khi giao hàng",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "CQ"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:44",
+   "quote": "Cam kết thực hiện tiến độ cung ứng và giao hàng đúng địa điểm theo yêu cầu E-HSMT",
+   "noi_dung": "Cam kết tiến độ cung ứng, giao hàng đúng địa điểm",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:48",
+   "quote": "Cam kết thực hiện yêu cầu về phương thức thanh toán theo đúng quy định tại E-HSMT",
+   "noi_dung": "Cam kết phương thức thanh toán theo E-HSMT",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:54",
+   "quote": "Yêu cầu về xuất xứ của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
+   "noi_dung": "Đáp ứng xuất xứ từng thiết bị theo Bảng số 03 khoản 1.2 Chương V",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:58",
+   "quote": "Yêu cầu về cấu hình của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
+   "noi_dung": "Đáp ứng cấu hình từng thiết bị theo Bảng số 03 khoản 1.2 Chương V",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:62",
+   "quote": "Yêu cầu về thông số kỹ thuật của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
+   "noi_dung": "Đáp ứng thông số kỹ thuật từng thiết bị theo Bảng số 03 khoản 1.2 Chương V",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Catalogue/tài liệu kỹ thuật"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:66",
+   "quote": "Có bản cam kết đáp ứng nội dung “YÊU CẦU KHÁC” của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
+   "noi_dung": "Có bản cam kết đáp ứng mục \"Yêu cầu khác\" từng thiết bị (Bảng số 03)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết yêu cầu khác"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:70",
+   "quote": "Yêu cầu Giấy phép lưu hành, giấy phép nhập khẩu (hoặc các tài liệu có giá trị tương đương) đối với hàng hóa là thiết bị y tế phải trong diện phải cấp phép quy định theo pháp luật hiện hành",
+   "noi_dung": "TBYT thuộc diện cấp phép: có giấy phép lưu hành, giấy phép nhập khẩu (hoặc tương đương)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Số lưu hành TTBYT",
+    "Giấy phép nhập khẩu"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:77",
+   "quote": "(Khi có bất kỳ 01 tiêu chí được đánh giá là “Không đạt”)",
+   "noi_dung": "Một tiêu chí không đạt thì E-HSDT không đạt kỹ thuật",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "loai_tieu_chi": "co_ban"
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "WF:75.2",
+  "WF:113.3",
+  "WF:113.4",
+  "WF:114.3",
+  "WF:114.5",
+  "M3:2",
+  "M3:3",
+  "M3:4"
+ ],
  "ma_tbmt": "IB2600579327",
- "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:75.1",
   "WF:75.2",
@@ -274,632 +1712,6 @@
   "M3:76",
   "M3:77"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:75.3",
-   "quote": "1 PP2600439 071 Tủ ấm (tủ ấm lạnh) Tủ ấm (tủ ấm lạnh) Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439071: Tủ ấm (tủ ấm lạnh), 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439071",
-   "hang_muc": "Tủ ấm (tủ ấm lạnh)"
-  },
-  {
-   "block_id": "WF:77.2",
-   "quote": "2 PP2600439 072 Tủ ấm Tủ ấm Cái 2 Theo quy định",
-   "noi_dung": "Phần PP2600439072: Tủ ấm, 2 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439072",
-   "hang_muc": "Tủ ấm"
-  },
-  {
-   "block_id": "WF:79.2",
-   "quote": "3 PP2600439 073 Tủ lạnh cánh kính Tủ lạnh cánh kính Cái 2 Theo quy định",
-   "noi_dung": "Phần PP2600439073: Tủ lạnh cánh kính, 2 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439073",
-   "hang_muc": "Tủ lạnh cánh kính"
-  },
-  {
-   "block_id": "WF:81.2",
-   "quote": "4 PP2600439 074 Nồi hấp tiệt trùng Nồi hấp tiệt trùng Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439074: Nồi hấp tiệt trùng, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439074",
-   "hang_muc": "Nồi hấp tiệt trùng"
-  },
-  {
-   "block_id": "WF:83.1",
-   "quote": "5 PP2600439 075 Điện tim Holter Điện tim Holter Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439075: Điện tim Holter, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439075",
-   "hang_muc": "Điện tim Holter"
-  },
-  {
-   "block_id": "WF:84.3",
-   "quote": "6 PP2600439 076 Bơm lấy mẫu Bơm lấy mẫu Cái 4 Theo quy định",
-   "noi_dung": "Phần PP2600439076: Bơm lấy mẫu, 4 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439076",
-   "hang_muc": "Bơm lấy mẫu"
-  },
-  {
-   "block_id": "WF:86.3",
-   "quote": "7 PP2600439 077 Chuẩn lưu lượng lấy mẫu Chuẩn lưu lượng lấy mẫu Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439077: Chuẩn lưu lượng lấy mẫu, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439077",
-   "hang_muc": "Chuẩn lưu lượng lấy mẫu"
-  },
-  {
-   "block_id": "WF:88.2",
-   "quote": "8 PP2600439 078 Lò vi sóng phá mẫu Lò vi sóng phá mẫu Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439078: Lò vi sóng phá mẫu, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439078",
-   "hang_muc": "Lò vi sóng phá mẫu"
-  },
-  {
-   "block_id": "WF:90.2",
-   "quote": "9 PP2600439 079 Máy cô quay chân không Máy cô quay chân không Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439079: Máy cô quay chân không, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439079",
-   "hang_muc": "Máy cô quay chân không"
-  },
-  {
-   "block_id": "WF:92.2",
-   "quote": "10 PP2600439 080 Bộ chiết mẫu tự động Bộ chiết mẫu tự động Bộ 1 Theo quy định",
-   "noi_dung": "Phần PP2600439080: Bộ chiết mẫu tự động, 1 bộ",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439080",
-   "hang_muc": "Bộ chiết mẫu tự động"
-  },
-  {
-   "block_id": "WF:94.2",
-   "quote": "11 PP2600439 081 Máy thử độ hòa tan của thuốc viên Máy thử độ hòa tan của thuốc viên Cái 2 Theo quy định",
-   "noi_dung": "Phần PP2600439081: Máy thử độ hòa tan của thuốc viên, 2 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439081",
-   "hang_muc": "Máy thử độ hòa tan của thuốc viên"
-  },
-  {
-   "block_id": "WF:96.2",
-   "quote": "12 PP2600439 082 Máy chuẩn độ điện thế KarlFischer Máy chuẩn độ điện thế KarlFischer Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439082: Máy chuẩn độ điện thế KarlFischer, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439082",
-   "hang_muc": "Máy chuẩn độ điện thế KarlFischer"
-  },
-  {
-   "block_id": "WF:98.2",
-   "quote": "13 PP2600439 083 Máy đo pH cầm tay Máy đo pH cầm tay Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439083: Máy đo pH cầm tay, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439083",
-   "hang_muc": "Máy đo pH cầm tay"
-  },
-  {
-   "block_id": "WF:100.2",
-   "quote": "14 PP2600439 084 Bộ phá mẫu để phân tích nito, Kjeldahl Bộ phá mẫu để phân tích nito, Kjeldahl Bộ 1 Theo quy định",
-   "noi_dung": "Phần PP2600439084: Bộ phá mẫu để phân tích nito, Kjeldahl, 1 bộ",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439084",
-   "hang_muc": "Bộ phá mẫu để phân tích nito, Kjeldahl"
-  },
-  {
-   "block_id": "WF:102.2",
-   "quote": "15 PP2600439 085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) Hệ thống 1 Theo quy định",
-   "noi_dung": "Phần PP2600439085: Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS), 1 hệ thống",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439085",
-   "hang_muc": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS)"
-  },
-  {
-   "block_id": "WF:104.1",
-   "quote": "16 PP2600439 086 Máy quang phổ UV/ VIS Máy quang phổ UV/ VIS Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439086: Máy quang phổ UV/ VIS, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439086",
-   "hang_muc": "Máy quang phổ UV/ VIS"
-  },
-  {
-   "block_id": "WF:105.3",
-   "quote": "17 PP2600439 087 Máy quang Máy quang Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439087: Máy quang, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439087",
-   "hang_muc": "Máy quang"
-  },
-  {
-   "block_id": "WF:107.3",
-   "quote": "18 PP2600439 088 Tủ an toàn sinh học cấp 2 Tủ an toàn sinh học cấp 2 Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439088: Tủ an toàn sinh học cấp 2, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439088",
-   "hang_muc": "Tủ an toàn sinh học cấp 2"
-  },
-  {
-   "block_id": "WF:109.2",
-   "quote": "19 PP2600439 089 Máy đo ánh sáng Máy đo ánh sáng Cái 1 Theo quy định",
-   "noi_dung": "Phần PP2600439089: Máy đo ánh sáng, 1 cái",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439089",
-   "hang_muc": "Máy đo ánh sáng"
-  },
-  {
-   "block_id": "WF:111.6",
-   "quote": "Hệ thống 1 Theo quy định tại",
-   "noi_dung": "Phần PP2600439090: hệ thống sắc ký lỏng hiệu năng cao (HPLC), 1 hệ thống",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8,
-   "phan_lo": "PP2600439090",
-   "hang_muc": "Hệ thống sắc ký lỏng hiệu năng cao (HPLC)"
-  },
-  {
-   "block_id": "WF:75.5",
-   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật",
-   "noi_dung": "Yêu cầu xuất xứ EU, G7 (đa số các phần, theo Mẫu 01A)",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.75,
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:75.6",
-   "quote": "Nhà thầu phải đáp ứng cung ứng hàng hóa đúng số lượng và đảm bảo chất lượng trong thời gian chậm nhất 120",
-   "noi_dung": "Tiến độ giao hàng chậm nhất 120 ngày từ khi hợp đồng có hiệu lực; giao tại CDC Bắc Ninh cơ sở 1, 2",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:115.1",
-   "quote": "Yêu cầu dịch vụ liên quan: Không",
-   "noi_dung": "Không yêu cầu dịch vụ liên quan",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:116.1",
-   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
-   "noi_dung": "Không yêu cầu vật tư, phụ tùng cụ thể",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:18",
-   "quote": "Cam kết tất cả hàng hóa của gói thầu đều phải là chưa qua sử dụng (mới 100%), có năm sản xuất từ năm 2025 trở về sau",
-   "noi_dung": "Cam kết hàng mới 100%, năm sản xuất từ 2025",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:22",
-   "quote": "Cam kết đảm bảo chất lượng hàng hóa, chịu trách nhiệm về nguồn gốc hợp pháp của các sản phẩm chào thầu và cung cấp hồ sơ tài liệu khi bàn giao thiết b",
-   "noi_dung": "Cam kết chất lượng, nguồn gốc hợp pháp, cung cấp hồ sơ khi bàn giao",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:26",
-   "quote": "Cam kết thu hồi hàng hóa vô điều kiện kể cả khi hợp đồng đã chấm dứt nếu hàng hóa đã giao không đảm bảo đầy đủ các tiêu chuẩn kỹ thuật như đã chào thầ",
-   "noi_dung": "Cam kết thu hồi vô điều kiện kể cả sau khi hợp đồng chấm dứt, đền bù chi phí",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:30",
-   "quote": "Cam kết tất cả các hàng hóa phải được đóng gói theo yêu cầu tại Mục 18 E-ĐKC và vận chuyển an toàn đến địa điểm thực hiện gói thầu và chịu hoàn toàn t",
-   "noi_dung": "Cam kết đóng gói theo Mục 18 E-ĐKC, chịu rủi ro vận chuyển",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:34",
-   "quote": "Cam kết sau khi hoàn thành việc lắp đặt (nếu cần), thực hiện hướng dẫn sử dụng thiết bị cho Bên mua và chịu trách nhiệm hoàn toàn về chi phí lắp đặt, ",
-   "noi_dung": "Cam kết lắp đặt, hướng dẫn sử dụng, chịu chi phí và an toàn lao động",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:39",
-   "quote": "Đối với hàng hóa nhập khẩu: Cung cấp giấy Chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ); Các giấy tờ nhập khẩu và các giấy tờ khác của hàng hóa ",
-   "noi_dung": "Cam kết cung cấp CO, CQ, giấy tờ nhập khẩu khi giao hàng (hàng nhập khẩu)",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:40",
-   "quote": "Đối với hàng hóa sản xuất trong nước: Cung cấp giấy chứng nhận chất lượng (CQ) hoặc tương đương và các giấy tờ khác của hàng hóa (nếu có) khi giao hàn",
-   "noi_dung": "Cam kết cung cấp CQ khi giao hàng (hàng sản xuất trong nước)",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:44",
-   "quote": "Cam kết thực hiện tiến độ cung ứng và giao hàng đúng địa điểm theo yêu cầu E-HSMT",
-   "noi_dung": "Cam kết tiến độ và địa điểm giao hàng",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:48",
-   "quote": "Cam kết thực hiện yêu cầu về phương thức thanh toán theo đúng quy định tại E-HSMT",
-   "noi_dung": "Cam kết phương thức thanh toán theo E-HSMT",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:54",
-   "quote": "Yêu cầu về xuất xứ của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
-   "noi_dung": "Đáp ứng xuất xứ từng thiết bị (Bảng số 03)",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:58",
-   "quote": "Yêu cầu về cấu hình của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
-   "noi_dung": "Đáp ứng cấu hình từng thiết bị",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:62",
-   "quote": "Yêu cầu về thông số kỹ thuật của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
-   "noi_dung": "Đáp ứng thông số kỹ thuật từng thiết bị",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:66",
-   "quote": "Có bản cam kết đáp ứng nội dung “YÊU CẦU KHÁC” của từng thiết bị trong Bảng số 03, Khoản 1.2 chương V của E-HSMT",
-   "noi_dung": "Có bản cam kết đáp ứng 'Yêu cầu khác' của từng thiết bị",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "cam_ket"
-  },
-  {
-   "block_id": "M3:70",
-   "quote": "Yêu cầu Giấy phép lưu hành, giấy phép nhập khẩu (hoặc các tài liệu có giá trị tương đương) đối với hàng hóa là thiết bị y tế phải trong diện phải cấp ",
-   "noi_dung": "Giấy phép lưu hành/nhập khẩu cho hàng là TBYT thuộc diện cấp phép",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "M3:77",
-   "quote": "(Khi có bất kỳ 01 tiêu chí được đánh giá là “Không đạt”)",
-   "noi_dung": "Một tiêu chí không đạt thì kỹ thuật không đạt",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang"
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "M3:26",
-   "loai_co": "khac",
-   "quote": "Cam kết thu hồi hàng hóa vô điều kiện kể cả khi hợp đồng đã chấm dứt",
-   "giai_thich": "Cam kết thu hồi vô điều kiện, không giới hạn thời gian sau khi hợp đồng chấm dứt, kèm đền bù mọi chi phí; rủi ro kéo dài cho nhà thầu.",
-   "de_xuat_lam_ro": "Cân nhắc đề nghị làm rõ thời hạn nghĩa vụ thu hồi."
-  },
-  {
-   "block_id": "WF:75.5",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "EU, G7 Trung tâm Kiểm soát bệnh tật",
-   "giai_thich": "Mẫu 01A yêu cầu xuất xứ EU, G7 cho đa số phần (một số phần để trống). Theo khoản 2 Điều 44 Luật Đấu thầu hàng xuất xứ Việt Nam vẫn được chào.",
-   "de_xuat_lam_ro": "Kiểm cột xuất xứ từng phần trên webform trước khi chọn hàng."
-  }
- ],
- "khong_phai_yeu_cau": [
-  "WF:75.1",
-  "WF:75.2",
-  "WF:75.4",
-  "WF:76.1",
-  "WF:76.2",
-  "WF:76.3",
-  "WF:76.4",
-  "WF:77.1",
-  "WF:77.3",
-  "WF:77.4",
-  "WF:77.5",
-  "WF:78.1",
-  "WF:78.2",
-  "WF:78.3",
-  "WF:78.4",
-  "WF:79.1",
-  "WF:79.3",
-  "WF:79.4",
-  "WF:79.5",
-  "WF:80.1",
-  "WF:80.2",
-  "WF:80.3",
-  "WF:80.4",
-  "WF:81.1",
-  "WF:81.3",
-  "WF:81.4",
-  "WF:81.5",
-  "WF:81.6",
-  "WF:81.7",
-  "WF:82.1",
-  "WF:82.2",
-  "WF:83.2",
-  "WF:83.3",
-  "WF:83.4",
-  "WF:83.5",
-  "WF:83.6",
-  "WF:84.1",
-  "WF:84.2",
-  "WF:85.1",
-  "WF:85.2",
-  "WF:85.3",
-  "WF:85.4",
-  "WF:85.5",
-  "WF:85.6",
-  "WF:86.1",
-  "WF:86.2",
-  "WF:86.4",
-  "WF:87.1",
-  "WF:87.2",
-  "WF:87.3",
-  "WF:87.4",
-  "WF:87.5",
-  "WF:88.1",
-  "WF:88.3",
-  "WF:88.4",
-  "WF:89.1",
-  "WF:89.2",
-  "WF:89.3",
-  "WF:89.4",
-  "WF:89.5",
-  "WF:90.1",
-  "WF:90.3",
-  "WF:90.4",
-  "WF:90.5",
-  "WF:91.1",
-  "WF:91.2",
-  "WF:91.3",
-  "WF:91.4",
-  "WF:92.1",
-  "WF:92.3",
-  "WF:92.4",
-  "WF:92.5",
-  "WF:93.1",
-  "WF:93.2",
-  "WF:93.3",
-  "WF:93.4",
-  "WF:94.1",
-  "WF:94.3",
-  "WF:94.4",
-  "WF:94.5",
-  "WF:95.1",
-  "WF:95.2",
-  "WF:95.3",
-  "WF:95.4",
-  "WF:96.1",
-  "WF:96.3",
-  "WF:96.4",
-  "WF:96.5",
-  "WF:97.1",
-  "WF:97.2",
-  "WF:97.3",
-  "WF:97.4",
-  "WF:98.1",
-  "WF:98.3",
-  "WF:98.4",
-  "WF:98.5",
-  "WF:99.1",
-  "WF:99.2",
-  "WF:99.3",
-  "WF:99.4",
-  "WF:100.1",
-  "WF:100.3",
-  "WF:100.4",
-  "WF:100.5",
-  "WF:100.6",
-  "WF:101.1",
-  "WF:101.2",
-  "WF:102.1",
-  "WF:102.3",
-  "WF:102.4",
-  "WF:102.5",
-  "WF:102.6",
-  "WF:102.7",
-  "WF:103.1",
-  "WF:103.2",
-  "WF:104.2",
-  "WF:104.3",
-  "WF:104.4",
-  "WF:104.5",
-  "WF:104.6",
-  "WF:105.1",
-  "WF:105.2",
-  "WF:106.1",
-  "WF:106.2",
-  "WF:106.3",
-  "WF:106.4",
-  "WF:106.5",
-  "WF:106.6",
-  "WF:107.1",
-  "WF:107.2",
-  "WF:107.4",
-  "WF:108.1",
-  "WF:108.2",
-  "WF:108.3",
-  "WF:108.4",
-  "WF:108.5",
-  "WF:109.1",
-  "WF:109.3",
-  "WF:109.4",
-  "WF:110.1",
-  "WF:110.2",
-  "WF:110.3",
-  "WF:110.4",
-  "WF:110.5",
-  "WF:111.1",
-  "WF:111.2",
-  "WF:111.3",
-  "WF:111.4",
-  "WF:111.5",
-  "WF:111.7",
-  "WF:111.8",
-  "WF:111.9",
-  "WF:112.1",
-  "WF:112.2",
-  "WF:112.3",
-  "WF:112.4",
-  "WF:113.1",
-  "WF:113.2",
-  "WF:113.3",
-  "WF:113.4",
-  "WF:113.5",
-  "WF:113.6",
-  "WF:113.7",
-  "WF:114.1",
-  "WF:114.2",
-  "WF:114.3",
-  "WF:114.4",
-  "WF:114.5",
-  "M3:1",
-  "M3:2",
-  "M3:3",
-  "M3:4",
-  "M3:5",
-  "M3:6",
-  "M3:7",
-  "M3:8",
-  "M3:9",
-  "M3:10",
-  "M3:11",
-  "M3:12",
-  "M3:13",
-  "M3:14",
-  "M3:15",
-  "M3:16",
-  "M3:17",
-  "M3:19",
-  "M3:20",
-  "M3:21",
-  "M3:23",
-  "M3:24",
-  "M3:25",
-  "M3:27",
-  "M3:28",
-  "M3:29",
-  "M3:31",
-  "M3:32",
-  "M3:33",
-  "M3:35",
-  "M3:36",
-  "M3:37",
-  "M3:38",
-  "M3:41",
-  "M3:42",
-  "M3:43",
-  "M3:45",
-  "M3:46",
-  "M3:47",
-  "M3:49",
-  "M3:50",
-  "M3:51",
-  "M3:52",
-  "M3:53",
-  "M3:55",
-  "M3:56",
-  "M3:57",
-  "M3:59",
-  "M3:60",
-  "M3:61",
-  "M3:63",
-  "M3:64",
-  "M3:65",
-  "M3:67",
-  "M3:68",
-  "M3:69",
-  "M3:71",
-  "M3:72",
-  "M3:73",
-  "M3:74",
-  "M3:75",
-  "M3:76"
- ]
+ "lo": "03_pham_vi_va_tieu_chuan__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }

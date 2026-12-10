@@ -1,8 +1,299 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:44.4",
+   "quote": "Bản thân nhà thầu phải đáp ứng các tiêu chí đánh giá về năng lực và kinh nghiệm.",
+   "noi_dung": "Năng lực, kinh nghiệm nhà thầu phụ không được xem xét; bản thân nhà thầu phải đáp ứng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:44.6",
+   "quote": "nhà thầu phải quy đổi về VND để làm cơ sở đánh giá E-HSDT",
+   "noi_dung": "Tài liệu năng lực, kinh nghiệm không phải VND phải quy đổi về VND theo tỷ giá Vietcombank tại ngày ký hợp đồng tương tự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:44.7",
+   "quote": "nhà thầu phải kê khai cụ thể phần công việc dành cho các công ty con, công ty thành viên theo",
+   "noi_dung": "Công ty mẹ huy động công ty con phải kê khai phần công việc theo Mẫu số 09B",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "WF:46.3",
+   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu(3) .",
+   "noi_dung": "Từ 01/01/2023 đến đóng thầu không có từ 02 hợp đồng trở lên không hoàn thành do lỗi của nhà thầu (Mẫu số 07)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 07"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:46.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
+   "noi_dung": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế của năm tài chính gần nhất (cam kết trong đơn dự thầu)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:46.6",
+   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
+   "noi_dung": "Giá trị tài sản ròng năm tài chính gần nhất phải dương (Mẫu số 08)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị tài sản ròng năm tài chính gần nhất",
+     "toan_tu": ">",
+     "gia_tri": "0",
+     "don_vi": "VND",
+     "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:46.8",
+   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (6) năm tài chính gần",
+   "noi_dung": "Doanh thu bình quân hằng năm (không gồm VAT) của 3 năm tài chính gần nhất tối thiểu 5.339.000.000 VND (Mẫu số 08)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính 3 năm"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) 3 năm",
+     "toan_tu": ">=",
+     "gia_tri": "5.339.000.000",
+     "don_vi": "VND",
+     "quote": "nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 5.339.000.000(7) VND.",
+     "block_id": "WF:47.1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:47.2",
+   "quote": "Nhà thầu đã hoàn thành tối thiểu 01 hợp đồng tương tự với tư cách là nhà thầu chính (độc lập hoặc thành viên liên danh) hoặc nhà thầu phụ (8) trong khoảng thời gian kể từ ngày 01 tháng 01 năm 2023(9) đến thời điểm đóng thầu.",
+   "noi_dung": "Hoàn thành tối thiểu 01 hợp đồng tương tự (nhà thầu chính hoặc phụ) từ 01/01/2023 đến đóng thầu (Mẫu số 05A)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A",
+    "Hợp đồng tương tự"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số hợp đồng tương tự đã hoàn thành",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "hợp đồng",
+     "quote": "Nhà thầu đã hoàn thành tối thiểu 01 hợp đồng tương tự",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:47.4",
+   "quote": "- Có tính chất tương tự: Hợp đồng cung cấp hàng hóa là thiết bị y tế(10)",
+   "noi_dung": "Hợp đồng tương tự có tính chất: cung cấp hàng hóa là thiết bị y tế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:47.5",
+   "quote": "- Có quy mô (giá trị) tối thiểu: 1.869.000.000 VNĐ",
+   "noi_dung": "Hợp đồng tương tự có quy mô (giá trị) tối thiểu 1.869.000.000 VNĐ",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô (giá trị) hợp đồng tương tự",
+     "toan_tu": ">=",
+     "gia_tri": "1.869.000.000",
+     "don_vi": "VNĐ",
+     "quote": "- Có quy mô (giá trị) tối thiểu: 1.869.000.000 VNĐ",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:47.7",
+   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng bằng một trong các cách sau đây:",
+   "noi_dung": "Chứng minh khả năng bảo hành, bảo trì, sửa chữa, cung cấp phụ tùng, dịch vụ sau bán hàng (cam kết tự thực hiện hoặc hợp đồng nguyên tắc)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu hoặc hợp đồng nguyên tắc"
+   ],
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:47.8",
+   "quote": "- Nhà thầu cam kết có năng lực tự thực hiện các nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của E-HSMT.",
+   "noi_dung": "Cách 1: cam kết tự thực hiện nghĩa vụ bảo hành, bảo trì, dịch vụ sau bán hàng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu"
+   ],
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:48.1",
+   "quote": "- Nhà thầu ký hợp đồng nguyên tắc với đơn vị có đủ khả năng thực hiện nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của E-HSMT.",
+   "noi_dung": "Cách 2: hợp đồng nguyên tắc với đơn vị đủ khả năng bảo hành, bảo trì, dịch vụ sau bán hàng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Hợp đồng nguyên tắc"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:49.9",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh đã thực hiện nghĩa vụ kê khai thuế và nộp thuế thu nhập doanh nghiệp",
+   "noi_dung": "Cung cấp tài liệu chứng minh kê khai, nộp thuế TNDN năm tài chính gần nhất để đối chiếu khi Hệ thống chưa cập nhật",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai thuế",
+    "Giấy nộp tiền có xác nhận của cơ quan thuế hoặc xác nhận thực hiện nghĩa vụ thuế"
+   ],
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi được mời vào đối chiếu tài liệu",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:49.9",
+   "quote": "Nghĩa vụ kê khai thuế và nộp thuế phải được thực hiện trước thời điểm đóng thầu.",
+   "noi_dung": "Kê khai, nộp thuế phải thực hiện trước thời điểm đóng thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thoi_diem_ap_dung": "trước thời điểm đóng thầu",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:50.8",
+   "quote": "Đối với nhà thầu là hộ kinh doanh, không bắt buộc phải nộp báo cáo tài chính nhưng nhà thầu phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế.",
+   "noi_dung": "Hộ kinh doanh phải cung cấp tài liệu chứng minh doanh thu tương ứng nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.7
+  },
+  {
+   "block_id": "WF:56.10",
+   "quote": "Trường hợp nhà thầu không bổ sung cam kết trong khoảng thời gian hợp lý theo yêu cầu của Chủ đầu tư thì E-HSDT của nhà thầu được coi là không đáp ứng yêu cầu",
+   "noi_dung": "Thiếu cam kết dịch vụ sau bán hàng mà không bổ sung trong thời gian hợp lý thì bị loại",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.8
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:44.2",
+  "WF:44.3",
+  "WF:44.5",
+  "WF:45.2",
+  "WF:49.3",
+  "WF:49.7",
+  "WF:49.8",
+  "WF:50.4",
+  "WF:50.5",
+  "WF:50.6",
+  "WF:50.7",
+  "WF:50.9",
+  "WF:50.10",
+  "WF:51.4",
+  "WF:51.6",
+  "WF:51.7",
+  "WF:51.8",
+  "WF:51.9",
+  "WF:51.12",
+  "WF:51.13",
+  "WF:52.2",
+  "WF:52.3",
+  "WF:52.5",
+  "WF:52.8",
+  "WF:52.9",
+  "WF:53.2",
+  "WF:53.3",
+  "WF:53.5",
+  "WF:53.6",
+  "WF:53.7",
+  "WF:54.1",
+  "WF:54.3",
+  "WF:54.5",
+  "WF:55.2",
+  "WF:55.3",
+  "WF:55.4",
+  "WF:55.7",
+  "WF:56.1",
+  "WF:56.2",
+  "WF:56.5",
+  "WF:56.6",
+  "WF:56.7",
+  "WF:56.8",
+  "WF:56.9"
+ ],
  "ma_tbmt": "IB2600607612",
- "lo": "02_nang_luc_kinh_nghiem__1",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:44.1",
   "WF:44.2",
@@ -107,224 +398,7 @@
   "WF:57.1",
   "WF:57.2"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:44.3",
-   "quote": "Nhà thầu được đánh giá đạt tất cả nội dung quy định tại Bảng số 01",
-   "noi_dung": "Phải đạt tất cả nội dung Bảng số 01 (nhà thầu không phải nhà sản xuất) hoặc Bảng số 02 (nhà sản xuất)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:44.4",
-   "quote": "Năng lực và kinh nghiệm của nhà thầu phụ sẽ không được xem xét khi đánh giá E-HSDT của nhà thầu.",
-   "noi_dung": "Không tính năng lực, kinh nghiệm của nhà thầu phụ; bản thân nhà thầu phải đáp ứng",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:44.6",
-   "quote": "nhà thầu phải quy đổi về VND để làm cơ sở đánh giá E-HSDT",
-   "noi_dung": "Tài liệu năng lực không bằng VND phải quy đổi về VND theo tỷ giá Vietcombank tại ngày ký hợp đồng tương tự",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:44.7",
-   "quote": "nhà thầu phải kê khai cụ thể phần công việc dành cho các công ty con, công ty thành viên theo",
-   "noi_dung": "Công ty mẹ huy động công ty con phải kê khai phần việc theo Mẫu số 09B",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "khong_bat_buoc",
-   "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "WF:46.3",
-   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
-   "noi_dung": "Từ 01/01/2023 đến đóng thầu không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 07"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "WF:46.5",
-   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
-   "noi_dung": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế năm tài chính gần nhất (cam kết trong đơn dự thầu)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "WF:46.6",
-   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-   "noi_dung": "Giá trị tài sản ròng năm tài chính gần nhất phải dương",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "WF:46.8",
-   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (6) năm tài chính gần",
-   "noi_dung": "Doanh thu bình quân hằng năm (không gồm VAT) 3 năm tài chính gần nhất tối thiểu 5.339.000.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:47.1",
-   "quote": "nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 5.339.000.000(7) VND.",
-   "noi_dung": "Ngưỡng doanh thu bình quân tối thiểu 5.339.000.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:47.2",
-   "quote": "Nhà thầu đã hoàn thành tối thiểu 01 hợp đồng tương tự với tư cách là nhà thầu chính (độc lập hoặc thành viên liên danh) hoặc nhà thầu phụ (8) trong khoảng thời gian kể từ ngày 01 tháng 01 năm 2023(9) đến thời điểm đóng thầu.",
-   "noi_dung": "Hoàn thành tối thiểu 01 hợp đồng tương tự từ 01/01/2023 đến thời điểm đóng thầu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 05A"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "WF:47.4",
-   "quote": "- Có tính chất tương tự: Hợp đồng cung cấp hàng hóa là thiết bị y tế(10)",
-   "noi_dung": "Hợp đồng tương tự về tính chất: cung cấp hàng hóa là thiết bị y tế",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "WF:47.5",
-   "quote": "- Có quy mô (giá trị) tối thiểu: 1.869.000.000 VNĐ",
-   "noi_dung": "Hợp đồng tương tự có giá trị tối thiểu 1.869.000.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "WF:47.7",
-   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng",
-   "noi_dung": "Chứng minh khả năng bảo hành, bảo trì, cung cấp phụ tùng, dịch vụ sau bán hàng",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:47.8",
-   "quote": "- Nhà thầu cam kết có năng lực tự thực hiện các nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế",
-   "noi_dung": "Cách 1: cam kết tự thực hiện bảo hành, bảo trì, cung cấp phụ tùng",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Cam kết của nhà thầu"
-   ],
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:48.1",
-   "quote": "- Nhà thầu ký hợp đồng nguyên tắc với đơn vị có đủ khả năng thực hiện nghĩa vụ bảo hành",
-   "noi_dung": "Cách 2: hợp đồng nguyên tắc với đơn vị đủ khả năng bảo hành, bảo trì",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Hợp đồng nguyên tắc"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:49.9",
-   "quote": "Nhà thầu cung cấp tài liệu chứng minh đã thực hiện nghĩa vụ kê khai thuế và nộp thuế thu nhập doanh nghiệp",
-   "noi_dung": "Cung cấp tài liệu chứng minh nghĩa vụ kê khai, nộp thuế TNDN năm gần nhất khi được mời đối chiếu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Tờ khai thuế",
-    "Giấy nộp tiền hoặc xác nhận của cơ quan thuế"
-   ],
-   "hinh_thuc_nop": "doi_chieu",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:56.10",
-   "quote": "Trường hợp nhà thầu không bổ sung cam kết trong khoảng thời gian hợp lý theo yêu cầu của Chủ đầu tư thì E-HSDT của nhà thầu được coi là không đáp ứng yêu cầu",
-   "noi_dung": "Thiếu cam kết dịch vụ sau bán hàng được bổ sung; không bổ sung trong thời gian hợp lý thì bị loại",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  }
- ],
  "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "WF:44.2",
-  "WF:44.5",
-  "WF:45.2",
-  "WF:49.2",
-  "WF:49.3",
-  "WF:49.4",
-  "WF:49.7",
-  "WF:49.8",
-  "WF:50.4",
-  "WF:50.6",
-  "WF:50.7",
-  "WF:50.8",
-  "WF:50.9",
-  "WF:51.4",
-  "WF:51.6",
-  "WF:51.7",
-  "WF:51.8",
-  "WF:51.13",
-  "WF:52.1",
-  "WF:52.3",
-  "WF:52.5",
-  "WF:52.6",
-  "WF:52.8",
-  "WF:52.9",
-  "WF:53.1",
-  "WF:53.3",
-  "WF:53.6",
-  "WF:53.7",
-  "WF:54.1",
-  "WF:54.3",
-  "WF:55.3",
-  "WF:55.4",
-  "WF:56.9"
- ]
+ "lo": "02_nang_luc_kinh_nghiem__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }

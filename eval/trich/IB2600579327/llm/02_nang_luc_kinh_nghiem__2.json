@@ -1,8 +1,245 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:64.1",
+   "quote": "13 PP2600439083 Máy đo pH cầm tay 42.100.000 60.142.858",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 60.142.858 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439083",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "60.142.858",
+     "don_vi": "VND",
+     "quote": "13 PP2600439083 Máy đo pH cầm tay 42.100.000 60.142.858",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "14 PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 280.000.000 400.000.000",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 400.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439084",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "400.000.000",
+     "don_vi": "VND",
+     "quote": "14 PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 280.000.000 400.000.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "15 PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 3.397.320.00 0 4.853.314.28 6",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 4.853.314.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439085",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "4.853.314.286",
+     "don_vi": "VND",
+     "quote": "15 PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 3.397.320.00 0 4.853.314.28 6",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:65.3",
+   "quote": "700.812.000 1.001.160.00 0",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 1.001.160.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439086",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "1.001.160.000",
+     "don_vi": "VND",
+     "quote": "700.812.000 1.001.160.00 0",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "17 PP2600439087 Máy quang phổ hấp thụ hồng ngoại 988.200.000 1.411.714.28 6",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 1.411.714.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439087",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "1.411.714.286",
+     "don_vi": "VND",
+     "quote": "17 PP2600439087 Máy quang phổ hấp thụ hồng ngoại 988.200.000 1.411.714.28 6",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "18 PP2600439088 Tủ an toàn sinh học cấp 2 340.000.000 485.714.286",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 485.714.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439088",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "485.714.286",
+     "don_vi": "VND",
+     "quote": "18 PP2600439088 Tủ an toàn sinh học cấp 2 340.000.000 485.714.286",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:67.1",
+   "quote": "19 PP2600439089 Máy đo ánh sáng 36.200.000 51.714.286",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 51.714.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439089",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "51.714.286",
+     "don_vi": "VND",
+     "quote": "19 PP2600439089 Máy đo ánh sáng 36.200.000 51.714.286",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:67.1",
+   "quote": "20 PP2600439090 Hệ thống sắc ký lỏng hiệu năng 2.950.000.00 0 4.214.285.71 5",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 4.214.285.715 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": "PP2600439090",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08",
+    "Báo cáo tài chính"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "4.214.285.715",
+     "don_vi": "VND",
+     "quote": "20 PP2600439090 Hệ thống sắc ký lỏng hiệu năng 2.950.000.00 0 4.214.285.71 5",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:68.4",
+   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với các phần mà nhà thầu tham dự.",
+   "noi_dung": "Dự nhiều phần: doanh thu yêu cầu bằng tổng doanh thu các phần tham dự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "WF:69.1",
+   "quote": "Yêu cầu nhân sự chủ chốt: Không",
+   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "WF:68.1",
+  "WF:68.2",
+  "WF:68.3",
+  "WF:65.2"
+ ],
  "ma_tbmt": "IB2600579327",
- "lo": "02_nang_luc_kinh_nghiem__2",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:64.1",
   "WF:65.1",
@@ -16,110 +253,6 @@
   "WF:68.4",
   "WF:69.1"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:64.1",
-   "quote": "PP2600439083 Máy đo pH cầm tay 42.100.000 60.142.858",
-   "noi_dung": "Máy đo pH cầm tay: doanh thu bình quân tối thiểu 60.142.858 VND (giá ước tính 42.100.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600439083",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:64.1",
-   "quote": "PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 280.000.000 400.000.000",
-   "noi_dung": "Bộ phá mẫu để phân tích nito, Kjeldahl: doanh thu bình quân tối thiểu 400.000.000 VND (giá ước tính 280.000.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600439084",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:65.1",
-   "quote": "PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 3.397.320.00 0 4.853.314.28 6",
-   "noi_dung": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS): doanh thu bình quân tối thiểu 4.853.314.286 VND (giá ước tính 3.397.320.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600439085",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:66.1",
-   "quote": "PP2600439087 Máy quang phổ hấp thụ hồng ngoại 988.200.000 1.411.714.28 6",
-   "noi_dung": "Máy quang phổ hấp thụ hồng ngoại: doanh thu bình quân tối thiểu 1.411.714.286 VND (giá ước tính 988.200.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600439087",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:66.1",
-   "quote": "PP2600439088 Tủ an toàn sinh học cấp 2 340.000.000 485.714.286",
-   "noi_dung": "Tủ an toàn sinh học cấp 2: doanh thu bình quân tối thiểu 485.714.286 VND (giá ước tính 340.000.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600439088",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:67.1",
-   "quote": "PP2600439089 Máy đo ánh sáng 36.200.000 51.714.286",
-   "noi_dung": "Máy đo ánh sáng: doanh thu bình quân tối thiểu 51.714.286 VND (giá ước tính 36.200.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600439089",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:67.1",
-   "quote": "PP2600439090 Hệ thống sắc ký lỏng hiệu năng 2.950.000.00 0 4.214.285.71 5",
-   "noi_dung": "Hệ thống sắc ký lỏng hiệu năng: doanh thu bình quân tối thiểu 4.214.285.715 VND (giá ước tính 2.950.000.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600439090",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:65.3",
-   "quote": "700.812.000 1.001.160.00 0",
-   "noi_dung": "Máy quang phổ UV/VIS: doanh thu bình quân tối thiểu 1.001.160.000 VND (giá ước tính 700.812.000)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "phan_lo": "PP2600439086",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:68.4",
-   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với các phần mà nhà thầu tham dự.",
-   "noi_dung": "Tham dự nhiều phần: doanh thu phải đáp ứng tổng yêu cầu các phần",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:69.1",
-   "quote": "Yêu cầu nhân sự chủ chốt: Không",
-   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.9
-  }
- ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "WF:65.2",
-  "WF:68.1",
-  "WF:68.2",
-  "WF:68.3"
- ]
+ "lo": "02_nang_luc_kinh_nghiem__2",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }
