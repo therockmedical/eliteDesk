@@ -58,6 +58,8 @@ _BANG: dict[str, tuple[str, dict[str, float]]] = {
     "dinh_luong": ("g/m2", {"g/m2": 1, "g/m²": 1, "gsm": 1}),
     "mat_do_be_mat": ("mg/dm2", {"mg/dm2": 1, "mg/dm²": 1, "µg/dm2": 1e-3, "µg/dm²": 1e-3}),
     "ty_le_ngam": ("g/g", {"g/g": 1}),
+    # quang phổ (IB2600579327): số sóng, không phải chiều dài
+    "so_song": ("cm-1", {"cm-1": 1, "cm⁻¹": 1, "/cm": 1}),
 }
 # đơn vị đếm: giữ nguyên, không quy đổi chéo (cái ≠ bộ)
 _DEM = {"cái", "chiếc", "bộ", "tấm", "cuộn", "lọ", "hộp", "túi", "vỉ", "ống", "chai", "can", "kênh", "cổng",
@@ -102,10 +104,10 @@ def doc_so(s: str) -> float | None:
     s = s.lstrip("-")
     if re.fullmatch(r"[1-9]\d{0,2}(?:\.\d{3})+(?:,\d+)?", s):
         s = s.replace(".", "").replace(",", ".")
+    elif re.fullmatch(r"[1-9]\d{0,2}(?:,\d{3})+(?:\.\d+)?", s) and (s.count(",") > 1 or s.endswith(",000")):
+        s = s.replace(",", "")  # 1,234,567 hoặc 50,000 kiểu Anh (phần thập phân ",000" không ai viết)
     elif re.fullmatch(r"\d+,\d+", s):
         s = s.replace(",", ".")
-    elif re.fullmatch(r"[1-9]\d{0,2}(?:,\d{3})+(?:\.\d+)?", s) and s.count(",") > 1:
-        s = s.replace(",", "")  # 1,234,567 kiểu Anh
     try:
         v = float(s)
     except ValueError:
