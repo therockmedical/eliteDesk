@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from bid_core.extract.cham import cham, doc_golden
-from bid_core.extract.goi import parsed_dir_of
+from bid_core.extract.goi import load_goi, parsed_dir_of
 
 
 def _commit() -> str:
@@ -34,7 +34,12 @@ def run(pkg_dir: str, golden: str, out_dir: Path | None = None) -> dict:
     if not kq_path.exists():
         raise FileNotFoundError(f"Chưa có {kq_path}. Chạy bid extract-check {pkg_dir} trước.")
     kq = json.loads(kq_path.read_text(encoding="utf-8"))
-    diem = cham(kq, doc_golden(golden, kq["ma_tbmt"]))
+    try:  # thứ tự khối để nhận lệch khối; thiếu kết quả parse thì chấm đúng block_id
+        goi = load_goi(pkg_dir)
+        vi_tri = {b: (k.tai_lieu, goi.vi_tri[b]) for b, k in goi.khoi.items()}
+    except FileNotFoundError:
+        vi_tri = None
+    diem = cham(kq, doc_golden(golden, kq["ma_tbmt"]), vi_tri)
     rec = {
         "ma_tbmt": kq["ma_tbmt"], "ngay": datetime.now().astimezone().date().isoformat(), "commit": _commit(),
         "phien_ban_prompt": kq.get("phien_ban_prompt"), "model": kq.get("model"),
