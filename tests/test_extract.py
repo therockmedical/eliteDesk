@@ -259,6 +259,28 @@ def test_cham_golden():
     assert r["co"] == {"golden": 2, "bat_duoc": 1}
 
 
+def test_cham_lech_khoi_lien_ke():
+    """Chốt 10/12/2026: máy trích cùng nội dung ở khối liền kề vẫn tính bắt được, báo riêng số lệch khối."""
+    kq = {"yeu_cau": [
+        {"block_id": "M3:44", "quote": "Có biện pháp an toàn lao động, phòng cháy chữa cháy", "noi_dung": "x"},
+        {"block_id": "CV:20", "quote": "Bảo hành 24 tháng", "noi_dung": "y"},
+    ], "hang_doi_duyet": [], "co": [{"block_id": "WF:36.1"}], "thong_ke": {}}
+    golden = {"yeu_cau": [
+        {"block_id": "M3:45", "quote": "biện pháp an toàn lao động, phòng cháy chữa cháy", "loai": "dieu_kien_loai_tru"},
+        {"block_id": "CV:21", "quote": "Hàng hóa mới 100%", "loai": "bat_buoc"},  # liền kề nhưng khác nội dung
+        {"block_id": "CV:30", "quote": "Bảo hành 24 tháng", "loai": "bat_buoc"},  # cùng nội dung nhưng xa
+    ], "thong_so": [], "co": [{"block_id": "WF:36.3"}]}
+    vi_tri = {"M3:44": ("M3", 44), "M3:45": ("M3", 45), "CV:20": ("CV", 20), "CV:21": ("CV", 21),
+              "CV:30": ("CV", 30), "WF:36.1": ("WF", 100), "WF:36.3": ("WF", 102)}
+    r = cham(kq, golden, vi_tri)
+    assert r["recall_yeu_cau_llm"] == round(1 / 3, 4)
+    assert r["recall_yeu_cau_llm_dung_khoi"] == 0.0
+    assert r["recall_loai_tru_va_cot_loi_llm"] == 1.0
+    assert r["lech_khoi"] == {"yeu_cau": 1, "co": 1}
+    assert r["co"]["bat_duoc"] == 1
+    assert cham(kq, golden)["lech_khoi"] == {"yeu_cau": 0, "co": 0}  # không có thứ tự khối: chấm đúng block_id
+
+
 def test_cham_thong_so_sau_chuan_hoa():
     """Golden CV:76 ghi 5,5 giờ, LLM trích nguyên văn '5 giờ 30 phút': không còn tính là sai (1.6)."""
     kq = {"yeu_cau": [{"block_id": "CV:76", "noi_dung": "x", "thong_so": [
