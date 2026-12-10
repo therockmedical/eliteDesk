@@ -1,8 +1,825 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:33.9",
+   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp trên 30% với:",
+   "noi_dung": "Không có cổ phần/vốn góp trên 30% với chủ đầu tư Trung tâm Kiểm soát bệnh tật Bắc Ninh",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "WF:34.3",
+   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp với các nhà thầu tư vấn; không cùng có cổ phần hoặc vốn góp trên 20% của một tổ chức, cá nhân khác với từng bên",
+   "noi_dung": "Không có cổ phần/vốn góp với nhà thầu tư vấn; không cùng có cổ phần trên 20% của tổ chức, cá nhân khác",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "WF:34.4",
+   "quote": "Nhà thầu tham dự thầu không cùng thuộc một cơ quan hoặc tổ chức trực tiếp quản lý với nhà thầu tư vấn",
+   "noi_dung": "Không cùng thuộc cơ quan trực tiếp quản lý với nhà thầu tư vấn (chỉ đánh giá với đơn vị sự nghiệp)",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "WF:35.5",
+   "quote": "Chi phí nộp E-HSDT: 330.000 VND",
+   "noi_dung": "Chi phí nộp E-HSDT 330.000 VND",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:35.7",
+   "quote": "Nhà thầu phải nộp cùng với E-HSDT các tài liệu sau đây: - Giấy chứng nhận đăng ký kinh doanh",
+   "noi_dung": "Nộp giấy chứng nhận đăng ký kinh doanh",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận đăng ký kinh doanh"
+   ]
+  },
+  {
+   "block_id": "WF:35.8",
+   "quote": "Văn bản công bố đủ điều kiện mua bán thiết bị y tế loại B, C, D được công khai trên cổng thông tin về quản lý thiết bị y tế",
+   "noi_dung": "TBYT loại B, C, D: văn bản công bố đủ điều kiện mua bán công khai trên cổng quản lý TBYT (trừ danh mục Điều 42 NĐ 98/2021, Điều 4 TT 05/2022)",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Công bố đủ điều kiện mua bán TTBYT"
+   ]
+  },
+  {
+   "block_id": "WF:35.10",
+   "quote": "- Các văn bản, tài liệu theo yêu cầu tại Chương V E-HSMT.",
+   "noi_dung": "Nộp các văn bản, tài liệu theo yêu cầu Chương V",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:35.13",
+   "quote": "Nhà thầu không được phép nộp đề xuất phương án kỹ thuật thay thế.",
+   "noi_dung": "Không được nộp phương án kỹ thuật thay thế",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:35.15",
+   "quote": "Chào giá: Theo Mẫu số 12.1 (12.1A hoặc 12.1B hoặc 12.1C) Chương IV.",
+   "noi_dung": "Chào giá theo Mẫu 12.1",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:35.17",
+   "quote": "Thời hạn sử dụng dự kiến của hàng hóa (để yêu cầu vật tư, phụ tùng thay thế) : 08 năm.",
+   "noi_dung": "Thời hạn sử dụng dự kiến của hàng hóa 08 năm",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn sử dụng dự kiến của hàng hóa",
+     "toan_tu": "=",
+     "gia_tri": "08",
+     "don_vi": "năm",
+     "quote": "Thời hạn sử dụng dự kiến của hàng hóa (để yêu cầu vật tư, phụ tùng thay thế) : 08 năm.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.1",
+   "quote": "Không yêu cầu giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất",
+   "noi_dung": "Không yêu cầu giấy phép bán hàng, ủy quyền của nhà sản xuất/đại lý",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:36.3",
+   "quote": "Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày, kể từ ngày có thời điểm đóng thầu.",
+   "noi_dung": "Hiệu lực E-HSDT ≥ 90 ngày",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn hiệu lực của E-HSDT",
+     "toan_tu": ">=",
+     "gia_tri": "90",
+     "don_vi": "ngày",
+     "quote": "Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.6",
+   "quote": "- Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.",
+   "noi_dung": "Hiệu lực bảo đảm dự thầu ≥ 120 ngày",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian có hiệu lực của bảo đảm dự thầu",
+     "toan_tu": ">=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "- Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "1 PP2600439071 Tủ ấm (tủ ấm lạnh) 1.350.000",
+   "noi_dung": "Bảo đảm dự thầu 1.350.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439071",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "1.350.000",
+     "don_vi": "VND",
+     "quote": "1 PP2600439071 Tủ ấm (tủ ấm lạnh) 1.350.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "2 PP2600439072 Tủ ấm 2.100.000",
+   "noi_dung": "Bảo đảm dự thầu 2.100.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439072",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "2.100.000",
+     "don_vi": "VND",
+     "quote": "2 PP2600439072 Tủ ấm 2.100.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "3 PP2600439073 Tủ lạnh cánh kính 4.536.000",
+   "noi_dung": "Bảo đảm dự thầu 4.536.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439073",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "4.536.000",
+     "don_vi": "VND",
+     "quote": "3 PP2600439073 Tủ lạnh cánh kính 4.536.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "4 PP2600439074 Nồi hấp tiệt trùng 2.175.000",
+   "noi_dung": "Bảo đảm dự thầu 2.175.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439074",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "2.175.000",
+     "don_vi": "VND",
+     "quote": "4 PP2600439074 Nồi hấp tiệt trùng 2.175.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "5 PP2600439075 Điện tim Holter 270.000",
+   "noi_dung": "Bảo đảm dự thầu 270.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439075",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "270.000",
+     "don_vi": "VND",
+     "quote": "5 PP2600439075 Điện tim Holter 270.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "6 PP2600439076 Bơm lấy mẫu không khí 4.560.000",
+   "noi_dung": "Bảo đảm dự thầu 4.560.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439076",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "4.560.000",
+     "don_vi": "VND",
+     "quote": "6 PP2600439076 Bơm lấy mẫu không khí 4.560.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "7 PP2600439077 Chuẩn lưu lượng lấy mẫu không khí 918.495",
+   "noi_dung": "Bảo đảm dự thầu 918.495 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439077",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "918.495",
+     "don_vi": "VND",
+     "quote": "7 PP2600439077 Chuẩn lưu lượng lấy mẫu không khí 918.495",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "8 PP2600439078 Lò vi sóng phá mẫu 11.250.000",
+   "noi_dung": "Bảo đảm dự thầu 11.250.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439078",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "11.250.000",
+     "don_vi": "VND",
+     "quote": "8 PP2600439078 Lò vi sóng phá mẫu 11.250.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "9 PP2600439079 Máy cô quay chân không 3.610.275",
+   "noi_dung": "Bảo đảm dự thầu 3.610.275 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439079",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "3.610.275",
+     "don_vi": "VND",
+     "quote": "9 PP2600439079 Máy cô quay chân không 3.610.275",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "10 PP2600439080 Bộ chiết mẫu tự động 16.800.000",
+   "noi_dung": "Bảo đảm dự thầu 16.800.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439080",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "16.800.000",
+     "don_vi": "VND",
+     "quote": "10 PP2600439080 Bộ chiết mẫu tự động 16.800.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "11 PP2600439081 Máy thử độ hòa tan của thuốc viên 38.550.000",
+   "noi_dung": "Bảo đảm dự thầu 38.550.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439081",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "38.550.000",
+     "don_vi": "VND",
+     "quote": "11 PP2600439081 Máy thử độ hòa tan của thuốc viên 38.550.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:36.7",
+   "quote": "12 PP2600439082 Máy chuẩn độ điện thế Karl-Fischer 14.775.000",
+   "noi_dung": "Bảo đảm dự thầu 14.775.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439082",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "14.775.000",
+     "don_vi": "VND",
+     "quote": "12 PP2600439082 Máy chuẩn độ điện thế Karl-Fischer 14.775.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "13 PP2600439083 Máy đo pH cầm tay 631.500",
+   "noi_dung": "Bảo đảm dự thầu 631.500 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439083",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "631.500",
+     "don_vi": "VND",
+     "quote": "13 PP2600439083 Máy đo pH cầm tay 631.500",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "14 PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 4.200.000",
+   "noi_dung": "Bảo đảm dự thầu 4.200.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439084",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "4.200.000",
+     "don_vi": "VND",
+     "quote": "14 PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 4.200.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "15 PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 50.959.800",
+   "noi_dung": "Bảo đảm dự thầu 50.959.800 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439085",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "50.959.800",
+     "don_vi": "VND",
+     "quote": "15 PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 50.959.800",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "16 PP2600439086 Máy quang phổ UV/VIS 10.512.180",
+   "noi_dung": "Bảo đảm dự thầu 10.512.180 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439086",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "10.512.180",
+     "don_vi": "VND",
+     "quote": "16 PP2600439086 Máy quang phổ UV/VIS 10.512.180",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "17 PP2600439087 Máy quang phổ hấp thụ hồng ngoại 14.823.000",
+   "noi_dung": "Bảo đảm dự thầu 14.823.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439087",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "14.823.000",
+     "don_vi": "VND",
+     "quote": "17 PP2600439087 Máy quang phổ hấp thụ hồng ngoại 14.823.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "18 PP2600439088 Tủ an toàn sinh học cấp 2 5.100.000",
+   "noi_dung": "Bảo đảm dự thầu 5.100.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439088",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "5.100.000",
+     "don_vi": "VND",
+     "quote": "18 PP2600439088 Tủ an toàn sinh học cấp 2 5.100.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "19 PP2600439089 Máy đo ánh sáng 543.000",
+   "noi_dung": "Bảo đảm dự thầu 543.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439089",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "543.000",
+     "don_vi": "VND",
+     "quote": "19 PP2600439089 Máy đo ánh sáng 543.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "20 PP2600439090 Hệ thống sắc ký lỏng hiệu năng cao (HPLC) 44.250.000",
+   "noi_dung": "Bảo đảm dự thầu 44.250.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600439090",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": "=",
+     "gia_tri": "44.250.000",
+     "don_vi": "VND",
+     "quote": "20 PP2600439090 Hệ thống sắc ký lỏng hiệu năng cao (HPLC) 44.250.000",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "phải thực hiện biện pháp bảo đảm dự thầu với giá trị gấp 03 lần giá trị yêu cầu nêu trên trong thời hạn 02 năm kể từ lần cuối cùng thực hiện các hành vi này",
+   "noi_dung": "Nhà thầu vi phạm khoản 1 Điều 20 NĐ 214/2025 phải bảo đảm dự thầu gấp 03 lần trong 02 năm",
+   "nhom": "bao_dam_du_thau",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang"
+  },
+  {
+   "block_id": "WF:37.6",
+   "quote": "a) Ưu đãi đối với hàng hóa có xuất xứ Việt Nam có tỷ lệ chi phí sản xuất trong nước dưới 50%",
+   "noi_dung": "Cách tính ưu đãi hàng hóa xuất xứ Việt Nam dưới 50% chi phí trong nước",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan"
+  },
+  {
+   "block_id": "WF:38.2",
+   "quote": "b) Ưu đãi đối với hàng hóa có xuất xứ Việt Nam có tỷ lệ chi phí sản xuất trong nước từ 50% trở lên",
+   "noi_dung": "Cách tính ưu đãi hàng hóa xuất xứ Việt Nam từ 50% chi phí trong nước",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan"
+  },
+  {
+   "block_id": "WF:38.3",
+   "quote": "c) Ưu đãi đối với hàng hóa là sản phẩm đổi mới sáng tạo có xuất xứ Việt Nam",
+   "noi_dung": "Cách tính ưu đãi sản phẩm đổi mới sáng tạo",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan"
+  },
+  {
+   "block_id": "WF:39.14",
+   "quote": "- Đánh giá về năng lực và kinh nghiệm: Đạt/Không đạt.",
+   "noi_dung": "Đánh giá năng lực, kinh nghiệm Đạt/Không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:39.15",
+   "quote": "- Đánh giá về kỹ thuật: Đạt/Không đạt.",
+   "noi_dung": "Đánh giá kỹ thuật Đạt/Không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:39.16",
+   "quote": "- Đánh giá về tài chính: Phương pháp giá thấp nhất.",
+   "noi_dung": "Đánh giá tài chính theo giá thấp nhất",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:40.1",
+   "quote": "Việc so sánh, xếp hạng E-HSDT được xác định trên cơ sở giá dự thầu bao gồm toàn bộ thuế, phí, lệ phí (nếu có).",
+   "noi_dung": "Giá dự thầu gồm toàn bộ thuế, phí, lệ phí",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform"
+  },
+  {
+   "block_id": "WF:40.6",
+   "quote": "giá đề nghị trúng thầu của cả gói thầu không vượt giá gói thầu được duyệt mà không so sánh với ước tính chi phí của từng phần.",
+   "noi_dung": "Giá đề nghị trúng thầu cả gói không vượt giá gói thầu, không so sánh với ước tính từng phần",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.75,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:40.8",
+   "quote": "Tỷ lệ tăng khối lượng tối đa là: 0%.",
+   "noi_dung": "Tỷ lệ tăng khối lượng tối đa 0%",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:40.9",
+   "quote": "Tỷ lệ giảm khối lượng tối đa là: 0%.",
+   "noi_dung": "Tỷ lệ giảm khối lượng tối đa 0%",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:40.11",
+   "quote": "- Tùy chọn mua thêm: Không áp dụng",
+   "noi_dung": "Không áp dụng tùy chọn mua thêm",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "WF:33.10",
+  "WF:33.11",
+  "WF:33.12",
+  "WF:34.1",
+  "WF:34.2",
+  "WF:34.10",
+  "WF:35.1",
+  "WF:35.3",
+  "WF:37.3",
+  "WF:39.11",
+  "WF:40.2",
+  "WF:40.4"
+ ],
  "ma_tbmt": "IB2600579327",
- "lo": "01_e_bdl__1",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:33.1",
   "WF:33.2",
@@ -99,470 +916,6 @@
   "WF:41.1",
   "WF:41.2"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:33.9",
-   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp trên 30% với:",
-   "noi_dung": "Không có cổ phần, vốn góp trên 30% với chủ đầu tư (CDC Bắc Ninh)",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:34.3",
-   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp với các nhà thầu tư vấn",
-   "noi_dung": "Độc lập với nhà thầu tư vấn",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:35.5",
-   "quote": "Chi phí nộp E-HSDT: 330.000 VND",
-   "noi_dung": "Chi phí nộp E-HSDT 330.000 VND",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.95,
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:35.7",
-   "quote": "Giấy chứng nhận đăng ký kinh doanh",
-   "noi_dung": "Nộp giấy chứng nhận đăng ký kinh doanh",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "tai_lieu_yeu_cau": [
-    "ĐKKD"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:35.8",
-   "quote": "Văn bản công bố đủ điều kiện mua bán thiết bị y tế loại B, C, D được công khai trên cổng thông tin về quản lý thiết bị y tế",
-   "noi_dung": "Hàng là TBYT: nộp công bố đủ điều kiện mua bán TBYT loại B, C, D (trừ danh mục Điều 42 NĐ 98/2021, Điều 4 TT 05/2022)",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "tai_lieu_yeu_cau": [
-    "Công bố đủ điều kiện mua bán TBYT"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:35.10",
-   "quote": "- Các văn bản, tài liệu theo yêu cầu tại Chương V E-HSMT.",
-   "noi_dung": "Nộp các tài liệu theo Chương V",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8,
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:35.13",
-   "quote": "Nhà thầu không được phép nộp đề xuất phương án kỹ thuật thay thế.",
-   "noi_dung": "Không được nộp phương án kỹ thuật thay thế",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:35.15",
-   "quote": "Chào giá: Theo Mẫu số 12.1 (12.1A hoặc 12.1B hoặc 12.1C) Chương IV.",
-   "noi_dung": "Chào giá theo Mẫu số 12.1",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:35.17",
-   "quote": "Thời hạn sử dụng dự kiến của hàng hóa (để yêu cầu vật tư, phụ tùng thay thế) : 08 năm.",
-   "noi_dung": "Thời hạn sử dụng dự kiến 08 năm (cơ sở yêu cầu vật tư, phụ tùng)",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:36.1",
-   "quote": "Không yêu cầu giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất",
-   "noi_dung": "Không yêu cầu giấy phép bán hàng/ủy quyền",
-   "nhom": "hop_le",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:36.3",
-   "quote": "Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày, kể từ ngày có thời điểm đóng thầu.",
-   "noi_dung": "Hiệu lực E-HSDT ≥ 90 ngày",
-   "nhom": "ho_so_nop",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.6",
-   "quote": "- Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.",
-   "noi_dung": "Hiệu lực bảo đảm dự thầu ≥ 120 ngày",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439071 Tủ ấm (tủ ấm lạnh) 1.350.000",
-   "noi_dung": "Tủ ấm (tủ ấm lạnh): bảo đảm dự thầu 1.350.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439071",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439072 Tủ ấm 2.100.000",
-   "noi_dung": "Tủ ấm: bảo đảm dự thầu 2.100.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439072",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439073 Tủ lạnh cánh kính 4.536.000",
-   "noi_dung": "Tủ lạnh cánh kính: bảo đảm dự thầu 4.536.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439073",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439074 Nồi hấp tiệt trùng 2.175.000",
-   "noi_dung": "Nồi hấp tiệt trùng: bảo đảm dự thầu 2.175.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439074",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439075 Điện tim Holter 270.000",
-   "noi_dung": "Điện tim Holter: bảo đảm dự thầu 270.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439075",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439076 Bơm lấy mẫu không khí 4.560.000",
-   "noi_dung": "Bơm lấy mẫu không khí: bảo đảm dự thầu 4.560.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439076",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439077 Chuẩn lưu lượng lấy mẫu không khí 918.495",
-   "noi_dung": "Chuẩn lưu lượng lấy mẫu không khí: bảo đảm dự thầu 918.495 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439077",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439078 Lò vi sóng phá mẫu 11.250.000",
-   "noi_dung": "Lò vi sóng phá mẫu: bảo đảm dự thầu 11.250.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439078",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439079 Máy cô quay chân không 3.610.275",
-   "noi_dung": "Máy cô quay chân không: bảo đảm dự thầu 3.610.275 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439079",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439080 Bộ chiết mẫu tự động 16.800.000",
-   "noi_dung": "Bộ chiết mẫu tự động: bảo đảm dự thầu 16.800.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439080",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439081 Máy thử độ hòa tan của thuốc viên 38.550.000",
-   "noi_dung": "Máy thử độ hòa tan của thuốc viên: bảo đảm dự thầu 38.550.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439081",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:36.7",
-   "quote": "PP2600439082 Máy chuẩn độ điện thế Karl-Fischer 14.775.000",
-   "noi_dung": "Máy chuẩn độ điện thế Karl-Fischer: bảo đảm dự thầu 14.775.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439082",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439083 Máy đo pH cầm tay 631.500",
-   "noi_dung": "Máy đo pH cầm tay: bảo đảm dự thầu 631.500 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439083",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 4.200.000",
-   "noi_dung": "Bộ phá mẫu để phân tích nito, Kjeldahl: bảo đảm dự thầu 4.200.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439084",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 50.959.800",
-   "noi_dung": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS): bảo đảm dự thầu 50.959.800 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439085",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439086 Máy quang phổ UV/VIS 10.512.180",
-   "noi_dung": "Máy quang phổ UV/VIS: bảo đảm dự thầu 10.512.180 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439086",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439087 Máy quang phổ hấp thụ hồng ngoại 14.823.000",
-   "noi_dung": "Máy quang phổ hấp thụ hồng ngoại: bảo đảm dự thầu 14.823.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439087",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439088 Tủ an toàn sinh học cấp 2 5.100.000",
-   "noi_dung": "Tủ an toàn sinh học cấp 2: bảo đảm dự thầu 5.100.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439088",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439089 Máy đo ánh sáng 543.000",
-   "noi_dung": "Máy đo ánh sáng: bảo đảm dự thầu 543.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439089",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "PP2600439090 Hệ thống sắc ký lỏng hiệu năng cao (HPLC) 44.250.000",
-   "noi_dung": "Hệ thống sắc ký lỏng hiệu năng cao (HPLC): bảo đảm dự thầu 44.250.000 VND",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.95,
-   "phan_lo": "PP2600439090",
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:37.1",
-   "quote": "phải thực hiện biện pháp bảo đảm dự thầu với giá trị gấp 03 lần giá trị yêu cầu nêu trên",
-   "noi_dung": "Nhà thầu trong danh sách vi phạm khoản 1 Điều 20 NĐ 214/2025: bảo đảm gấp 03 lần",
-   "nhom": "bao_dam_du_thau",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:39.14",
-   "quote": "- Đánh giá về năng lực và kinh nghiệm: Đạt/Không đạt.",
-   "noi_dung": "Năng lực kinh nghiệm đạt/không đạt",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:39.15",
-   "quote": "- Đánh giá về kỹ thuật: Đạt/Không đạt.",
-   "noi_dung": "Kỹ thuật đạt/không đạt",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:39.16",
-   "quote": "- Đánh giá về tài chính: Phương pháp giá thấp nhất.",
-   "noi_dung": "Tài chính: giá thấp nhất",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:40.1",
-   "quote": "Việc so sánh, xếp hạng E-HSDT được xác định trên cơ sở giá dự thầu bao gồm toàn bộ thuế, phí, lệ phí (nếu có).",
-   "noi_dung": "Giá dự thầu gồm toàn bộ thuế, phí, lệ phí",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:40.6",
-   "quote": "giá đề nghị trúng thầu của cả gói thầu không vượt giá gói thầu được duyệt mà không so sánh với ước tính chi phí của từng phần.",
-   "noi_dung": "Xét trúng thầu theo tổng giá gói, không so với ước tính từng phần",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:40.8",
-   "quote": "Tỷ lệ tăng khối lượng tối đa là: 0%.",
-   "noi_dung": "Không điều chỉnh khối lượng (0%)",
-   "nhom": "hop_dong",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:40.11",
-   "quote": "- Tùy chọn mua thêm: Không áp dụng",
-   "noi_dung": "Không áp dụng tùy chọn mua thêm",
-   "nhom": "hop_dong",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.9
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "WF:40.13",
-   "loai_co": "khac",
-   "quote": "Người có thẩm quyền: Giám đốc Sở Y tế Thành phố Bắc Ninh.",
-   "giai_thich": "E-BDL ghi 'Thành phố Bắc Ninh' cho Sở Y tế và Sở Tài chính trong khi địa chỉ là phường Bắc Giang (sau sáp nhập là tỉnh Bắc Ninh); tên cơ quan giải quyết kiến nghị có thể ghi sai.",
-   "de_xuat_lam_ro": "Kiểm tên đúng của cơ quan nhận kiến nghị trước khi gửi."
-  }
- ],
- "khong_phai_yeu_cau": [
-  "WF:33.1",
-  "WF:33.2",
-  "WF:33.3",
-  "WF:33.4",
-  "WF:33.5",
-  "WF:33.6",
-  "WF:33.7",
-  "WF:33.8",
-  "WF:33.10",
-  "WF:33.11",
-  "WF:33.12",
-  "WF:34.1",
-  "WF:34.2",
-  "WF:34.4",
-  "WF:34.5",
-  "WF:34.6",
-  "WF:34.7",
-  "WF:34.8",
-  "WF:34.9",
-  "WF:34.10",
-  "WF:34.11",
-  "WF:34.12",
-  "WF:35.1",
-  "WF:35.2",
-  "WF:35.3",
-  "WF:35.4",
-  "WF:35.6",
-  "WF:35.9",
-  "WF:35.11",
-  "WF:35.12",
-  "WF:35.14",
-  "WF:35.16",
-  "WF:35.18",
-  "WF:36.2",
-  "WF:36.4",
-  "WF:36.5",
-  "WF:37.2",
-  "WF:37.3",
-  "WF:37.4",
-  "WF:37.5",
-  "WF:37.6",
-  "WF:38.1",
-  "WF:38.2",
-  "WF:38.3",
-  "WF:39.1",
-  "WF:39.2",
-  "WF:39.3",
-  "WF:39.4",
-  "WF:39.5",
-  "WF:39.6",
-  "WF:39.7",
-  "WF:39.8",
-  "WF:39.9",
-  "WF:39.10",
-  "WF:39.11",
-  "WF:39.12",
-  "WF:39.13",
-  "WF:40.2",
-  "WF:40.3",
-  "WF:40.4",
-  "WF:40.5",
-  "WF:40.7",
-  "WF:40.9",
-  "WF:40.10",
-  "WF:40.12",
-  "WF:40.14",
-  "WF:40.15",
-  "WF:40.16",
-  "WF:40.17",
-  "WF:40.18",
-  "WF:41.1",
-  "WF:41.2"
- ]
+ "lo": "01_e_bdl__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }

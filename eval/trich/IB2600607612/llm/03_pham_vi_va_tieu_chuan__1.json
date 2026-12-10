@@ -1,8 +1,511 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:71.3",
+   "quote": "1 Máy siêu âm màu Máy 1",
+   "noi_dung": "Cung cấp 01 máy siêu âm màu theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:71.4",
+   "quote": "Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
+   "noi_dung": "Máy siêu âm màu: xuất xứ thuộc một trong các nước OECD hoặc G7",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy siêu âm màu",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "OECD hoặc G7",
+     "don_vi": null,
+     "quote": "Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:71.4",
+   "quote": "Bệnh xá Công an tỉnh Hưng Yên ≤ 30 ngày hoặc trước 31/12/2026",
+   "noi_dung": "Địa điểm Bệnh xá Công an tỉnh Hưng Yên; tiến độ cung cấp ≤ 30 ngày hoặc trước 31/12/2026 (áp dụng mọi hạng mục)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "30",
+     "don_vi": "ngày",
+     "quote": "≤ 30 ngày hoặc trước 31/12/2026",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:71.4",
+   "quote": "2 Máy thở HFNC Chiếc 1",
+   "noi_dung": "Cung cấp 01 máy thở HFNC",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy thở HFNC",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:71.5",
+   "quote": "3 Máy xét nghiệm máu lắng Chiếc 1",
+   "noi_dung": "Cung cấp 01 máy xét nghiệm máu lắng",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:71.6",
+   "quote": "Yêu cầu xuất xứ máy chính: Thuộc",
+   "noi_dung": "Máy xét nghiệm máu lắng: xuất xứ máy chính thuộc các nước G7",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy xét nghiệm máu lắng",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước G7",
+     "don_vi": null,
+     "quote": "các nước G7 4 Máy khử rung tim",
+     "block_id": "WF:72.1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "4 Máy khử rung tim Chiếc 2",
+   "noi_dung": "Cung cấp 02 máy khử rung tim",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy khử rung tim",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:72.2",
+   "quote": "5 Máy hút dịch Chiếc 1",
+   "noi_dung": "Cung cấp 01 máy hút dịch",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:72.3",
+   "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
+   "noi_dung": "Máy hút dịch: xuất xứ máy chính thuộc các nước G7",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy hút dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước G7",
+     "don_vi": null,
+     "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.3",
+   "quote": "6 Máy truyền dịch Chiếc 3",
+   "noi_dung": "Cung cấp 03 máy truyền dịch",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:72.4",
+   "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
+   "noi_dung": "Máy truyền dịch: xuất xứ máy chính thuộc các nước G7",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy truyền dịch",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước G7",
+     "don_vi": null,
+     "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.4",
+   "quote": "7 Bơm tiêm điện Chiếc 3",
+   "noi_dung": "Cung cấp 03 bơm tiêm điện",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:72.5",
+   "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
+   "noi_dung": "Bơm tiêm điện: xuất xứ máy chính thuộc các nước G7",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Bơm tiêm điện",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "các nước G7",
+     "don_vi": null,
+     "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.5",
+   "quote": "8 Giường Bệnh nhân hai tay quay Chiếc 15",
+   "noi_dung": "Cung cấp 15 giường bệnh nhân hai tay quay",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Giường Bệnh nhân hai tay quay",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:72.6",
+   "quote": "9 Tủ đầu giường Chiếc 15",
+   "noi_dung": "Cung cấp 15 tủ đầu giường",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Tủ đầu giường",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:73.2",
+   "quote": "10 Giường massage xoa bóp, bấm huyệt Chiếc 5",
+   "noi_dung": "Cung cấp 05 giường massage xoa bóp, bấm huyệt",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Giường massage xoa bóp, bấm huyệt",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:73.3",
+   "quote": "11 Giường hồi sức đa năng điều khiển điện Chiếc 2",
+   "noi_dung": "Cung cấp 02 giường hồi sức đa năng điều khiển điện",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:73.4",
+   "quote": "12 Bàn tiểu phẫu điều chỉnh độ cao (bàn mổ) Chiếc 1",
+   "noi_dung": "Cung cấp 01 bàn tiểu phẫu điều chỉnh độ cao (bàn mổ)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao (bàn mổ)",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:73.5",
+   "quote": "13 Giường cấp cứu Chiếc 2",
+   "noi_dung": "Cung cấp 02 giường cấp cứu",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Giường cấp cứu",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:73.6",
+   "quote": "14 Xe lăn Chiếc 5",
+   "noi_dung": "Cung cấp 05 xe lăn",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Xe lăn",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại.",
+   "noi_dung": "Chào hàng hóa không đúng xuất xứ yêu cầu (hoặc không phải xuất xứ Việt Nam) thì bị loại",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "M3:1.7",
+   "quote": "1.1. Chủng loại, số lượng hàng hóa cung cấp Đúng chủng loại, số lượng theo phạm vi cung cấp và chương V của E-HSMT",
+   "noi_dung": "Chủng loại, số lượng hàng hóa đúng phạm vi cung cấp và Chương V; thiếu là không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:1.9",
+   "quote": "Tài liệu chứng minh đặc tính, thông số kỹ thuật của hàng hóa như (catalogue, hướng dẫn sử dụng…). Thông số kỹ thuật phải dùng công cụ đánh dấu (highlight)",
+   "noi_dung": "Nộp tài liệu chứng minh đặc tính, thông số kỹ thuật (catalogue, HDSD), thông số phải được đánh dấu (highlight); thiếu bất kỳ nội dung Chương V là không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Catalogue",
+    "Hướng dẫn sử dụng"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:1.12",
+   "quote": "2.2. Có đủ tài liệu đáp ứng tính hợp lệ của hàng hoá Đáp ứng đầy đủ các yêu cầu tại chương V – Yêu cầu kỹ thuật, E-HSMT",
+   "noi_dung": "Có đủ tài liệu đáp ứng tính hợp lệ của hàng hóa theo Chương V",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:1.16",
+   "quote": "Nhà thầu có bản đáp ứng kỹ thuật theo mẫu tại mục 2.3.1 chương V – Yêu cầu kỹ thuật.",
+   "noi_dung": "Có bản đáp ứng kỹ thuật theo mẫu tại mục 2.3.1 Chương V",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:1.17",
+   "quote": "Nhà thầu phải nộp bản scan có chữ ký và được đóng dấu của đại diện hợp pháp của nhà thầu và bản mềm word hoặc excel.",
+   "noi_dung": "Bản đáp ứng kỹ thuật: bản scan có chữ ký, đóng dấu của đại diện hợp pháp và bản mềm Word hoặc Excel",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Bản đáp ứng kỹ thuật scan có ký, đóng dấu",
+    "Bản mềm Word/Excel"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:1.19",
+   "quote": "3.1 Tiến độ cung cấp: ≤ 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
+   "noi_dung": "Tiến độ cung cấp ≤ 30 ngày hoặc trước 31/12/2026, tùy điều kiện nào đến trước",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp",
+     "toan_tu": "<=",
+     "gia_tri": "30",
+     "don_vi": "ngày",
+     "quote": "3.1 Tiến độ cung cấp: ≤ 30 ngày hoặc trước 31/12/2026",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:2.1",
+   "quote": "3.2 Có bản thuyết minh giải pháp, biên pháp khắc phục, quy trình bảo hành và bảo trì hàng hóa",
+   "noi_dung": "Có bản thuyết minh giải pháp, biện pháp khắc phục, quy trình bảo hành và bảo trì hàng hóa (không có hoặc không cụ thể là không đạt)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Thuyết minh quy trình bảo hành, bảo trì"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "M3:2.2",
+   "quote": "+ Quy trình tiếp nhận thông tin và xử lý xử cố khi nhận được thông tin:",
+   "noi_dung": "Thuyết minh nêu quy trình tiếp nhận thông tin và xử lý sự cố",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "M3:2.3",
+   "quote": "+ Quy trình thay thế linh kiện, thiết bị lỗi hỏng (nếu có) trong thời gian bảo hành.",
+   "noi_dung": "Thuyết minh nêu quy trình thay thế linh kiện, thiết bị lỗi hỏng trong thời gian bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "M3:2.4",
+   "quote": "Trong thời gian bảo hành nhà thầu có cam kết bảo trì 6 tháng một lần trong thời gian bảo hành.",
+   "noi_dung": "Cam kết bảo trì 6 tháng một lần trong thời gian bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì trong thời gian bảo hành",
+     "toan_tu": "<=",
+     "gia_tri": "6",
+     "don_vi": "tháng",
+     "quote": "cam kết bảo trì 6 tháng một lần trong thời gian bảo hành",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:2.6",
+   "quote": "+ Cơ sở bảo hành có xác nhận đủ điều kiện bảo hành tại Việt Nam do hãng sản xuất xác nhận (quy định tại điều 26,27,30,31 Nghị định",
+   "noi_dung": "Cơ sở bảo hành có xác nhận đủ điều kiện bảo hành tại Việt Nam do hãng sản xuất xác nhận (Điều 26, 27, 30, 31 NĐ 98/2021); không có là không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Xác nhận cơ sở bảo hành đủ điều kiện của hãng sản xuất"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "M3:2.8",
+   "quote": "+ Cung cấp thông tin liên lạc, cơ sở bảo hành gồm:",
+   "noi_dung": "Cung cấp thông tin liên lạc cơ sở bảo hành: tên liên hệ, chức vụ, địa chỉ, điện thoại, email",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "M3:2.14",
+   "quote": "3.4 Cam kết thu hồi hàng hóa hoặc chi tiết hàng hóa trong trường hợp đã giao nhưng không đảm bảo chất lượng hoặc có thông báo thu hồi của cơ quan có thẩm quyền",
+   "noi_dung": "Cam kết thu hồi hàng hóa/chi tiết hàng hóa đã giao không đảm bảo chất lượng hoặc có thông báo thu hồi (không có cam kết là không đạt)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "M3:2.15",
+   "quote": "4.1 Kết quả thực hiện hợp đồng của nhà thầu đối với gói thầu cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay theo quy định tại Điều 19 và Điều 20 của Nghị định số 214/2025/NĐCP",
+   "noi_dung": "Cam kết và đáp ứng về kết quả thực hiện hợp đồng, chất lượng hàng hóa tương tự theo Điều 19, 20 NĐ 214/2025; không cam kết hoặc vi phạm là không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "M3:1.5",
+   "quote": "E-HSDT được đánh giá là đáp ứng yêu cầu về kỹ thuật khi có tất cả các tiêu chí tổng quát đều được đánh giá là đạt.",
+   "noi_dung": "E-HSDT đạt kỹ thuật khi tất cả tiêu chí tổng quát đều đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:71.4",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
+   "giai_thich": "Máy siêu âm màu yêu cầu xuất xứ OECD hoặc G7; máy xét nghiệm máu lắng, máy hút dịch, máy truyền dịch, bơm tiêm điện yêu cầu xuất xứ máy chính G7",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận hàng hóa xuất xứ Việt Nam có được chấp nhận đối với các hạng mục yêu cầu xuất xứ G7/OECD (khoản 2 Điều 44 Luật Đấu thầu)."
+  },
+  {
+   "block_id": "WF:72.3",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
+   "giai_thich": "Yêu cầu xuất xứ máy chính G7 cho máy hút dịch (tương tự máy truyền dịch, bơm tiêm điện)"
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:71.2",
+  "WF:73.9",
+  "WF:73.12",
+  "WF:74.3",
+  "WF:74.6",
+  "WF:75.1",
+  "WF:76.1",
+  "M3:1.4",
+  "M3:1.11",
+  "M3:1.18",
+  "M3:2.5",
+  "M3:2.14",
+  "M3:2.16",
+  "M3:2.18",
+  "M3:2.20",
+  "M3:2.22"
+ ],
  "ma_tbmt": "IB2600607612",
- "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:71.1",
   "WF:71.2",
@@ -78,439 +581,6 @@
   "M3:2.21",
   "M3:2.22"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:71.3",
-   "quote": "1 Máy siêu âm màu Máy 1",
-   "noi_dung": "Cung cấp 01 máy siêu âm màu",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy siêu âm màu",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:71.4",
-   "quote": "Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
-   "noi_dung": "Máy siêu âm màu: xuất xứ thuộc một trong các nước OECD hoặc G7",
-   "nhom": "ky_thuat",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Máy siêu âm màu",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:71.4",
-   "quote": "2 Máy thở HFNC Chiếc 1",
-   "noi_dung": "Cung cấp 01 máy thở HFNC",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy thở HFNC",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:71.5",
-   "quote": "3 Máy xét nghiệm máu lắng Chiếc 1",
-   "noi_dung": "Cung cấp 01 máy xét nghiệm máu lắng",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy xét nghiệm máu lắng",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:71.6",
-   "quote": "Yêu cầu xuất xứ máy chính: Thuộc",
-   "noi_dung": "Máy xét nghiệm máu lắng: xuất xứ máy chính thuộc các nước G7",
-   "nhom": "ky_thuat",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Máy xét nghiệm máu lắng",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "WF:72.1",
-   "quote": "4 Máy khử rung tim Chiếc 2",
-   "noi_dung": "Cung cấp 02 máy khử rung tim",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy khử rung tim",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.2",
-   "quote": "5 Máy hút dịch Chiếc 1",
-   "noi_dung": "Cung cấp 01 máy hút dịch",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy hút dịch",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.3",
-   "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
-   "noi_dung": "Máy hút dịch: xuất xứ máy chính thuộc các nước G7",
-   "nhom": "ky_thuat",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Máy hút dịch",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:72.3",
-   "quote": "6 Máy truyền dịch Chiếc 3",
-   "noi_dung": "Cung cấp 03 máy truyền dịch",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy truyền dịch",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.4",
-   "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
-   "noi_dung": "Máy truyền dịch: xuất xứ máy chính thuộc các nước G7",
-   "nhom": "ky_thuat",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Máy truyền dịch",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:72.4",
-   "quote": "7 Bơm tiêm điện Chiếc 3",
-   "noi_dung": "Cung cấp 03 bơm tiêm điện",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Bơm tiêm điện",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.5",
-   "quote": "Yêu cầu xuất xứ máy chính: Thuộc các nước G7",
-   "noi_dung": "Bơm tiêm điện: xuất xứ máy chính thuộc các nước G7",
-   "nhom": "ky_thuat",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Bơm tiêm điện",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:72.5",
-   "quote": "8 Giường Bệnh nhân hai tay quay Chiếc 15",
-   "noi_dung": "Cung cấp 15 giường bệnh nhân hai tay quay",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Giường bệnh nhân hai tay quay",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.6",
-   "quote": "9 Tủ đầu giường Chiếc 15",
-   "noi_dung": "Cung cấp 15 tủ đầu giường",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Tủ đầu giường",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.2",
-   "quote": "10 Giường massage xoa bóp, bấm huyệt Chiếc 5",
-   "noi_dung": "Cung cấp 05 giường massage xoa bóp, bấm huyệt",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Giường massage xoa bóp, bấm huyệt",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.3",
-   "quote": "11 Giường hồi sức đa năng điều khiển điện Chiếc 2",
-   "noi_dung": "Cung cấp 02 giường hồi sức đa năng điều khiển điện",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Giường hồi sức đa năng điều khiển điện",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.4",
-   "quote": "12 Bàn tiểu phẫu điều chỉnh độ cao (bàn mổ) Chiếc 1",
-   "noi_dung": "Cung cấp 01 bàn tiểu phẫu điều chỉnh độ cao (bàn mổ)",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Bàn tiểu phẫu điều chỉnh độ cao",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.5",
-   "quote": "13 Giường cấp cứu Chiếc 2",
-   "noi_dung": "Cung cấp 02 giường cấp cứu",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Giường cấp cứu",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.6",
-   "quote": "14 Xe lăn Chiếc 5",
-   "noi_dung": "Cung cấp 05 xe lăn",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Xe lăn",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.6",
-   "quote": "Bệnh xá Công an tỉnh Hưng Yên ≤ 30 ngày hoặc trước 31/12/2026",
-   "noi_dung": "Địa điểm giao: Bệnh xá Công an tỉnh Hưng Yên; tiến độ ≤ 30 ngày hoặc trước 31/12/2026",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:74.1",
-   "quote": "Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại.",
-   "noi_dung": "Chào hàng không đúng xuất xứ yêu cầu (và không phải xuất xứ Việt Nam) thì bị loại",
-   "nhom": "ky_thuat",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:75.1",
-   "quote": "Yêu cầu dịch vụ liên quan: Không",
-   "noi_dung": "Không yêu cầu dịch vụ liên quan",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:76.1",
-   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
-   "noi_dung": "Không yêu cầu cụ thể về vật tư, phụ tùng thay thế",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:1.5",
-   "quote": "E-HSDT được đánh giá là đáp ứng yêu cầu về kỹ thuật khi có tất cả các tiêu chí tổng quát đều được đánh giá là đạt.",
-   "noi_dung": "Kỹ thuật đạt khi tất cả tiêu chí tổng quát đạt",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.7",
-   "quote": "Đúng chủng loại, số lượng theo phạm vi cung cấp và chương V của E-HSMT",
-   "noi_dung": "Đúng chủng loại, số lượng hàng hóa theo phạm vi cung cấp và Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.9",
-   "quote": "Tài liệu chứng minh đặc tính, thông số kỹ thuật của hàng hóa như (catalogue, hướng dẫn sử dụng…).",
-   "noi_dung": "Nộp tài liệu chứng minh thông số kỹ thuật (catalogue, HDSD)",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tai_lieu_yeu_cau": [
-    "Catalogue",
-    "Hướng dẫn sử dụng"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.9",
-   "quote": "Thông số kỹ thuật phải dùng công cụ đánh dấu (highlight)",
-   "noi_dung": "Thông số kỹ thuật trong tài liệu chứng minh phải được highlight",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.11",
-   "quote": "Bất kỳ nội dung nào yêu cầu tại Chương V, EHSMT bị đánh giá là không đạt",
-   "noi_dung": "Thiếu bất kỳ nội dung nào của Chương V thì tiêu chí thông số kỹ thuật không đạt",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:1.12",
-   "quote": "Có đủ tài liệu đáp ứng tính hợp lệ của hàng hoá",
-   "noi_dung": "Có đủ tài liệu đáp ứng tính hợp lệ của hàng hóa theo Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.16",
-   "quote": "Nhà thầu có bản đáp ứng kỹ thuật theo mẫu tại mục 2.3.1 chương V – Yêu cầu kỹ thuật.",
-   "noi_dung": "Có bản đáp ứng kỹ thuật theo mẫu mục 2.3.1 Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tai_lieu_yeu_cau": [
-    "Bảng đáp ứng kỹ thuật"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.17",
-   "quote": "Nhà thầu phải nộp bản scan có chữ ký và được đóng dấu của đại diện hợp pháp của nhà thầu và bản mềm word hoặc excel.",
-   "noi_dung": "Bảng đáp ứng kỹ thuật nộp bản scan ký, đóng dấu và bản mềm Word/Excel",
-   "nhom": "ho_so_nop",
-   "loai": "dieu_kien_loai_tru",
-   "tai_lieu_yeu_cau": [
-    "Bảng đáp ứng kỹ thuật (scan ký đóng dấu)",
-    "Bảng đáp ứng kỹ thuật (Word/Excel)"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.19",
-   "quote": "3.1 Tiến độ cung cấp: ≤ 30 ngày hoặc trước 31/12/2026 tùy theo điều kiện nào đến trước",
-   "noi_dung": "Tiến độ cung cấp ≤ 30 ngày hoặc trước 31/12/2026, tùy điều kiện nào đến trước",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.1",
-   "quote": "Có bản thuyết minh giải pháp, biên pháp khắc phục, quy trình bảo hành và bảo trì hàng hóa",
-   "noi_dung": "Có bản thuyết minh giải pháp, biện pháp khắc phục, quy trình bảo hành, bảo trì",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "tai_lieu_yeu_cau": [
-    "Thuyết minh quy trình bảo hành, bảo trì"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.2",
-   "quote": "+ Quy trình tiếp nhận thông tin và xử lý xử cố khi nhận được thông tin:",
-   "noi_dung": "Thuyết minh nêu quy trình tiếp nhận thông tin và xử lý sự cố",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:2.3",
-   "quote": "+ Quy trình thay thế linh kiện, thiết bị lỗi hỏng (nếu có) trong thời gian bảo hành.",
-   "noi_dung": "Thuyết minh nêu quy trình thay thế linh kiện, thiết bị lỗi hỏng trong bảo hành",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:2.4",
-   "quote": "Trong thời gian bảo hành nhà thầu có cam kết bảo trì 6 tháng một lần trong thời gian bảo hành.",
-   "noi_dung": "Cam kết bảo trì 6 tháng một lần trong thời gian bảo hành",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.6",
-   "quote": "+ Cơ sở bảo hành có xác nhận đủ điều kiện bảo hành tại Việt Nam do hãng sản xuất xác nhận",
-   "noi_dung": "Cơ sở bảo hành có xác nhận đủ điều kiện bảo hành tại Việt Nam do hãng sản xuất xác nhận (Điều 26, 27, 30, 31 NĐ 98/2021)",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "tai_lieu_yeu_cau": [
-    "Xác nhận cơ sở bảo hành của hãng sản xuất"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.8",
-   "quote": "+ Cung cấp thông tin liên lạc, cơ sở bảo hành gồm:",
-   "noi_dung": "Cung cấp thông tin liên lạc cơ sở bảo hành (tên, chức vụ, địa chỉ, điện thoại, email)",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "bat_buoc",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:2.14",
-   "quote": "3.4 Cam kết thu hồi hàng hóa hoặc chi tiết hàng hóa trong trường hợp đã giao nhưng không đảm bảo chất lượng",
-   "noi_dung": "Cam kết thu hồi hàng hóa đã giao không đảm bảo chất lượng hoặc bị cơ quan có thẩm quyền thông báo thu hồi",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.16",
-   "quote": "Nhà thầu có cam kết và đáp ứng yêu cầu tại điều 19 và 20 của Nghị định",
-   "noi_dung": "Cam kết và đáp ứng Điều 19, 20 NĐ 214/2025 về kết quả thực hiện hợp đồng, chất lượng hàng hóa",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:2.22",
-   "quote": "(Khi có bất kỳ 01 tiêu chí chi tiết được đánh giá là “Không đạt”)",
-   "noi_dung": "Một tiêu chí chi tiết không đạt thì kỹ thuật không đạt",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "WF:71.4",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "Thuộc một trong các nước của Tổ chức Hợp tác và Phát triển kinh tế (OECD) hoặc G7",
-   "giai_thich": "Mẫu 01A yêu cầu xuất xứ theo nhóm nước OECD/G7 cho máy siêu âm màu và G7 cho máy chính của máy xét nghiệm máu lắng, máy hút dịch, máy truyền dịch, bơm tiêm điện (WF:71.6, WF:72.3–72.5). Khoản 2 Điều 44 Luật Đấu thầu cho phép yêu cầu theo nhóm nước nhưng cần xem có hạn chế cạnh tranh không.",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ căn cứ yêu cầu xuất xứ G7/OECD và xác nhận hàng hóa xuất xứ Việt Nam được chấp nhận."
-  },
-  {
-   "block_id": "M3:2.6",
-   "loai_co": "khac",
-   "quote": "+ Cơ sở bảo hành có xác nhận đủ điều kiện bảo hành tại Việt Nam do hãng sản xuất xác nhận",
-   "giai_thich": "Tiêu chí đạt/không đạt đòi xác nhận cơ sở bảo hành của hãng sản xuất; nhà thầu thương mại phụ thuộc hãng cấp giấy, gần với yêu cầu ủy quyền của hãng.",
-   "de_xuat_lam_ro": "Đề nghị làm rõ có chấp nhận cơ sở bảo hành do đại lý/nhà phân phối xác nhận hoặc nhà thầu tự đủ điều kiện bảo hành không."
-  }
- ],
- "khong_phai_yeu_cau": [
-  "WF:71.1",
-  "WF:71.2",
-  "WF:73.8",
-  "WF:73.9",
-  "WF:73.10",
-  "WF:73.11",
-  "WF:73.12",
-  "WF:74.2",
-  "WF:74.3",
-  "WF:74.4",
-  "WF:74.5",
-  "WF:74.6",
-  "M3:1.1",
-  "M3:1.4",
-  "M3:2.9",
-  "M3:2.10",
-  "M3:2.11",
-  "M3:2.12",
-  "M3:2.13",
-  "M3:2.19",
-  "M3:2.20",
-  "M3:2.21"
- ]
+ "lo": "03_pham_vi_va_tieu_chuan__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }

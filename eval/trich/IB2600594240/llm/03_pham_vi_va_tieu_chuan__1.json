@@ -1,8 +1,897 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:70.3",
+   "quote": "Lưu điện 10 phút tại 200kva (tải 110kw) Cái 1",
+   "noi_dung": "Cung cấp 1 cái Hệ thống lưu điện 200KVA 3pha (dùng cho máy CT Scanner 256 lát) theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Hệ thống lưu điện 200KVA 3pha (dùng cho máy CT Scanner 256 lát)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "Cái",
+     "quote": "Lưu điện 10 phút tại 200kva (tải 110kw) Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:70.3",
+   "quote": "Lưu điện 10 phút tại 200kva (tải 110kw)",
+   "noi_dung": "Hệ thống lưu điện 200KVA: lưu điện 10 phút tại 200 kVA (tải 110 kW)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống lưu điện 200KVA 3pha (dùng cho máy CT Scanner 256 lát)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian lưu điện tại 200 kVA (tải 110 kW)",
+     "toan_tu": ">=",
+     "gia_tri": "10",
+     "don_vi": "phút",
+     "quote": "Lưu điện 10 phút tại 200kva (tải 110kw)",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:70.4",
+   "quote": "Các nước thuộc nhóm G7 hoặc Châu Âu",
+   "noi_dung": "Hệ thống lưu điện 200KVA 3pha (dùng cho máy CT Scanner 256 lát): xuất xứ G7 hoặc Châu Âu",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống lưu điện 200KVA 3pha (dùng cho máy CT Scanner 256 lát)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc Châu Âu",
+     "don_vi": null,
+     "quote": "Các nước thuộc nhóm G7 hoặc Châu Âu",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:70.4",
+   "quote": "Bệnh viện Đa khoa tỉnh Trà Vinh - Địa chỉ: Số 399 đường Nguyễn Đáng, Phường Nguyệt Hóa, tỉnh Vĩnh Long 35 ngày",
+   "noi_dung": "Địa điểm Bệnh viện Đa khoa tỉnh Trà Vinh; tiến độ cung cấp 35 ngày (áp dụng mọi hạng mục)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "35",
+     "don_vi": "ngày",
+     "quote": "tỉnh Vĩnh Long 35 ngày",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:70.4",
+   "quote": "2 Hệ thống lưu điện 120KVA 3pha (dùng cho Cái 1",
+   "noi_dung": "Cung cấp 1 cái Hệ thống lưu điện 120KVA 3pha (dùng cho CT Scanner 64 lát) theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Hệ thống lưu điện 120KVA 3pha (dùng cho CT Scanner 64 lát)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "Cái",
+     "quote": "2 Hệ thống lưu điện 120KVA 3pha (dùng cho Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:70.5",
+   "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+   "noi_dung": "Hệ thống lưu điện 120KVA 3pha (dùng cho CT Scanner 64 lát): xuất xứ G7 hoặc Châu Âu",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống lưu điện 120KVA 3pha (dùng cho CT Scanner 64 lát)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc Châu Âu",
+     "don_vi": null,
+     "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "Lưu điện 10 phút tại 120kva (tải 66kw)",
+   "noi_dung": "Hệ thống lưu điện 120KVA: lưu điện 10 phút tại 120 kVA (tải 66 kW)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Hệ thống lưu điện 120KVA 3pha (dùng cho CT Scanner 64 lát)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian lưu điện tại 120 kVA (tải 66 kW)",
+     "toan_tu": ">=",
+     "gia_tri": "10",
+     "don_vi": "phút",
+     "quote": "Lưu điện 10 phút tại 120kva (tải 66kw)",
+     "nhom_yc": "ky_thuat"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "3 Trạm xử lý hình ảnh hệ thống chụp cắt lớp vi tính (32 dãy đầu dò, 64 lát cắt) Trạm 1",
+   "noi_dung": "Cung cấp 1 trạm Trạm xử lý hình ảnh hệ thống chụp cắt lớp vi tính (32 dãy đầu dò, 64 lát cắt) theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Trạm xử lý hình ảnh hệ thống chụp cắt lớp vi tính (32 dãy đầu dò, 64 lát cắt)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "Trạm",
+     "quote": "3 Trạm xử lý hình ảnh hệ thống chụp cắt lớp vi tính (32 dãy đầu dò, 64 lát cắt) Trạm 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:71.2",
+   "quote": "Chương V Không yêu cầu",
+   "noi_dung": "Trạm xử lý hình ảnh CT: không yêu cầu xuất xứ",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.75,
+   "hang_muc": "Trạm xử lý hình ảnh hệ thống chụp cắt lớp vi tính (32 dãy đầu dò, 64 lát cắt)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop"
+  },
+  {
+   "block_id": "WF:71.2",
+   "quote": "4 Tấm nhận ảnh kỹ thuật số (không dây) Tấm 1",
+   "noi_dung": "Cung cấp 1 tấm Tấm nhận ảnh kỹ thuật số (không dây) theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Tấm nhận ảnh kỹ thuật số (không dây)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "Tấm",
+     "quote": "4 Tấm nhận ảnh kỹ thuật số (không dây) Tấm 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:71.3",
+   "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+   "noi_dung": "Tấm nhận ảnh kỹ thuật số (không dây): xuất xứ G7 hoặc Châu Âu",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Tấm nhận ảnh kỹ thuật số (không dây)",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc Châu Âu",
+     "don_vi": null,
+     "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "5 Máy Siêu âm Chuyên ICU đo được Huyết động Máy 1",
+   "noi_dung": "Cung cấp 1 máy Máy Siêu âm Chuyên ICU đo được Huyết động theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy Siêu âm Chuyên ICU đo được Huyết động",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "Máy",
+     "quote": "5 Máy Siêu âm Chuyên ICU đo được Huyết động Máy 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.2",
+   "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+   "noi_dung": "Máy Siêu âm Chuyên ICU đo được Huyết động: xuất xứ G7 hoặc OECD",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy Siêu âm Chuyên ICU đo được Huyết động",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc OECD",
+     "don_vi": null,
+     "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.4",
+   "quote": "6 Máy giặt đồ vải ≥ 50 kg Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy giặt đồ vải ≥ 50 kg theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy giặt đồ vải ≥ 50 kg",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "Cái",
+     "quote": "6 Máy giặt đồ vải ≥ 50 kg Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.5",
+   "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+   "noi_dung": "Máy giặt đồ vải ≥ 50 kg: xuất xứ G7 hoặc Châu Âu",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy giặt đồ vải ≥ 50 kg",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc Châu Âu",
+     "don_vi": null,
+     "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.1",
+   "quote": "7 Máy siêu âm xách tay Cái 1",
+   "noi_dung": "Cung cấp 1 cái Máy siêu âm xách tay theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy siêu âm xách tay",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "Cái",
+     "quote": "7 Máy siêu âm xách tay Cái 1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.2",
+   "quote": "Chương V Các nước thuộc G7 hoặc OECD",
+   "noi_dung": "Máy siêu âm xách tay: xuất xứ G7 hoặc OECD",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy siêu âm xách tay",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc OECD",
+     "don_vi": null,
+     "quote": "Chương V Các nước thuộc G7 hoặc OECD",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.2",
+   "quote": "8 Máy Thận nhân tạo Cái 5",
+   "noi_dung": "Cung cấp 5 cái Máy Thận nhân tạo theo Chương V",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy Thận nhân tạo",
+   "phan_lo": null,
+   "hinh_thuc_nop": "webform",
+   "thong_so": [
+    {
+     "tham_so": "Số lượng",
+     "toan_tu": ">=",
+     "gia_tri": "5",
+     "don_vi": "Cái",
+     "quote": "8 Máy Thận nhân tạo Cái 5",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.3",
+   "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+   "noi_dung": "Máy Thận nhân tạo: xuất xứ G7 hoặc Châu Âu",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hang_muc": "Máy Thận nhân tạo",
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc Châu Âu",
+     "don_vi": null,
+     "quote": "Chương V Các nước thuộc nhóm G7 hoặc",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.6",
+   "quote": "Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại.",
+   "noi_dung": "Chào hàng hóa không đúng xuất xứ yêu cầu (hoặc không phải xuất xứ Việt Nam) thì bị loại",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang"
+  },
+  {
+   "block_id": "M3:1.3",
+   "quote": "Nhà thầu cung cấp bảng phạm vi cung cấp đầy đủ số lượng, chủng loại, thiết bị theo yêu cầu của EHSMT.",
+   "noi_dung": "Cung cấp bảng phạm vi cung cấp đủ số lượng, chủng loại thiết bị; thiếu là không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảng phạm vi cung cấp"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:1.5",
+   "quote": "Nhà thầu Chào đầy đủ thông tin: Tên, Model/ký mã hiệu, Nhãn hiệu, Năm sản xuất, Tên nhà sản xuất, Xuất xứ (quốc gia, vùng lãnh thổ), Phân loại của tất cả hàng hóa",
+   "noi_dung": "Chào đủ tên, model, nhãn hiệu, năm sản xuất, nhà sản xuất, xuất xứ, phân loại của tất cả hàng hóa theo Bảng kê khai tính pháp lý (Mục 1.3.2 Chương V)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảng kê khai tính pháp lý của hàng hóa"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:1.6",
+   "quote": "Cung cấp “Bảng kê khai cấu hình, thông số kỹ thuật của hàng hóa dự thầu” và tài liệu kỹ thuật (Catalouge) chứng minh hàng hóa dự thầu đáp ứng yêu cầu của E-HSMT",
+   "noi_dung": "Nộp Bảng kê khai cấu hình, thông số kỹ thuật và catalogue chứng minh đáp ứng",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảng kê khai cấu hình, thông số kỹ thuật",
+    "Catalogue"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:1.8",
+   "quote": "Hàng hóa nhà thầu cung cấp có đặc tính, thông số kỹ thuật, tiêu chuẩn sản xuất, tiêu chuẩn chế tạo và công nghệ, cấu hình cung cấp, ...hoàn toàn phù hợp, đáp ứng yêu cầu kỹ thuật tại Khoản 1.2 - Chương V của E-HSMT.",
+   "noi_dung": "Đặc tính, thông số, cấu hình hàng hóa đáp ứng hoàn toàn Khoản 1.2 Chương V",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:2.6",
+   "quote": "Nhà thầu đáp ứng đầy đủ các yêu cầu về tính hợp lệ của hàng hóa theo quy định tại Mục 1.3.2, Chương V của E-HSMT.",
+   "noi_dung": "Đáp ứng đủ yêu cầu tính hợp lệ của hàng hóa (Mục 1.3.2 Chương V)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:2.7",
+   "quote": "Nhà thầu thực hiện các nội dung cam kết theo “Bản cam kết của nhà thầu” theo quy định tại Mục 1.3.2,",
+   "noi_dung": "Nộp Bản cam kết của nhà thầu theo Mục 1.3.2 Chương V; thiếu là không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết của nhà thầu"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:2.11",
+   "quote": "Nhà thầu phải thuyết minh và nêu chi tiết kế hoạch cụ thể cho việc cung cấp hàng hóa từ khi ký hợp đồng đến khi nghiệm thu bàn giao đưa vào sử dụng, cụ thể.",
+   "noi_dung": "Thuyết minh kế hoạch cung cấp hàng hóa từ ký HĐ đến nghiệm thu bàn giao",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Thuyết minh kế hoạch cung cấp"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:2.12",
+   "quote": "Nhà thầu thuyết minh chi tiết phương pháp lắp đặt, chạy thử, vận hành, hiệu chuẩn, kiểm nghiệm, bàn giao hướng dẫn sử dụng của thiết bị.",
+   "noi_dung": "Thuyết minh phương pháp lắp đặt, chạy thử, vận hành, hiệu chuẩn, kiểm nghiệm, bàn giao, hướng dẫn sử dụng",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Thuyết minh phương pháp lắp đặt, chạy thử"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:2.13",
+   "quote": "Nhà thầu cam kết lắp đặt thiết bị tại các vị trí mà Chủ đầu tư yêu cầu, mọi chi phí liên quan đến lắp đặt, chạy thử, hiệu chuẩn, kiểm nghiệm theo quy định, các vật tư tiêu hao liên quan đến thiết bị (ban đầu) đều do nhà thầu chi trả.",
+   "noi_dung": "Cam kết lắp đặt tại vị trí chủ đầu tư yêu cầu; chi phí lắp đặt, chạy thử, hiệu chuẩn, kiểm nghiệm, vật tư tiêu hao ban đầu do nhà thầu chịu",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:3.2",
+   "quote": "Nhà thầu cam kết thực hiện hợp đồng cung cấp hàng hóa trong thời gian ≤ 35 ngày.",
+   "noi_dung": "Cam kết thực hiện hợp đồng cung cấp hàng hóa ≤ 35 ngày",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian thực hiện hợp đồng",
+     "toan_tu": "<=",
+     "gia_tri": "35",
+     "don_vi": "ngày",
+     "quote": "trong thời gian ≤ 35 ngày.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:3.3",
+   "quote": "Nhà thầu cung cấp bảng tiến độ bao gồm các mốc thời gian thực hiện kể từ ngày ký hợp đồng đến khi nghiệm thu đưa vào sử dụng đáp ứng yêu cầu của EHSMT.",
+   "noi_dung": "Nộp bảng tiến độ với các mốc từ ký HĐ đến nghiệm thu đưa vào sử dụng",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảng tiến độ"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:3.6",
+   "quote": "Nhà thầu cam kết hàng hóa được cung cấp hoàn toàn thích ứng về địa lý.",
+   "noi_dung": "Cam kết hàng hóa hoàn toàn thích ứng về địa lý",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:3.8",
+   "quote": "Nhà thầu cam kết hàng hóa được cung cấp không có tác động đối với môi trường hoặc có tác dụng và nêu phương án khắc phục.",
+   "noi_dung": "Cam kết hàng hóa không tác động môi trường, hoặc có tác động thì nêu biện pháp giải quyết",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:3.13",
+   "quote": "Nhà thầu cam kết thời gian bảo hành hàng hoá đáp ứng theo yêu cầu cụ thể tại Mục 1.2 Chương III EHSMT",
+   "noi_dung": "Cam kết thời gian bảo hành theo yêu cầu, tính từ bàn giao nghiệm thu, không ít hơn bảo hành tiêu chuẩn của nhà sản xuất",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:4.2",
+   "quote": "Nhà thầu cam kết thu hồi và thay thế 1 đổi 1 trong trường hợp sản phẩm đã giao không đảm bảo chất lượng theo yêu cầu của E-HSMT hoặc có thông báo thu hồi của cơ quan có thẩm quyền",
+   "noi_dung": "Cam kết thu hồi, thay thế 1 đổi 1 sản phẩm không đảm bảo chất lượng hoặc bị thu hồi",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:4.3",
+   "quote": "Nhà thầu cam kết thực hiện bảo trì, bảo dưỡng theo quy định của nhà sản xuất trong thời gian bảo hành nhưng không ít hơn 02 lần/ năm.",
+   "noi_dung": "Cam kết bảo trì, bảo dưỡng trong bảo hành theo nhà sản xuất, không ít hơn 02 lần/năm",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Số lần bảo trì trong thời gian bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "lần/năm",
+     "quote": "không ít hơn 02 lần/ năm.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:4.3",
+   "quote": "Mọi chi phí liên quan đến việc bảo trì, bảo dưỡng (bao gồm cả linh kiện thay thế (nếu lỗi không phải do Đơn vị sử dụng), vật tư tiêu hao sử dụng trong quá trình bảo trì, bảo dưỡng) trong thời gian bảo hành do nhà thầu chịu.",
+   "noi_dung": "Chi phí bảo trì, bảo dưỡng (linh kiện, vật tư tiêu hao) trong bảo hành do nhà thầu chịu",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:4.4",
+   "quote": "Nhà thầu phải cam kết hỗ trợ kỹ thuật cho chủ đầu tư thông qua hệ thống thông tin liên lạc 24/24h",
+   "noi_dung": "Cam kết hỗ trợ kỹ thuật qua thông tin liên lạc 24/24h",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:4.4",
+   "quote": "phải phản hồi hỗ trợ khắc phục sự cố trong vòng 4h thông qua điện thoại khi nhận được thông báo của chủ đầu tư",
+   "noi_dung": "Phản hồi hỗ trợ khắc phục sự cố qua điện thoại trong vòng 4 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian phản hồi hỗ trợ qua điện thoại",
+     "toan_tu": "<=",
+     "gia_tri": "4",
+     "don_vi": "giờ",
+     "quote": "phải phản hồi hỗ trợ khắc phục sự cố trong vòng 4h",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:4.4",
+   "quote": "nhà thầu phải có mặt tại địa điểm lắp đặt để khắc phục sự cố trong vòng 24 giờ – 48 giờ",
+   "noi_dung": "Không khắc phục được qua điện thoại thì có mặt tại chỗ trong vòng 24–48 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian có mặt khắc phục sự cố",
+     "toan_tu": "<=",
+     "gia_tri": "48",
+     "don_vi": "giờ",
+     "quote": "để khắc phục sự cố trong vòng 24 giờ – 48 giờ",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:4.5",
+   "quote": "đồng thời cam kết cung cấp cho chủ đầu tư hàng hóa tương đương để sử dụng trong thời gian chờ bảo hành.",
+   "noi_dung": "Hàng phải gửi về hãng sửa lâu: thông báo thời gian dự kiến và cung cấp hàng tương đương dùng tạm",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:5.1",
+   "quote": "thì nhà thầu cam kết đổi mới hàng hóa trong vòng 30 ngày.",
+   "noi_dung": "Lỗi không khắc phục được (tối đa 3 lần sửa cùng lỗi) thì đổi mới hàng hóa trong vòng 30 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian đổi mới hàng hóa lỗi",
+     "toan_tu": "<=",
+     "gia_tri": "30",
+     "don_vi": "ngày",
+     "quote": "cam kết đổi mới hàng hóa trong vòng 30 ngày.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:5.3",
+   "quote": "Nhà thầu thuyết minh về điều kiện thương mại đáp ứng yêu cầu về tiến độ thực hiện theo E-HSMT.",
+   "noi_dung": "Thuyết minh điều kiện thương mại đáp ứng tiến độ",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:5.4",
+   "quote": "Nhà thầu Cam kết cung cấp vật tư tiêu hao (nếu có), phụ tùng, phụ kiện thay thế trong thời gian ≥ 08 năm sau bán hàng.",
+   "noi_dung": "Cam kết cung cấp vật tư tiêu hao, phụ tùng, phụ kiện thay thế ≥ 08 năm sau bán hàng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban",
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cung cấp phụ tùng, vật tư thay thế",
+     "toan_tu": ">=",
+     "gia_tri": "08",
+     "don_vi": "năm",
+     "quote": "trong thời gian ≥ 08 năm sau bán hàng.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "M3:5.5",
+   "quote": "Có biểu giá chi tiết vật tư tiêu hao (nếu có), phụ tùng, phụ kiện thay thế và thiết bị phụ trợ.",
+   "noi_dung": "Nộp biểu giá chi tiết vật tư tiêu hao, phụ tùng, phụ kiện thay thế, thiết bị phụ trợ",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Biểu giá vật tư, phụ tùng"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:5.6",
+   "quote": "Có biểu giá chi tiết dịch vụ bảo trì, bảo dưỡng thiết bị sau bảo hành.",
+   "noi_dung": "Nộp biểu giá chi tiết dịch vụ bảo trì, bảo dưỡng sau bảo hành",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Biểu giá dịch vụ bảo trì sau bảo hành"
+   ],
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:5.11",
+   "quote": "Nhà thầu cam kết không có hợp đồng chậm tiến độ hoặc bị phạt do vi phạm hợp đồng",
+   "noi_dung": "Cam kết không có HĐ chậm tiến độ/bị phạt/kém chất lượng do lỗi nhà thầu bị đăng tải (điểm a, b, c khoản 3 Điều 20 NĐ 214/2025) trong 3 năm",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  },
+  {
+   "block_id": "M3:6.2",
+   "quote": "Nếu một trong 09 tiêu chí được đánh giá là “không đạt” thì sẽ được xem là không đáp ứng yêu cầu về kỹ thuật và E-HSDT sẽ bị loại.",
+   "noi_dung": "Đạt kỹ thuật khi đủ 09 tiêu chí đạt; một tiêu chí không đạt là bị loại",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "phan_lo": null,
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "C_loai_thang",
+   "loai_tieu_chi": "co_ban"
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:70.4",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Các nước thuộc nhóm G7 hoặc Châu Âu",
+   "giai_thich": "7/8 hạng mục yêu cầu xuất xứ G7 hoặc Châu Âu / G7 hoặc OECD (trạm xử lý hình ảnh không yêu cầu)",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư xác nhận hàng hóa xuất xứ Việt Nam được chấp nhận (khoản 2 Điều 44 Luật Đấu thầu)."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:70.1",
+  "WF:70.2",
+  "WF:72.3",
+  "WF:74.1",
+  "WF:74.2",
+  "WF:74.3",
+  "WF:74.4",
+  "WF:74.5",
+  "WF:74.7",
+  "WF:74.8",
+  "WF:74.9",
+  "WF:75.1",
+  "WF:75.2",
+  "WF:76.1",
+  "WF:77.1",
+  "M3:1.1",
+  "M3:1.2",
+  "M3:1.4",
+  "M3:1.7",
+  "M3:1.9",
+  "M3:1.10",
+  "M3:2.1",
+  "M3:2.2",
+  "M3:2.3",
+  "M3:2.4",
+  "M3:2.5",
+  "M3:2.8",
+  "M3:2.9",
+  "M3:2.10",
+  "M3:2.14",
+  "M3:3.1",
+  "M3:3.4",
+  "M3:3.5",
+  "M3:3.7",
+  "M3:3.9",
+  "M3:3.10",
+  "M3:3.11",
+  "M3:3.12",
+  "M3:4.1",
+  "M3:4.6",
+  "M3:5.2",
+  "M3:5.7",
+  "M3:5.8",
+  "M3:5.9",
+  "M3:5.10",
+  "M3:5.12",
+  "M3:6.1"
+ ],
  "ma_tbmt": "IB2600594240",
- "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:70.1",
   "WF:70.2",
@@ -91,426 +980,6 @@
   "M3:6.1",
   "M3:6.2"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:70.3",
-   "quote": "1 Hệ thống lưu điện 200KVA 3pha (dùng cho máy CT Scanner 256 lát): Lưu điện 10 phút tại 200kva (tải 110kw) Cái 1",
-   "noi_dung": "01 hệ thống lưu điện 200KVA 3 pha cho CT 256 lát (lưu điện 10 phút tại 200kVA, tải 110kW)",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Hệ thống lưu điện 200KVA 3pha",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:70.4",
-   "quote": "Chương V Các nước thuộc nhóm G7 hoặc Châu Âu",
-   "noi_dung": "UPS 200KVA: xuất xứ G7 hoặc Châu Âu",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Hệ thống lưu điện 200KVA 3pha",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:70.4",
-   "quote": "2 Hệ thống lưu điện 120KVA 3pha (dùng cho Cái 1",
-   "noi_dung": "01 hệ thống lưu điện 120KVA 3 pha cho CT 64 lát (lưu điện 10 phút tại 120kVA, tải 66kW); xuất xứ G7 hoặc Châu Âu",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Hệ thống lưu điện 120KVA 3pha",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "WF:71.1",
-   "quote": "3 Trạm xử lý hình",
-   "noi_dung": "Trạm xử lý hình ảnh: không yêu cầu xuất xứ",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Trạm xử lý hình ảnh",
-   "do_tin_cay": 0.75
-  },
-  {
-   "block_id": "WF:71.2",
-   "quote": "4 Tấm nhận ảnh kỹ thuật số (không dây) Tấm 1",
-   "noi_dung": "01 tấm nhận ảnh kỹ thuật số không dây; xuất xứ G7 hoặc Châu Âu",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Tấm nhận ảnh kỹ thuật số (không dây)",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:72.1",
-   "quote": "5 Máy Siêu âm Chuyên ICU đo được Huyết động Máy 1",
-   "noi_dung": "01 máy siêu âm chuyên ICU đo huyết động; xuất xứ G7 hoặc OECD",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy Siêu âm Chuyên ICU đo được Huyết động",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:72.4",
-   "quote": "6 Máy giặt đồ vải ≥ 50 kg Cái 1",
-   "noi_dung": "01 máy giặt đồ vải ≥ 50 kg; xuất xứ G7 hoặc Châu Âu",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy giặt đồ vải ≥ 50 kg",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:73.1",
-   "quote": "7 Máy siêu âm xách tay Cái 1",
-   "noi_dung": "01 máy siêu âm xách tay; xuất xứ G7 hoặc OECD",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy siêu âm xách tay",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:73.2",
-   "quote": "8 Máy Thận nhân tạo Cái 5",
-   "noi_dung": "05 máy thận nhân tạo; xuất xứ G7 hoặc Châu Âu",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy Thận nhân tạo",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:73.2",
-   "quote": "Bệnh viện Đa khoa tỉnh Trà Vinh - Địa chỉ: Số 399 đường Nguyễn Đáng, Phường Nguyệt Hóa, tỉnh Vĩnh Long 35 ngày",
-   "noi_dung": "Giao tại Bệnh viện Đa khoa tỉnh Trà Vinh, tiến độ 35 ngày",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:76.1",
-   "quote": "Yêu cầu dịch vụ liên quan: Không",
-   "noi_dung": "Không yêu cầu dịch vụ liên quan",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:77.1",
-   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
-   "noi_dung": "Không yêu cầu vật tư, phụ tùng thay thế cụ thể",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:1.3",
-   "quote": "Nhà thầu cung cấp bảng phạm vi cung cấp đầy đủ số lượng, chủng loại, thiết bị theo yêu cầu của EHSMT.",
-   "noi_dung": "Bảng phạm vi cung cấp đủ số lượng, chủng loại",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.5",
-   "quote": "Nhà thầu Chào đầy đủ thông tin: Tên, Model/ký mã hiệu, Nhãn hiệu, Năm sản xuất, Tên nhà sản xuất, Xuất xứ (quốc gia, vùng lãnh thổ), Phân loại",
-   "noi_dung": "Chào đủ tên, model, nhãn hiệu, năm sản xuất, nhà sản xuất, xuất xứ, phân loại",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.6",
-   "quote": "Cung cấp “Bảng kê khai cấu hình, thông số kỹ thuật của hàng hóa dự thầu” và tài liệu kỹ thuật (Catalouge)",
-   "noi_dung": "Nộp bảng kê khai cấu hình, thông số kỹ thuật và catalogue",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:1.8",
-   "quote": "hoàn toàn phù hợp, đáp ứng yêu cầu kỹ thuật tại Khoản 1.2 - Chương V của E-HSMT.",
-   "noi_dung": "Hàng hóa đáp ứng toàn bộ yêu cầu kỹ thuật khoản 1.2 Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.6",
-   "quote": "Nhà thầu đáp ứng đầy đủ các yêu cầu về tính hợp lệ của hàng hóa theo quy định tại Mục 1.3.2, Chương V của E-HSMT.",
-   "noi_dung": "Đáp ứng tính hợp lệ của hàng hóa theo Mục 1.3.2 Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.7",
-   "quote": "Nhà thầu thực hiện các nội dung cam kết theo “Bản cam kết của nhà thầu”",
-   "noi_dung": "Nộp Bản cam kết của nhà thầu theo Mục 1.3.2 Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.11",
-   "quote": "Nhà thầu phải thuyết minh và nêu chi tiết kế hoạch cụ thể cho việc cung cấp hàng hóa từ khi ký hợp đồng đến khi nghiệm thu bàn giao đưa vào sử dụng",
-   "noi_dung": "Thuyết minh kế hoạch cung cấp từ ký hợp đồng đến nghiệm thu",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.12",
-   "quote": "Nhà thầu thuyết minh chi tiết phương pháp lắp đặt, chạy thử, vận hành, hiệu chuẩn, kiểm nghiệm, bàn giao hướng dẫn sử dụng của thiết bị.",
-   "noi_dung": "Thuyết minh phương pháp lắp đặt, chạy thử, hiệu chuẩn, kiểm nghiệm, bàn giao, HDSD",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:2.13",
-   "quote": "Nhà thầu cam kết lắp đặt thiết bị tại các vị trí mà Chủ đầu tư yêu cầu",
-   "noi_dung": "Cam kết lắp đặt tại vị trí chủ đầu tư yêu cầu; chi phí lắp đặt, hiệu chuẩn, kiểm nghiệm, vật tư tiêu hao ban đầu do nhà thầu chịu",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:3.2",
-   "quote": "Nhà thầu cam kết thực hiện hợp đồng cung cấp hàng hóa trong thời gian ≤ 35 ngày.",
-   "noi_dung": "Cam kết thực hiện hợp đồng ≤ 35 ngày",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "M3:3.3",
-   "quote": "Nhà thầu cung cấp bảng tiến độ bao gồm các mốc thời gian thực hiện",
-   "noi_dung": "Nộp bảng tiến độ có mốc từ ký hợp đồng đến nghiệm thu",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:3.6",
-   "quote": "Nhà thầu cam kết hàng hóa được cung cấp hoàn toàn thích ứng về địa lý.",
-   "noi_dung": "Cam kết thích ứng về địa lý",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:3.8",
-   "quote": "Nhà thầu cam kết hàng hóa được cung cấp không có tác động đối với môi trường",
-   "noi_dung": "Cam kết không tác động môi trường hoặc có phương án khắc phục",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:3.13",
-   "quote": "Nhà thầu cam kết thời gian bảo hành hàng hoá đáp ứng theo yêu cầu cụ thể tại Mục 1.2 Chương III EHSMT",
-   "noi_dung": "Cam kết thời gian bảo hành theo yêu cầu, tính từ bàn giao nghiệm thu, không ít hơn bảo hành của hãng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:4.2",
-   "quote": "Nhà thầu cam kết thu hồi và thay thế 1 đổi 1",
-   "noi_dung": "Cam kết thu hồi, đổi 1-1 sản phẩm không đạt chất lượng hoặc bị thu hồi",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:4.3",
-   "quote": "Nhà thầu cam kết thực hiện bảo trì, bảo dưỡng theo quy định của nhà sản xuất trong thời gian bảo hành nhưng không ít hơn 02 lần/ năm.",
-   "noi_dung": "Bảo trì trong bảo hành ≥ 02 lần/năm, chi phí (kể cả linh kiện, vật tư) do nhà thầu chịu",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:4.4",
-   "quote": "phải phản hồi hỗ trợ khắc phục sự cố trong vòng 4h thông qua điện thoại",
-   "noi_dung": "Hỗ trợ kỹ thuật 24/24h, phản hồi qua điện thoại trong 4 giờ; không khắc phục được thì có mặt tại chỗ",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:4.5",
-   "quote": "đồng thời cam kết cung cấp cho chủ đầu tư hàng hóa tương đương để sử dụng",
-   "noi_dung": "Sửa chữa dài ngày: thông báo thời gian và cung cấp hàng tương đương dùng tạm",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:5.1",
-   "quote": "đa 3 lần sửa chữa cho cùng 1 lỗi) thì nhà thầu cam kết đổi mới hàng hóa trong vòng 30 ngày.",
-   "noi_dung": "Sửa tối đa 3 lần cùng lỗi không khắc phục được thì đổi mới hàng trong 30 ngày",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:5.3",
-   "quote": "Nhà thầu thuyết minh về điều kiện thương mại đáp ứng yêu cầu về tiến độ thực hiện theo E-HSMT.",
-   "noi_dung": "Thuyết minh điều kiện thương mại đáp ứng tiến độ",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:5.4",
-   "quote": "Nhà thầu Cam kết cung cấp vật tư tiêu hao (nếu có), phụ tùng, phụ kiện thay thế trong thời gian ≥ 08 năm sau bán hàng.",
-   "noi_dung": "Cam kết cung cấp vật tư, phụ tùng ≥ 08 năm sau bán hàng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.95
-  },
-  {
-   "block_id": "M3:5.5",
-   "quote": "Có biểu giá chi tiết vật tư tiêu hao (nếu có), phụ tùng, phụ kiện thay thế và thiết bị phụ trợ.",
-   "noi_dung": "Nộp biểu giá vật tư tiêu hao, phụ tùng, phụ kiện thay thế",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:5.6",
-   "quote": "Có biểu giá chi tiết dịch vụ bảo trì, bảo dưỡng thiết bị sau bảo hành.",
-   "noi_dung": "Nộp biểu giá dịch vụ bảo trì sau bảo hành",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:5.11",
-   "quote": "Nhà thầu cam kết không có hợp đồng chậm tiến độ hoặc bị phạt do vi phạm hợp đồng",
-   "noi_dung": "Cam kết không có hợp đồng chậm tiến độ, bị phạt hoặc bị đăng tải vi phạm theo Điều 19, 20 NĐ 214/2025",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:6.2",
-   "quote": "Nếu một trong 09 tiêu chí được đánh giá là “không đạt” thì sẽ được xem là không đáp ứng yêu cầu về kỹ thuật và E-HSDT sẽ bị loại.",
-   "noi_dung": "Một trong 09 tiêu chí không đạt thì E-HSDT bị loại",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "WF:70.4",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "Các nước thuộc nhóm G7 hoặc Châu Âu",
-   "giai_thich": "Mẫu 01A yêu cầu xuất xứ theo nhóm nước (G7 hoặc Châu Âu; G7 hoặc OECD) cho 7/8 hạng mục; theo khoản 2 Điều 44 Luật Đấu thầu, hàng xuất xứ Việt Nam vẫn được chào. Cần kiểm căn cứ áp dụng.",
-   "de_xuat_lam_ro": "Kiểm xuất xứ hàng chào; đối chiếu khoản 2 Điều 44 Luật Đấu thầu và tiêu chí xác định xuất xứ."
-  },
-  {
-   "block_id": "M3:5.11",
-   "loai_co": "khac",
-   "quote": "Nhà thầu cam kết không có hợp đồng chậm tiến độ hoặc bị phạt do vi phạm hợp đồng",
-   "giai_thich": "Tiêu chí uy tín loại cả hợp đồng chậm tiến độ hoặc bị phạt, rộng hơn mức vi phạm được đăng tải theo Điều 19, 20 NĐ 214/2025.",
-   "de_xuat_lam_ro": "Đề nghị làm rõ phạm vi 'chậm tiến độ/bị phạt' chỉ áp dụng với thông tin đăng tải trên Hệ thống."
-  }
- ],
- "khong_phai_yeu_cau": [
-  "WF:70.1",
-  "WF:70.2",
-  "WF:70.5",
-  "WF:71.3",
-  "WF:72.2",
-  "WF:72.3",
-  "WF:72.5",
-  "WF:73.3",
-  "WF:74.1",
-  "WF:74.2",
-  "WF:74.3",
-  "WF:74.4",
-  "WF:74.5",
-  "WF:74.6",
-  "WF:74.7",
-  "WF:74.8",
-  "WF:74.9",
-  "WF:75.1",
-  "WF:75.2",
-  "M3:1.1",
-  "M3:1.2",
-  "M3:1.4",
-  "M3:1.7",
-  "M3:1.9",
-  "M3:1.10",
-  "M3:2.1",
-  "M3:2.2",
-  "M3:2.3",
-  "M3:2.4",
-  "M3:2.5",
-  "M3:2.8",
-  "M3:2.9",
-  "M3:2.10",
-  "M3:2.14",
-  "M3:3.1",
-  "M3:3.4",
-  "M3:3.5",
-  "M3:3.7",
-  "M3:3.9",
-  "M3:3.10",
-  "M3:3.11",
-  "M3:3.12",
-  "M3:4.1",
-  "M3:4.6",
-  "M3:5.2",
-  "M3:5.7",
-  "M3:5.8",
-  "M3:5.9",
-  "M3:5.10",
-  "M3:5.12",
-  "M3:6.1"
- ]
+ "lo": "03_pham_vi_va_tieu_chuan__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }

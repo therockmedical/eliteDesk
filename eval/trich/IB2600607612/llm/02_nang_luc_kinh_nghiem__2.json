@@ -1,8 +1,154 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:57.3",
+   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu(3) .",
+   "noi_dung": "(Bảng số 02 – nhà sản xuất) Từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu (Mẫu số 07)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 07"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:57.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
+   "noi_dung": "(Bảng số 02) Đã thực hiện nghĩa vụ kê khai, nộp thuế năm tài chính gần nhất (cam kết theo đơn dự thầu)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:57.6",
+   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
+   "noi_dung": "(Bảng số 02) Giá trị tài sản ròng năm tài chính gần nhất phải dương (Mẫu số 08)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:57.8",
+   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (8) năm tài chính gần",
+   "noi_dung": "(Bảng số 02) Doanh thu bình quân hằng năm 3 năm gần nhất tối thiểu 5.339.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) 3 năm – nhà sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "5.339.000.000",
+     "don_vi": "VND",
+     "quote": "nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 5.339.000.000(9 VND.",
+     "block_id": "WF:58.1",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:58.2",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu đáp ứng yêu cầu theo một trong hai cách sau đây:",
+   "noi_dung": "(Bảng số 02) Chứng minh năng lực sản xuất: công suất thiết kế hoặc sản lượng cao nhất ≥ k x (số lượng x 30/thời gian thực hiện), k = 1,5 (Mẫu số 05B)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B",
+    "Tài liệu chứng minh công suất thiết kế/sản lượng"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "WF:59.2",
+   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng bằng một trong các cách sau đây:",
+   "noi_dung": "(Bảng số 02) Chứng minh khả năng bảo hành, cung cấp phụ tùng, dịch vụ sau bán hàng: cam kết tự thực hiện hoặc hợp đồng nguyên tắc",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu hoặc hợp đồng nguyên tắc"
+   ],
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:62.4",
+   "quote": "Đối với nhà thầu là hộ kinh doanh, không bắt buộc phải nộp báo cáo tài chính nhưng nhà thầu phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế.",
+   "noi_dung": "(Bảng số 02) Hộ kinh doanh cung cấp tài liệu chứng minh doanh thu tương ứng nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.65
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "Mục 2.2. Tiêu chuẩn đánh giá về nhân sự chủ chốt Yêu cầu nhân sự chủ chốt: Không",
+   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.7
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:58.3",
+  "WF:58.5",
+  "WF:59.3",
+  "WF:59.4",
+  "WF:60.7",
+  "WF:60.8",
+  "WF:60.9",
+  "WF:61.1",
+  "WF:61.4",
+  "WF:61.5",
+  "WF:61.6",
+  "WF:61.7",
+  "WF:61.10",
+  "WF:61.11",
+  "WF:62.1",
+  "WF:62.2",
+  "WF:62.3",
+  "WF:62.5",
+  "WF:62.6",
+  "WF:62.11",
+  "WF:63.1",
+  "WF:63.3",
+  "WF:63.4",
+  "WF:63.5",
+  "WF:63.6",
+  "WF:63.8",
+  "WF:63.9",
+  "WF:63.10",
+  "WF:64.2",
+  "WF:64.3",
+  "WF:64.4",
+  "WF:64.5",
+  "WF:65.1"
+ ],
  "ma_tbmt": "IB2600607612",
- "lo": "02_nang_luc_kinh_nghiem__2",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-5",
  "khoi_da_doc": [
   "WF:57.3",
   "WF:57.4",
@@ -74,130 +220,7 @@
   "WF:65.1",
   "WF:66.1"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:57.3",
-   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
-   "noi_dung": "Bảng số 02 (nhà sản xuất): từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 07"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:57.5",
-   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
-   "noi_dung": "Bảng số 02: đã thực hiện nghĩa vụ kê khai, nộp thuế năm tài chính gần nhất (cam kết theo đơn dự thầu)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:57.6",
-   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-   "noi_dung": "Bảng số 02: giá trị tài sản ròng năm tài chính gần nhất phải dương",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:58.1",
-   "quote": "nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 5.339.000.000(9 VND.",
-   "noi_dung": "Bảng số 02: doanh thu bình quân hằng năm (không gồm VAT) 3 năm gần nhất tối thiểu 5.339.000.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:58.2",
-   "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu đáp ứng yêu cầu theo một trong hai cách sau đây:",
-   "noi_dung": "Bảng số 02: chứng minh năng lực sản xuất (công suất thiết kế hoặc sản lượng cao nhất) theo công thức k = 1,5 (Mẫu số 05B)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 05B"
-   ],
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "WF:59.2",
-   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng bằng một trong các cách sau đây:",
-   "noi_dung": "Bảng số 02: chứng minh khả năng bảo hành, cung cấp phụ tùng bằng cam kết tự thực hiện hoặc hợp đồng nguyên tắc",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tai_lieu_yeu_cau": [
-    "Cam kết của nhà thầu hoặc hợp đồng nguyên tắc"
-   ],
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:64.5",
-   "quote": "Trường hợp nhà thầu không bổ sung cam kết trong khoảng thời gian hợp lý theo yêu cầu của Chủ đầu tư thì E-HSDT của nhà thầu được coi là không đáp ứng yêu cầu",
-   "noi_dung": "Bảng số 02: thiếu cam kết sau bán hàng mà không bổ sung trong thời gian hợp lý thì bị loại",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "WF:65.1",
-   "quote": "Gói thầu có nhiều loại hàng hóa: Không",
-   "noi_dung": "Bảng Y: gói thầu không áp dụng yêu cầu hợp đồng tương tự theo nhiều loại hàng hóa",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "WF:66.1",
-   "quote": "Yêu cầu nhân sự chủ chốt: Không",
-   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.9
-  }
- ],
  "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "WF:58.3",
-  "WF:58.5",
-  "WF:60.2",
-  "WF:60.3",
-  "WF:60.7",
-  "WF:60.8",
-  "WF:61.4",
-  "WF:61.6",
-  "WF:61.7",
-  "WF:61.10",
-  "WF:62.1",
-  "WF:62.2",
-  "WF:62.3",
-  "WF:62.11",
-  "WF:63.3",
-  "WF:63.4",
-  "WF:63.5",
-  "WF:63.8",
-  "WF:64.2",
-  "WF:64.3",
-  "WF:64.4"
- ]
+ "lo": "02_nang_luc_kinh_nghiem__2",
+ "phien_ban_prompt": "trich-yeu-cau/v2"
 }
