@@ -1,4 +1,4 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v2`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v3`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
@@ -6,6 +6,8 @@ lại golden set.
 
 v2 (03/12/2026): dòng "### Mặt hàng n" do code chèn (ranh giới mặt hàng Chương V PDF); toán tử cho danh sách;
 giá trị ghép đơn vị giữ nguyên văn (code chuẩn hóa, 1.6); dải đo dùng `bao_phu`.
+v3 (10/12/2026): dòng danh mục dụng cụ/vật tư có kích thước trong tên tách thành thông số riêng (golden độc lập
+IB2600584970: 12/44 dòng sai vì chỉ ghi số lượng).
 
 ## Luồng
 
@@ -70,6 +72,12 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
 - `quote`: dòng nguyên văn chứa thông số. `nhom_yc`, `bo_phan` theo nhóm và bộ phận của bảng.
 - Dòng cấu hình "Bóng X-quang: 01 cái" → `tham_so` "Bóng X-quang (số lượng)", `toan_tu` `>=`, `gia_tri` "01".
 - Dòng tính năng không có số ("Có chức năng in báo cáo") → `toan_tu` `co`, `gia_tri` nguyên văn tính năng.
+- Dòng danh mục dụng cụ/vật tư ghi số đo ngay trong tên ("Kẹp săng Backhaus, dài 135mm: 06 Cái", "Búa, dài
+  190mm, nặng 215 g: 01 Cái", "Đáy hộp hấp, kích thước ngoài 598x297x86mm"): ngoài thông số số lượng, **mỗi số đo
+  là một thông số riêng**, `tham_so` = "<tên dụng cụ> — <đại lượng>" ("Kẹp săng Backhaus — chiều dài"), `toan_tu`
+  `=` (hoặc `>=`/`<=` nếu HSMT ghi tối thiểu/tối đa; "khoảng 235mm" vẫn là `=`), `gia_tri` chỉ phần số ("135",
+  "598x297x86"), `don_vi` tách riêng ("mm", "g", "ml"). Sai số chung của bảng ("±5%") ghi vào `dieu_kien_do`.
+  Không bỏ thông số số lượng.
 
 ## Cờ (`co_phap_ly`)
 
