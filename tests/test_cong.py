@@ -26,3 +26,10 @@ def test_moi_nhat_va_nguong(tmp_path):
     ts = d["Dòng thông số trích sai"]
     assert ts["kem_nhat"] == 0.04 and ts["dat_1a"] is True and ts["dat_1b"] is False
     assert not r["dat_cong_1b"] and r["con_thieu"][0] == "8 HSMT có golden"
+
+
+def test_cung_ngay_lay_theo_thoi_diem_khong_theo_ten_file(tmp_path):
+    """Hai lần chấm cùng ngày: '8fca098' đứng sau '6f66415' theo chữ cái nhưng là bản cũ."""
+    _ghi(tmp_path, "IB1__2026-12-01__8fca098.json", recall_yeu_cau_llm=0.88, thoi_diem="2026-12-01T09:00:00+07:00")
+    _ghi(tmp_path, "IB1__2026-12-01__6f66415.json", recall_yeu_cau_llm=0.97, thoi_diem="2026-12-01T15:00:00+07:00")
+    assert cong.moi_nhat(tmp_path)["IB1"]["recall_yeu_cau_llm"] == 0.97

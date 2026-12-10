@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import sys
+from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,11 +27,15 @@ CHI_SO = [
 
 
 def moi_nhat(thu_muc: Path = ROOT / "eval" / "results") -> dict[str, dict]:
-    """Kết quả mới nhất (theo ngày rồi tên file) của mỗi mã TBMT."""
+    """Kết quả mới nhất (theo thời điểm chấm) của mỗi mã TBMT.
+
+    File cũ chưa có `thoi_diem` thì lấy giờ sửa file; không so theo tên file (mã commit không có thứ tự).
+    """
     out: dict[str, tuple[str, dict]] = {}
     for p in sorted(thu_muc.glob("IB*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
-        khoa = (d.get("ngay", ""), p.name)
+        khoa = (d.get("ngay", ""),
+                d.get("thoi_diem") or datetime.fromtimestamp(p.stat().st_mtime).astimezone().isoformat())
         if d["ma_tbmt"] not in out or khoa > out[d["ma_tbmt"]][0]:
             out[d["ma_tbmt"]] = (khoa, d)
     return {k: v[1] for k, v in sorted(out.items())}

@@ -41,7 +41,8 @@ def run(pkg_dir: str, golden: str, out_dir: Path | None = None) -> dict:
         vi_tri = None
     diem = cham(kq, doc_golden(golden, kq["ma_tbmt"]), vi_tri)
     rec = {
-        "ma_tbmt": kq["ma_tbmt"], "ngay": datetime.now().astimezone().date().isoformat(), "commit": _commit(),
+        "ma_tbmt": kq["ma_tbmt"], "ngay": datetime.now().astimezone().date().isoformat(),
+        "thoi_diem": datetime.now().astimezone().isoformat(timespec="seconds"), "commit": _commit(),
         "phien_ban_prompt": kq.get("phien_ban_prompt"), "model": kq.get("model"),
         "parser_version": kq.get("parser_version"), "golden": Path(golden).name, **diem,
     }
