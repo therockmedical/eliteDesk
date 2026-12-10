@@ -1,0 +1,5074 @@
+{
+ "ma_tbmt": "IB2600584970",
+ "lo": "05_chuong_v_tskt__1",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "CV:1.14",
+  "CV:1.16",
+  "CV:1.17",
+  "CV:1.18",
+  "CV:1.20",
+  "CV:1.21",
+  "CV:2.8",
+  "CV:2.9",
+  "CV:2.10",
+  "CV:2.11",
+  "CV:2.12",
+  "CV:2.13",
+  "CV:2.14",
+  "CV:2.15",
+  "CV:2.16",
+  "CV:2.17",
+  "CV:2.18",
+  "CV:2.19",
+  "CV:2.20",
+  "CV:2.22",
+  "CV:2.23",
+  "CV:2.24",
+  "CV:2.25",
+  "CV:2.26",
+  "CV:2.28",
+  "CV:2.29",
+  "CV:2.30",
+  "CV:2.31",
+  "CV:2.32",
+  "CV:2.33",
+  "CV:2.34",
+  "CV:2.35",
+  "CV:2.36",
+  "CV:2.37",
+  "CV:2.38",
+  "CV:2.40",
+  "CV:2.41",
+  "CV:2.42",
+  "CV:2.43",
+  "CV:2.44",
+  "CV:3.1",
+  "CV:3.2",
+  "CV:3.3",
+  "CV:3.5",
+  "CV:3.6",
+  "CV:3.7",
+  "CV:3.8",
+  "CV:3.9",
+  "CV:3.10",
+  "CV:3.13",
+  "CV:3.16",
+  "CV:3.17",
+  "CV:3.18",
+  "CV:3.19",
+  "CV:3.20",
+  "CV:3.21",
+  "CV:3.22",
+  "CV:3.23",
+  "CV:3.24",
+  "CV:3.25",
+  "CV:3.26",
+  "CV:3.27",
+  "CV:3.28",
+  "CV:3.29",
+  "CV:3.30",
+  "CV:3.31",
+  "CV:3.32",
+  "CV:3.33",
+  "CV:3.34",
+  "CV:3.35",
+  "CV:3.36",
+  "CV:3.37",
+  "CV:3.38",
+  "CV:3.39",
+  "CV:3.40",
+  "CV:3.41",
+  "CV:4.2",
+  "CV:4.3",
+  "CV:4.4",
+  "CV:4.5",
+  "CV:4.6",
+  "CV:4.7",
+  "CV:4.8",
+  "CV:4.9",
+  "CV:4.11",
+  "CV:4.12",
+  "CV:4.13",
+  "CV:4.14",
+  "CV:4.15",
+  "CV:4.16",
+  "CV:4.17",
+  "CV:4.18",
+  "CV:4.23",
+  "CV:4.24",
+  "CV:4.25",
+  "CV:4.26",
+  "CV:4.28",
+  "CV:4.29",
+  "CV:4.31",
+  "CV:5.2",
+  "CV:5.3",
+  "CV:5.4",
+  "CV:5.5",
+  "CV:5.6",
+  "CV:5.7",
+  "CV:5.8",
+  "CV:5.9",
+  "CV:5.10",
+  "CV:5.11",
+  "CV:5.12",
+  "CV:5.14",
+  "CV:5.15",
+  "CV:5.16",
+  "CV:5.17",
+  "CV:5.18",
+  "CV:5.19",
+  "CV:5.20",
+  "CV:5.21",
+  "CV:5.22",
+  "CV:5.23",
+  "CV:5.24",
+  "CV:5.25",
+  "CV:5.26",
+  "CV:5.28",
+  "CV:5.29",
+  "CV:5.30",
+  "CV:5.31",
+  "CV:5.32",
+  "CV:5.33",
+  "CV:5.34",
+  "CV:5.35",
+  "CV:5.37",
+  "CV:5.38",
+  "CV:5.39",
+  "CV:5.40",
+  "CV:5.41",
+  "CV:5.42",
+  "CV:5.43",
+  "CV:5.45",
+  "CV:5.46",
+  "CV:5.48",
+  "CV:5.49",
+  "CV:6.1",
+  "CV:6.2",
+  "CV:6.3",
+  "CV:6.4",
+  "CV:6.5",
+  "CV:6.7",
+  "CV:6.8",
+  "CV:6.9",
+  "CV:6.11",
+  "CV:6.12",
+  "CV:6.13",
+  "CV:6.14",
+  "CV:6.15",
+  "CV:6.16",
+  "CV:6.17",
+  "CV:6.18",
+  "CV:6.20",
+  "CV:6.21",
+  "CV:6.22",
+  "CV:6.23",
+  "CV:6.24",
+  "CV:6.26",
+  "CV:6.27",
+  "CV:6.28",
+  "CV:6.29",
+  "CV:6.30",
+  "CV:6.31",
+  "CV:6.32",
+  "CV:6.33",
+  "CV:7.5",
+  "CV:7.6",
+  "CV:7.7",
+  "CV:7.8",
+  "CV:7.9",
+  "CV:7.10",
+  "CV:7.11",
+  "CV:7.13",
+  "CV:8.22",
+  "CV:8.23",
+  "CV:8.24",
+  "CV:8.25",
+  "CV:8.26",
+  "CV:8.27",
+  "CV:9.5",
+  "CV:9.6",
+  "CV:9.7",
+  "CV:9.8",
+  "CV:9.9",
+  "CV:9.10",
+  "CV:9.11",
+  "CV:9.13",
+  "CV:10.11",
+  "CV:10.12",
+  "CV:10.13",
+  "CV:10.14",
+  "CV:10.15",
+  "CV:10.16",
+  "CV:10.21",
+  "CV:10.22",
+  "CV:10.23",
+  "CV:10.24",
+  "CV:10.25",
+  "CV:10.26",
+  "CV:10.27",
+  "CV:10.29",
+  "CV:12.11",
+  "CV:12.12",
+  "CV:12.13",
+  "CV:12.14",
+  "CV:12.15",
+  "CV:12.16",
+  "CV:13.4",
+  "CV:13.10",
+  "CV:13.11",
+  "CV:13.13",
+  "CV:13.14",
+  "CV:13.16",
+  "CV:13.18",
+  "CV:14.1",
+  "CV:15.17",
+  "CV:15.18",
+  "CV:15.19",
+  "CV:15.20",
+  "CV:15.21",
+  "CV:15.22",
+  "CV:15.24",
+  "CV:16.3",
+  "CV:16.4",
+  "CV:16.5",
+  "CV:16.6",
+  "CV:16.8",
+  "CV:17.2",
+  "CV:17.6",
+  "CV:17.7",
+  "CV:17.8",
+  "CV:17.9",
+  "CV:17.12",
+  "CV:17.14",
+  "CV:17.15",
+  "CV:17.17",
+  "CV:18.1",
+  "CV:18.2",
+  "CV:18.3",
+  "CV:18.10",
+  "CV:19.12",
+  "CV:20.8",
+  "CV:20.9",
+  "CV:20.12",
+  "CV:20.13",
+  "CV:20.14",
+  "CV:20.15",
+  "CV:20.17",
+  "CV:20.18",
+  "CV:20.19",
+  "CV:20.20",
+  "CV:20.21",
+  "CV:20.22",
+  "CV:20.23",
+  "CV:20.24",
+  "CV:21.4",
+  "CV:21.5",
+  "CV:21.6",
+  "CV:21.9",
+  "CV:21.10",
+  "CV:21.11",
+  "CV:21.12",
+  "CV:21.13",
+  "CV:21.14",
+  "CV:21.15",
+  "CV:21.16",
+  "CV:21.22",
+  "CV:21.23",
+  "CV:21.24",
+  "CV:22.1"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:1.14",
+   "quote": "- Xuất xứ máy chính: Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+   "noi_dung": "Máy gây mê kèm thở: - Xuất xứ máy chính: Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "=",
+     "gia_tri": "Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+     "don_vi": null,
+     "quote": "- Xuất xứ máy chính: Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.16",
+   "quote": "- Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau.",
+   "noi_dung": "Máy gây mê kèm thở: - Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.17",
+   "quote": "- Tiêu chuẩn chất lượng: ISO 13485, CE hoặc FDA hoặc tương đương",
+   "noi_dung": "Máy gây mê kèm thở: - Tiêu chuẩn chất lượng: ISO 13485, CE hoặc FDA hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "=",
+     "gia_tri": "ISO 13485, CE hoặc FDA hoặc tương đương",
+     "don_vi": null,
+     "quote": "- Tiêu chuẩn chất lượng: ISO 13485, CE hoặc FDA hoặc tương đương",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.18",
+   "quote": "- Nguồn cung cấp: 220V-240V ~ 50/60Hz",
+   "noi_dung": "Máy gây mê kèm thở: - Nguồn cung cấp: 220V-240V ~ 50/60Hz",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Nguồn cung cấp",
+     "toan_tu": "=",
+     "gia_tri": "220V-240V ~ 50/60Hz",
+     "don_vi": null,
+     "quote": "- Nguồn cung cấp: 220V-240V ~ 50/60Hz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.20",
+   "quote": "+ Nhiệt độ tối đa: ≥ 30°C",
+   "noi_dung": "Máy gây mê kèm thở: + Nhiệt độ tối đa: ≥ 30°C",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Nhiệt độ tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "30°C",
+     "don_vi": null,
+     "quote": "+ Nhiệt độ tối đa: ≥ 30°C",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.21",
+   "quote": "+ Độ ẩm tối đa: ≥ 70 %",
+   "noi_dung": "Máy gây mê kèm thở: + Độ ẩm tối đa: ≥ 70 %",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Độ ẩm tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "70 %",
+     "don_vi": null,
+     "quote": "+ Độ ẩm tối đa: ≥ 70 %",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.8",
+   "quote": "- Lưu lượng khí tươi của O2 điều chỉnh được từ ≤ 0,1 lít/phút đến ≥ 15 lít/phút",
+   "noi_dung": "Máy gây mê kèm thở: - Lưu lượng khí tươi của O2 điều chỉnh được từ ≤ 0,1 lít/phút đến ≥ 15 lít/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Lưu lượng khí tươi của O2 điều chỉnh được từ",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0,1 lít/phút đến ≥ 15 lít/phút",
+     "don_vi": null,
+     "quote": "- Lưu lượng khí tươi của O2 điều chỉnh được từ ≤ 0,1 lít/phút đến ≥ 15 lít/phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.9",
+   "quote": "- Lưu lượng khí tươi của khí nén (Air) điều chỉnh được từ ≤ 0,1 lít/phút đến ≥ 15 lít/phút",
+   "noi_dung": "Máy gây mê kèm thở: - Lưu lượng khí tươi của khí nén (Air) điều chỉnh được từ ≤ 0,1 lít/phút đến ≥ 15 lít/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Lưu lượng khí tươi của khí nén (Air) điều chỉnh được từ",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0,1 lít/phút đến ≥ 15 lít/phút",
+     "don_vi": null,
+     "quote": "- Lưu lượng khí tươi của khí nén (Air) điều chỉnh được từ ≤ 0,1 lít/phút đến ≥ 15 lít/phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.10",
+   "quote": "- Máy gây mê tích hợp màn hình cảm ứng ≥ 15 inch",
+   "noi_dung": "Máy gây mê kèm thở: - Máy gây mê tích hợp màn hình cảm ứng ≥ 15 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Máy gây mê tích hợp màn hình cảm ứng",
+     "toan_tu": ">=",
+     "gia_tri": "15 inch",
+     "don_vi": null,
+     "quote": "- Máy gây mê tích hợp màn hình cảm ứng ≥ 15 inch",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.11",
+   "quote": "- Màn hình máy gây mê có thể xoay độc lập với thân máy",
+   "noi_dung": "Máy gây mê kèm thở: - Màn hình máy gây mê có thể xoay độc lập với thân máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Màn hình máy gây mê có thể xoay độc lập với thân máy",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Màn hình máy gây mê có thể xoay độc lập với thân máy",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.12",
+   "quote": "- Máy sử dụng bộ trộn khí hiển thị điện tử hoặc tốt hơn",
+   "noi_dung": "Máy gây mê kèm thở: - Máy sử dụng bộ trộn khí hiển thị điện tử hoặc tốt hơn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Máy sử dụng bộ trộn khí hiển thị điện tử hoặc tốt hơn",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Máy sử dụng bộ trộn khí hiển thị điện tử hoặc tốt hơn",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.13",
+   "quote": "- Tổng thể tích hệ thống thở, bao gồm cả bình hấp thụ CO2 ở chế độ thở máy ≤ 3,1 L",
+   "noi_dung": "Máy gây mê kèm thở: - Tổng thể tích hệ thống thở, bao gồm cả bình hấp thụ CO2 ở chế độ thở máy ≤ 3,1 L",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tổng thể tích hệ thống thở, bao gồm cả bình hấp thụ CO2 ở chế độ thở máy",
+     "toan_tu": "<=",
+     "gia_tri": "3,1 L",
+     "don_vi": null,
+     "quote": "- Tổng thể tích hệ thống thở, bao gồm cả bình hấp thụ CO2 ở chế độ thở máy ≤ 3,1 L",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.14",
+   "quote": "- Lắp được đồng thời ≥ 02 bình bốc hơi khí mê",
+   "noi_dung": "Máy gây mê kèm thở: - Lắp được đồng thời ≥ 02 bình bốc hơi khí mê",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Lắp được đồng thời",
+     "toan_tu": ">=",
+     "gia_tri": "02 bình bốc hơi khí mê",
+     "don_vi": null,
+     "quote": "- Lắp được đồng thời ≥ 02 bình bốc hơi khí mê",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.15",
+   "quote": "- Có chức năng kiểm tra rò rỉ bình bốc hơi",
+   "noi_dung": "Máy gây mê kèm thở: - Có chức năng kiểm tra rò rỉ bình bốc hơi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có chức năng kiểm tra rò rỉ bình bốc hơi",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có chức năng kiểm tra rò rỉ bình bốc hơi",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.16",
+   "quote": "- Bình hấp thụ CO2 sử dụng nhiều lần, có sức chứa trong phạm vi ≤ 1,4 L",
+   "noi_dung": "Máy gây mê kèm thở: - Bình hấp thụ CO2 sử dụng nhiều lần, có sức chứa trong phạm vi ≤ 1,4 L",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Bình hấp thụ CO2 sử dụng nhiều lần, có sức chứa trong phạm vi",
+     "toan_tu": "<=",
+     "gia_tri": "1,4 L",
+     "don_vi": null,
+     "quote": "- Bình hấp thụ CO2 sử dụng nhiều lần, có sức chứa trong phạm vi ≤ 1,4 L",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.17",
+   "quote": "- Máy sử dụng công nghệ bóng xếp hoặc phản hồi thể tích",
+   "noi_dung": "Máy gây mê kèm thở: - Máy sử dụng công nghệ bóng xếp hoặc phản hồi thể tích",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Máy sử dụng công nghệ bóng xếp hoặc phản hồi thể tích",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Máy sử dụng công nghệ bóng xếp hoặc phản hồi thể tích",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.18",
+   "quote": "- Thời gian sử dụng pin ≥ 90 phút",
+   "noi_dung": "Máy gây mê kèm thở: - Thời gian sử dụng pin ≥ 90 phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thời gian sử dụng pin",
+     "toan_tu": ">=",
+     "gia_tri": "90 phút",
+     "don_vi": null,
+     "quote": "- Thời gian sử dụng pin ≥ 90 phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.19",
+   "quote": "- Hiển thị ≥ 3 đồ thị dạng sóng trên màn hình",
+   "noi_dung": "Máy gây mê kèm thở: - Hiển thị ≥ 3 đồ thị dạng sóng trên màn hình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Hiển thị",
+     "toan_tu": ">=",
+     "gia_tri": "3 đồ thị dạng sóng trên màn hình",
+     "don_vi": null,
+     "quote": "- Hiển thị ≥ 3 đồ thị dạng sóng trên màn hình",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.20",
+   "quote": "- Các thông số theo dõi tối thiểu: Thể tích khí lưu thông; Thông khí phút; Nồng độ Oxy; Áp lực đường thở",
+   "noi_dung": "Máy gây mê kèm thở: - Các thông số theo dõi tối thiểu: Thể tích khí lưu thông; Thông khí phút; Nồng độ Oxy; Áp lực đường thở",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Các thông số theo dõi tối thiểu",
+     "toan_tu": "=",
+     "gia_tri": "Thể tích khí lưu thông; Thông khí phút; Nồng độ Oxy; Áp lực đường thở",
+     "don_vi": null,
+     "quote": "- Các thông số theo dõi tối thiểu: Thể tích khí lưu thông; Thông khí phút; Nồng độ Oxy; Áp lực đường thở",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.22",
+   "quote": "- Thở thủ công/tự nhiên (Manual)",
+   "noi_dung": "Máy gây mê kèm thở: - Thở thủ công/tự nhiên (Manual)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thở thủ công/tự nhiên (Manual)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thở thủ công/tự nhiên (Manual)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.23",
+   "quote": "- Chế độ kiểm soát thể tích",
+   "noi_dung": "Máy gây mê kèm thở: - Chế độ kiểm soát thể tích",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Chế độ kiểm soát thể tích",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Chế độ kiểm soát thể tích",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.24",
+   "quote": "- Chế độ kiểm soát áp lực",
+   "noi_dung": "Máy gây mê kèm thở: - Chế độ kiểm soát áp lực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Chế độ kiểm soát áp lực",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Chế độ kiểm soát áp lực",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.25",
+   "quote": "- Chế độ kiểm soát áp lực đảm bảo thể tích",
+   "noi_dung": "Máy gây mê kèm thở: - Chế độ kiểm soát áp lực đảm bảo thể tích",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Chế độ kiểm soát áp lực đảm bảo thể tích",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Chế độ kiểm soát áp lực đảm bảo thể tích",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.26",
+   "quote": "- Thông khí bắt buộc ngắt quãng đồng bộ SIMV (SIMV VCV, SIMV PCV)",
+   "noi_dung": "Máy gây mê kèm thở: - Thông khí bắt buộc ngắt quãng đồng bộ SIMV (SIMV VCV, SIMV PCV)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thông khí bắt buộc ngắt quãng đồng bộ SIMV (SIMV VCV, SIMV PCV)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thông khí bắt buộc ngắt quãng đồng bộ SIMV (SIMV VCV, SIMV PCV)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.28",
+   "quote": "- Thể tích khí lưu thông: ≤ 20 ml đến ≥ 1500 ml",
+   "noi_dung": "Máy gây mê kèm thở: - Thể tích khí lưu thông: ≤ 20 ml đến ≥ 1500 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thể tích khí lưu thông",
+     "toan_tu": "bao_phu",
+     "gia_tri": "20 ml đến ≥ 1500 ml",
+     "don_vi": null,
+     "quote": "- Thể tích khí lưu thông: ≤ 20 ml đến ≥ 1500 ml",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.29",
+   "quote": "- Dải thông khí phút: ≤ 0,3 lít/phút đến ≥ 60 lít/phút",
+   "noi_dung": "Máy gây mê kèm thở: - Dải thông khí phút: ≤ 0,3 lít/phút đến ≥ 60 lít/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải thông khí phút",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0,3 lít/phút đến ≥ 60 lít/phút",
+     "don_vi": null,
+     "quote": "- Dải thông khí phút: ≤ 0,3 lít/phút đến ≥ 60 lít/phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.30",
+   "quote": "- Tần số thở: ≤ 4 nhịp/phút đến ≥ 100 nhịp/phút",
+   "noi_dung": "Máy gây mê kèm thở: - Tần số thở: ≤ 4 nhịp/phút đến ≥ 100 nhịp/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tần số thở",
+     "toan_tu": "bao_phu",
+     "gia_tri": "4 nhịp/phút đến ≥ 100 nhịp/phút",
+     "don_vi": null,
+     "quote": "- Tần số thở: ≤ 4 nhịp/phút đến ≥ 100 nhịp/phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.31",
+   "quote": "- Tỷ lệ I:E: ≤ 1:8 đến ≥ 2:1",
+   "noi_dung": "Máy gây mê kèm thở: - Tỷ lệ I:E: ≤ 1:8 đến ≥ 2:1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tỷ lệ I",
+     "toan_tu": "bao_phu",
+     "gia_tri": "E: ≤ 1:8 đến ≥ 2:1",
+     "don_vi": null,
+     "quote": "- Tỷ lệ I:E: ≤ 1:8 đến ≥ 2:1",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.32",
+   "quote": "- Giới hạn áp lực: ≤ 12 cmH2O đến ≥ 90 cmH2O",
+   "noi_dung": "Máy gây mê kèm thở: - Giới hạn áp lực: ≤ 12 cmH2O đến ≥ 90 cmH2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Giới hạn áp lực",
+     "toan_tu": "bao_phu",
+     "gia_tri": "12 cmH2O đến ≥ 90 cmH2O",
+     "don_vi": null,
+     "quote": "- Giới hạn áp lực: ≤ 12 cmH2O đến ≥ 90 cmH2O",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.33",
+   "quote": "- PEEP: ≤ 4 cmH2O đến ≥ 30 cmH2O",
+   "noi_dung": "Máy gây mê kèm thở: - PEEP: ≤ 4 cmH2O đến ≥ 30 cmH2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "PEEP",
+     "toan_tu": "bao_phu",
+     "gia_tri": "4 cmH2O đến ≥ 30 cmH2O",
+     "don_vi": null,
+     "quote": "- PEEP: ≤ 4 cmH2O đến ≥ 30 cmH2O",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.34",
+   "quote": "- Độ nhạy trigger dòng: ≤ 0,2 l/phút đến ≥ 10 l/phút hoặc cài đặt theo dải từ mức 1 đến mức 10",
+   "noi_dung": "Máy gây mê kèm thở: - Độ nhạy trigger dòng: ≤ 0,2 l/phút đến ≥ 10 l/phút hoặc cài đặt theo dải từ mức 1 đến mức 10",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ nhạy trigger dòng",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0,2 l/phút đến ≥ 10 l/phút hoặc cài đặt theo dải từ mức 1 đến mức 10",
+     "don_vi": null,
+     "quote": "- Độ nhạy trigger dòng: ≤ 0,2 l/phút đến ≥ 10 l/phút hoặc cài đặt theo dải từ mức 1 đến mức 10",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.35",
+   "quote": "- Áp lực hỗ trợ: ≤ 3 cmH2O đến ≥ 40 cmH2O",
+   "noi_dung": "Máy gây mê kèm thở: - Áp lực hỗ trợ: ≤ 3 cmH2O đến ≥ 40 cmH2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Áp lực hỗ trợ",
+     "toan_tu": "bao_phu",
+     "gia_tri": "3 cmH2O đến ≥ 40 cmH2O",
+     "don_vi": null,
+     "quote": "- Áp lực hỗ trợ: ≤ 3 cmH2O đến ≥ 40 cmH2O",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.36",
+   "quote": "- Thời gian hít vào (Ti): ≤ 0,2 giây đến ≥ 5 giây",
+   "noi_dung": "Máy gây mê kèm thở: - Thời gian hít vào (Ti): ≤ 0,2 giây đến ≥ 5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thời gian hít vào (Ti)",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0,2 giây đến ≥ 5 giây",
+     "don_vi": null,
+     "quote": "- Thời gian hít vào (Ti): ≤ 0,2 giây đến ≥ 5 giây",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.37",
+   "quote": "- Dải ngưng kỳ thở vào: ≤ 5% đến ≥ 60% thời gian hít vào hoặc từ 0 đến ≥ 1,5 giây Khối đo khí mê:",
+   "noi_dung": "Máy gây mê kèm thở: - Dải ngưng kỳ thở vào: ≤ 5% đến ≥ 60% thời gian hít vào hoặc từ 0 đến ≥ 1,5 giây Khối đo khí mê:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải ngưng kỳ thở vào:",
+     "toan_tu": "bao_phu",
+     "gia_tri": "5% đến ≥ 60% thời gian hít vào hoặc từ 0 đến ≥ 1,5 giây Khối đo khí mê:",
+     "don_vi": null,
+     "quote": "- Dải ngưng kỳ thở vào: ≤ 5% đến ≥ 60% thời gian hít vào hoặc từ 0 đến ≥ 1,5 giây Khối đo khí mê:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.38",
+   "quote": "- Đo được tối thiểu các loại khí (O2, CO2 và các loại khí mê) hoặc (O2, N2O và Air), người dùng có thể tháo lắp bằng tay",
+   "noi_dung": "Máy gây mê kèm thở: - Đo được tối thiểu các loại khí (O2, CO2 và các loại khí mê) hoặc (O2, N2O và Air), người dùng có thể tháo lắp bằng tay",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Đo được tối thiểu các loại khí (O2, CO2 và các loại khí mê) hoặc (O2, N2O và Air",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Đo được tối thiểu các loại khí (O2, CO2 và các loại khí mê) hoặc (O2, N2O và Air), người dùng có thể tháo lắp bằng tay",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.40",
+   "quote": "- Theo dõi EtCO2 và FiCO2",
+   "noi_dung": "Máy gây mê kèm thở: - Theo dõi EtCO2 và FiCO2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Theo dõi EtCO2 và FiCO2",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Theo dõi EtCO2 và FiCO2",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.41",
+   "quote": "- Dải đo: từ 0 đến ≥ 10%",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo: từ 0 đến ≥ 10%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo",
+     "toan_tu": "=",
+     "gia_tri": "từ 0 đến ≥ 10%",
+     "don_vi": null,
+     "quote": "- Dải đo: từ 0 đến ≥ 10%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.42",
+   "quote": "- Thay đổi được cảnh báo cao/thấp EtCO2 và FiCO2",
+   "noi_dung": "Máy gây mê kèm thở: - Thay đổi được cảnh báo cao/thấp EtCO2 và FiCO2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thay đổi được cảnh báo cao/thấp EtCO2 và FiCO2",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thay đổi được cảnh báo cao/thấp EtCO2 và FiCO2",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.43",
+   "quote": "- Thông số đo khí O2",
+   "noi_dung": "Máy gây mê kèm thở: - Thông số đo khí O2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thông số đo khí O2",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thông số đo khí O2",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.44",
+   "quote": "- Cảm biến O2 sử dụng công nghệ thuận từ hoặc công nghệ không suy giảm tuổi thọ khác",
+   "noi_dung": "Máy gây mê kèm thở: - Cảm biến O2 sử dụng công nghệ thuận từ hoặc công nghệ không suy giảm tuổi thọ khác",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Cảm biến O2 sử dụng công nghệ thuận từ hoặc công nghệ không suy giảm tuổi thọ kh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cảm biến O2 sử dụng công nghệ thuận từ hoặc công nghệ không suy giảm tuổi thọ khác",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.1",
+   "quote": "- Theo dõi nồng độ EtO2",
+   "noi_dung": "Máy gây mê kèm thở: - Theo dõi nồng độ EtO2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Theo dõi nồng độ EtO2",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Theo dõi nồng độ EtO2",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.2",
+   "quote": "- Nồng độ FiO2",
+   "noi_dung": "Máy gây mê kèm thở: - Nồng độ FiO2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Nồng độ FiO2",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Nồng độ FiO2",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.3",
+   "quote": "- Dải đo: từ 0 đến ≥ 100%",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo: từ 0 đến ≥ 100%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo",
+     "toan_tu": "=",
+     "gia_tri": "từ 0 đến ≥ 100%",
+     "don_vi": null,
+     "quote": "- Dải đo: từ 0 đến ≥ 100%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.5",
+   "quote": "- Dải đo Isoflurane từ 0 đến ≥ 5%",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo Isoflurane từ 0 đến ≥ 5%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo Isoflurane từ 0 đến",
+     "toan_tu": ">=",
+     "gia_tri": "5%",
+     "don_vi": null,
+     "quote": "- Dải đo Isoflurane từ 0 đến ≥ 5%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.6",
+   "quote": "- Dải đo Sevoflurane từ 0 đến ≥ 8%",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo Sevoflurane từ 0 đến ≥ 8%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo Sevoflurane từ 0 đến",
+     "toan_tu": ">=",
+     "gia_tri": "8%",
+     "don_vi": null,
+     "quote": "- Dải đo Sevoflurane từ 0 đến ≥ 8%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.7",
+   "quote": "- Dải đo Desflurane từ 0 đến ≥ 15%",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo Desflurane từ 0 đến ≥ 15%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo Desflurane từ 0 đến",
+     "toan_tu": ">=",
+     "gia_tri": "15%",
+     "don_vi": null,
+     "quote": "- Dải đo Desflurane từ 0 đến ≥ 15%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.8",
+   "quote": "- Hiển thị được thông số MAC",
+   "noi_dung": "Máy gây mê kèm thở: - Hiển thị được thông số MAC",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Hiển thị được thông số MAC",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Hiển thị được thông số MAC",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.9",
+   "quote": "- Có thể điều chỉnh được giới hạn cảnh báo cao-thấp EtAA và FiAA",
+   "noi_dung": "Máy gây mê kèm thở: - Có thể điều chỉnh được giới hạn cảnh báo cao-thấp EtAA và FiAA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có thể điều chỉnh được giới hạn cảnh báo cao-thấp EtAA và FiAA",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có thể điều chỉnh được giới hạn cảnh báo cao-thấp EtAA và FiAA",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.10",
+   "quote": "- Tự động nhận dạng loại thuốc mê và hỗn hợp khí mê",
+   "noi_dung": "Máy gây mê kèm thở: - Tự động nhận dạng loại thuốc mê và hỗn hợp khí mê",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tự động nhận dạng loại thuốc mê và hỗn hợp khí mê",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Tự động nhận dạng loại thuốc mê và hỗn hợp khí mê",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.13",
+   "quote": "- Có thể theo dõi ≥ 6 thông số (tối thiểu đo điện tim ECG, đo nhịp thở, đo huyết áp không xâm lấn NIBP, đo nhiệt độ, đo huyết áp xâm lấn IBP, đo nồng độ bão hòa oxy trong máu)",
+   "noi_dung": "Máy gây mê kèm thở: - Có thể theo dõi ≥ 6 thông số (tối thiểu đo điện tim ECG, đo nhịp thở, đo huyết áp không xâm lấn NIBP, đo nhiệt độ, đo huyết áp xâm lấn IBP, đo nồng độ bão hòa oxy trong máu)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có thể theo dõi",
+     "toan_tu": ">=",
+     "gia_tri": "6 thông số (tối thiểu đo điện tim ECG, đo nhịp thở, đo huyết áp không xâm lấn NIBP, đo nhiệt độ, đo huyết áp xâm lấn IBP",
+     "don_vi": null,
+     "quote": "- Có thể theo dõi ≥ 6 thông số (tối thiểu đo điện tim ECG, đo nhịp thở, đo huyết áp không xâm lấn NIBP, đo nhiệt độ, đo huyết áp xâm lấn IBP, đo nồng độ bão hòa oxy trong máu)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.16",
+   "quote": "- Có thể lắp được 3 hoặc 5 hoặc 10 điện cực",
+   "noi_dung": "Máy gây mê kèm thở: - Có thể lắp được 3 hoặc 5 hoặc 10 điện cực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có thể lắp được 3 hoặc 5 hoặc 10 điện cực",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có thể lắp được 3 hoặc 5 hoặc 10 điện cực",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.17",
+   "quote": "- Có ≥ 3 chế độ lọc nhiễu tín hiệu với dải lọc từ ≤ 0,05 Hz đến ≥ 145 Hz",
+   "noi_dung": "Máy gây mê kèm thở: - Có ≥ 3 chế độ lọc nhiễu tín hiệu với dải lọc từ ≤ 0,05 Hz đến ≥ 145 Hz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có",
+     "toan_tu": "bao_phu",
+     "gia_tri": "3 chế độ lọc nhiễu tín hiệu với dải lọc từ ≤ 0,05 Hz đến ≥ 145 Hz",
+     "don_vi": null,
+     "quote": "- Có ≥ 3 chế độ lọc nhiễu tín hiệu với dải lọc từ ≤ 0,05 Hz đến ≥ 145 Hz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.18",
+   "quote": "- Dải đo nhịp tim: từ ≤ 20 nhịp/phút đến ≥ 300 nhịp/phút",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo nhịp tim: từ ≤ 20 nhịp/phút đến ≥ 300 nhịp/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo nhịp tim",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ 20 nhịp/phút đến ≥ 300 nhịp/phút",
+     "don_vi": null,
+     "quote": "- Dải đo nhịp tim: từ ≤ 20 nhịp/phút đến ≥ 300 nhịp/phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.19",
+   "quote": "- Độ chính xác ≤ ±2 nhịp/phút hoặc ≤ ±1%",
+   "noi_dung": "Máy gây mê kèm thở: - Độ chính xác ≤ ±2 nhịp/phút hoặc ≤ ±1%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ chính xác",
+     "toan_tu": "<=",
+     "gia_tri": "±2 nhịp/phút hoặc ≤ ±1%",
+     "don_vi": null,
+     "quote": "- Độ chính xác ≤ ±2 nhịp/phút hoặc ≤ ±1%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.20",
+   "quote": "- Dải phân tích ST: Từ ≤ -20 mm đến ≥ +20 mm hoặc từ -2,0 mV đến +2,0 mV Tính năng đo nhịp thở:",
+   "noi_dung": "Máy gây mê kèm thở: - Dải phân tích ST: Từ ≤ -20 mm đến ≥ +20 mm hoặc từ -2,0 mV đến +2,0 mV Tính năng đo nhịp thở:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải phân tích ST: Từ",
+     "toan_tu": "bao_phu",
+     "gia_tri": "-20 mm đến ≥ +20 mm hoặc từ -2,0 mV đến +2,0 mV Tính năng đo nhịp thở:",
+     "don_vi": null,
+     "quote": "- Dải phân tích ST: Từ ≤ -20 mm đến ≥ +20 mm hoặc từ -2,0 mV đến +2,0 mV Tính năng đo nhịp thở:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.21",
+   "quote": "- Dải đo: Từ ≤ 1 nhịp/phút đến ≥ 120 nhịp/phút",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo: Từ ≤ 1 nhịp/phút đến ≥ 120 nhịp/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo",
+     "toan_tu": "bao_phu",
+     "gia_tri": "Từ ≤ 1 nhịp/phút đến ≥ 120 nhịp/phút",
+     "don_vi": null,
+     "quote": "- Dải đo: Từ ≤ 1 nhịp/phút đến ≥ 120 nhịp/phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.22",
+   "quote": "- Độ chính xác: ≤ ±3 nhịp/phút Tính năng đo nồng độ bão hòa oxy trong máu:",
+   "noi_dung": "Máy gây mê kèm thở: - Độ chính xác: ≤ ±3 nhịp/phút Tính năng đo nồng độ bão hòa oxy trong máu:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ chính xác:",
+     "toan_tu": "<=",
+     "gia_tri": "±3 nhịp/phút Tính năng đo nồng độ bão hòa oxy trong máu:",
+     "don_vi": null,
+     "quote": "- Độ chính xác: ≤ ±3 nhịp/phút Tính năng đo nồng độ bão hòa oxy trong máu:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.23",
+   "quote": "- Dải đo độ bão hòa: ≤ 1% đến ≥ 100%",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo độ bão hòa: ≤ 1% đến ≥ 100%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo độ bão hòa",
+     "toan_tu": "bao_phu",
+     "gia_tri": "1% đến ≥ 100%",
+     "don_vi": null,
+     "quote": "- Dải đo độ bão hòa: ≤ 1% đến ≥ 100%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.24",
+   "quote": "- Dải đo nhịp mạch: ≤ 40 nhịp/phút đến ≥ 240 nhịp/phút",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo nhịp mạch: ≤ 40 nhịp/phút đến ≥ 240 nhịp/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo nhịp mạch",
+     "toan_tu": "bao_phu",
+     "gia_tri": "40 nhịp/phút đến ≥ 240 nhịp/phút",
+     "don_vi": null,
+     "quote": "- Dải đo nhịp mạch: ≤ 40 nhịp/phút đến ≥ 240 nhịp/phút",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.25",
+   "quote": "- Có chức năng đo chỉ số tưới máu PI",
+   "noi_dung": "Máy gây mê kèm thở: - Có chức năng đo chỉ số tưới máu PI",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có chức năng đo chỉ số tưới máu PI",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có chức năng đo chỉ số tưới máu PI",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.26",
+   "quote": "- Độ chính xác bão hòa: ≤ ±3%",
+   "noi_dung": "Máy gây mê kèm thở: - Độ chính xác bão hòa: ≤ ±3%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ chính xác bão hòa",
+     "toan_tu": "<=",
+     "gia_tri": "±3%",
+     "don_vi": null,
+     "quote": "- Độ chính xác bão hòa: ≤ ±3%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.27",
+   "quote": "- Độ chính xác nhịp mạch: ≤ ±3 nhịp/phút Tính năng đo huyết áp không xâm lấn NIBP:",
+   "noi_dung": "Máy gây mê kèm thở: - Độ chính xác nhịp mạch: ≤ ±3 nhịp/phút Tính năng đo huyết áp không xâm lấn NIBP:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ chính xác nhịp mạch:",
+     "toan_tu": "<=",
+     "gia_tri": "±3 nhịp/phút Tính năng đo huyết áp không xâm lấn NIBP:",
+     "don_vi": null,
+     "quote": "- Độ chính xác nhịp mạch: ≤ ±3 nhịp/phút Tính năng đo huyết áp không xâm lấn NIBP:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.28",
+   "quote": "- Chế độ đo tối thiểu: Tự động, thủ công Dải đo:",
+   "noi_dung": "Máy gây mê kèm thở: - Chế độ đo tối thiểu: Tự động, thủ công Dải đo:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Chế độ đo tối thiểu: Tự động, thủ công Dải đo",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Chế độ đo tối thiểu: Tự động, thủ công Dải đo:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.29",
+   "quote": "- Người lớn: từ ≤ 10 mmHg đến ≥ 270 mmHg",
+   "noi_dung": "Máy gây mê kèm thở: - Người lớn: từ ≤ 10 mmHg đến ≥ 270 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Người lớn",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ 10 mmHg đến ≥ 270 mmHg",
+     "don_vi": null,
+     "quote": "- Người lớn: từ ≤ 10 mmHg đến ≥ 270 mmHg",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.30",
+   "quote": "- Trẻ em: từ ≤ 10 mmHg đến ≥ 180 mmHg",
+   "noi_dung": "Máy gây mê kèm thở: - Trẻ em: từ ≤ 10 mmHg đến ≥ 180 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Trẻ em",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ 10 mmHg đến ≥ 180 mmHg",
+     "don_vi": null,
+     "quote": "- Trẻ em: từ ≤ 10 mmHg đến ≥ 180 mmHg",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.31",
+   "quote": "- Sơ sinh: từ ≤ 10 mmHg đến ≥ 130 mmHg Thời gian đo tối đa:",
+   "noi_dung": "Máy gây mê kèm thở: - Sơ sinh: từ ≤ 10 mmHg đến ≥ 130 mmHg Thời gian đo tối đa:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Sơ sinh: từ",
+     "toan_tu": "bao_phu",
+     "gia_tri": "10 mmHg đến ≥ 130 mmHg Thời gian đo tối đa:",
+     "don_vi": null,
+     "quote": "- Sơ sinh: từ ≤ 10 mmHg đến ≥ 130 mmHg Thời gian đo tối đa:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.32",
+   "quote": "- Người lớn/trẻ em: ≤ 180 giây",
+   "noi_dung": "Máy gây mê kèm thở: - Người lớn/trẻ em: ≤ 180 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Người lớn/trẻ em",
+     "toan_tu": "<=",
+     "gia_tri": "180 giây",
+     "don_vi": null,
+     "quote": "- Người lớn/trẻ em: ≤ 180 giây",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.33",
+   "quote": "- Sơ sinh: ≤ 90 giây",
+   "noi_dung": "Máy gây mê kèm thở: - Sơ sinh: ≤ 90 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Sơ sinh",
+     "toan_tu": "<=",
+     "gia_tri": "90 giây",
+     "don_vi": null,
+     "quote": "- Sơ sinh: ≤ 90 giây",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.34",
+   "quote": "- Sai số trung bình NIBP: ≤ ± 5 mmHg Tính năng đo nhiệt độ:",
+   "noi_dung": "Máy gây mê kèm thở: - Sai số trung bình NIBP: ≤ ± 5 mmHg Tính năng đo nhiệt độ:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Sai số trung bình NIBP:",
+     "toan_tu": "<=",
+     "gia_tri": "± 5 mmHg Tính năng đo nhiệt độ:",
+     "don_vi": null,
+     "quote": "- Sai số trung bình NIBP: ≤ ± 5 mmHg Tính năng đo nhiệt độ:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.35",
+   "quote": "- Dải đo: ≤ 10°C tới ≥ 40°C",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo: ≤ 10°C tới ≥ 40°C",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo",
+     "toan_tu": "bao_phu",
+     "gia_tri": "10°C tới ≥ 40°C",
+     "don_vi": null,
+     "quote": "- Dải đo: ≤ 10°C tới ≥ 40°C",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.36",
+   "quote": "- Độ chính xác: ≤ ±0,2°C Tính năng đo huyết áp xâm lấn IBP:",
+   "noi_dung": "Máy gây mê kèm thở: - Độ chính xác: ≤ ±0,2°C Tính năng đo huyết áp xâm lấn IBP:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ chính xác:",
+     "toan_tu": "<=",
+     "gia_tri": "±0,2°C Tính năng đo huyết áp xâm lấn IBP:",
+     "don_vi": null,
+     "quote": "- Độ chính xác: ≤ ±0,2°C Tính năng đo huyết áp xâm lấn IBP:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.37",
+   "quote": "- Theo dõi tối thiểu ≥ 2 kênh huyết áp xâm lấn",
+   "noi_dung": "Máy gây mê kèm thở: - Theo dõi tối thiểu ≥ 2 kênh huyết áp xâm lấn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Theo dõi tối thiểu",
+     "toan_tu": ">=",
+     "gia_tri": "2 kênh huyết áp xâm lấn",
+     "don_vi": null,
+     "quote": "- Theo dõi tối thiểu ≥ 2 kênh huyết áp xâm lấn",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.38",
+   "quote": "- Dải đo: từ ≤ - 40 mmHg đến ≥ 310 mmHg",
+   "noi_dung": "Máy gây mê kèm thở: - Dải đo: từ ≤ - 40 mmHg đến ≥ 310 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải đo",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ - 40 mmHg đến ≥ 310 mmHg",
+     "don_vi": null,
+     "quote": "- Dải đo: từ ≤ - 40 mmHg đến ≥ 310 mmHg",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.39",
+   "quote": "- Độ chính xác: ≤ ±5% hoặc tương đương",
+   "noi_dung": "Máy gây mê kèm thở: - Độ chính xác: ≤ ±5% hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ chính xác",
+     "toan_tu": "<=",
+     "gia_tri": "±5% hoặc tương đương",
+     "don_vi": null,
+     "quote": "- Độ chính xác: ≤ ±5% hoặc tương đương",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.40",
+   "quote": "- Độ nhạy cảm biến: ≥ 5μV/V/mmHg",
+   "noi_dung": "Máy gây mê kèm thở: - Độ nhạy cảm biến: ≥ 5μV/V/mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ nhạy cảm biến",
+     "toan_tu": ">=",
+     "gia_tri": "5μV/V/mmHg",
+     "don_vi": null,
+     "quote": "- Độ nhạy cảm biến: ≥ 5μV/V/mmHg",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.41",
+   "quote": "- Có thể tính toán được chỉ số PPV hoặc SPV",
+   "noi_dung": "Máy gây mê kèm thở: - Có thể tính toán được chỉ số PPV hoặc SPV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có thể tính toán được chỉ số PPV hoặc SPV",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có thể tính toán được chỉ số PPV hoặc SPV",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.2",
+   "quote": "- Thời gian hoạt động: ≥ 3 giờ Yêu cầu về các chức năng của thiết bị:",
+   "noi_dung": "Máy gây mê kèm thở: - Thời gian hoạt động: ≥ 3 giờ Yêu cầu về các chức năng của thiết bị:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thời gian hoạt động:",
+     "toan_tu": ">=",
+     "gia_tri": "3 giờ Yêu cầu về các chức năng của thiết bị:",
+     "don_vi": null,
+     "quote": "- Thời gian hoạt động: ≥ 3 giờ Yêu cầu về các chức năng của thiết bị:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.3",
+   "quote": "- Lưu trữ dữ liệu của bệnh nhân dưới dạng xu hướng ≥ 48 giờ",
+   "noi_dung": "Máy gây mê kèm thở: - Lưu trữ dữ liệu của bệnh nhân dưới dạng xu hướng ≥ 48 giờ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Lưu trữ dữ liệu của bệnh nhân dưới dạng xu hướng",
+     "toan_tu": ">=",
+     "gia_tri": "48 giờ",
+     "don_vi": null,
+     "quote": "- Lưu trữ dữ liệu của bệnh nhân dưới dạng xu hướng ≥ 48 giờ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.4",
+   "quote": "- Có thể lưu trữ ≥ 200 ảnh chụp màn hình hoặc sự kiện báo động",
+   "noi_dung": "Máy gây mê kèm thở: - Có thể lưu trữ ≥ 200 ảnh chụp màn hình hoặc sự kiện báo động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có thể lưu trữ",
+     "toan_tu": ">=",
+     "gia_tri": "200 ảnh chụp màn hình hoặc sự kiện báo động",
+     "don_vi": null,
+     "quote": "- Có thể lưu trữ ≥ 200 ảnh chụp màn hình hoặc sự kiện báo động",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.5",
+   "quote": "- Màn hình cảm ứng kích thước: ≥ 12 inch.",
+   "noi_dung": "Máy gây mê kèm thở: - Màn hình cảm ứng kích thước: ≥ 12 inch.",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Màn hình cảm ứng kích thước",
+     "toan_tu": ">=",
+     "gia_tri": "12 inch",
+     "don_vi": null,
+     "quote": "- Màn hình cảm ứng kích thước: ≥ 12 inch.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.6",
+   "quote": "- Độ phân giải: ≥ 1280 x 768 pixel",
+   "noi_dung": "Máy gây mê kèm thở: - Độ phân giải: ≥ 1280 x 768 pixel",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ phân giải",
+     "toan_tu": ">=",
+     "gia_tri": "1280 x 768 pixel",
+     "don_vi": null,
+     "quote": "- Độ phân giải: ≥ 1280 x 768 pixel",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "- Số dạng sóng hiển thị: ≥ 6 dạng sóng.",
+   "noi_dung": "Máy gây mê kèm thở: - Số dạng sóng hiển thị: ≥ 6 dạng sóng.",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Số dạng sóng hiển thị",
+     "toan_tu": ">=",
+     "gia_tri": "6 dạng sóng",
+     "don_vi": null,
+     "quote": "- Số dạng sóng hiển thị: ≥ 6 dạng sóng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.8",
+   "quote": "- Có trang bị giao thức HL7 để kết nối trực tiếp với bệnh án điện tử",
+   "noi_dung": "Máy gây mê kèm thở: - Có trang bị giao thức HL7 để kết nối trực tiếp với bệnh án điện tử",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có trang bị giao thức HL7 để kết nối trực tiếp với bệnh án điện tử",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có trang bị giao thức HL7 để kết nối trực tiếp với bệnh án điện tử",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.9",
+   "quote": "- Có khả năng kết nối và truyền dữ liệu của máy mê lên bệnh án điện tử",
+   "noi_dung": "Máy gây mê kèm thở: - Có khả năng kết nối và truyền dữ liệu của máy mê lên bệnh án điện tử",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Có khả năng kết nối và truyền dữ liệu của máy mê lên bệnh án điện tử",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có khả năng kết nối và truyền dữ liệu của máy mê lên bệnh án điện tử",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.11",
+   "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "noi_dung": "Máy gây mê kèm thở: - Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Thời gian giao hàng",
+     "toan_tu": "=",
+     "gia_tri": "Trong vòng 60 ngày kể từ ngày ký hợp đồng",
+     "don_vi": null,
+     "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.12",
+   "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "noi_dung": "Máy gây mê kèm thở: - Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng",
+     "don_vi": null,
+     "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.13",
+   "quote": "- Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh viện Đa khoa Gia Lai.",
+   "noi_dung": "Máy gây mê kèm thở: - Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh viện Đa khoa Gia Lai.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh v",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh viện Đa khoa Gia Lai.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.14",
+   "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "noi_dung": "Máy gây mê kèm thở: - Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố tron",
+     "toan_tu": "<=",
+     "gia_tri": "48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "don_vi": null,
+     "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.15",
+   "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "noi_dung": "Máy gây mê kèm thở: - Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.16",
+   "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+   "noi_dung": "Máy gây mê kèm thở: - Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực;",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.17",
+   "quote": "- Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước nghiệm thu",
+   "noi_dung": "Máy gây mê kèm thở: - Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước nghiệm thu",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước ngh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước nghiệm thu",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.18",
+   "quote": "- Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian ≥ 05 năm sau bán hàng.",
+   "noi_dung": "Máy gây mê kèm thở: - Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian ≥ 05 năm sau bán hàng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian",
+     "toan_tu": ">=",
+     "gia_tri": "05 năm sau bán hàng.",
+     "don_vi": null,
+     "quote": "- Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian ≥ 05 năm sau bán hàng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.23",
+   "quote": "- Xuất xứ máy chính: Thuộc nhóm nước G7 hoặc OECD hoặc ASEAN",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Xuất xứ máy chính: Thuộc nhóm nước G7 hoặc OECD hoặc ASEAN",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Xuất xứ máy chính",
+     "toan_tu": "=",
+     "gia_tri": "Thuộc nhóm nước G7 hoặc OECD hoặc ASEAN",
+     "don_vi": null,
+     "quote": "- Xuất xứ máy chính: Thuộc nhóm nước G7 hoặc OECD hoặc ASEAN",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.24",
+   "quote": "- Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau.",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thiết bị mới 100%, máy chính được sản xuất từ năm 2026 trở về sau.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.25",
+   "quote": "- Tiêu chuẩn quản lý chất lượng: ISO 13485 và CE hoặc FDA hoặc tương đương;",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Tiêu chuẩn quản lý chất lượng: ISO 13485 và CE hoặc FDA hoặc tương đương;",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Tiêu chuẩn quản lý chất lượng",
+     "toan_tu": "=",
+     "gia_tri": "ISO 13485 và CE hoặc FDA hoặc tương đương",
+     "don_vi": null,
+     "quote": "- Tiêu chuẩn quản lý chất lượng: ISO 13485 và CE hoặc FDA hoặc tương đương;",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.26",
+   "quote": "- Điện nguồn sử dụng: 100-240VAC, 50/60 Hz",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Điện nguồn sử dụng: 100-240VAC, 50/60 Hz",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Điện nguồn sử dụng",
+     "toan_tu": "=",
+     "gia_tri": "100-240VAC, 50/60 Hz",
+     "don_vi": null,
+     "quote": "- Điện nguồn sử dụng: 100-240VAC, 50/60 Hz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.28",
+   "quote": "+ Nhiệt độ tối đa: ≥ 30°C",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: + Nhiệt độ tối đa: ≥ 30°C",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Nhiệt độ tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "30°C",
+     "don_vi": null,
+     "quote": "+ Nhiệt độ tối đa: ≥ 30°C",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.29",
+   "quote": "+ Độ ẩm tối đa: ≥ 70 %",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: + Độ ẩm tối đa: ≥ 70 %",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Độ ẩm tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "70 %",
+     "don_vi": null,
+     "quote": "+ Độ ẩm tối đa: ≥ 70 %",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.31",
+   "quote": "1. Máy chính thiết kế dạng xe đẩy có ≥ 3 cổng đầu dò",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 1. Máy chính thiết kế dạng xe đẩy có ≥ 3 cổng đầu dò",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "1. Máy chính thiết kế dạng xe đẩy có",
+     "toan_tu": ">=",
+     "gia_tri": "3 cổng đầu dò",
+     "don_vi": null,
+     "quote": "1. Máy chính thiết kế dạng xe đẩy có ≥ 3 cổng đầu dò",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.2",
+   "quote": "- Số kênh tạo hình số hóa: ≥ 5.500.000 kênh",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Số kênh tạo hình số hóa: ≥ 5.500.000 kênh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Số kênh tạo hình số hóa",
+     "toan_tu": ">=",
+     "gia_tri": "5.500.000 kênh",
+     "don_vi": null,
+     "quote": "- Số kênh tạo hình số hóa: ≥ 5.500.000 kênh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.3",
+   "quote": "- Tốc độ khung hình tối đa: ≥ 1.900 hình/giây",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Tốc độ khung hình tối đa: ≥ 1.900 hình/giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tốc độ khung hình tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "1.900 hình/giây",
+     "don_vi": null,
+     "quote": "- Tốc độ khung hình tối đa: ≥ 1.900 hình/giây",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.4",
+   "quote": "- Mức thang xám: 256 mức",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Mức thang xám: 256 mức",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Mức thang xám",
+     "toan_tu": "=",
+     "gia_tri": "256 mức",
+     "don_vi": null,
+     "quote": "- Mức thang xám: 256 mức",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.5",
+   "quote": "- Độ sâu thăm khám: ≥ 35 cm",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Độ sâu thăm khám: ≥ 35 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ sâu thăm khám",
+     "toan_tu": ">=",
+     "gia_tri": "35 cm",
+     "don_vi": null,
+     "quote": "- Độ sâu thăm khám: ≥ 35 cm",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.6",
+   "quote": "- Dải động hệ thống: ≥ 320 dB",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Dải động hệ thống: ≥ 320 dB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải động hệ thống",
+     "toan_tu": ">=",
+     "gia_tri": "320 dB",
+     "don_vi": null,
+     "quote": "- Dải động hệ thống: ≥ 320 dB",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.7",
+   "quote": "- Tần số hệ thống: ≥ 20 MHz Màn hình:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Tần số hệ thống: ≥ 20 MHz Màn hình:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tần số hệ thống:",
+     "toan_tu": ">=",
+     "gia_tri": "20 MHz Màn hình:",
+     "don_vi": null,
+     "quote": "- Tần số hệ thống: ≥ 20 MHz Màn hình:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.8",
+   "quote": "- Màn hình hiển thị LCD hoặc tương đương, kích thước ≥ 21 inch",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Màn hình hiển thị LCD hoặc tương đương, kích thước ≥ 21 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Màn hình hiển thị LCD hoặc tương đương, kích thước",
+     "toan_tu": ">=",
+     "gia_tri": "21 inch",
+     "don_vi": null,
+     "quote": "- Màn hình hiển thị LCD hoặc tương đương, kích thước ≥ 21 inch",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.9",
+   "quote": "- Độ phân giải màn hình hiển thị: ≥ 1920 x 1080 pixel",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Độ phân giải màn hình hiển thị: ≥ 1920 x 1080 pixel",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ phân giải màn hình hiển thị",
+     "toan_tu": ">=",
+     "gia_tri": "1920 x 1080 pixel",
+     "don_vi": null,
+     "quote": "- Độ phân giải màn hình hiển thị: ≥ 1920 x 1080 pixel",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.10",
+   "quote": "- Màn hình điều khiển cảm ứng, kích thước ≥ 12 inch",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Màn hình điều khiển cảm ứng, kích thước ≥ 12 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Màn hình điều khiển cảm ứng, kích thước",
+     "toan_tu": ">=",
+     "gia_tri": "12 inch",
+     "don_vi": null,
+     "quote": "- Màn hình điều khiển cảm ứng, kích thước ≥ 12 inch",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.11",
+   "quote": "- Dung lượng lưu trữ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Dung lượng lưu trữ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dung lượng lưu trữ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Dung lượng lưu trữ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.12",
+   "quote": "- Ổ cứng SSD ≥ 512 GB",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Ổ cứng SSD ≥ 512 GB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Ổ cứng SSD",
+     "toan_tu": ">=",
+     "gia_tri": "512 GB",
+     "don_vi": null,
+     "quote": "- Ổ cứng SSD ≥ 512 GB",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.14",
+   "quote": "- Đầu dò Convex đa tần",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Đầu dò Convex đa tần",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Đầu dò Convex đa tần",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Đầu dò Convex đa tần",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.15",
+   "quote": "- Dải tần số: từ ≤ 1.5 tới ≥ 5 MHz",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Dải tần số: từ ≤ 1.5 tới ≥ 5 MHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải tần số",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ 1.5 tới ≥ 5 MHz",
+     "don_vi": null,
+     "quote": "- Dải tần số: từ ≤ 1.5 tới ≥ 5 MHz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.16",
+   "quote": "- Số chấn tử: ≥ 128",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Số chấn tử: ≥ 128",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Số chấn tử",
+     "toan_tu": ">=",
+     "gia_tri": "128",
+     "don_vi": null,
+     "quote": "- Số chấn tử: ≥ 128",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.17",
+   "quote": "- Vùng quan sát hoặc FOV: ≥ 70 độ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Vùng quan sát hoặc FOV: ≥ 70 độ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Vùng quan sát hoặc FOV",
+     "toan_tu": ">=",
+     "gia_tri": "70 độ",
+     "don_vi": null,
+     "quote": "- Vùng quan sát hoặc FOV: ≥ 70 độ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.18",
+   "quote": "- Đầu dò Linear đa tần",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Đầu dò Linear đa tần",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Đầu dò Linear đa tần",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Đầu dò Linear đa tần",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.19",
+   "quote": "- Dải tần số: từ ≤ 3.6 tới ≥ 11.0 MHz",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Dải tần số: từ ≤ 3.6 tới ≥ 11.0 MHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải tần số",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ 3.6 tới ≥ 11.0 MHz",
+     "don_vi": null,
+     "quote": "- Dải tần số: từ ≤ 3.6 tới ≥ 11.0 MHz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.20",
+   "quote": "- Số chấn tử: ≥ 192",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Số chấn tử: ≥ 192",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Số chấn tử",
+     "toan_tu": ">=",
+     "gia_tri": "192",
+     "don_vi": null,
+     "quote": "- Số chấn tử: ≥ 192",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.21",
+   "quote": "- Trường nhìn: ≥ 100 mm",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Trường nhìn: ≥ 100 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Trường nhìn",
+     "toan_tu": ">=",
+     "gia_tri": "100 mm",
+     "don_vi": null,
+     "quote": "- Trường nhìn: ≥ 100 mm",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.22",
+   "quote": "- Đầu dò Tim đa tần",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Đầu dò Tim đa tần",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Đầu dò Tim đa tần",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Đầu dò Tim đa tần",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.23",
+   "quote": "- Đầu dò đơn tinh thể hoặc tương đương",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Đầu dò đơn tinh thể hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Đầu dò đơn tinh thể hoặc tương đương",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Đầu dò đơn tinh thể hoặc tương đương",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.24",
+   "quote": "- Dải tần số: từ ≤ 1.1 tới ≥ 5.0 MHz",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Dải tần số: từ ≤ 1.1 tới ≥ 5.0 MHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dải tần số",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ ≤ 1.1 tới ≥ 5.0 MHz",
+     "don_vi": null,
+     "quote": "- Dải tần số: từ ≤ 1.1 tới ≥ 5.0 MHz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.25",
+   "quote": "- Số chấn tử: ≥ 80",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Số chấn tử: ≥ 80",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Số chấn tử",
+     "toan_tu": ">=",
+     "gia_tri": "80",
+     "don_vi": null,
+     "quote": "- Số chấn tử: ≥ 80",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.26",
+   "quote": "- Vùng quan sát: ≥ 90 độ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Vùng quan sát: ≥ 90 độ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Vùng quan sát",
+     "toan_tu": ">=",
+     "gia_tri": "90 độ",
+     "don_vi": null,
+     "quote": "- Vùng quan sát: ≥ 90 độ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.28",
+   "quote": "- Ổ bụng",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Ổ bụng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Ổ bụng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Ổ bụng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.29",
+   "quote": "- Tuyến vú",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Tuyến vú",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tuyến vú",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Tuyến vú",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.30",
+   "quote": "- Mạch máu",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Mạch máu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Mạch máu",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.31",
+   "quote": "- Cơ xương khớp và thần kinh",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Cơ xương khớp và thần kinh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Cơ xương khớp và thần kinh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cơ xương khớp và thần kinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.32",
+   "quote": "- Phần nông",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phần nông",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phần nông",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phần nông",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.33",
+   "quote": "- Sản khoa",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Sản khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Sản khoa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Sản khoa",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.34",
+   "quote": "- Phụ khoa",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phụ khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phụ khoa",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phụ khoa",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.37",
+   "quote": "- Phần mềm tạo ảnh hòa âm mô",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phần mềm tạo ảnh hòa âm mô",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phần mềm tạo ảnh hòa âm mô",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phần mềm tạo ảnh hòa âm mô",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.38",
+   "quote": "- Phần mềm tối ưu hóa hình ảnh theo thời gian thực, hỗ trợ trên chế độ B-mode và Doppler",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phần mềm tối ưu hóa hình ảnh theo thời gian thực, hỗ trợ trên chế độ B-mode và Doppler",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phần mềm tối ưu hóa hình ảnh theo thời gian thực, hỗ trợ trên chế độ B-mode và D",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phần mềm tối ưu hóa hình ảnh theo thời gian thực, hỗ trợ trên chế độ B-mode và Doppler",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.39",
+   "quote": "- Kết hợp không gian đa chùm tia",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Kết hợp không gian đa chùm tia",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Kết hợp không gian đa chùm tia",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Kết hợp không gian đa chùm tia",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.40",
+   "quote": "- Phần mềm giảm nhiễu hình ảnh",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phần mềm giảm nhiễu hình ảnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phần mềm giảm nhiễu hình ảnh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phần mềm giảm nhiễu hình ảnh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.41",
+   "quote": "- Hỗ trợ đo tự động độ dày lớp nội trung mạc động mạch cảnh",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Hỗ trợ đo tự động độ dày lớp nội trung mạc động mạch cảnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Hỗ trợ đo tự động độ dày lớp nội trung mạc động mạch cảnh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Hỗ trợ đo tự động độ dày lớp nội trung mạc động mạch cảnh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.42",
+   "quote": "- Phần mềm kết nối DICOM 3.0",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phần mềm kết nối DICOM 3.0",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phần mềm kết nối DICOM 3.0",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phần mềm kết nối DICOM 3.0",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.43",
+   "quote": "- Kết nối với hệ thống PACS để lưu trữ tất cả các ảnh kỹ thuật số và clip động cùng với dữ liệu của bệnh nhân",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Kết nối với hệ thống PACS để lưu trữ tất cả các ảnh kỹ thuật số và clip động cùng với dữ liệu của bệnh nhân",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Kết nối với hệ thống PACS để lưu trữ tất cả các ảnh kỹ thuật số và clip động cùn",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Kết nối với hệ thống PACS để lưu trữ tất cả các ảnh kỹ thuật số và clip động cùng với dữ liệu của bệnh nhân",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.45",
+   "quote": "- Phần mềm siêu âm đàn hồi mô bán định lượng theo thời gian thực",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phần mềm siêu âm đàn hồi mô bán định lượng theo thời gian thực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phần mềm siêu âm đàn hồi mô bán định lượng theo thời gian thực",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phần mềm siêu âm đàn hồi mô bán định lượng theo thời gian thực",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.46",
+   "quote": "- Phần mềm siêu âm đàn hồi định lượng",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Phần mềm siêu âm đàn hồi định lượng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Phần mềm siêu âm đàn hồi định lượng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Phần mềm siêu âm đàn hồi định lượng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.48",
+   "quote": "- B-mode",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - B-mode",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "B-mode",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- B-mode",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.49",
+   "quote": "- M-mode",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - M-mode",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "M-mode",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- M-mode",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.1",
+   "quote": "- Doppler xung",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Doppler xung",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Doppler xung",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Doppler xung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.2",
+   "quote": "- Doppler liên tục",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Doppler liên tục",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Doppler liên tục",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Doppler liên tục",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.3",
+   "quote": "- Doppler màu",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Doppler màu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Doppler màu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Doppler màu",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.4",
+   "quote": "- Doppler năng lượng",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Doppler năng lượng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Doppler năng lượng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Doppler năng lượng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.5",
+   "quote": "- Duplex mode",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Duplex mode",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Duplex mode",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Duplex mode",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.7",
+   "quote": "- Độ khuếch đại - Gain: có thể chỉnh được",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Độ khuếch đại - Gain: có thể chỉnh được",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ khuếch đại - Gain",
+     "toan_tu": "=",
+     "gia_tri": "có thể chỉnh được",
+     "don_vi": null,
+     "quote": "- Độ khuếch đại - Gain: có thể chỉnh được",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.8",
+   "quote": "- Bản đồ thang xám: có thể chỉnh được",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Bản đồ thang xám: có thể chỉnh được",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Bản đồ thang xám",
+     "toan_tu": "=",
+     "gia_tri": "có thể chỉnh được",
+     "don_vi": null,
+     "quote": "- Bản đồ thang xám: có thể chỉnh được",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.9",
+   "quote": "- Mật độ dòng: ≥ 5 Doppler phổ:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Mật độ dòng: ≥ 5 Doppler phổ:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Mật độ dòng:",
+     "toan_tu": ">=",
+     "gia_tri": "5 Doppler phổ:",
+     "don_vi": null,
+     "quote": "- Mật độ dòng: ≥ 5 Doppler phổ:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.11",
+   "quote": "- PW Doppler: ≤ 0.2 – ≥ 39 kHz",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - PW Doppler: ≤ 0.2 – ≥ 39 kHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "PW Doppler",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0.2 – ≥ 39 kHz",
+     "don_vi": null,
+     "quote": "- PW Doppler: ≤ 0.2 – ≥ 39 kHz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.12",
+   "quote": "- CW Doppler: ≥ 52 kHz",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - CW Doppler: ≥ 52 kHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "CW Doppler",
+     "toan_tu": ">=",
+     "gia_tri": "52 kHz",
+     "don_vi": null,
+     "quote": "- CW Doppler: ≥ 52 kHz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.13",
+   "quote": "- Tốc độ quét: ≥ 10 lựa chọn",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Tốc độ quét: ≥ 10 lựa chọn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tốc độ quét",
+     "toan_tu": ">=",
+     "gia_tri": "10 lựa chọn",
+     "don_vi": null,
+     "quote": "- Tốc độ quét: ≥ 10 lựa chọn",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.14",
+   "quote": "- Độ dài cửa sổ lấy mẫu: ≤ 1 mm – ≥ 20 mm",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Độ dài cửa sổ lấy mẫu: ≤ 1 mm – ≥ 20 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Độ dài cửa sổ lấy mẫu",
+     "toan_tu": "bao_phu",
+     "gia_tri": "1 mm – ≥ 20 mm",
+     "don_vi": null,
+     "quote": "- Độ dài cửa sổ lấy mẫu: ≤ 1 mm – ≥ 20 mm",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.15",
+   "quote": "- Hiệu chỉnh góc",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Hiệu chỉnh góc",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Hiệu chỉnh góc",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Hiệu chỉnh góc",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.16",
+   "quote": "- Bản đồ mức xám: ≥ 7 bản đồ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Bản đồ mức xám: ≥ 7 bản đồ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Bản đồ mức xám",
+     "toan_tu": ">=",
+     "gia_tri": "7 bản đồ",
+     "don_vi": null,
+     "quote": "- Bản đồ mức xám: ≥ 7 bản đồ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.17",
+   "quote": "- Bản đồ màu: ≥ 6 bản đồ Doppler màu:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Bản đồ màu: ≥ 6 bản đồ Doppler màu:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Bản đồ màu:",
+     "toan_tu": ">=",
+     "gia_tri": "6 bản đồ Doppler màu:",
+     "don_vi": null,
+     "quote": "- Bản đồ màu: ≥ 6 bản đồ Doppler màu:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.18",
+   "quote": "- Tần số lặp xung tối đa: ≥ 25,5 kHz",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Tần số lặp xung tối đa: ≥ 25,5 kHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tần số lặp xung tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "25,5 kHz",
+     "don_vi": null,
+     "quote": "- Tần số lặp xung tối đa: ≥ 25,5 kHz",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.20",
+   "quote": "- Tần số lặp xung: ≥ 25,5 kHz Bộ nhớ cine hình ảnh:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Tần số lặp xung: ≥ 25,5 kHz Bộ nhớ cine hình ảnh:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tần số lặp xung:",
+     "toan_tu": ">=",
+     "gia_tri": "25,5 kHz Bộ nhớ cine hình ảnh:",
+     "don_vi": null,
+     "quote": "- Tần số lặp xung: ≥ 25,5 kHz Bộ nhớ cine hình ảnh:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.21",
+   "quote": "- Dung lượng bộ nhớ cine: ≥ 3000 MB Các cổng kết nối tín hiệu vào ra của máy:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Dung lượng bộ nhớ cine: ≥ 3000 MB Các cổng kết nối tín hiệu vào ra của máy:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Dung lượng bộ nhớ cine:",
+     "toan_tu": ">=",
+     "gia_tri": "3000 MB Các cổng kết nối tín hiệu vào ra của máy:",
+     "don_vi": null,
+     "quote": "- Dung lượng bộ nhớ cine: ≥ 3000 MB Các cổng kết nối tín hiệu vào ra của máy:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.22",
+   "quote": "- Cổng HDMI hoặc tương đương",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Cổng HDMI hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Cổng HDMI hoặc tương đương",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cổng HDMI hoặc tương đương",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.23",
+   "quote": "- Cổng mạng LAN (RJ45)",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Cổng mạng LAN (RJ45)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Cổng mạng LAN (RJ45)",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cổng mạng LAN (RJ45)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.24",
+   "quote": "- Cổng USB: ≥ 06 cổng",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Cổng USB: ≥ 06 cổng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Cổng USB",
+     "toan_tu": ">=",
+     "gia_tri": "06 cổng",
+     "don_vi": null,
+     "quote": "- Cổng USB: ≥ 06 cổng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.26",
+   "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Thời gian giao hàng",
+     "toan_tu": "=",
+     "gia_tri": "Trong vòng 60 ngày kể từ ngày ký hợp đồng",
+     "don_vi": null,
+     "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.27",
+   "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng",
+     "don_vi": null,
+     "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.28",
+   "quote": "- Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh viện Đa khoa Gia Lai.",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh viện Đa khoa Gia Lai.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh v",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vận chuyển, lắp đặt, chạy thử, hướng dẫn sử dụng và bàn giao thiết bị tại Bệnh viện Đa khoa Gia Lai.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.29",
+   "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố tron",
+     "toan_tu": "<=",
+     "gia_tri": "48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "don_vi": null,
+     "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.30",
+   "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.31",
+   "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.32",
+   "quote": "- Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước nghiệm thu",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước nghiệm thu",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước ngh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Trường hợp thiết bị phải kiểm định/hiệu chuẩn theo quy định, thực hiện trước nghiệm thu",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.33",
+   "quote": "- Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian ≥ 05 năm sau bán hàng.",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian ≥ 05 năm sau bán hàng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian",
+     "toan_tu": ">=",
+     "gia_tri": "05 năm sau bán hàng.",
+     "don_vi": null,
+     "quote": "- Cam kết khả năng cung cấp linh kiện và phụ tùng thay thế trong thời gian ≥ 05 năm sau bán hàng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.5",
+   "quote": "- Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.6",
+   "quote": "- Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Hãng sản xuất/chủ sở hữu",
+     "toan_tu": "=",
+     "gia_tri": "Nhóm nước G7",
+     "don_vi": null,
+     "quote": "- Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.7",
+   "quote": "- Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.8",
+   "quote": "- Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu C",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.9",
+   "quote": "- Tất cả dụng cụ đồng bộ chính hãng",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Tất cả dụng cụ đồng bộ chính hãng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Tất cả dụng cụ đồng bộ chính hãng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Tất cả dụng cụ đồng bộ chính hãng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.10",
+   "quote": "- Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Ma",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.11",
+   "quote": "- Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A380M hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A380M hoặc",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc t",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A380M hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.13",
+   "quote": "Sai số kích thước cho phép: ±5%",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: Sai số kích thước cho phép: ±5%",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "Sai số kích thước cho phép",
+     "toan_tu": "=",
+     "gia_tri": "±5%",
+     "don_vi": null,
+     "quote": "Sai số kích thước cho phép: ±5%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.22",
+   "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Thời gian giao hàng",
+     "toan_tu": "=",
+     "gia_tri": "Trong vòng 60 ngày kể từ ngày ký hợp đồng",
+     "don_vi": null,
+     "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.23",
+   "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng",
+     "don_vi": null,
+     "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.24",
+   "quote": "- Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.25",
+   "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố tron",
+     "toan_tu": "<=",
+     "gia_tri": "48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "don_vi": null,
+     "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.26",
+   "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.27",
+   "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: - Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn h",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.5",
+   "quote": "- Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.6",
+   "quote": "- Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Hãng sản xuất/chủ sở hữu",
+     "toan_tu": "=",
+     "gia_tri": "Nhóm nước G7",
+     "don_vi": null,
+     "quote": "- Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.7",
+   "quote": "- Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.8",
+   "quote": "- Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu C",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.9",
+   "quote": "- Tất cả dụng cụ đồng bộ chính hãng",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Tất cả dụng cụ đồng bộ chính hãng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Tất cả dụng cụ đồng bộ chính hãng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Tất cả dụng cụ đồng bộ chính hãng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.10",
+   "quote": "- Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Ma",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.11",
+   "quote": "- Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A380M hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A38",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc t",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A380M hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.13",
+   "quote": "Sai số kích thước cho phép: ±5%",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: Sai số kích thước cho phép: ±5%",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "Sai số kích thước cho phép",
+     "toan_tu": "=",
+     "gia_tri": "±5%",
+     "don_vi": null,
+     "quote": "Sai số kích thước cho phép: ±5%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.11",
+   "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Thời gian giao hàng",
+     "toan_tu": "=",
+     "gia_tri": "Trong vòng 60 ngày kể từ ngày ký hợp đồng",
+     "don_vi": null,
+     "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.12",
+   "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng",
+     "don_vi": null,
+     "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.13",
+   "quote": "- Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.14",
+   "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố tron",
+     "toan_tu": "<=",
+     "gia_tri": "48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "don_vi": null,
+     "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.15",
+   "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.16",
+   "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: - Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hàn",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.21",
+   "quote": "- Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Hàng hóa mới 100%, được sản xuất từ năm 2026 trở về sau",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.22",
+   "quote": "- Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Hãng sản xuất/chủ sở hữu",
+     "toan_tu": "=",
+     "gia_tri": "Nhóm nước G7",
+     "don_vi": null,
+     "quote": "- Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.23",
+   "quote": "- Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Nhà sản xuất đạt tiêu chuẩn EN ISO 13485 hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.24",
+   "quote": "- Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu C",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Có giấy chứng nhận về nguyên liệu sản xuất, giấy chứng nhận thị trường Châu Âu CE (MDR) hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.25",
+   "quote": "- Tất cả dụng cụ đồng bộ chính hãng",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Tất cả dụng cụ đồng bộ chính hãng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Tất cả dụng cụ đồng bộ chính hãng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Tất cả dụng cụ đồng bộ chính hãng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.26",
+   "quote": "- Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Ma",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix), nhãn tiêu chuẩn chất lượng",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.27",
+   "quote": "- Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A380M hoặc tương đương.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A38",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc t",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vật liệu thép không gỉ dùng trong y tế tuân theo DIN EN 10088, ISO 7153-1 hoặc tiêu chuẩn tương đương. Khả năng chịu hấp tiệt khuẩn, ăn mòn và phơi nhiệt đáp ứng ISO 13402 hoặc tương đương. Làm sạch, tẩy cặn và thụ động hóa bề mặt thép không gỉ theo ASTM A380/A380M hoặc tương đương.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.29",
+   "quote": "Sai số kích thước cho phép: ±5%",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: Sai số kích thước cho phép: ±5%",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "Sai số kích thước cho phép",
+     "toan_tu": "=",
+     "gia_tri": "±5%",
+     "don_vi": null,
+     "quote": "Sai số kích thước cho phép: ±5%",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.11",
+   "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Thời gian giao hàng",
+     "toan_tu": "=",
+     "gia_tri": "Trong vòng 60 ngày kể từ ngày ký hợp đồng",
+     "don_vi": null,
+     "quote": "- Thời gian giao hàng: Trong vòng 60 ngày kể từ ngày ký hợp đồng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.12",
+   "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng",
+     "don_vi": null,
+     "quote": "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu, đưa vào sử dụng.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.13",
+   "quote": "- Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Vận chuyển, hướng dẫn sử dụng và bàn giao tại Bệnh viện Đa khoa Gia Lai.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.14",
+   "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố tron",
+     "toan_tu": "<=",
+     "gia_tri": "48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "don_vi": null,
+     "quote": "- Trong thời gian bảo hành, tiếp nhận yêu cầu và có mặt kiểm tra, xử lý sự cố trong thời gian ≤ 48 giờ kể từ khi nhận được yêu cầu của Bệnh viện.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.15",
+   "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp tài liệu hướng dẫn sử dụng, bảo quản bằng tiếng Anh và tiếng Việt.",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.16",
+   "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: - Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hàn",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "dich_vu_bao_hanh",
+     "tham_so": "Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cung cấp Giấy chứng nhận xuất xứ (CO), Chứng nhận chất lượng (CQ) và Tờ khai hải quan thông quan (đối với hàng hóa nhập khẩu) theo quy định. Cung cấp đầy đủ Hồ sơ pháp lý của trang thiết bị y tế theo quy định hiện hành (Giấy phép nhập khẩu hoặc Số đăng ký lưu hành còn hiệu lực; Bản phân loại TBYT)",
+     "bo_phan": null
+    }
+   ]
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:1.14",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Xuất xứ máy chính: Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+   "giai_thich": "Phần 1, 2 yêu cầu xuất xứ máy chính G7/EU/OECD (phần 2 thêm ASEAN); hàng xuất xứ Việt Nam vẫn được chào theo khoản 2 Điều 44 Luật Đấu thầu.",
+   "de_xuat_lam_ro": "Kiểm xuất xứ hàng chào trước khi chọn hãng."
+  },
+  {
+   "block_id": "CV:7.6",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "giai_thich": "Phần PP2600443854 (bộ dụng cụ phẫu thuật) giới hạn quốc tịch hãng sản xuất/chủ sở hữu thuộc G7, không chỉ xuất xứ hàng hóa. Khoản 2 Điều 44 Luật Đấu thầu chỉ cho yêu cầu xuất xứ theo nhóm nước; giới hạn chủ sở hữu có thể hạn chế cạnh tranh.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ: yêu cầu áp cho xuất xứ hay cho hãng/chủ sở hữu; hàng xuất xứ Việt Nam có được chào không."
+  },
+  {
+   "block_id": "CV:9.6",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "giai_thich": "Phần PP2600443855 (bộ dụng cụ phẫu thuật) giới hạn quốc tịch hãng sản xuất/chủ sở hữu thuộc G7, không chỉ xuất xứ hàng hóa. Khoản 2 Điều 44 Luật Đấu thầu chỉ cho yêu cầu xuất xứ theo nhóm nước; giới hạn chủ sở hữu có thể hạn chế cạnh tranh.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ: yêu cầu áp cho xuất xứ hay cho hãng/chủ sở hữu; hàng xuất xứ Việt Nam có được chào không."
+  },
+  {
+   "block_id": "CV:10.22",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Hãng sản xuất/chủ sở hữu: Nhóm nước G7",
+   "giai_thich": "Phần PP2600443856 (bộ dụng cụ phẫu thuật) giới hạn quốc tịch hãng sản xuất/chủ sở hữu thuộc G7, không chỉ xuất xứ hàng hóa. Khoản 2 Điều 44 Luật Đấu thầu chỉ cho yêu cầu xuất xứ theo nhóm nước; giới hạn chủ sở hữu có thể hạn chế cạnh tranh.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ: yêu cầu áp cho xuất xứ hay cho hãng/chủ sở hữu; hàng xuất xứ Việt Nam có được chào không."
+  },
+  {
+   "block_id": "CV:7.10",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix)",
+   "giai_thich": "Phần PP2600443854: yêu cầu khắc mã sản phẩm, logo, năm sản xuất, Data Matrix trên từng dụng cụ, kèm năm sản xuất từ 2026, CE (MDR), chứng nhận nguyên liệu. Gộp lại các yêu cầu này chỉ ít hãng đáp ứng; cả 3 phần dụng cụ đều không có nhà thầu đạt kỹ thuật.",
+   "de_xuat_lam_ro": "Đối chiếu catalogue từng dụng cụ trước khi dự; cân nhắc đề nghị làm rõ yêu cầu khắc Data Matrix và năm sản xuất 2026."
+  },
+  {
+   "block_id": "CV:9.10",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix)",
+   "giai_thich": "Phần PP2600443855: yêu cầu khắc mã sản phẩm, logo, năm sản xuất, Data Matrix trên từng dụng cụ, kèm năm sản xuất từ 2026, CE (MDR), chứng nhận nguyên liệu. Gộp lại các yêu cầu này chỉ ít hãng đáp ứng; cả 3 phần dụng cụ đều không có nhà thầu đạt kỹ thuật.",
+   "de_xuat_lam_ro": "Đối chiếu catalogue từng dụng cụ trước khi dự; cân nhắc đề nghị làm rõ yêu cầu khắc Data Matrix và năm sản xuất 2026."
+  },
+  {
+   "block_id": "CV:10.26",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "Dụng cụ có khắc mã số sản phẩm, logo hãng sản xuất, năm sản xuất, mã QR (Data Matrix)",
+   "giai_thich": "Phần PP2600443856: yêu cầu khắc mã sản phẩm, logo, năm sản xuất, Data Matrix trên từng dụng cụ, kèm năm sản xuất từ 2026, CE (MDR), chứng nhận nguyên liệu. Gộp lại các yêu cầu này chỉ ít hãng đáp ứng; cả 3 phần dụng cụ đều không có nhà thầu đạt kỹ thuật.",
+   "de_xuat_lam_ro": "Đối chiếu catalogue từng dụng cụ trước khi dự; cân nhắc đề nghị làm rõ yêu cầu khắc Data Matrix và năm sản xuất 2026."
+  },
+  {
+   "block_id": "CV:7.13",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "Sai số kích thước cho phép: ±5%",
+   "giai_thich": "Các phần dụng cụ nêu kích thước rất chi tiết cho từng dụng cụ (ví dụ hộp hấp 598x297x86mm, kích thước trong 548x258x64mm, bước răng 0,40mm) với sai số ±5%; kích thước kiểu này thường trùng catalogue một hãng.",
+   "de_xuat_lam_ro": "So danh mục với catalogue nhiều hãng; dụng cụ lệch quá ±5% sẽ bị đánh giá không đạt."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:5.35",
+  "CV:13.4",
+  "CV:13.10",
+  "CV:13.11",
+  "CV:13.13",
+  "CV:13.14",
+  "CV:13.16",
+  "CV:13.18",
+  "CV:14.1",
+  "CV:15.17",
+  "CV:15.18",
+  "CV:15.19",
+  "CV:15.20",
+  "CV:15.21",
+  "CV:15.22",
+  "CV:15.24",
+  "CV:16.3",
+  "CV:16.4",
+  "CV:16.5",
+  "CV:16.6",
+  "CV:16.8",
+  "CV:17.2",
+  "CV:17.6",
+  "CV:17.7",
+  "CV:17.8",
+  "CV:17.9",
+  "CV:17.12",
+  "CV:17.14",
+  "CV:17.15",
+  "CV:17.17",
+  "CV:18.1",
+  "CV:18.2",
+  "CV:18.3",
+  "CV:18.10",
+  "CV:19.12",
+  "CV:20.8",
+  "CV:20.9",
+  "CV:20.12",
+  "CV:20.13",
+  "CV:20.14",
+  "CV:20.15",
+  "CV:20.17",
+  "CV:20.18",
+  "CV:20.19",
+  "CV:20.20",
+  "CV:20.21",
+  "CV:20.22",
+  "CV:20.23",
+  "CV:20.24",
+  "CV:21.4",
+  "CV:21.5",
+  "CV:21.6",
+  "CV:21.9",
+  "CV:21.10",
+  "CV:21.11",
+  "CV:21.12",
+  "CV:21.13",
+  "CV:21.14",
+  "CV:21.15",
+  "CV:21.16",
+  "CV:21.22",
+  "CV:21.23",
+  "CV:21.24",
+  "CV:22.1"
+ ]
+}

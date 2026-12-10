@@ -1,0 +1,4719 @@
+{
+ "ma_tbmt": "IB2600584970",
+ "lo": "04_chuong_v_yeu_cau_chung__3",
+ "phien_ban_prompt": "trich-yeu-cau/v2",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "F1:27.4",
+  "CV:1.1",
+  "CV:1.2",
+  "CV:1.3",
+  "CV:1.4",
+  "CV:1.5",
+  "CV:1.6",
+  "CV:1.7",
+  "CV:1.8",
+  "CV:1.9",
+  "CV:1.10",
+  "CV:1.11",
+  "CV:1.12",
+  "CV:1.13",
+  "CV:1.15",
+  "CV:1.19",
+  "CV:1.22",
+  "CV:1.23",
+  "CV:1.24",
+  "CV:1.25",
+  "CV:1.26",
+  "CV:1.27",
+  "CV:1.28",
+  "CV:1.29",
+  "CV:1.30",
+  "CV:1.31",
+  "CV:1.32",
+  "CV:1.33",
+  "CV:2.1",
+  "CV:2.2",
+  "CV:2.3",
+  "CV:2.4",
+  "CV:2.5",
+  "CV:2.6",
+  "CV:2.7",
+  "CV:2.21",
+  "CV:2.27",
+  "CV:2.39",
+  "CV:3.4",
+  "CV:3.11",
+  "CV:3.12",
+  "CV:3.14",
+  "CV:3.15",
+  "CV:4.1",
+  "CV:4.10",
+  "CV:4.19",
+  "CV:4.20",
+  "CV:4.21",
+  "CV:4.22",
+  "CV:4.27",
+  "CV:4.30",
+  "CV:4.32",
+  "CV:4.33",
+  "CV:4.34",
+  "CV:4.35",
+  "CV:4.36",
+  "CV:4.37",
+  "CV:4.38",
+  "CV:4.39",
+  "CV:4.40",
+  "CV:4.41",
+  "CV:4.42",
+  "CV:4.43",
+  "CV:5.1",
+  "CV:5.13",
+  "CV:5.27",
+  "CV:5.36",
+  "CV:5.44",
+  "CV:5.47",
+  "CV:6.6",
+  "CV:6.10",
+  "CV:6.19",
+  "CV:6.25",
+  "CV:7.1",
+  "CV:7.2",
+  "CV:7.3",
+  "CV:7.4",
+  "CV:7.12",
+  "CV:7.14",
+  "CV:7.15",
+  "CV:7.16",
+  "CV:7.17",
+  "CV:7.18",
+  "CV:7.19",
+  "CV:7.20",
+  "CV:7.21",
+  "CV:7.22",
+  "CV:7.23",
+  "CV:7.24",
+  "CV:7.25",
+  "CV:7.26",
+  "CV:7.27",
+  "CV:7.28",
+  "CV:7.29",
+  "CV:7.30",
+  "CV:7.31",
+  "CV:7.32",
+  "CV:7.33",
+  "CV:7.34",
+  "CV:7.35",
+  "CV:7.36",
+  "CV:7.37",
+  "CV:7.38",
+  "CV:8.1",
+  "CV:8.2",
+  "CV:8.3",
+  "CV:8.4",
+  "CV:8.5",
+  "CV:8.6",
+  "CV:8.7",
+  "CV:8.8",
+  "CV:8.9",
+  "CV:8.10",
+  "CV:8.11",
+  "CV:8.12",
+  "CV:8.13",
+  "CV:8.14",
+  "CV:8.15",
+  "CV:8.16",
+  "CV:8.17",
+  "CV:8.18",
+  "CV:8.19",
+  "CV:8.20",
+  "CV:8.21",
+  "CV:9.1",
+  "CV:9.2",
+  "CV:9.3",
+  "CV:9.4",
+  "CV:9.12",
+  "CV:9.14",
+  "CV:9.15",
+  "CV:9.16",
+  "CV:9.17",
+  "CV:9.18",
+  "CV:9.19",
+  "CV:9.20",
+  "CV:9.21",
+  "CV:9.22",
+  "CV:9.23",
+  "CV:9.24",
+  "CV:9.25",
+  "CV:9.26",
+  "CV:9.27",
+  "CV:9.28",
+  "CV:9.29",
+  "CV:9.30",
+  "CV:9.31",
+  "CV:9.32",
+  "CV:9.33",
+  "CV:9.34",
+  "CV:9.35",
+  "CV:9.36",
+  "CV:9.37",
+  "CV:9.38",
+  "CV:9.39",
+  "CV:9.40",
+  "CV:9.41",
+  "CV:9.42",
+  "CV:10.1",
+  "CV:10.2",
+  "CV:10.3",
+  "CV:10.4",
+  "CV:10.5",
+  "CV:10.6",
+  "CV:10.7",
+  "CV:10.8",
+  "CV:10.9",
+  "CV:10.10",
+  "CV:10.17",
+  "CV:10.18",
+  "CV:10.19",
+  "CV:10.20",
+  "CV:10.28",
+  "CV:10.30",
+  "CV:10.31",
+  "CV:10.32",
+  "CV:11.1",
+  "CV:11.2",
+  "CV:11.3",
+  "CV:11.4",
+  "CV:11.5",
+  "CV:11.6",
+  "CV:11.7",
+  "CV:11.8",
+  "CV:11.9",
+  "CV:11.10",
+  "CV:11.11",
+  "CV:11.12",
+  "CV:11.13",
+  "CV:11.14",
+  "CV:11.15",
+  "CV:11.16",
+  "CV:11.17",
+  "CV:11.18",
+  "CV:11.19",
+  "CV:11.20",
+  "CV:11.21",
+  "CV:11.22",
+  "CV:11.23",
+  "CV:11.24",
+  "CV:11.25",
+  "CV:11.26",
+  "CV:11.27",
+  "CV:11.28",
+  "CV:11.29",
+  "CV:11.30",
+  "CV:11.31",
+  "CV:11.32",
+  "CV:11.33",
+  "CV:11.34",
+  "CV:11.35",
+  "CV:11.36",
+  "CV:11.37",
+  "CV:11.38",
+  "CV:11.39",
+  "CV:11.40",
+  "CV:11.41",
+  "CV:11.42",
+  "CV:11.43",
+  "CV:12.1",
+  "CV:12.2",
+  "CV:12.3",
+  "CV:12.4",
+  "CV:12.5",
+  "CV:12.6",
+  "CV:12.7",
+  "CV:12.8",
+  "CV:12.9",
+  "CV:12.10",
+  "CV:13.1",
+  "CV:13.2",
+  "CV:13.3",
+  "CV:13.5",
+  "CV:13.6",
+  "CV:13.7",
+  "CV:13.8",
+  "CV:13.9",
+  "CV:13.12",
+  "CV:13.15",
+  "CV:13.17",
+  "CV:13.19",
+  "CV:13.20",
+  "CV:14.2",
+  "CV:15.1",
+  "CV:15.2",
+  "CV:15.3",
+  "CV:15.4",
+  "CV:15.5",
+  "CV:15.6",
+  "CV:15.7",
+  "CV:15.8",
+  "CV:15.9",
+  "CV:15.10",
+  "CV:15.11",
+  "CV:15.12",
+  "CV:15.13",
+  "CV:15.14",
+  "CV:15.15",
+  "CV:15.16",
+  "CV:15.23",
+  "CV:16.1",
+  "CV:16.2",
+  "CV:16.7",
+  "CV:16.9",
+  "CV:16.10",
+  "CV:16.11",
+  "CV:16.12",
+  "CV:16.13",
+  "CV:17.1",
+  "CV:17.3",
+  "CV:17.4",
+  "CV:17.5",
+  "CV:17.10",
+  "CV:17.11",
+  "CV:17.13",
+  "CV:17.16",
+  "CV:18.4",
+  "CV:18.5",
+  "CV:18.6",
+  "CV:18.7",
+  "CV:18.8",
+  "CV:18.9",
+  "CV:18.11",
+  "CV:19.1",
+  "CV:19.2",
+  "CV:19.3",
+  "CV:19.4",
+  "CV:19.5",
+  "CV:19.6",
+  "CV:19.7",
+  "CV:19.8",
+  "CV:19.9",
+  "CV:19.10",
+  "CV:19.11",
+  "CV:19.13",
+  "CV:19.14",
+  "CV:19.15",
+  "CV:19.16",
+  "CV:20.1",
+  "CV:20.2",
+  "CV:20.3",
+  "CV:20.4",
+  "CV:20.5",
+  "CV:20.6",
+  "CV:20.7",
+  "CV:20.10",
+  "CV:20.11",
+  "CV:20.16",
+  "CV:21.1",
+  "CV:21.2",
+  "CV:21.3",
+  "CV:21.7",
+  "CV:21.8",
+  "CV:21.17",
+  "CV:21.18",
+  "CV:21.19",
+  "CV:21.20",
+  "CV:21.21",
+  "CV:22.2"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:1.19",
+   "quote": "- Điều kiện môi trường làm việc:",
+   "noi_dung": "Máy gây mê kèm thở: - Điều kiện môi trường làm việc:",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Điều kiện môi trường làm việc",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Điều kiện môi trường làm việc:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.23",
+   "quote": "1. Máy gây mê kèm bộ phụ kiện tiêu chuẩn: 01 cái",
+   "noi_dung": "Máy gây mê kèm thở: 1. Máy gây mê kèm bộ phụ kiện tiêu chuẩn: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "1. Máy gây mê kèm bộ phụ kiện tiêu chuẩn",
+     "toan_tu": "=",
+     "gia_tri": "01 cái",
+     "don_vi": null,
+     "quote": "1. Máy gây mê kèm bộ phụ kiện tiêu chuẩn: 01 cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.24",
+   "quote": "2. Bộ dây nguồn khí (Air, Oxy): 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 2. Bộ dây nguồn khí (Air, Oxy): 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "2. Bộ dây nguồn khí (Air, Oxy)",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "2. Bộ dây nguồn khí (Air, Oxy): 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.25",
+   "quote": "3. Cảm biến lưu lượng sử dụng nhiều lần: 02 chiếc",
+   "noi_dung": "Máy gây mê kèm thở: 3. Cảm biến lưu lượng sử dụng nhiều lần: 02 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "3. Cảm biến lưu lượng sử dụng nhiều lần",
+     "toan_tu": "=",
+     "gia_tri": "02 chiếc",
+     "don_vi": null,
+     "quote": "3. Cảm biến lưu lượng sử dụng nhiều lần: 02 chiếc",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.26",
+   "quote": "4. Bình bốc hơi: 02 bình",
+   "noi_dung": "Máy gây mê kèm thở: 4. Bình bốc hơi: 02 bình",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "4. Bình bốc hơi",
+     "toan_tu": "=",
+     "gia_tri": "02 bình",
+     "don_vi": null,
+     "quote": "4. Bình bốc hơi: 02 bình",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.27",
+   "quote": "5. Bộ trộn khí hiển thị điện tử: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 5. Bộ trộn khí hiển thị điện tử: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "5. Bộ trộn khí hiển thị điện tử",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "5. Bộ trộn khí hiển thị điện tử: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.28",
+   "quote": "6. Khối đo khí mê kèm phụ kiện tiêu chuẩn: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 6. Khối đo khí mê kèm phụ kiện tiêu chuẩn: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "6. Khối đo khí mê kèm phụ kiện tiêu chuẩn",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "6. Khối đo khí mê kèm phụ kiện tiêu chuẩn: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.29",
+   "quote": "7. Mặt nạ người lớn sử dụng nhiều lần: 01 chiếc",
+   "noi_dung": "Máy gây mê kèm thở: 7. Mặt nạ người lớn sử dụng nhiều lần: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "7. Mặt nạ người lớn sử dụng nhiều lần",
+     "toan_tu": "=",
+     "gia_tri": "01 chiếc",
+     "don_vi": null,
+     "quote": "7. Mặt nạ người lớn sử dụng nhiều lần: 01 chiếc",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.30",
+   "quote": "8. Dây gây mê người lớn, sử dụng nhiều lần: 01 chiếc",
+   "noi_dung": "Máy gây mê kèm thở: 8. Dây gây mê người lớn, sử dụng nhiều lần: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "8. Dây gây mê người lớn, sử dụng nhiều lần",
+     "toan_tu": "=",
+     "gia_tri": "01 chiếc",
+     "don_vi": null,
+     "quote": "8. Dây gây mê người lớn, sử dụng nhiều lần: 01 chiếc",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.31",
+   "quote": "9. Bóng bóp người lớn: 01 chiếc",
+   "noi_dung": "Máy gây mê kèm thở: 9. Bóng bóp người lớn: 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "9. Bóng bóp người lớn",
+     "toan_tu": "=",
+     "gia_tri": "01 chiếc",
+     "don_vi": null,
+     "quote": "9. Bóng bóp người lớn: 01 chiếc",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.32",
+   "quote": "10. Monitor theo dõi bệnh nhân: 01 cái",
+   "noi_dung": "Máy gây mê kèm thở: 10. Monitor theo dõi bệnh nhân: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "10. Monitor theo dõi bệnh nhân",
+     "toan_tu": "=",
+     "gia_tri": "01 cái",
+     "don_vi": null,
+     "quote": "10. Monitor theo dõi bệnh nhân: 01 cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.33",
+   "quote": "11. Cáp đo và bộ đo ECG: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 11. Cáp đo và bộ đo ECG: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "11. Cáp đo và bộ đo ECG",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "11. Cáp đo và bộ đo ECG: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.1",
+   "quote": "12. Cáp đo và bộ phụ kiện đo SpO2: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 12. Cáp đo và bộ phụ kiện đo SpO2: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "12. Cáp đo và bộ phụ kiện đo SpO2",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "12. Cáp đo và bộ phụ kiện đo SpO2: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.2",
+   "quote": "13. Cáp đo kèm bao đo huyết áp NIBP: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 13. Cáp đo kèm bao đo huyết áp NIBP: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "13. Cáp đo kèm bao đo huyết áp NIBP",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "13. Cáp đo kèm bao đo huyết áp NIBP: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.3",
+   "quote": "14. Cáp đo và bộ phụ kiện đo nhiệt độ: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 14. Cáp đo và bộ phụ kiện đo nhiệt độ: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "14. Cáp đo và bộ phụ kiện đo nhiệt độ",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "14. Cáp đo và bộ phụ kiện đo nhiệt độ: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.4",
+   "quote": "15. Cáp đo và bộ phụ kiện đo huyết áp xâm lấn IBP: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 15. Cáp đo và bộ phụ kiện đo huyết áp xâm lấn IBP: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "15. Cáp đo và bộ phụ kiện đo huyết áp xâm lấn IBP",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "15. Cáp đo và bộ phụ kiện đo huyết áp xâm lấn IBP: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.5",
+   "quote": "16. Tài liệu hướng dẫn sử dụng bằng tiếng Anh + tiếng Việt: 01 bộ",
+   "noi_dung": "Máy gây mê kèm thở: 16. Tài liệu hướng dẫn sử dụng bằng tiếng Anh + tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "16. Tài liệu hướng dẫn sử dụng bằng tiếng Anh + tiếng Việt",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "16. Tài liệu hướng dẫn sử dụng bằng tiếng Anh + tiếng Việt: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.7",
+   "quote": "1. Phần máy gây mê:",
+   "noi_dung": "Máy gây mê kèm thở: 1. Phần máy gây mê:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "1. Phần máy gây mê",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "1. Phần máy gây mê:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.21",
+   "quote": "- Cảnh báo tối thiểu bằng âm thanh và hình ảnh (văn bản) Các chế độ thở tối thiểu:",
+   "noi_dung": "Máy gây mê kèm thở: - Cảnh báo tối thiểu bằng âm thanh và hình ảnh (văn bản) Các chế độ thở tối thiểu:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Cảnh báo tối thiểu bằng âm thanh và hình ảnh (văn bản) Các chế độ thở tối thiểu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Cảnh báo tối thiểu bằng âm thanh và hình ảnh (văn bản) Các chế độ thở tối thiểu:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.27",
+   "quote": "- Chế độ thở hỗ trợ áp lực Thông số cài đặt:",
+   "noi_dung": "Máy gây mê kèm thở: - Chế độ thở hỗ trợ áp lực Thông số cài đặt:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Chế độ thở hỗ trợ áp lực Thông số cài đặt",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Chế độ thở hỗ trợ áp lực Thông số cài đặt:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:2.39",
+   "quote": "- Thông số đo khí CO2 bao gồm:",
+   "noi_dung": "Máy gây mê kèm thở: - Thông số đo khí CO2 bao gồm:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thông số đo khí CO2 bao gồm",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thông số đo khí CO2 bao gồm:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.4",
+   "quote": "- Thông số đo thuốc mê (AA) bao gồm:",
+   "noi_dung": "Máy gây mê kèm thở: - Thông số đo thuốc mê (AA) bao gồm:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Thông số đo thuốc mê (AA) bao gồm",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Thông số đo thuốc mê (AA) bao gồm:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.11",
+   "quote": "2. Phần monitor theo dõi bệnh nhân:",
+   "noi_dung": "Máy gây mê kèm thở: 2. Phần monitor theo dõi bệnh nhân:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "2. Phần monitor theo dõi bệnh nhân",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "2. Phần monitor theo dõi bệnh nhân:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.12",
+   "quote": "Yêu cầu mục đích sử dụng, nguyên lý hoạt động và công nghệ:",
+   "noi_dung": "Máy gây mê kèm thở: Yêu cầu mục đích sử dụng, nguyên lý hoạt động và công nghệ:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Yêu cầu mục đích sử dụng, nguyên lý hoạt động và công nghệ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Yêu cầu mục đích sử dụng, nguyên lý hoạt động và công nghệ:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.14",
+   "quote": "- Máy phải có chức năng xem được dữ liệu của các monitor khác trong cùng hệ thống Yêu cầu chỉ tiêu kỹ thuật:",
+   "noi_dung": "Máy gây mê kèm thở: - Máy phải có chức năng xem được dữ liệu của các monitor khác trong cùng hệ thống Yêu cầu chỉ tiêu kỹ thuật:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Máy phải có chức năng xem được dữ liệu của các monitor khác trong cùng hệ thống ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Máy phải có chức năng xem được dữ liệu của các monitor khác trong cùng hệ thống Yêu cầu chỉ tiêu kỹ thuật:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:3.15",
+   "quote": "Tính năng đo điện tim ECG:",
+   "noi_dung": "Máy gây mê kèm thở: Tính năng đo điện tim ECG:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tính năng đo điện tim ECG",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Tính năng đo điện tim ECG:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.1",
+   "quote": "Pin sạc:",
+   "noi_dung": "Máy gây mê kèm thở: Pin sạc:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy gây mê kèm thở",
+   "phan_lo": "PP2600443852",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Pin sạc",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Pin sạc:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.27",
+   "quote": "- Điều kiện môi trường làm việc:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Điều kiện môi trường làm việc:",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "yeu_cau_chung",
+     "tham_so": "Điều kiện môi trường làm việc",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Điều kiện môi trường làm việc:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.32",
+   "quote": "2. Đầu dò Convex đa tần: 01 cái",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 2. Đầu dò Convex đa tần: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "2. Đầu dò Convex đa tần",
+     "toan_tu": "=",
+     "gia_tri": "01 cái",
+     "don_vi": null,
+     "quote": "2. Đầu dò Convex đa tần: 01 cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.33",
+   "quote": "3. Đầu dò Linear đa tần: 01 cái",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 3. Đầu dò Linear đa tần: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "3. Đầu dò Linear đa tần",
+     "toan_tu": "=",
+     "gia_tri": "01 cái",
+     "don_vi": null,
+     "quote": "3. Đầu dò Linear đa tần: 01 cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.34",
+   "quote": "4. Đầu dò Tim đa tần: 01 cái",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 4. Đầu dò Tim đa tần: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "4. Đầu dò Tim đa tần",
+     "toan_tu": "=",
+     "gia_tri": "01 cái",
+     "don_vi": null,
+     "quote": "4. Đầu dò Tim đa tần: 01 cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.35",
+   "quote": "5. Gói phần mềm đo đạc và tính toán cho từng thăm khám: 01 gói",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 5. Gói phần mềm đo đạc và tính toán cho từng thăm khám: 01 gói",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "5. Gói phần mềm đo đạc và tính toán cho từng thăm khám",
+     "toan_tu": "=",
+     "gia_tri": "01 gói",
+     "don_vi": null,
+     "quote": "5. Gói phần mềm đo đạc và tính toán cho từng thăm khám: 01 gói",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.36",
+   "quote": "6. Gói phần mềm/chức năng: 01 gói",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 6. Gói phần mềm/chức năng: 01 gói",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "6. Gói phần mềm/chức năng",
+     "toan_tu": "=",
+     "gia_tri": "01 gói",
+     "don_vi": null,
+     "quote": "6. Gói phần mềm/chức năng: 01 gói",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.37",
+   "quote": "7. Bộ mô đun sinh lý + cáp điện tim: 01 bộ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 7. Bộ mô đun sinh lý + cáp điện tim: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "7. Bộ mô đun sinh lý + cáp điện tim",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "7. Bộ mô đun sinh lý + cáp điện tim: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.38",
+   "quote": "8. Bộ máy tính trả kết quả: 01 bộ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 8. Bộ máy tính trả kết quả: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "8. Bộ máy tính trả kết quả",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "8. Bộ máy tính trả kết quả: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.39",
+   "quote": "9. Máy in A4 trả kết quả: 01 cái",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 9. Máy in A4 trả kết quả: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "9. Máy in A4 trả kết quả",
+     "toan_tu": "=",
+     "gia_tri": "01 cái",
+     "don_vi": null,
+     "quote": "9. Máy in A4 trả kết quả: 01 cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.40",
+   "quote": "10. Bộ lưu điện UPS online: 01 bộ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 10. Bộ lưu điện UPS online: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "10. Bộ lưu điện UPS online",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "10. Bộ lưu điện UPS online: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.41",
+   "quote": "11. Máy in nhiệt đen trắng: 01 cái",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 11. Máy in nhiệt đen trắng: 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "11. Máy in nhiệt đen trắng",
+     "toan_tu": "=",
+     "gia_tri": "01 cái",
+     "don_vi": null,
+     "quote": "11. Máy in nhiệt đen trắng: 01 cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.42",
+   "quote": "12. Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 12. Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "12. Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt",
+     "toan_tu": "=",
+     "gia_tri": "01 bộ",
+     "don_vi": null,
+     "quote": "12. Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.1",
+   "quote": "1. Máy chính",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 1. Máy chính",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "1. Máy chính",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "1. Máy chính",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.13",
+   "quote": "2. Đầu dò",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 2. Đầu dò",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "2. Đầu dò",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "2. Đầu dò",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.27",
+   "quote": "3. Các tính năng đo đạc riêng cho từng chương trình thăm khám",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 3. Các tính năng đo đạc riêng cho từng chương trình thăm khám",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "3. Các tính năng đo đạc riêng cho từng chương trình thăm khám",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "3. Các tính năng đo đạc riêng cho từng chương trình thăm khám",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.36",
+   "quote": "4. Phần mềm tiêu chuẩn kèm máy chính:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 4. Phần mềm tiêu chuẩn kèm máy chính:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "4. Phần mềm tiêu chuẩn kèm máy chính",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "4. Phần mềm tiêu chuẩn kèm máy chính:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.44",
+   "quote": "5. Phần mềm cao cấp chuyên sâu:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 5. Phần mềm cao cấp chuyên sâu:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "5. Phần mềm cao cấp chuyên sâu",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "5. Phần mềm cao cấp chuyên sâu:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:5.47",
+   "quote": "6. Các chế độ hiển thị hình ảnh:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: 6. Các chế độ hiển thị hình ảnh:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "6. Các chế độ hiển thị hình ảnh",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "6. Các chế độ hiển thị hình ảnh:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.6",
+   "quote": "- Triplex mode B-mode:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Triplex mode B-mode:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Triplex mode B-mode",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Triplex mode B-mode:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.10",
+   "quote": "Tần số lặp xung:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: Tần số lặp xung:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Tần số lặp xung",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "Tần số lặp xung:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:6.19",
+   "quote": "- Doppler năng lượng:",
+   "noi_dung": "Máy siêu âm chuyên tim mạch: - Doppler năng lượng:",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "phan_lo": "PP2600443853",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "ky_thuat",
+     "tham_so": "Doppler năng lượng",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "- Doppler năng lượng:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.14",
+   "quote": "1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "1. Cốc đựng dung dịch dung tích 300ml",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.15",
+   "quote": "2. Cốc đựng dung dịch dung tích 63 ml: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 2. Cốc đựng dung dịch dung tích 63 ml: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "2. Cốc đựng dung dịch dung tích 63 ml",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "2. Cốc đựng dung dịch dung tích 63 ml: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.16",
+   "quote": "3. Khay đựng hình quả thận, dài 250mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 3. Khay đựng hình quả thận, dài 250mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "3. Khay đựng hình quả thận, dài 250mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "3. Khay đựng hình quả thận, dài 250mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.17",
+   "quote": "4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.18",
+   "quote": "5. Kẹp săng Backhaus, dài 135mm: 06 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 5. Kẹp săng Backhaus, dài 135mm: 06 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "5. Kẹp săng Backhaus, dài 135mm",
+     "toan_tu": "=",
+     "gia_tri": "06 Cái",
+     "don_vi": null,
+     "quote": "5. Kẹp săng Backhaus, dài 135mm: 06 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.19",
+   "quote": "6. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 6. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "6. Cán dao mổ, số 3, dài 125mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "6. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.20",
+   "quote": "7. Cán dao mổ, số 7, dài 160mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 7. Cán dao mổ, số 7, dài 160mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "7. Cán dao mổ, số 7, dài 160mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "7. Cán dao mổ, số 7, dài 160mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.21",
+   "quote": "8. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 8. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "8. Cán dao mổ, số 4, dài 135mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "8. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.22",
+   "quote": "9. Kéo phẫu tích kiểu Metzenbaum, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chống mài mòn (có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương); dài khoảng 180mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 9. Kéo phẫu tích kiểu Metzenbaum, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chống mài mòn (có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương); dài khoảng 180mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "9. Kéo phẫu tích kiểu Metzenbaum, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chống",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "9. Kéo phẫu tích kiểu Metzenbaum, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chống mài mòn (có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương); dài khoảng 180mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.23",
+   "quote": "10. Kéo phẫu thuật kiểu Mayo-Lexer, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chống mài mòn (có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương); dài khoảng 165mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 10. Kéo phẫu thuật kiểu Mayo-Lexer, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chống mài mòn (có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương); dài khoảng 165mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "10. Kéo phẫu thuật kiểu Mayo-Lexer, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chố",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "10. Kéo phẫu thuật kiểu Mayo-Lexer, cong, mũi tù/tù; lưỡi cắt có độ bền cao, chống mài mòn (có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương); dài khoảng 165mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.24",
+   "quote": "11. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài khoảng 200mm, ngàm rộng khoảng 2mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 11. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài khoảng 200mm, ngàm rộng khoảng 2mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "11. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài kho",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "11. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài khoảng 200mm, ngàm rộng khoảng 2mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.25",
+   "quote": "12. Nhíp mô, ngàm có răng 1x2, dài 145mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 12. Nhíp mô, ngàm có răng 1x2, dài 145mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "12. Nhíp mô, ngàm có răng 1x2, dài 145mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "12. Nhíp mô, ngàm có răng 1x2, dài 145mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.26",
+   "quote": "13. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 13. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "13. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "13. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.27",
+   "quote": "14. Kẹp mạch máu Halsted, mảnh, cong, đầu tù, dài 185mm: 03 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 14. Kẹp mạch máu Halsted, mảnh, cong, đầu tù, dài 185mm: 03 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "14. Kẹp mạch máu Halsted, mảnh, cong, đầu tù, dài 185mm",
+     "toan_tu": "=",
+     "gia_tri": "03 Cái",
+     "don_vi": null,
+     "quote": "14. Kẹp mạch máu Halsted, mảnh, cong, đầu tù, dài 185mm: 03 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.28",
+   "quote": "15. Kẹp mạch máu Crile (Baby), mảnh, cong, đầu tù, dài 140mm: 02 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 15. Kẹp mạch máu Crile (Baby), mảnh, cong, đầu tù, dài 140mm: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "15. Kẹp mạch máu Crile (Baby), mảnh, cong, đầu tù, dài 140mm",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "15. Kẹp mạch máu Crile (Baby), mảnh, cong, đầu tù, dài 140mm: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.29",
+   "quote": "16. Kẹp động mạch Rochester-Pean, cong, dài 185mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 16. Kẹp động mạch Rochester-Pean, cong, dài 185mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "16. Kẹp động mạch Rochester-Pean, cong, dài 185mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "16. Kẹp động mạch Rochester-Pean, cong, dài 185mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.30",
+   "quote": "17. Kẹp động mạch Rochester-Pean, cong, dài 200mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 17. Kẹp động mạch Rochester-Pean, cong, dài 200mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "17. Kẹp động mạch Rochester-Pean, cong, dài 200mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "17. Kẹp động mạch Rochester-Pean, cong, dài 200mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.31",
+   "quote": "18. Kẹp động mạch Crile, mảnh, cong, dài 160mm: 06 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 18. Kẹp động mạch Crile, mảnh, cong, dài 160mm: 06 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "18. Kẹp động mạch Crile, mảnh, cong, dài 160mm",
+     "toan_tu": "=",
+     "gia_tri": "06 Cái",
+     "don_vi": null,
+     "quote": "18. Kẹp động mạch Crile, mảnh, cong, dài 160mm: 06 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.32",
+   "quote": "19. Kẹp cầm máu Kocher-Ochsner, cong, ngàm có răng 1x2, dài 185mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 19. Kẹp cầm máu Kocher-Ochsner, cong, ngàm có răng 1x2, dài 185mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "19. Kẹp cầm máu Kocher-Ochsner, cong, ngàm có răng 1x2, dài 185mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "19. Kẹp cầm máu Kocher-Ochsner, cong, ngàm có răng 1x2, dài 185mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.33",
+   "quote": "20. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 190mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 20. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 190mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "20. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 190mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "20. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 190mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.34",
+   "quote": "21. Kẹp phẫu tích mô Babcock, dài 175mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 21. Kẹp phẫu tích mô Babcock, dài 175mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "21. Kẹp phẫu tích mô Babcock, dài 175mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "21. Kẹp phẫu tích mô Babcock, dài 175mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.35",
+   "quote": "22. Kẹp gắp sỏi thận không chấn thương kiểu Guyon, cong, ngàm răng kiểu De Bakey, dài khoảng 230mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 22. Kẹp gắp sỏi thận không chấn thương kiểu Guyon, cong, ngàm răng kiểu De Bakey, dài khoảng 230mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "22. Kẹp gắp sỏi thận không chấn thương kiểu Guyon, cong, ngàm răng kiểu De Bakey",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "22. Kẹp gắp sỏi thận không chấn thương kiểu Guyon, cong, ngàm răng kiểu De Bakey, dài khoảng 230mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.36",
+   "quote": "23. Kẹp ruột Payr, cong về bên, dài 200mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 23. Kẹp ruột Payr, cong về bên, dài 200mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "23. Kẹp ruột Payr, cong về bên, dài 200mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "23. Kẹp ruột Payr, cong về bên, dài 200mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.37",
+   "quote": "24. Kẹp ruột không chấn thương kiểu Kocher, thẳng, lưỡi mềm/đàn hồi, ngàm răng kiểu De Bakey, dài khoảng 250mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 24. Kẹp ruột không chấn thương kiểu Kocher, thẳng, lưỡi mềm/đàn hồi, ngàm răng kiểu De Bakey, dài khoảng 250mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "24. Kẹp ruột không chấn thương kiểu Kocher, thẳng, lưỡi mềm/đàn hồi, ngàm răng k",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "24. Kẹp ruột không chấn thương kiểu Kocher, thẳng, lưỡi mềm/đàn hồi, ngàm răng kiểu De Bakey, dài khoảng 250mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:7.38",
+   "quote": "25. Kẹp ruột không chấn thương kiểu Kocher, cong, lưỡi mềm/đàn hồi, ngàm răng kiểu De Bakey, dài khoảng 280mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 25. Kẹp ruột không chấn thương kiểu Kocher, cong, lưỡi mềm/đàn hồi, ngàm răng kiểu De Bakey, dài khoảng 280mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "25. Kẹp ruột không chấn thương kiểu Kocher, cong, lưỡi mềm/đàn hồi, ngàm răng ki",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "25. Kẹp ruột không chấn thương kiểu Kocher, cong, lưỡi mềm/đàn hồi, ngàm răng kiểu De Bakey, dài khoảng 280mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.1",
+   "quote": "26. Kẹp phẫu tích Mixter, cong, ngàm có khía, dài 220mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 26. Kẹp phẫu tích Mixter, cong, ngàm có khía, dài 220mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "26. Kẹp phẫu tích Mixter, cong, ngàm có khía, dài 220mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "26. Kẹp phẫu tích Mixter, cong, ngàm có khía, dài 220mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.2",
+   "quote": "27. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 27. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "27. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15m",
+     "toan_tu": "=",
+     "gia_tri": "01 Bộ",
+     "don_vi": null,
+     "quote": "27. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.3",
+   "quote": "28. Banh vết thương Collin-Hartmann, hai đầu, dài 150mm: 02 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 28. Banh vết thương Collin-Hartmann, hai đầu, dài 150mm: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "28. Banh vết thương Collin-Hartmann, hai đầu, dài 150mm",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "28. Banh vết thương Collin-Hartmann, hai đầu, dài 150mm: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.4",
+   "quote": "29. Bộ banh bụng kiểu Balfour hoàn chỉnh, sâu khoảng 200mm, rộng khoảng 250mm, độ banh rộng khoảng 235mm; gồm khung banh, hai cánh bên và lưỡi giữa tương thích: 01 Bộ",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 29. Bộ banh bụng kiểu Balfour hoàn chỉnh, sâu khoảng 200mm, rộng khoảng 250mm, độ banh rộng khoảng 235mm; gồm khung banh, hai cánh bên và lưỡi giữa tương thích: 01 Bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "29. Bộ banh bụng kiểu Balfour hoàn chỉnh, sâu khoảng 200mm, rộng khoảng 250mm, đ",
+     "toan_tu": "=",
+     "gia_tri": "01 Bộ",
+     "don_vi": null,
+     "quote": "29. Bộ banh bụng kiểu Balfour hoàn chỉnh, sâu khoảng 200mm, rộng khoảng 250mm, độ banh rộng khoảng 235mm; gồm khung banh, hai cánh bên và lưỡi giữa tương thích: 01 Bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.5",
+   "quote": "30. Banh tổ chức Deaver, số 4, uốn cong được, có cán tiện dụng, dài 305mm, kích thước lưỡi 50mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 30. Banh tổ chức Deaver, số 4, uốn cong được, có cán tiện dụng, dài 305mm, kích thước lưỡi 50mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "30. Banh tổ chức Deaver, số 4, uốn cong được, có cán tiện dụng, dài 305mm, kích ",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "30. Banh tổ chức Deaver, số 4, uốn cong được, có cán tiện dụng, dài 305mm, kích thước lưỡi 50mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.6",
+   "quote": "31. Đè bụng/ruột Haberer, thon, dễ uốn, dài 305mm, 2 lưỡi rộng 40mm và 50mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 31. Đè bụng/ruột Haberer, thon, dễ uốn, dài 305mm, 2 lưỡi rộng 40mm và 50mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "31. Đè bụng/ruột Haberer, thon, dễ uốn, dài 305mm, 2 lưỡi rộng 40mm và 50mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "31. Đè bụng/ruột Haberer, thon, dễ uốn, dài 305mm, 2 lưỡi rộng 40mm và 50mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.7",
+   "quote": "32. Đè bụng/ruột Ribbon, dễ uốn, dài 330mm, lưỡi rộng 30mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 32. Đè bụng/ruột Ribbon, dễ uốn, dài 330mm, lưỡi rộng 30mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "32. Đè bụng/ruột Ribbon, dễ uốn, dài 330mm, lưỡi rộng 30mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "32. Đè bụng/ruột Ribbon, dễ uốn, dài 330mm, lưỡi rộng 30mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.8",
+   "quote": "33. Bộ banh tổ chức Richardson-Eastman, gồm 2 chiếc kích thước 250mm và 270mm: 01 Bộ",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 33. Bộ banh tổ chức Richardson-Eastman, gồm 2 chiếc kích thước 250mm và 270mm: 01 Bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "33. Bộ banh tổ chức Richardson-Eastman, gồm 2 chiếc kích thước 250mm và 270mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Bộ",
+     "don_vi": null,
+     "quote": "33. Bộ banh tổ chức Richardson-Eastman, gồm 2 chiếc kích thước 250mm và 270mm: 01 Bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.9",
+   "quote": "34. Dụng cụ đặt clip, cỡ trung bình/lớn, gập góc 25°: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 34. Dụng cụ đặt clip, cỡ trung bình/lớn, gập góc 25°: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "34. Dụng cụ đặt clip, cỡ trung bình/lớn, gập góc 25°",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "34. Dụng cụ đặt clip, cỡ trung bình/lớn, gập góc 25°: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.10",
+   "quote": "35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.11",
+   "quote": "36. Ống hút Pool, cong, dài 225mm, đường kính số 23, đường kính 7mm, dùng cho ống hút đường kính 6,5-9,5mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 36. Ống hút Pool, cong, dài 225mm, đường kính số 23, đường kính 7mm, dùng cho ống hút đường kính 6,5-9,5mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "36. Ống hút Pool, cong, dài 225mm, đường kính số 23, đường kính 7mm, dùng cho ốn",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "36. Ống hút Pool, cong, dài 225mm, đường kính số 23, đường kính 7mm, dùng cho ống hút đường kính 6,5-9,5mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.12",
+   "quote": "37. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,50mm; dùng cho chỉ tới 3/0; dài khoảng 185mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 37. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,50mm; dùng cho chỉ tới 3/0; dài khoảng 185mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "37. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten ca",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "37. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,50mm; dùng cho chỉ tới 3/0; dài khoảng 185mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.13",
+   "quote": "38. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,40mm; dùng cho chỉ 4/0–6/0; dài khoảng 230mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 38. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,40mm; dùng cho chỉ 4/0–6/0; dài khoảng 230mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "38. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carb",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "38. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,40mm; dùng cho chỉ 4/0–6/0; dài khoảng 230mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.14",
+   "quote": "39. Đáy hộp hấp, cỡ 1/1, có hệ thống tăng cường sấy khô, kích thước ngoài 598x297x86mm, kích thước trong 548x258x64mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 39. Đáy hộp hấp, cỡ 1/1, có hệ thống tăng cường sấy khô, kích thước ngoài 598x297x86mm, kích thước trong 548x258x64mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "39. Đáy hộp hấp, cỡ 1/1, có hệ thống tăng cường sấy khô, kích thước ngoài 598x29",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "39. Đáy hộp hấp, cỡ 1/1, có hệ thống tăng cường sấy khô, kích thước ngoài 598x297x86mm, kích thước trong 548x258x64mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.15",
+   "quote": "40. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 40. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "40. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "40. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.16",
+   "quote": "41. Khay lưới đựng dụng cụ, cỡ 1/1, kích thước ngoài 537x250x35mm, kích thước trong 535x248x32mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 41. Khay lưới đựng dụng cụ, cỡ 1/1, kích thước ngoài 537x250x35mm, kích thước trong 535x248x32mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "41. Khay lưới đựng dụng cụ, cỡ 1/1, kích thước ngoài 537x250x35mm, kích thước tr",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "41. Khay lưới đựng dụng cụ, cỡ 1/1, kích thước ngoài 537x250x35mm, kích thước trong 535x248x32mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.17",
+   "quote": "42. Tấm gắn nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 42. Tấm gắn nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "42. Tấm gắn nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "42. Tấm gắn nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.18",
+   "quote": "43. Nẹp giữ màng lọc khuẩn cho hộp hấp: 01 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 43. Nẹp giữ màng lọc khuẩn cho hộp hấp: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "43. Nẹp giữ màng lọc khuẩn cho hộp hấp",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "43. Nẹp giữ màng lọc khuẩn cho hộp hấp: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.19",
+   "quote": "44. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100 cái: 01 Hộp",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 44. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100 cái: 01 Hộp",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "44. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100",
+     "toan_tu": "=",
+     "gia_tri": "01 Hộp",
+     "don_vi": null,
+     "quote": "44. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100 cái: 01 Hộp",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:8.20",
+   "quote": "45. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ: 02 Cái",
+   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: 45. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "phan_lo": "PP2600443854",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "45. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "45. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.14",
+   "quote": "1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "1. Cốc đựng dung dịch dung tích 300ml",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.15",
+   "quote": "2. Kẹp săng Backhaus, dài 135mm: 04 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 2. Kẹp săng Backhaus, dài 135mm: 04 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "2. Kẹp săng Backhaus, dài 135mm",
+     "toan_tu": "=",
+     "gia_tri": "04 Cái",
+     "don_vi": null,
+     "quote": "2. Kẹp săng Backhaus, dài 135mm: 04 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.16",
+   "quote": "3. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 180mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 3. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 180mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "3. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 180mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "3. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 180mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.17",
+   "quote": "4. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 4. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "4. Cán dao mổ, số 3, dài 125mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "4. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.18",
+   "quote": "5. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 5. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "5. Cán dao mổ, số 4, dài 135mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "5. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.19",
+   "quote": "6. Kẹp phẫu tích Halsted-Mosquito, cong, mảnh, dài 125mm: 02 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 6. Kẹp phẫu tích Halsted-Mosquito, cong, mảnh, dài 125mm: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "6. Kẹp phẫu tích Halsted-Mosquito, cong, mảnh, dài 125mm",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "6. Kẹp phẫu tích Halsted-Mosquito, cong, mảnh, dài 125mm: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.20",
+   "quote": "7. Kẹp động mạch Kelly, mảnh, cong, dài 140mm: 04 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 7. Kẹp động mạch Kelly, mảnh, cong, dài 140mm: 04 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "7. Kẹp động mạch Kelly, mảnh, cong, dài 140mm",
+     "toan_tu": "=",
+     "gia_tri": "04 Cái",
+     "don_vi": null,
+     "quote": "7. Kẹp động mạch Kelly, mảnh, cong, dài 140mm: 04 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.21",
+   "quote": "8. Kẹp động mạch Kelly, mảnh, thẳng, dài 140mm: 02 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 8. Kẹp động mạch Kelly, mảnh, thẳng, dài 140mm: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "8. Kẹp động mạch Kelly, mảnh, thẳng, dài 140mm",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "8. Kẹp động mạch Kelly, mảnh, thẳng, dài 140mm: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.22",
+   "quote": "9. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 9. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "9. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "9. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.23",
+   "quote": "10. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 10. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "10. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "10. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.24",
+   "quote": "11. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 11. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "11. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "11. Nhíp mô, thẳng, cỡ trung bình, ngàm có răng (1x2), dài 200mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.25",
+   "quote": "12. Nhíp phẫu tích Hudson, mảnh, thẳng, ngàm có khía, dài 125mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 12. Nhíp phẫu tích Hudson, mảnh, thẳng, ngàm có khía, dài 125mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "12. Nhíp phẫu tích Hudson, mảnh, thẳng, ngàm có khía, dài 125mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "12. Nhíp phẫu tích Hudson, mảnh, thẳng, ngàm có khía, dài 125mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.26",
+   "quote": "13. Dụng cụ tuốt gân, đầu kín, dài 300mm, đường kính đầu 5mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 13. Dụng cụ tuốt gân, đầu kín, dài 300mm, đường kính đầu 5mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "13. Dụng cụ tuốt gân, đầu kín, dài 300mm, đường kính đầu 5mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "13. Dụng cụ tuốt gân, đầu kín, dài 300mm, đường kính đầu 5mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.27",
+   "quote": "14. Búa, dài 190mm, đường kính đầu 25mm, nặng 215 g: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 14. Búa, dài 190mm, đường kính đầu 25mm, nặng 215 g: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "14. Búa, dài 190mm, đường kính đầu 25mm, nặng 215 g",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "14. Búa, dài 190mm, đường kính đầu 25mm, nặng 215 g: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.28",
+   "quote": "15. Thìa nạo xương, ngang 4.4 mm, dài 180 mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 15. Thìa nạo xương, ngang 4.4 mm, dài 180 mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "15. Thìa nạo xương, ngang 4.4 mm, dài 180 mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "15. Thìa nạo xương, ngang 4.4 mm, dài 180 mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.29",
+   "quote": "16. Bẩy xương Chandler, cong, đầu tù, nhỏ, rộng 14mm, dài 185mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 16. Bẩy xương Chandler, cong, đầu tù, nhỏ, rộng 14mm, dài 185mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "16. Bẩy xương Chandler, cong, đầu tù, nhỏ, rộng 14mm, dài 185mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "16. Bẩy xương Chandler, cong, đầu tù, nhỏ, rộng 14mm, dài 185mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.30",
+   "quote": "17. Nạo xương Langenbeck, cong, đầu nhọn, rộng 17mm, dài 190mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 17. Nạo xương Langenbeck, cong, đầu nhọn, rộng 17mm, dài 190mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "17. Nạo xương Langenbeck, cong, đầu nhọn, rộng 17mm, dài 190mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "17. Nạo xương Langenbeck, cong, đầu nhọn, rộng 17mm, dài 190mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.31",
+   "quote": "18. Dụng cụ róc xương Buechs, cong, đầu nhọn, dài 190mm, lưỡi rộng 9,50mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 18. Dụng cụ róc xương Buechs, cong, đầu nhọn, dài 190mm, lưỡi rộng 9,50mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "18. Dụng cụ róc xương Buechs, cong, đầu nhọn, dài 190mm, lưỡi rộng 9,50mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "18. Dụng cụ róc xương Buechs, cong, đầu nhọn, dài 190mm, lưỡi rộng 9,50mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.32",
+   "quote": "19. Kẹp tái định vị, cong, dài 135mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 19. Kẹp tái định vị, cong, dài 135mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "19. Kẹp tái định vị, cong, dài 135mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "19. Kẹp tái định vị, cong, dài 135mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.33",
+   "quote": "20. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 20. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "20. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "20. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.34",
+   "quote": "21. Đục xương Lambotte, lưỡi vát 2 bên, dài 125mm, lưỡi rộng 10mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 21. Đục xương Lambotte, lưỡi vát 2 bên, dài 125mm, lưỡi rộng 10mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "21. Đục xương Lambotte, lưỡi vát 2 bên, dài 125mm, lưỡi rộng 10mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "21. Đục xương Lambotte, lưỡi vát 2 bên, dài 125mm, lưỡi rộng 10mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.35",
+   "quote": "22. Kìm cắt xương, thẳng, hoạt động đôi, dài 170mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 22. Kìm cắt xương, thẳng, hoạt động đôi, dài 170mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "22. Kìm cắt xương, thẳng, hoạt động đôi, dài 170mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "22. Kìm cắt xương, thẳng, hoạt động đôi, dài 170mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.36",
+   "quote": "23. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 23. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "23. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "23. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.37",
+   "quote": "24. Kẹp nối gân, cong, đầu nhọn/tù, dài 150mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 24. Kẹp nối gân, cong, đầu nhọn/tù, dài 150mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "24. Kẹp nối gân, cong, đầu nhọn/tù, dài 150mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "24. Kẹp nối gân, cong, đầu nhọn/tù, dài 150mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.38",
+   "quote": "25. Dụng cụ gặm xương Adson, thẳng, dài 210mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 25. Dụng cụ gặm xương Adson, thẳng, dài 210mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "25. Dụng cụ gặm xương Adson, thẳng, dài 210mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "25. Dụng cụ gặm xương Adson, thẳng, dài 210mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.39",
+   "quote": "26. Dụng cụ mài xương Fomon, hai đầu có răng mịn, dài 215mm, chiều rộng hai đầu 6,50 mm, 7,70 mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 26. Dụng cụ mài xương Fomon, hai đầu có răng mịn, dài 215mm, chiều rộng hai đầu 6,50 mm, 7,70 mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "26. Dụng cụ mài xương Fomon, hai đầu có răng mịn, dài 215mm, chiều rộng hai đầu ",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "26. Dụng cụ mài xương Fomon, hai đầu có răng mịn, dài 215mm, chiều rộng hai đầu 6,50 mm, 7,70 mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.40",
+   "quote": "27. Kẹp giữ xương Lowman, dài 175mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 27. Kẹp giữ xương Lowman, dài 175mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "27. Kẹp giữ xương Lowman, dài 175mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "27. Kẹp giữ xương Lowman, dài 175mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.41",
+   "quote": "28. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu tương đương, độ sắc và độ bền cao; dài khoảng 235mm; cắt được chỉ thép tối đa khoảng 2,2mm (chỉ cứng) và 3,0mm (chỉ mềm): 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 28. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu tương đương, độ sắc và độ bền cao; dài khoảng 235mm; cắt được chỉ thép tối đa khoảng 2,2mm (chỉ cứng) và 3,0mm (chỉ mềm): 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "28. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu ",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "28. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu tương đương, độ sắc và độ bền cao; dài khoảng 235mm; cắt được chỉ thép tối đa khoảng 2,2mm (chỉ cứng) và 3,0mm (chỉ mềm): 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.42",
+   "quote": "29. Kìm gắp chỉ thép mũi bẹt, ngàm có khía song song, dài 185mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 29. Kìm gắp chỉ thép mũi bẹt, ngàm có khía song song, dài 185mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "29. Kìm gắp chỉ thép mũi bẹt, ngàm có khía song song, dài 185mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "29. Kìm gắp chỉ thép mũi bẹt, ngàm có khía song song, dài 185mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.1",
+   "quote": "30. Cây luồn chỉ Deschamps, cho người thuận tay phải, cong trái, đầu tù, dài 215mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 30. Cây luồn chỉ Deschamps, cho người thuận tay phải, cong trái, đầu tù, dài 215mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "30. Cây luồn chỉ Deschamps, cho người thuận tay phải, cong trái, đầu tù, dài 215",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "30. Cây luồn chỉ Deschamps, cho người thuận tay phải, cong trái, đầu tù, dài 215mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.2",
+   "quote": "31. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 31. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "31. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15m",
+     "toan_tu": "=",
+     "gia_tri": "01 Bộ",
+     "don_vi": null,
+     "quote": "31. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.3",
+   "quote": "32. Banh vết thương Farabeuf, loại nhỏ, hai đầu, dài 125mm, bộ 2 chiếc, kích thước 22 x 10mm, 25 x 10mm, 28 x 12mm, 32 x 12mm: 01 Bộ",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 32. Banh vết thương Farabeuf, loại nhỏ, hai đầu, dài 125mm, bộ 2 chiếc, kích thước 22 x 10mm, 25 x 10mm, 28 x 12mm, 32 x 12mm: 01 Bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "32. Banh vết thương Farabeuf, loại nhỏ, hai đầu, dài 125mm, bộ 2 chiếc, kích thư",
+     "toan_tu": "=",
+     "gia_tri": "01 Bộ",
+     "don_vi": null,
+     "quote": "32. Banh vết thương Farabeuf, loại nhỏ, hai đầu, dài 125mm, bộ 2 chiếc, kích thước 22 x 10mm, 25 x 10mm, 28 x 12mm, 32 x 12mm: 01 Bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.4",
+   "quote": "33. Banh mạch máu vết thương Koenig, dài 180mm, kích thước lưỡi 12 x 16mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 33. Banh mạch máu vết thương Koenig, dài 180mm, kích thước lưỡi 12 x 16mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "33. Banh mạch máu vết thương Koenig, dài 180mm, kích thước lưỡi 12 x 16mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "33. Banh mạch máu vết thương Koenig, dài 180mm, kích thước lưỡi 12 x 16mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.5",
+   "quote": "34. Banh tự giữ Weitlaner, 3x4 răng hơi nhọn, dài 165mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 34. Banh tự giữ Weitlaner, 3x4 răng hơi nhọn, dài 165mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "34. Banh tự giữ Weitlaner, 3x4 răng hơi nhọn, dài 165mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "34. Banh tự giữ Weitlaner, 3x4 răng hơi nhọn, dài 165mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.6",
+   "quote": "35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "35. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.7",
+   "quote": "36. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,40mm; dùng cho chỉ 4/0–6/0; dài khoảng 150mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 36. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,40mm; dùng cho chỉ 4/0–6/0; dài khoảng 150mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "36. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carb",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "36. Kẹp mang kim kiểu De Bakey, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,40mm; dùng cho chỉ 4/0–6/0; dài khoảng 150mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.8",
+   "quote": "37. Kẹp mang kim Mayo-Hegar, kiểu mảnh, cỡ vừa, thẳng, ngàm răng cưa có rãnh dọc, dài 185mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 37. Kẹp mang kim Mayo-Hegar, kiểu mảnh, cỡ vừa, thẳng, ngàm răng cưa có rãnh dọc, dài 185mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "37. Kẹp mang kim Mayo-Hegar, kiểu mảnh, cỡ vừa, thẳng, ngàm răng cưa có rãnh dọc",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "37. Kẹp mang kim Mayo-Hegar, kiểu mảnh, cỡ vừa, thẳng, ngàm răng cưa có rãnh dọc, dài 185mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.9",
+   "quote": "38. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: 38. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "phan_lo": "PP2600443855",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "38. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "38. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.30",
+   "quote": "1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "1. Cốc đựng dung dịch dung tích 300ml",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "1. Cốc đựng dung dịch dung tích 300ml: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.31",
+   "quote": "2. Cốc đựng dung dịch dung tích 1000ml: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 2. Cốc đựng dung dịch dung tích 1000ml: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "2. Cốc đựng dung dịch dung tích 1000ml",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "2. Cốc đựng dung dịch dung tích 1000ml: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.32",
+   "quote": "3. Kẹp săng Backhaus, dài 135mm: 06 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 3. Kẹp săng Backhaus, dài 135mm: 06 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "3. Kẹp săng Backhaus, dài 135mm",
+     "toan_tu": "=",
+     "gia_tri": "06 Cái",
+     "don_vi": null,
+     "quote": "3. Kẹp săng Backhaus, dài 135mm: 06 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "4. Kẹp gắp bông băng Foerster-Ballenger, thẳng, dài 245mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.2",
+   "quote": "5. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 5. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "5. Cán dao mổ, số 4, dài 135mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "5. Cán dao mổ, số 4, dài 135mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.3",
+   "quote": "6. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 6. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "6. Cán dao mổ, số 3, dài 125mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "6. Cán dao mổ, số 3, dài 125mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.4",
+   "quote": "7. Cán dao mổ, số 3L, loại dài, dài 210mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 7. Cán dao mổ, số 3L, loại dài, dài 210mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "7. Cán dao mổ, số 3L, loại dài, dài 210mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "7. Cán dao mổ, số 3L, loại dài, dài 210mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.5",
+   "quote": "8. Kẹp động mạch Crile, mảnh, cong, dài 160mm: 04 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 8. Kẹp động mạch Crile, mảnh, cong, dài 160mm: 04 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "8. Kẹp động mạch Crile, mảnh, cong, dài 160mm",
+     "toan_tu": "=",
+     "gia_tri": "04 Cái",
+     "don_vi": null,
+     "quote": "8. Kẹp động mạch Crile, mảnh, cong, dài 160mm: 04 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.6",
+   "quote": "9. Kẹp cầm máu Kocher-Ochsner, thẳng, ngàm có răng 1x2, dài 185mm: 02 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 9. Kẹp cầm máu Kocher-Ochsner, thẳng, ngàm có răng 1x2, dài 185mm: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "9. Kẹp cầm máu Kocher-Ochsner, thẳng, ngàm có răng 1x2, dài 185mm",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "9. Kẹp cầm máu Kocher-Ochsner, thẳng, ngàm có răng 1x2, dài 185mm: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.7",
+   "quote": "10. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 10. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "10. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "10. Kéo phẫu tích Metzenbaum, cong, mũi tù/tù, dài 180mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.8",
+   "quote": "11. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 11. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "11. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "11. Kéo phẫu thuật Mayo, thẳng, lưỡi vát, mũi tù/tù, dài 170mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.9",
+   "quote": "12. Nhíp mô, thẳng, ngàm có răng (2x3), dài 180mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 12. Nhíp mô, thẳng, ngàm có răng (2x3), dài 180mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "12. Nhíp mô, thẳng, ngàm có răng (2x3), dài 180mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "12. Nhíp mô, thẳng, ngàm có răng (2x3), dài 180mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.10",
+   "quote": "13. Nhíp phẫu tích, dài 160mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 13. Nhíp phẫu tích, dài 160mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "13. Nhíp phẫu tích, dài 160mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "13. Nhíp phẫu tích, dài 160mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.11",
+   "quote": "14. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài khoảng 200mm, ngàm rộng khoảng 2mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 14. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài khoảng 200mm, ngàm rộng khoảng 2mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "14. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài kho",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "14. Kẹp không chấn thương kiểu De Bakey, thẳng, ngàm răng kiểu De Bakey, dài khoảng 200mm, ngàm rộng khoảng 2mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.12",
+   "quote": "15. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 15. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "15. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "15. Kẹp phẫu tích mô Allis, ngàm có răng 5x6, dài 155mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.13",
+   "quote": "16. Kìm gặm xương trợ lực siêu mạnh, ngàm thẳng, dài 240 mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 16. Kìm gặm xương trợ lực siêu mạnh, ngàm thẳng, dài 240 mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "16. Kìm gặm xương trợ lực siêu mạnh, ngàm thẳng, dài 240 mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "16. Kìm gặm xương trợ lực siêu mạnh, ngàm thẳng, dài 240 mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.14",
+   "quote": "17. Dụng cụ róc xương Langenbeck, thẳng, đầu nhọn, dài 190mm, đầu rộng 16mm:",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 17. Dụng cụ róc xương Langenbeck, thẳng, đầu nhọn, dài 190mm, đầu rộng 16mm:",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "17. Dụng cụ róc xương Langenbeck, thẳng, đầu nhọn, dài 190mm, đầu rộng 16mm",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "17. Dụng cụ róc xương Langenbeck, thẳng, đầu nhọn, dài 190mm, đầu rộng 16mm:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.16",
+   "quote": "18. Dụng cụ nạy xương Bennett, cong, dài 240mm, rộng 25mm/65mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 18. Dụng cụ nạy xương Bennett, cong, dài 240mm, rộng 25mm/65mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "18. Dụng cụ nạy xương Bennett, cong, dài 240mm, rộng 25mm/65mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "18. Dụng cụ nạy xương Bennett, cong, dài 240mm, rộng 25mm/65mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.17",
+   "quote": "19. Dụng cụ nạy xương Hohmann, cong, dài 285mm, rộng 34mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 19. Dụng cụ nạy xương Hohmann, cong, dài 285mm, rộng 34mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "19. Dụng cụ nạy xương Hohmann, cong, dài 285mm, rộng 34mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "19. Dụng cụ nạy xương Hohmann, cong, dài 285mm, rộng 34mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.18",
+   "quote": "20. Dụng cụ giũa xương Fomon, hai đầu có khía chéo, dài 215mm, chiều rộng hai đầu 6,50 mm, 7,70 mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 20. Dụng cụ giũa xương Fomon, hai đầu có khía chéo, dài 215mm, chiều rộng hai đầu 6,50 mm, 7,70 mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "20. Dụng cụ giũa xương Fomon, hai đầu có khía chéo, dài 215mm, chiều rộng hai đầ",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "20. Dụng cụ giũa xương Fomon, hai đầu có khía chéo, dài 215mm, chiều rộng hai đầu 6,50 mm, 7,70 mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.19",
+   "quote": "21. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 15mm:",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 21. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 15mm:",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "21. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 15mm",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "21. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 15mm:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.21",
+   "quote": "22. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 20mm:",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 22. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 20mm:",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "22. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 20mm",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "22. Đục xương Stille, thẳng, lưỡi vát 2 bên, rất mảnh, dài 205mm, lưỡi rộng 20mm:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.23",
+   "quote": "23. Dây cưa Gigli, rất mảnh, gồm 6 dây xoắn lại, dài 400mm, đường kính 1,40mm:",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 23. Dây cưa Gigli, rất mảnh, gồm 6 dây xoắn lại, dài 400mm, đường kính 1,40mm:",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "23. Dây cưa Gigli, rất mảnh, gồm 6 dây xoắn lại, dài 400mm, đường kính 1,40mm",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "quote": "23. Dây cưa Gigli, rất mảnh, gồm 6 dây xoắn lại, dài 400mm, đường kính 1,40mm:",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.25",
+   "quote": "24. Cán kéo dây cưa có móc Gigli: 02 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 24. Cán kéo dây cưa có móc Gigli: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "24. Cán kéo dây cưa có móc Gigli",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "24. Cán kéo dây cưa có móc Gigli: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.26",
+   "quote": "25. Thìa nạo xương, ngang 4.4 mm, dài 180 mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 25. Thìa nạo xương, ngang 4.4 mm, dài 180 mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "25. Thìa nạo xương, ngang 4.4 mm, dài 180 mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "25. Thìa nạo xương, ngang 4.4 mm, dài 180 mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.27",
+   "quote": "26. Thìa nạo xương, ngang 6.8 mm, dài 180 mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 26. Thìa nạo xương, ngang 6.8 mm, dài 180 mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "26. Thìa nạo xương, ngang 6.8 mm, dài 180 mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "26. Thìa nạo xương, ngang 6.8 mm, dài 180 mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.28",
+   "quote": "27. Banh tổ chức Kocher, dài 230mm, kích thước lưỡi 60 x 20mm: 02 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 27. Banh tổ chức Kocher, dài 230mm, kích thước lưỡi 60 x 20mm: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "27. Banh tổ chức Kocher, dài 230mm, kích thước lưỡi 60 x 20mm",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "27. Banh tổ chức Kocher, dài 230mm, kích thước lưỡi 60 x 20mm: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.29",
+   "quote": "28. Banh tổ chức Ollier, 4 răng tù, dài 230mm, kích thước ngàm 35 x 55mm: 02 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 28. Banh tổ chức Ollier, 4 răng tù, dài 230mm, kích thước ngàm 35 x 55mm: 02 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "28. Banh tổ chức Ollier, 4 răng tù, dài 230mm, kích thước ngàm 35 x 55mm",
+     "toan_tu": "=",
+     "gia_tri": "02 Cái",
+     "don_vi": null,
+     "quote": "28. Banh tổ chức Ollier, 4 răng tù, dài 230mm, kích thước ngàm 35 x 55mm: 02 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.30",
+   "quote": "29. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 29. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "29. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15m",
+     "toan_tu": "=",
+     "gia_tri": "01 Bộ",
+     "don_vi": null,
+     "quote": "29. Banh vết thương US-Army, hai đầu, bộ 2 chiếc, dài 220mm, kích thước 23 x 15mm, 26 x 15mm, 40 x 15mm, 43 x 15mm: 01 Bộ",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.31",
+   "quote": "30. Kẹp tái định vị, cong, dài 200mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 30. Kẹp tái định vị, cong, dài 200mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "30. Kẹp tái định vị, cong, dài 200mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "30. Kẹp tái định vị, cong, dài 200mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.32",
+   "quote": "31. Kẹp giữ xương Lowman-Gerster, dài 210mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 31. Kẹp giữ xương Lowman-Gerster, dài 210mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "31. Kẹp giữ xương Lowman-Gerster, dài 210mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "31. Kẹp giữ xương Lowman-Gerster, dài 210mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.33",
+   "quote": "32. Kẹp giữ xương Lane, có khóa cài, dài 320mm, ngàm rộng 13mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 32. Kẹp giữ xương Lane, có khóa cài, dài 320mm, ngàm rộng 13mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "32. Kẹp giữ xương Lane, có khóa cài, dài 320mm, ngàm rộng 13mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "32. Kẹp giữ xương Lane, có khóa cài, dài 320mm, ngàm rộng 13mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.34",
+   "quote": "33. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 33. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "33. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "33. Kẹp giữ xương Kern-Lane, dài 240mm, có khóa cài, ngàm rộng 9mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.35",
+   "quote": "34. Kẹp giữ xương Kern-Lane, dài 240mm, ngàm rộng 9mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 34. Kẹp giữ xương Kern-Lane, dài 240mm, ngàm rộng 9mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "34. Kẹp giữ xương Kern-Lane, dài 240mm, ngàm rộng 9mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "34. Kẹp giữ xương Kern-Lane, dài 240mm, ngàm rộng 9mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.36",
+   "quote": "35. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu tương đương, độ sắc và độ bền cao; dài khoảng 235mm; cắt được chỉ thép tối đa khoảng 2,2mm (chỉ cứng) và 3,0mm (chỉ mềm): 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 35. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu tương đương, độ sắc và độ bền cao; dài khoảng 235mm; cắt được chỉ thép tối đa khoảng 2,2mm (chỉ cứng) và 3,0mm (chỉ mềm): 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "35. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu ",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "35. Kìm cắt chỉ thép kiểu Harvey, ngàm/cạnh cắt bằng hợp kim cứng hoặc vật liệu tương đương, độ sắc và độ bền cao; dài khoảng 235mm; cắt được chỉ thép tối đa khoảng 2,2mm (chỉ cứng) và 3,0mm (chỉ mềm): 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.37",
+   "quote": "36. Kìm gắp chỉ thép mũi bẹt, dài 190mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 36. Kìm gắp chỉ thép mũi bẹt, dài 190mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "36. Kìm gắp chỉ thép mũi bẹt, dài 190mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "36. Kìm gắp chỉ thép mũi bẹt, dài 190mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.38",
+   "quote": "37. Búa Heath, tay cầm chất liệu Peek, khối lượng 850g, đường kính 40mm, dài 240mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 37. Búa Heath, tay cầm chất liệu Peek, khối lượng 850g, đường kính 40mm, dài 240mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "37. Búa Heath, tay cầm chất liệu Peek, khối lượng 850g, đường kính 40mm, dài 240",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "37. Búa Heath, tay cầm chất liệu Peek, khối lượng 850g, đường kính 40mm, dài 240mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.39",
+   "quote": "38. Thước đo đường kính trong và ngoài, dài 230mm, có thể đo tới 150mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 38. Thước đo đường kính trong và ngoài, dài 230mm, có thể đo tới 150mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "38. Thước đo đường kính trong và ngoài, dài 230mm, có thể đo tới 150mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "38. Thước đo đường kính trong và ngoài, dài 230mm, có thể đo tới 150mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.40",
+   "quote": "39. Dụng cụ vặn vít, chiều dài khoảng 200mm; đầu vặn phù hợp hệ vít/nẹp cỡ 3,5mm đang sử dụng hoặc hệ implant cung cấp kèm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 39. Dụng cụ vặn vít, chiều dài khoảng 200mm; đầu vặn phù hợp hệ vít/nẹp cỡ 3,5mm đang sử dụng hoặc hệ implant cung cấp kèm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "39. Dụng cụ vặn vít, chiều dài khoảng 200mm; đầu vặn phù hợp hệ vít/nẹp cỡ 3,5mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "39. Dụng cụ vặn vít, chiều dài khoảng 200mm; đầu vặn phù hợp hệ vít/nẹp cỡ 3,5mm đang sử dụng hoặc hệ implant cung cấp kèm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.41",
+   "quote": "40. Dụng cụ vặn vít; đầu vặn phù hợp hệ vít/nẹp cỡ 2,5mm đang sử dụng hoặc hệ implant cung cấp kèm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 40. Dụng cụ vặn vít; đầu vặn phù hợp hệ vít/nẹp cỡ 2,5mm đang sử dụng hoặc hệ implant cung cấp kèm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "40. Dụng cụ vặn vít; đầu vặn phù hợp hệ vít/nẹp cỡ 2,5mm đang sử dụng hoặc hệ im",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "40. Dụng cụ vặn vít; đầu vặn phù hợp hệ vít/nẹp cỡ 2,5mm đang sử dụng hoặc hệ implant cung cấp kèm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.42",
+   "quote": "41. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 41. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "41. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "41. Ống hút De Bakey, dài 275mm, đường kính 3 mm, dùng cho ống hút đường kính 6-10mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.43",
+   "quote": "42. Kẹp mang kim Mayo-Hegar, thẳng, dài 190mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 42. Kẹp mang kim Mayo-Hegar, thẳng, dài 190mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "42. Kẹp mang kim Mayo-Hegar, thẳng, dài 190mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "42. Kẹp mang kim Mayo-Hegar, thẳng, dài 190mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.1",
+   "quote": "43. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,50mm; dùng cho chỉ tới 3/0; dài khoảng 185mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 43. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,50mm; dùng cho chỉ tới 3/0; dài khoảng 185mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "43. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten ca",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "43. Kẹp mang kim kiểu Mayo-Hegar, thẳng; ngàm có insert hợp kim cứng/tungsten carbide hoặc vật liệu tương đương tăng độ bám và độ bền; bước răng khoảng 0,50mm; dùng cho chỉ tới 3/0; dài khoảng 185mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.2",
+   "quote": "44. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 44. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "44. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "44. Vòng giữ dụng cụ có cán vòng Mayo, dài 140mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.3",
+   "quote": "45. Đáy hộp hấp có hệ thống tăng cường sấy khô, cỡ 1/1, kích thước ngoài 598x297x186mm, kích thước trong 548x258x164mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 45. Đáy hộp hấp có hệ thống tăng cường sấy khô, cỡ 1/1, kích thước ngoài 598x297x186mm, kích thước trong 548x258x164mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "45. Đáy hộp hấp có hệ thống tăng cường sấy khô, cỡ 1/1, kích thước ngoài 598x297",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "45. Đáy hộp hấp có hệ thống tăng cường sấy khô, cỡ 1/1, kích thước ngoài 598x297x186mm, kích thước trong 548x258x164mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.4",
+   "quote": "46. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 46. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "46. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "46. Nắp hộp hấp cỡ 1/1, chất liệu hợp kim nhôm, kích thước 598x297x28mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.5",
+   "quote": "47. Khay lưới đựng dụng cụ cỡ 1/1, kích thước 537x250x105mm: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 47. Khay lưới đựng dụng cụ cỡ 1/1, kích thước 537x250x105mm: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "47. Khay lưới đựng dụng cụ cỡ 1/1, kích thước 537x250x105mm",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "47. Khay lưới đựng dụng cụ cỡ 1/1, kích thước 537x250x105mm: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.6",
+   "quote": "48. Nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 48. Nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "48. Nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "48. Nhãn nhận diện hộp hấp kích thước 248x70mm, màu đen: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.7",
+   "quote": "49. Nẹp giữ màng lọc khuẩn cho hộp hấp: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 49. Nẹp giữ màng lọc khuẩn cho hộp hấp: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "49. Nẹp giữ màng lọc khuẩn cho hộp hấp",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "49. Nẹp giữ màng lọc khuẩn cho hộp hấp: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.8",
+   "quote": "50. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100 cái: 01 Hộp",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 50. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100 cái: 01 Hộp",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "50. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100",
+     "toan_tu": "=",
+     "gia_tri": "01 Hộp",
+     "don_vi": null,
+     "quote": "50. Màng lọc khuẩn cho hộp hấp, 120x80mm, tích hợp chỉ thị hấp hơi nước, hộp 100 cái: 01 Hộp",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.9",
+   "quote": "51. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ: 01 Cái",
+   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: 51. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ: 01 Cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "phan_lo": "PP2600443856",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "nhom_yc": "cau_hinh",
+     "tham_so": "51. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ",
+     "toan_tu": "=",
+     "gia_tri": "01 Cái",
+     "don_vi": null,
+     "quote": "51. Nhãn nhận diện hộp hấp, kích thước 56x29mm, màu đỏ: 01 Cái",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.7",
+   "quote": "2.1. Yêu cầu về kỹ thuật Yêu cầu thông số kỹ thuật quy định trong mục này là tối thiểu, chỉ nhằm mục đích mô tả và không nhằm mục đích hạn chế nhà thầu. Bất kỳ thương hiêu, ký m ̣ ",
+   "noi_dung": "Thông số là tối thiểu, không nhằm hạn chế; nhãn hiệu nêu ra được hiểu kèm 'hoặc tương đương'",
+   "nhom": "yeu_cau_chung",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:1.8",
+   "quote": "Đối với các hệ thống thiết bị được cấu thành bởi nhiều hạng mục thành phần/ bộ phận, xuất xứ của hệ thống được xác định căn cứ theo giấy phép nhập khẩu (GPNK) hoặc giấy phép lưu hà",
+   "noi_dung": "Xuất xứ hệ thống xác định theo GPNK/giấy phép lưu hành",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:13.6",
+   "quote": "Tên nhà thầu: ……. Email: …… Số điện thoại người phụ trách thầu: ……",
+   "noi_dung": "Lập Bảng danh mục hàng hóa dự thầu (model, hãng, xuất xứ, phân loại, số lưu hành, tiêu chuẩn chất lượng)",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:15.1",
+   "quote": "BẢNG CHÀO ĐÁP ỨNG THÔNG SỐ KỸ THUẬT",
+   "noi_dung": "Lập Bảng chào đáp ứng thông số kỹ thuật có cột tài liệu tham chiếu",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:15.13",
+   "quote": "Bảng chào đáp ứng kỹ thuật phải thống nhất với thông tin trên Webform và thống nhất với thông tin tại các tài liệu chứng minh tính hợp lệ của hàng hóa)",
+   "noi_dung": "Bảng chào kỹ thuật phải thống nhất với webform và tài liệu chứng minh hợp lệ",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:16.1",
+   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu",
+   "noi_dung": "Tài liệu tham chiếu ghi rõ tên tài liệu, số trang, trích dẫn cụ thể",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:17.5",
+   "quote": "b. Catalogue hoặc tài liệu có xác nhận thông số kỹ thuật hàng hóa chào thầu do một trong các đơn vị sau phát hành: Nhà sản xuất hoặc Nhà phân phối được ủy quyền hoặc Đại diện hợp p",
+   "noi_dung": "Catalogue/tài liệu xác nhận thông số do nhà sản xuất, nhà phân phối ủy quyền hoặc đại diện hợp pháp phát hành",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "tai_lieu_yeu_cau": [
+    "Catalogue"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:17.10",
+   "quote": "Nhà thầu phải dùng công cụ đánh dấu (highlight) vào các nội dung cụ thể chứng minh hàng hóa đáp ứng kỹ thuật tại catalogue hoặc tài liệu kỹ thuật",
+   "noi_dung": "Đánh dấu (highlight) nội dung chứng minh đáp ứng trên catalogue",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:17.13",
+   "quote": "Số lưu hành/giấy tờ hợp pháp còn hiệu lực theo quy định hiện hành theo quy định tại Nghị định số 98/2021/NĐ-CP, Nghị định số 07/2023/NĐ-CP và các quy định hiện hành về quản lý tran",
+   "noi_dung": "TBYT máy chính: số lưu hành/giấy tờ hợp pháp còn hiệu lực (NĐ 98/2021, 07/2023)",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "tai_lieu_yeu_cau": [
+    "Số lưu hành"
+   ],
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:18.5",
+   "quote": "Cung cấp tài liệu về tiêu chuẩn chất lượng theo yêu cầu cụ thể (nếu có) đối với từng thiết bị tại Mục 2.2 Chương V",
+   "noi_dung": "Hàng không phải TBYT: tài liệu tiêu chuẩn chất lượng theo Mục 2.2",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.75,
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:18.11",
+   "quote": "3.3. Bản cam kết của nhà thầu Nhà thầu phải cung cấp bản cam kết có ký, đóng dấu hợp lệ thể hiện đầy đủ các nội dung cam kết như sau:",
+   "noi_dung": "Nộp bản cam kết có ký, đóng dấu theo mẫu Mục 3.3",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.5",
+   "quote": "1. Các thiết bị hàng hóa phải bảo đảm mới 100%",
+   "noi_dung": "Cam kết hàng mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.6",
+   "quote": "2. Hàng hóa được cung cấp hoàn toàn thích ứng về địa lý, môi trường, không có ảnh hưởng tác động nhiều đến môi trường",
+   "noi_dung": "Cam kết hàng thích ứng địa lý, môi trường",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.7",
+   "quote": "3. Thiết bị y tế thuộc đối tượng phải kê khai giá thực hiện kê khai giá, niêm yết giá theo quy định của pháp luật về giá và các quy định hiện hành có liên quan",
+   "noi_dung": "Cam kết kê khai, niêm yết giá TBYT",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.8",
+   "quote": "4. Hàng hóa là thiết bị y tế khi lưu hành trên thị trường phải đáp ứng đủ điều kiện về lưu hành theo quy định tại Nghị định số 98/2021/NĐ-CP, Nghị định số 07/2023/NĐ-CP và các quy ",
+   "noi_dung": "Cam kết TBYT đủ điều kiện lưu hành",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.9",
+   "quote": "5. Hàng hóa có nhãn hoặc có kèm theo nhãn phụ với đầy đủ các thông tin theo quy định tại Nghị định số 43/2017/NĐ-CP và Nghị định 111/2021/NĐ-CP và các quy định pháp luật liên quan ",
+   "noi_dung": "Cam kết nhãn, nhãn phụ theo NĐ 43/2017, 111/2021",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.10",
+   "quote": "6. Cam kết đáp ứng thời gian bảo hành, bảo trì, cung cấp phụ tùng và linh kiện thay thế theo quy định cụ thể đối với từng thiết bị tại Mục 2 Chương V",
+   "noi_dung": "Cam kết thời gian bảo hành, bảo trì, phụ tùng theo từng thiết bị",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.11",
+   "quote": "7. Trong thời gian bảo hành, nhà thầu phải có dịch vụ hỗ trợ kỹ thuật: 24/24; 7 ngày/tuần",
+   "noi_dung": "Cam kết hỗ trợ kỹ thuật 24/24, 7 ngày/tuần trong bảo hành",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.13",
+   "quote": "9. Các thông tin (nếu có) về model, hãng sản xuất/cơ sở sản xuất, xuất xứ, hãng/nước chủ sở hữu theo kê khai của nhà thầu tại E-HSDT và các văn bản làm rõ E-HSDT phải phù hợp với t",
+   "noi_dung": "Cam kết thông tin model, hãng, xuất xứ khớp tài liệu khi giao hàng",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:20.3",
+   "quote": "11.Tổ chức đào tạo trực tiếp cho cán bộ y tế vận hành và thực hiện bảo dưỡng cơ bản; thời gian đào tạo được thực hiện đầy đủ để bảo đảm cán bộ được đào tạo nắm vững và thực hiện đú",
+   "noi_dung": "Cam kết đào tạo vận hành, bảo dưỡng cơ bản",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:20.4",
+   "quote": "12.Cung cấp tài liệu hướng dẫn sử dụng bằng tiếng Việt hoặc song ngữ",
+   "noi_dung": "Cam kết HDSD tiếng Việt hoặc song ngữ",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.85,
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:19.15",
+   "quote": "(i) Bản gốc hoặc bản sao công chứng Giấy chứng nhận kết quả kiểm định đối với các thiết bị thuộc diện phải kiểm định theo quy định. Chi phí kiểm định do nhà thầu chi trả",
+   "noi_dung": "Giao hàng: giấy chứng nhận kiểm định (nếu thuộc diện), chi phí nhà thầu chịu",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "CV:19.16",
+   "quote": "(ii) Đối với hàng hóa nhập khẩu: Bản gốc hoặc bản sao công chứng Giấy chứng nhận xuất xứ (CO), Giấy chứng nhận chất lượng (CQ) hoặc giấy tờ khác tương đương; Bản sao tờ khai hải qu",
+   "noi_dung": "Giao hàng: CO, CQ, tờ khai hải quan (hàng nhập khẩu)",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "tai_lieu_yeu_cau": [
+    "CO",
+    "CQ",
+    "Tờ khai hải quan"
+   ],
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "CV:20.2",
+   "quote": "(iv) Trong trường hợp Chủ đầu tư có yêu cầu: Chứng thư giám định về số lượng, chất lượng, tính mới, đồng bộ, chủng loại, ký mã hiệu, nguồn gốc, xuất xứ, năm sản xuất, tính năng kỹ ",
+   "noi_dung": "Chứng thư giám định khi chủ đầu tư yêu cầu",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:20.6",
+   "quote": "Các file dữ liệu của hàng hóa đính kèm E-HSDT phải được phân chia riêng biệt theo hướng dẫn như sau:",
+   "noi_dung": "Trình bày file E-HSDT theo folder (hợp lệ, năng lực, kỹ thuật)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:21.17",
+   "quote": "Lưu ý: đề nghị nhà thầu tách riêng từng file tài liệu kỹ thuật (catalogue, datasheet…), không gộp chung tất cả tài liệu kỹ thuật vào 1 file. Yêu cầu đặt tên file đúng theo tên tài ",
+   "noi_dung": "Tách riêng từng file tài liệu kỹ thuật, đặt tên đúng",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:21.21",
+   "quote": "5. Kiểm tra và thử nghiệm Chủ đầu tư có quyền yêu cầu kiểm tra, thử nghiệm hàng hóa được cung cấp để đảm bảo hàng hóa đó có đặc tính kỹ thuật phù hợp với yêu cầu của hợp đồng. Thời",
+   "noi_dung": "Chủ đầu tư có quyền kiểm tra, thử nghiệm hàng hóa",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:22.2",
+   "quote": "Trường hợp hàng hóa không phù hợp với đặc tính kỹ thuật theo hợp đồng thì Chủ đầu tư có quyền từ chối và Nhà thầu phải có trách nhiệm thay thế hoặc tiến hành những điều chỉnh cần t",
+   "noi_dung": "Hàng không phù hợp: chủ đầu tư từ chối, nhà thầu thay thế",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "F1:27.4",
+  "CV:1.1",
+  "CV:1.2",
+  "CV:1.3",
+  "CV:1.4",
+  "CV:1.5",
+  "CV:1.6",
+  "CV:1.9",
+  "CV:1.10",
+  "CV:1.11",
+  "CV:1.12",
+  "CV:1.13",
+  "CV:1.15",
+  "CV:1.22",
+  "CV:2.6",
+  "CV:4.10",
+  "CV:4.19",
+  "CV:4.20",
+  "CV:4.21",
+  "CV:4.22",
+  "CV:4.30",
+  "CV:4.43",
+  "CV:6.25",
+  "CV:7.1",
+  "CV:7.2",
+  "CV:7.3",
+  "CV:7.4",
+  "CV:7.12",
+  "CV:8.21",
+  "CV:9.1",
+  "CV:9.2",
+  "CV:9.3",
+  "CV:9.4",
+  "CV:9.12",
+  "CV:10.10",
+  "CV:10.17",
+  "CV:10.18",
+  "CV:10.19",
+  "CV:10.20",
+  "CV:10.28",
+  "CV:11.15",
+  "CV:11.20",
+  "CV:11.22",
+  "CV:11.24",
+  "CV:12.10",
+  "CV:13.1",
+  "CV:13.2",
+  "CV:13.3",
+  "CV:13.5",
+  "CV:13.7",
+  "CV:13.8",
+  "CV:13.9",
+  "CV:13.12",
+  "CV:13.15",
+  "CV:13.17",
+  "CV:13.19",
+  "CV:13.20",
+  "CV:14.2",
+  "CV:15.2",
+  "CV:15.3",
+  "CV:15.4",
+  "CV:15.5",
+  "CV:15.6",
+  "CV:15.7",
+  "CV:15.8",
+  "CV:15.9",
+  "CV:15.10",
+  "CV:15.11",
+  "CV:15.12",
+  "CV:15.14",
+  "CV:15.15",
+  "CV:15.16",
+  "CV:15.23",
+  "CV:16.2",
+  "CV:16.7",
+  "CV:16.9",
+  "CV:16.10",
+  "CV:16.11",
+  "CV:16.12",
+  "CV:16.13",
+  "CV:17.1",
+  "CV:17.3",
+  "CV:17.4",
+  "CV:17.11",
+  "CV:17.16",
+  "CV:18.4",
+  "CV:18.6",
+  "CV:18.7",
+  "CV:18.8",
+  "CV:18.9",
+  "CV:19.1",
+  "CV:19.2",
+  "CV:19.3",
+  "CV:19.4",
+  "CV:19.14",
+  "CV:20.1",
+  "CV:20.5",
+  "CV:20.7",
+  "CV:20.10",
+  "CV:20.11",
+  "CV:20.16",
+  "CV:21.1",
+  "CV:21.2",
+  "CV:21.3",
+  "CV:21.7",
+  "CV:21.8",
+  "CV:21.18",
+  "CV:21.19",
+  "CV:21.20"
+ ]
+}
