@@ -1,0 +1,694 @@
+{
+ "ma_tbmt": "IB2600602040",
+ "lo": "01_e_bdl__1",
+ "phien_ban_prompt": "trich-yeu-cau/v4",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "WF:33.1",
+  "WF:33.2",
+  "WF:33.3",
+  "WF:33.4",
+  "WF:33.5",
+  "WF:33.6",
+  "WF:33.7",
+  "WF:33.8",
+  "WF:33.9",
+  "WF:33.10",
+  "WF:33.11",
+  "WF:33.12",
+  "WF:33.13",
+  "WF:34.1",
+  "WF:34.2",
+  "WF:34.3",
+  "WF:34.4",
+  "WF:34.5",
+  "WF:34.6",
+  "WF:34.7",
+  "WF:34.8",
+  "WF:34.9",
+  "WF:34.10",
+  "WF:34.11",
+  "WF:34.12",
+  "WF:34.13",
+  "WF:34.14",
+  "WF:34.15",
+  "WF:34.16",
+  "WF:35.1",
+  "WF:35.2",
+  "WF:35.3",
+  "WF:35.4",
+  "WF:35.5",
+  "WF:35.6",
+  "WF:35.7",
+  "WF:35.8",
+  "WF:35.9",
+  "WF:35.10",
+  "WF:35.11",
+  "WF:35.12",
+  "WF:35.13",
+  "WF:35.14",
+  "WF:36.1",
+  "WF:36.2",
+  "WF:36.3",
+  "WF:36.4",
+  "WF:36.5",
+  "WF:36.6",
+  "WF:36.7",
+  "WF:36.8",
+  "WF:36.9",
+  "WF:36.10",
+  "WF:36.11",
+  "WF:36.12",
+  "WF:36.13",
+  "WF:36.14",
+  "WF:36.15",
+  "WF:36.16",
+  "WF:36.17",
+  "WF:36.18",
+  "WF:37.1",
+  "WF:37.2",
+  "WF:37.3",
+  "WF:37.4",
+  "WF:37.5",
+  "WF:37.6",
+  "WF:37.7",
+  "WF:37.8",
+  "WF:37.9",
+  "WF:37.10",
+  "WF:37.11",
+  "WF:37.12",
+  "WF:37.13",
+  "WF:38.1",
+  "WF:38.2",
+  "WF:38.3",
+  "WF:38.4",
+  "WF:38.5",
+  "WF:38.6",
+  "WF:38.7",
+  "WF:38.8",
+  "WF:39.1",
+  "WF:39.2",
+  "WF:39.3",
+  "WF:39.4",
+  "WF:39.5",
+  "WF:39.6",
+  "WF:39.7",
+  "WF:40.1",
+  "WF:40.2",
+  "WF:40.3",
+  "WF:40.4",
+  "WF:40.5",
+  "WF:40.6",
+  "WF:40.7",
+  "WF:40.8",
+  "WF:40.9",
+  "WF:40.10",
+  "WF:41.1",
+  "WF:41.2",
+  "WF:41.3",
+  "WF:41.4",
+  "WF:41.5",
+  "WF:41.6",
+  "WF:41.7",
+  "WF:41.8",
+  "WF:41.9",
+  "WF:41.10",
+  "WF:41.11",
+  "WF:41.12",
+  "WF:41.13",
+  "WF:41.14",
+  "WF:41.15",
+  "WF:41.16",
+  "WF:41.17",
+  "WF:42.1",
+  "WF:42.2",
+  "WF:42.3",
+  "WF:42.4",
+  "WF:42.5",
+  "WF:42.6",
+  "WF:42.7",
+  "WF:42.8"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "WF:33.9",
+   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp trên 30% với:",
+   "noi_dung": "Nhà thầu không có cổ phần/vốn góp trên 30% với chủ đầu tư Bệnh viện đa khoa Thanh Liêm",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:34.1",
+   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp với các nhà thầu tư vấn",
+   "noi_dung": "Nhà thầu không có cổ phần/vốn góp với các nhà thầu tư vấn (Thiên Lộc, Hiếu Dũng)",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:34.1",
+   "quote": "không cùng có cổ phần hoặc vốn góp trên 20% của một tổ chức, cá nhân khác với từng bên",
+   "noi_dung": "Nhà thầu không cùng có cổ phần/vốn góp trên 20% của một tổ chức, cá nhân khác với từng bên tư vấn",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:34.13",
+   "quote": "Nhà thầu tham dự thầu không cùng thuộc một cơ quan hoặc tổ chức trực tiếp quản lý với nhà thầu tư vấn",
+   "noi_dung": "Nhà thầu không cùng thuộc cơ quan/tổ chức trực tiếp quản lý với nhà thầu tư vấn (chỉ đánh giá với đơn vị sự nghiệp)",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:35.10",
+   "quote": "Chi phí nộp E-HSDT: 330.000 VND",
+   "noi_dung": "Nộp chi phí nộp E-HSDT 330.000 VND",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "webform",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:35.13",
+   "quote": "Thư mục chứa file scan thư Bảo lãnh dự thầu Mẫu số 04A hoặc 04B",
+   "noi_dung": "Nộp file scan thư bảo lãnh dự thầu theo Mẫu số 04A hoặc 04B",
+   "nhom": "bao_dam_du_thau",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Thư bảo lãnh dự thầu Mẫu 04A/04B"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:35.13",
+   "quote": "tài liệu chứng minh tư cách hợp lệ (thẩm quyền) của người ký thư bảo lãnh dự thầu",
+   "noi_dung": "Nộp tài liệu chứng minh thẩm quyền người ký thư bảo lãnh (văn bản ủy quyền của đại diện theo pháp luật ngân hàng/tổ chức tài chính)",
+   "nhom": "bao_dam_du_thau",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Văn bản ủy quyền ký bảo lãnh của ngân hàng"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:35.14",
+   "quote": "Tài liệu giới thiệu về nhà thầu bao gồm tối thiểu các thông tin",
+   "noi_dung": "Nộp tài liệu giới thiệu nhà thầu: ĐKKD, MST, số năm hoạt động, nhân sự, địa chỉ trụ sở/chi nhánh",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Hồ sơ giới thiệu năng lực công ty"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:36.1",
+   "quote": "Các tài liệu chứng minh tư cách hợp lệ của người được ủy quyền đại diện nhà thầu tham gia đấu thầu",
+   "noi_dung": "Nộp tài liệu chứng minh tư cách người được ủy quyền đại diện nhà thầu (nếu ủy quyền)",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Giấy ủy quyền"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:36.2",
+   "quote": "Hồ sơ chứng nhận đủ điều kiện sản xuất hoặc mua bán thiết bị y tế",
+   "noi_dung": "Nộp hồ sơ đủ điều kiện sản xuất/mua bán TBYT theo Điều 41 NĐ 98/2021, NĐ 07/2023",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Công bố đủ điều kiện mua bán TBYT"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.3",
+   "quote": "File scan Báo cáo tài chính 03 năm, từ năm 2023 đến năm 2025",
+   "noi_dung": "Nộp file scan báo cáo tài chính 03 năm 2023–2025",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "BCTC 2023, 2024, 2025"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.3",
+   "quote": "kèm theo một trong các tài liệu",
+   "noi_dung": "BCTC kèm một trong: báo cáo kiểm toán; biên bản kiểm tra quyết toán thuế 2025; tờ khai tự quyết toán thuế có xác nhận 2025; văn bản xác nhận nghĩa vụ thuế 2025",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Báo cáo kiểm toán",
+    "Biên bản kiểm tra quyết toán thuế 2025",
+    "Tờ khai quyết toán thuế có xác nhận 2025",
+    "Xác nhận nộp thuế 2025"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:36.8",
+   "quote": "Thư mục chứa file scan bản gốc hoặc bản công chứng Hợp đồng tương tự",
+   "noi_dung": "Nộp file scan bản gốc/công chứng hợp đồng tương tự thực hiện 2023 đến thời điểm đóng thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Hợp đồng tương tự"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.9",
+   "quote": "Hợp đồng và biên bản thanh lý hợp đồng có phụ lục hàng hóa kèm theo hoặc biên bản nghiệm thu hoặc hóa đơn bán hàng",
+   "noi_dung": "Hợp đồng tương tự kèm biên bản thanh lý có phụ lục hàng hóa, hoặc biên bản nghiệm thu, hoặc hóa đơn",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Biên bản thanh lý",
+    "Biên bản nghiệm thu",
+    "Hóa đơn"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:36.10",
+   "quote": "Bản cam kết sẵn sàng cung cấp bản gốc các tài liệu để đối chiếu",
+   "noi_dung": "Nộp bản cam kết sẵn sàng cung cấp bản gốc tài liệu để đối chiếu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:36.12",
+   "quote": "Ký mã hiệu/Nhãn mác sản phẩm, Tên nhà sản xuất, Xuất xứ",
+   "noi_dung": "Nêu rõ ký mã hiệu, nhãn mác, nhà sản xuất, xuất xứ của hàng hóa, kể cả thành phần trong cấu hình",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.12",
+   "quote": "cam kết cung cấp hàng hóa mới 100% và nguồn gốc hàng hóa hợp pháp",
+   "noi_dung": "Cam kết hàng hóa mới 100% và nguồn gốc hợp pháp",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.13",
+   "quote": "Bản phân loại thiết bị y tế theo quy định của Nghị định 98/2021/NĐ-CP.",
+   "noi_dung": "Nộp bản phân loại TBYT theo NĐ 98/2021",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Bản phân loại TBYT"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.14",
+   "quote": "chứng nhận chất lượng ISO 13485 hoặc tương đương của nhà sản xuất",
+   "noi_dung": "Nộp chứng nhận ISO 13485 hoặc tương đương của nhà sản xuất",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "ISO 13485"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.14",
+   "quote": "số công bố tiêu chuẩn áp dụng hoặc phiếu tiếp nhận hồ sơ",
+   "noi_dung": "Nộp số công bố tiêu chuẩn áp dụng hoặc phiếu tiếp nhận hồ sơ",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Công bố tiêu chuẩn áp dụng / phiếu tiếp nhận"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:36.14",
+   "quote": "số lưu hành trang thiết bị y tế",
+   "noi_dung": "Nộp số lưu hành TBYT",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Số lưu hành TBYT"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.15",
+   "quote": "Các tài liệu về đặc tính, thông số kỹ thuật của hàng hóa: Catalogue, tờ hướng dẫn sử dụng, quy trình vận hành, bảo dưỡng, sửa chữa...",
+   "noi_dung": "Nộp catalogue, hướng dẫn sử dụng, quy trình vận hành, bảo dưỡng, sửa chữa",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Catalogue",
+    "HDSD",
+    "Quy trình vận hành, bảo dưỡng"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:36.16",
+   "quote": "Các tài liệu của hàng hóa nhập khẩu có bản dịch ra tiếng Việt kèm theo bản Catalogue",
+   "noi_dung": "Tài liệu hàng nhập khẩu có bản dịch tiếng Việt kèm bản gốc tiếng nước ngoài do hãng phát hành",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "tai_lieu_yeu_cau": [
+    "Bản dịch tiếng Việt catalogue/HDSD"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:36.17",
+   "quote": "Đề nghị nhà thầu highlight (đánh dấu) đáp ứng kỹ thuật theo yêu cầu của E-HSMT trong tài liệu catalogue.",
+   "noi_dung": "Đánh dấu (highlight) phần đáp ứng kỹ thuật trong catalogue",
+   "nhom": "ho_so_nop",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:36.18",
+   "quote": "Tài liệu đính kèm chứng minh hàng hóa được hưởng ưu đãi (nếu có).",
+   "noi_dung": "Nộp tài liệu chứng minh hàng hóa được hưởng ưu đãi (nếu có)",
+   "nhom": "ho_so_nop",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:37.1",
+   "quote": "Các tài liệu khác yêu cầu tại Chương V - Yêu cầu về kỹ thuật.",
+   "noi_dung": "Nộp các tài liệu khác yêu cầu tại Chương V",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:37.4",
+   "quote": "Nhà thầu không được phép nộp đề xuất phương án kỹ thuật thay thế.",
+   "noi_dung": "Không được nộp phương án kỹ thuật thay thế",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:37.6",
+   "quote": "Chào giá: Theo Mẫu số 12.1 (12.1A hoặc 12.1B hoặc 12.1C) Chương IV.",
+   "noi_dung": "Chào giá theo Mẫu số 12.1 (12.1A/B/C) Chương IV",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:37.8",
+   "quote": "Thời hạn sử dụng dự kiến của hàng hóa (để yêu cầu vật tư, phụ tùng thay thế) : tối thiểu 08 năm",
+   "noi_dung": "Thời hạn sử dụng dự kiến của hàng hóa (để yêu cầu vật tư, phụ tùng thay thế) tối thiểu 08 năm",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn sử dụng dự kiến (cung cấp vật tư, phụ tùng thay thế)",
+     "toan_tu": ">=",
+     "gia_tri": "08",
+     "don_vi": "năm",
+     "quote": "Thời hạn sử dụng dự kiến của hàng hóa (để yêu cầu vật tư, phụ tùng thay thế) : tối thiểu 08 năm",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:37.10",
+   "quote": "Có yêu cầu giấy phép bán hàng",
+   "noi_dung": "Có yêu cầu giấy phép bán hàng/ủy quyền của nhà sản xuất hoặc đại lý (hoặc tài liệu tương đương)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "tai_lieu_yeu_cau": [
+    "Giấy phép bán hàng/ủy quyền bán hàng"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:38.2",
+   "quote": "Trường hợp nhà thầu trúng thầu, nhà thầu phải xuất trình được tài liệu nêu trên trước khi ký hợp đồng",
+   "noi_dung": "Nhà thầu không tự sản xuất phải xuất trình giấy phép bán hàng trước khi ký hợp đồng; không đính kèm trong E-HSDT không bị loại",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "trước ký hợp đồng",
+   "tai_lieu_yeu_cau": [
+    "Giấy phép bán hàng"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:38.5",
+   "quote": "Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày, kể từ ngày có thời điểm đóng thầu.",
+   "noi_dung": "Hiệu lực E-HSDT ≥ 90 ngày kể từ thời điểm đóng thầu",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn hiệu lực E-HSDT",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 90",
+     "don_vi": "ngày",
+     "quote": "Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:38.7",
+   "quote": "Giá trị bảo đảm dự thầu: 131.000.000 VND",
+   "noi_dung": "Giá trị bảo đảm dự thầu 131.000.000 VND",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu",
+     "toan_tu": ">=",
+     "gia_tri": "131.000.000",
+     "don_vi": "VND",
+     "quote": "Giá trị bảo đảm dự thầu: 131.000.000 VND",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:38.7",
+   "quote": "phải thực hiện biện pháp bảo đảm dự thầu với giá trị gấp 03 lần giá trị yêu cầu nêu trên",
+   "noi_dung": "Nhà thầu có hành vi theo khoản 1 Điều 20 NĐ 214/2025 phải bảo đảm dự thầu gấp 03 lần trong 02 năm",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:38.8",
+   "quote": "- Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.",
+   "noi_dung": "Hiệu lực bảo đảm dự thầu ≥ 120 ngày",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian hiệu lực bảo đảm dự thầu",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 120",
+     "don_vi": "ngày",
+     "quote": "- Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:39.5",
+   "quote": "Hàng hóa không thuộc đối tượng được hưởng ưu đãi phải cộng thêm một khoản tiền bằng 7,5% giá dự thầu",
+   "noi_dung": "Cách tính ưu đãi hàng xuất xứ VN chi phí SX trong nước dưới 50%: cộng 7,5% (10% nếu cơ sở có ≥50% lao động thuộc đối tượng)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:39.6",
+   "quote": "hàng hóa không thuộc đối tượng được hưởng ưu đãi phải cộng thêm một khoản tiền bằng 10% giá dự thầu",
+   "noi_dung": "Cách tính ưu đãi hàng xuất xứ VN chi phí SX trong nước từ 50%: cộng 10%/2,5% (12% nếu cơ sở có ≥50% lao động thuộc đối tượng)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:39.7",
+   "quote": "Ưu đãi đối với hàng hóa là sản phẩm đổi mới sáng tạo có xuất xứ Việt Nam",
+   "noi_dung": "Cách tính ưu đãi sản phẩm đổi mới sáng tạo xuất xứ VN: cộng 15%/7,5%/5%",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:40.2",
+   "quote": "Sản phẩm đổi mới sáng tạo được hưởng ưu đãi theo quy định tại điểm c khoản này khi đáp ứng một trong các điều kiện sau:",
+   "noi_dung": "Điều kiện để sản phẩm đổi mới sáng tạo được hưởng ưu đãi (một trong các điều kiện liệt kê; thời hạn 06 năm)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "WF:41.5",
+   "quote": "- Đánh giá về năng lực và kinh nghiệm: Đạt/Không đạt.",
+   "noi_dung": "Đánh giá năng lực và kinh nghiệm theo Đạt/Không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:41.6",
+   "quote": "- Đánh giá về kỹ thuật: Đạt/Không đạt.",
+   "noi_dung": "Đánh giá kỹ thuật theo Đạt/Không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:41.7",
+   "quote": "- Đánh giá về tài chính: Phương pháp giá thấp nhất.",
+   "noi_dung": "Đánh giá tài chính theo phương pháp giá thấp nhất",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:41.8",
+   "quote": "giá dự thầu bao gồm toàn bộ thuế, phí, lệ phí (nếu có)",
+   "noi_dung": "Giá dự thầu bao gồm toàn bộ thuế, phí, lệ phí",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "WF:41.13",
+   "quote": "Tỷ lệ tăng khối lượng tối đa là: 0%.",
+   "noi_dung": "Tỷ lệ tăng khối lượng tối đa 0% (giảm tối đa 0%)",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:36.3",
+   "loai_co": "ho_so_ngoai_webform",
+   "quote": "File scan Báo cáo tài chính 03 năm, từ năm 2023 đến năm 2025",
+   "giai_thich": "E-BDL đòi scan BCTC 3 năm kèm tài liệu thuế ngay trong E-HSDT, trong khi năng lực tài chính kê khai trên webform.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ việc nộp scan BCTC có bắt buộc hay chỉ đối chiếu khi được mời."
+  },
+  {
+   "block_id": "WF:36.8",
+   "loai_co": "ho_so_ngoai_webform",
+   "quote": "file scan bản gốc hoặc bản công chứng Hợp đồng tương tự",
+   "giai_thich": "Đòi scan bản gốc/công chứng hợp đồng tương tự kèm thanh lý/nghiệm thu/hóa đơn trong E-HSDT, ngoài kê khai webform.",
+   "de_xuat_lam_ro": "Hợp đồng tương tự kê khai webform rồi đối chiếu bản gốc khi được mời có được chấp nhận không?"
+  },
+  {
+   "block_id": "WF:37.10",
+   "loai_co": "giay_phep_ban_hang",
+   "quote": "Có yêu cầu giấy phép bán hàng",
+   "giai_thich": "Có yêu cầu giấy phép bán hàng; E-BDL ghi không đính kèm không bị loại, xuất trình trước ký hợp đồng."
+  },
+  {
+   "block_id": "WF:36.14",
+   "loai_co": "tuong_duong_thieu_noi_ham",
+   "quote": "chứng nhận chất lượng ISO 13485 hoặc tương đương",
+   "giai_thich": "Có 'hoặc tương đương' cho ISO 13485 nhưng không định nghĩa tiêu chuẩn tương đương."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:35.6",
+  "WF:39.2",
+  "WF:41.9",
+  "WF:41.11"
+ ]
+}
