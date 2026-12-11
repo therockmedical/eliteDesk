@@ -80,6 +80,14 @@ def find_webform_pdf(pkg_dir: Path) -> Path | None:
     return pdfs[0]
 
 
+def _ban_chuyen_doi(pkg_dir: Path, f: Path) -> Path | None:
+    """File .doc (chưa hỗ trợ) có bản .docx cùng tên trong `<gói>/chuyen_doi/` thì trả bản đó."""
+    if f.suffix.lower() != ".doc":
+        return None
+    p = pkg_dir / "chuyen_doi" / (f.stem + ".docx")
+    return p if p.is_file() else None
+
+
 def _assign_codes(files: list[tuple[Path, str]]) -> list[str]:
     used: dict[str, int] = {}
     codes = []
@@ -155,7 +163,13 @@ def parse_package(pkg_dir: Path, out_dir: Path | None = None, selected_lots: lis
     if not any(r == "chuong_5" for _, r in roles):  # không nhận ra Chương V: coi file khác là Chương V
         roles = [(f, "chuong_5" if r == "khac" and f.suffix.lower() in (".docx", ".pdf") else r) for f, r in roles]
     for (f, role), code in zip(roles, _assign_codes(roles)):
-        d = parse_document(f, code, role, rel=f.relative_to(root).as_posix())
+        thay = _ban_chuyen_doi(pkg_dir, f)
+        if thay:  # .doc chưa đọc được: người dùng đã lưu lại .docx vào <gói>/chuyen_doi/
+            d = parse_document(thay, code, role, rel=thay.relative_to(pkg_dir).as_posix())
+            d.ghi_chu = f"Bản chuyển đổi thủ công từ {f.name}. {d.ghi_chu}".strip()
+            pkg.warnings.append(f"{f.relative_to(root).as_posix()}: dùng {d.duong_dan} (chuyển đổi thủ công từ {f.name})")
+        else:
+            d = parse_document(f, code, role, rel=f.relative_to(root).as_posix())
         pkg.documents.append(d)
         if d.trang_thai != models.OK:
             pkg.warnings.append(f"{d.duong_dan}: {models.TRANG_THAI_MO_TA[d.trang_thai]}. {d.ghi_chu}")

@@ -278,6 +278,28 @@ def test_parse_package(tmp_path):
     assert [b.block_id for d in pkg2.documents for b in d.blocks] == ids
 
 
+def test_doc_dung_ban_docx_chuyen_doi_thu_cong(tmp_path):
+    pkg_dir = tmp_path / "IB2600602040"
+    pkg_dir.mkdir()
+    make_text_pdf(pkg_dir / "Ho so moi thau.pdf", [["Cover page with some text content"]] * 2)
+    cv = make_chuong_v_docx(tmp_path / "cv.docx").read_bytes()
+    make_zip(pkg_dir / "File_IB2600602040.zip", {"Mục 3 - Chương 3.doc": b"\xd0\xcf\x11\xe0 doc cu"})
+    out = tmp_path / "out"
+
+    # chưa có bản chuyển đổi: vẫn báo chưa hỗ trợ
+    m3 = {d.ma: d for d in parse_package(pkg_dir, out).documents}["M3"]
+    assert m3.trang_thai == KHONG_HO_TRO
+
+    (pkg_dir / "chuyen_doi").mkdir()
+    (pkg_dir / "chuyen_doi" / "Mục 3 - Chương 3.docx").write_bytes(cv)
+    pkg = parse_package(pkg_dir, out)
+    m3 = {d.ma: d for d in pkg.documents}["M3"]
+    assert m3.trang_thai == OK and m3.dinh_dang == "docx" and m3.blocks
+    assert "chuyển đổi thủ công từ Mục 3 - Chương 3.doc" in m3.ghi_chu
+    assert any("chuyển đổi thủ công" in w for w in pkg.warnings)
+    assert pkg.chunks["03_pham_vi_va_tieu_chuan"]
+
+
 # ---------------------------------------------------------------- hồi quy từ lần chạy thử 4 HSMT thật (01/12/2026)
 
 
