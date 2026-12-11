@@ -1,0 +1,6169 @@
+{
+ "ma_tbmt": "IB2600602040",
+ "lo": "05_chuong_v_tskt__2",
+ "phien_ban_prompt": "trich-yeu-cau/v4",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "CV:758",
+  "CV:759",
+  "CV:760",
+  "CV:761",
+  "CV:762",
+  "CV:763",
+  "CV:764",
+  "CV:765",
+  "CV:766",
+  "CV:767",
+  "CV:768",
+  "CV:769",
+  "CV:770",
+  "CV:771",
+  "CV:772",
+  "CV:773",
+  "CV:774",
+  "CV:775",
+  "CV:776",
+  "CV:777",
+  "CV:778",
+  "CV:779",
+  "CV:780",
+  "CV:781",
+  "CV:782",
+  "CV:783",
+  "CV:784",
+  "CV:785",
+  "CV:786",
+  "CV:787",
+  "CV:788",
+  "CV:789",
+  "CV:790",
+  "CV:791",
+  "CV:792",
+  "CV:793",
+  "CV:794",
+  "CV:795",
+  "CV:796",
+  "CV:797",
+  "CV:798",
+  "CV:799",
+  "CV:800",
+  "CV:801",
+  "CV:802",
+  "CV:803",
+  "CV:804",
+  "CV:805",
+  "CV:806",
+  "CV:807",
+  "CV:808",
+  "CV:809",
+  "CV:810",
+  "CV:811",
+  "CV:812",
+  "CV:813",
+  "CV:814",
+  "CV:815",
+  "CV:816",
+  "CV:817",
+  "CV:818",
+  "CV:819",
+  "CV:820",
+  "CV:821",
+  "CV:822",
+  "CV:823",
+  "CV:824",
+  "CV:825",
+  "CV:826",
+  "CV:827",
+  "CV:828",
+  "CV:829",
+  "CV:830",
+  "CV:831",
+  "CV:832",
+  "CV:833",
+  "CV:834",
+  "CV:835",
+  "CV:836",
+  "CV:837",
+  "CV:838",
+  "CV:839",
+  "CV:840",
+  "CV:841",
+  "CV:842",
+  "CV:843",
+  "CV:844",
+  "CV:845",
+  "CV:846",
+  "CV:847",
+  "CV:848",
+  "CV:849",
+  "CV:850",
+  "CV:851",
+  "CV:852",
+  "CV:853",
+  "CV:854",
+  "CV:855",
+  "CV:856",
+  "CV:857",
+  "CV:858",
+  "CV:859",
+  "CV:860",
+  "CV:861",
+  "CV:862",
+  "CV:863",
+  "CV:864",
+  "CV:865",
+  "CV:866",
+  "CV:867",
+  "CV:868",
+  "CV:869",
+  "CV:870",
+  "CV:871",
+  "CV:872",
+  "CV:873",
+  "CV:874",
+  "CV:875",
+  "CV:876",
+  "CV:877",
+  "CV:878",
+  "CV:879",
+  "CV:880",
+  "CV:881",
+  "CV:882",
+  "CV:883",
+  "CV:884",
+  "CV:885",
+  "CV:886",
+  "CV:887",
+  "CV:888",
+  "CV:889",
+  "CV:890",
+  "CV:891",
+  "CV:892",
+  "CV:893",
+  "CV:894",
+  "CV:895",
+  "CV:896",
+  "CV:897",
+  "CV:898",
+  "CV:899",
+  "CV:900",
+  "CV:901",
+  "CV:902",
+  "CV:903",
+  "CV:904",
+  "CV:905",
+  "CV:906",
+  "CV:907",
+  "CV:908",
+  "CV:909",
+  "CV:910",
+  "CV:911",
+  "CV:912",
+  "CV:913",
+  "CV:914",
+  "CV:915",
+  "CV:916",
+  "CV:917",
+  "CV:918",
+  "CV:919",
+  "CV:920",
+  "CV:921",
+  "CV:922",
+  "CV:923",
+  "CV:924",
+  "CV:925",
+  "CV:926",
+  "CV:927",
+  "CV:928",
+  "CV:929",
+  "CV:930",
+  "CV:931",
+  "CV:932",
+  "CV:933",
+  "CV:934",
+  "CV:935",
+  "CV:936",
+  "CV:937",
+  "CV:938",
+  "CV:939",
+  "CV:940",
+  "CV:941",
+  "CV:942",
+  "CV:943",
+  "CV:944",
+  "CV:945",
+  "CV:946",
+  "CV:947",
+  "CV:948",
+  "CV:949",
+  "CV:950",
+  "CV:951",
+  "CV:952",
+  "CV:953",
+  "CV:954",
+  "CV:955",
+  "CV:956",
+  "CV:957",
+  "CV:958",
+  "CV:959",
+  "CV:960",
+  "CV:961",
+  "CV:962",
+  "CV:963",
+  "CV:964",
+  "CV:965",
+  "CV:966",
+  "CV:967",
+  "CV:968",
+  "CV:969",
+  "CV:970",
+  "CV:971",
+  "CV:972",
+  "CV:973",
+  "CV:974",
+  "CV:975",
+  "CV:976",
+  "CV:977",
+  "CV:978",
+  "CV:979",
+  "CV:980",
+  "CV:981",
+  "CV:982",
+  "CV:983",
+  "CV:984",
+  "CV:985",
+  "CV:986",
+  "CV:987",
+  "CV:988",
+  "CV:989",
+  "CV:990",
+  "CV:991",
+  "CV:992",
+  "CV:993",
+  "CV:994",
+  "CV:995",
+  "CV:996",
+  "CV:997",
+  "CV:998",
+  "CV:999",
+  "CV:1000",
+  "CV:1001",
+  "CV:1002",
+  "CV:1003",
+  "CV:1004",
+  "CV:1005",
+  "CV:1006",
+  "CV:1007",
+  "CV:1008",
+  "CV:1009",
+  "CV:1010",
+  "CV:1011",
+  "CV:1012",
+  "CV:1013",
+  "CV:1014",
+  "CV:1015",
+  "CV:1016",
+  "CV:1017",
+  "CV:1018",
+  "CV:1019",
+  "CV:1020",
+  "CV:1021",
+  "CV:1022",
+  "CV:1023",
+  "CV:1024",
+  "CV:1025",
+  "CV:1026",
+  "CV:1027",
+  "CV:1028",
+  "CV:1029",
+  "CV:1030",
+  "CV:1031",
+  "CV:1032",
+  "CV:1033",
+  "CV:1034",
+  "CV:1035",
+  "CV:1036",
+  "CV:1037",
+  "CV:1038",
+  "CV:1039",
+  "CV:1040",
+  "CV:1041",
+  "CV:1042",
+  "CV:1043",
+  "CV:1044",
+  "CV:1045",
+  "CV:1046",
+  "CV:1047",
+  "CV:1048",
+  "CV:1049",
+  "CV:1050",
+  "CV:1051",
+  "CV:1052",
+  "CV:1053"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:760",
+   "quote": "- Cơ chế cài đặt hoạt động tự động theo lịch hoặc chủ động",
+   "noi_dung": "Cơ chế hoạt động bình CIP: có tự động theo lịch hoặc chủ động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cơ chế hoạt động bình CIP",
+     "toan_tu": "co",
+     "gia_tri": "tự động theo lịch hoặc chủ động",
+     "don_vi": null,
+     "quote": "- Cơ chế cài đặt hoạt động tự động theo lịch hoặc chủ động",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:761",
+   "quote": "- Thân bình inox SUS304/316L, dày ≥ 1mm/1 ly",
+   "noi_dung": "Chất liệu thân bình CIP: một trong inox SUS304/316L",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu thân bình CIP",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "inox SUS304/316L",
+     "don_vi": null,
+     "quote": "- Thân bình inox SUS304/316L, dày ≥ 1mm/1 ly",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:761",
+   "quote": "dày ≥ 1mm/1 ly",
+   "noi_dung": "Độ dày thân bình CIP: ≥ ≥ 1 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ dày thân bình CIP",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 1",
+     "don_vi": "mm",
+     "quote": "dày ≥ 1mm/1 ly",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:762",
+   "quote": "- Công suất gia nhiệt CS ≥12kw",
+   "noi_dung": "Công suất gia nhiệt bình CIP: ≥ ≥12 kw",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất gia nhiệt bình CIP",
+     "toan_tu": ">=",
+     "gia_tri": "≥12",
+     "don_vi": "kw",
+     "quote": "- Công suất gia nhiệt CS ≥12kw",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:763",
+   "quote": "- Van xả áp an toàn",
+   "noi_dung": "Van xả áp an toàn: có Van xả áp an toàn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van xả áp an toàn",
+     "toan_tu": "co",
+     "gia_tri": "Van xả áp an toàn",
+     "don_vi": null,
+     "quote": "- Van xả áp an toàn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:764",
+   "quote": "- Đồng hồ báo áp không dầu",
+   "noi_dung": "Đồng hồ báo áp không dầu: có Đồng hồ báo áp không dầu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đồng hồ báo áp không dầu",
+     "toan_tu": "co",
+     "gia_tri": "Đồng hồ báo áp không dầu",
+     "don_vi": null,
+     "quote": "- Đồng hồ báo áp không dầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:765",
+   "quote": "- Phao báo chống cạn",
+   "noi_dung": "Phao báo chống cạn: có Phao báo chống cạn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phao báo chống cạn",
+     "toan_tu": "co",
+     "gia_tri": "Phao báo chống cạn",
+     "don_vi": null,
+     "quote": "- Phao báo chống cạn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:766",
+   "quote": "- Tủ điều khiển tự động cho bình",
+   "noi_dung": "Tủ điều khiển tự động cho bình CIP: có Tủ điều khiển tự động cho bình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tủ điều khiển tự động cho bình CIP",
+     "toan_tu": "co",
+     "gia_tri": "Tủ điều khiển tự động cho bình",
+     "don_vi": null,
+     "quote": "- Tủ điều khiển tự động cho bình",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:767",
+   "quote": "-Hệ thống kết nối CIP nhiệt được hàn bằng công nghệ hàn vi sinh với đường ống và sử dụng Kẹp SUS304/316L hoặc tương đương để liên kết.",
+   "noi_dung": "Kết nối CIP hàn vi sinh, kẹp SUS304/316L: có hàn bằng công nghệ hàn vi sinh, Kẹp SUS304/316L hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Bình CIP nhiệt Inox bọc bảo ôn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kết nối CIP hàn vi sinh, kẹp SUS304/316L",
+     "toan_tu": "co",
+     "gia_tri": "hàn bằng công nghệ hàn vi sinh, Kẹp SUS304/316L hoặc tương đương",
+     "don_vi": null,
+     "quote": "-Hệ thống kết nối CIP nhiệt được hàn bằng công nghệ hàn vi sinh với đường ống và sử dụng Kẹp SUS304/316L hoặc tương đương để liên kết.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bình CIP nhiệt Inox bọc bảo ôn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:769",
+   "quote": "Hệ thống đướng ống nội tuyến bơm cấp lọc thô đến đầu màng lọc R.O ống và phụ kiện PPR: sử dụng ống Vi sinh và phụ kiện SUS304 hoặc tương đương",
+   "noi_dung": "Đường ống nội tuyến bơm cấp lọc thô đến màng RO: có sử dụng ống Vi sinh và phụ kiện SUS304 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Đường ống nội tuyến",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đường ống nội tuyến bơm cấp lọc thô đến màng RO",
+     "toan_tu": "co",
+     "gia_tri": "sử dụng ống Vi sinh và phụ kiện SUS304 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Hệ thống đướng ống nội tuyến bơm cấp lọc thô đến đầu màng lọc R.O ống và phụ kiện PPR: sử dụng ống Vi sinh và phụ kiện SUS304 hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đường ống nội tuyến"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:772",
+   "quote": "-Đèn khử khuẩn đường ống được lắp sau bơm tuần hoàn –Ballast (Chấn lưu) có cảnh báo lỗi hoặc khi cần thay thế +Công suất: ≥60W",
+   "noi_dung": "Đèn khử khuẩn đường ống sau bơm tuần hoàn, ballast có cảnh báo lỗi: có Đèn khử khuẩn đường ống được lắp sau bơm tuần hoàn –Ballast (Chấn lưu) có cảnh báo lỗi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Khử khuẩn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đèn khử khuẩn đường ống sau bơm tuần hoàn, ballast có cảnh báo lỗi",
+     "toan_tu": "co",
+     "gia_tri": "Đèn khử khuẩn đường ống được lắp sau bơm tuần hoàn –Ballast (Chấn lưu) có cảnh báo lỗi",
+     "don_vi": null,
+     "quote": "-Đèn khử khuẩn đường ống được lắp sau bơm tuần hoàn –Ballast (Chấn lưu) có cảnh báo lỗi hoặc khi cần thay thế +Công suất: ≥60W",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Khử khuẩn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:772",
+   "quote": "-Đèn khử khuẩn đường ống được lắp sau bơm tuần hoàn –Ballast (Chấn lưu) có cảnh báo lỗi hoặc khi cần thay thế +Công suất: ≥60W",
+   "noi_dung": "Công suất đèn khử khuẩn: ≥ ≥60 W",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Khử khuẩn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất đèn khử khuẩn",
+     "toan_tu": ">=",
+     "gia_tri": "≥60",
+     "don_vi": "W",
+     "quote": "-Đèn khử khuẩn đường ống được lắp sau bơm tuần hoàn –Ballast (Chấn lưu) có cảnh báo lỗi hoặc khi cần thay thế +Công suất: ≥60W",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Khử khuẩn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:773",
+   "quote": "+ Chất liệu vỏ Inox 304 Thời gian sử dụng bóng UV: ≥8.000 giờ",
+   "noi_dung": "Chất liệu vỏ đèn khử khuẩn: = Inox 304",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Khử khuẩn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu vỏ đèn khử khuẩn",
+     "toan_tu": "=",
+     "gia_tri": "Inox 304",
+     "don_vi": null,
+     "quote": "+ Chất liệu vỏ Inox 304 Thời gian sử dụng bóng UV: ≥8.000 giờ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Khử khuẩn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:773",
+   "quote": "+ Chất liệu vỏ Inox 304 Thời gian sử dụng bóng UV: ≥8.000 giờ",
+   "noi_dung": "Thời gian sử dụng bóng UV: ≥ ≥8.000 giờ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Khử khuẩn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian sử dụng bóng UV",
+     "toan_tu": ">=",
+     "gia_tri": "≥8.000",
+     "don_vi": "giờ",
+     "quote": "+ Chất liệu vỏ Inox 304 Thời gian sử dụng bóng UV: ≥8.000 giờ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Khử khuẩn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:776",
+   "quote": "+Vật liệu lọc: PP + Kích thước: lõi 0,2 µm x 20inch + Phụ kiện kết nối trên đường ống bằng Inox S316L /SUS304",
+   "noi_dung": "Vật liệu lọc siêu lọc: = PP",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Thiết bị siêu lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vật liệu lọc siêu lọc",
+     "toan_tu": "=",
+     "gia_tri": "PP",
+     "don_vi": null,
+     "quote": "+Vật liệu lọc: PP + Kích thước: lõi 0,2 µm x 20inch + Phụ kiện kết nối trên đường ống bằng Inox S316L /SUS304",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thiết bị siêu lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:776",
+   "quote": "+Vật liệu lọc: PP + Kích thước: lõi 0,2 µm x 20inch + Phụ kiện kết nối trên đường ống bằng Inox S316L /SUS304",
+   "noi_dung": "Kích thước lõi siêu lọc: = 0,2 µm x 20inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Thiết bị siêu lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước lõi siêu lọc",
+     "toan_tu": "=",
+     "gia_tri": "0,2 µm x 20inch",
+     "don_vi": null,
+     "quote": "+Vật liệu lọc: PP + Kích thước: lõi 0,2 µm x 20inch + Phụ kiện kết nối trên đường ống bằng Inox S316L /SUS304",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thiết bị siêu lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:776",
+   "quote": "+Vật liệu lọc: PP + Kích thước: lõi 0,2 µm x 20inch + Phụ kiện kết nối trên đường ống bằng Inox S316L /SUS304",
+   "noi_dung": "Phụ kiện kết nối siêu lọc: một trong Inox S316L /SUS304",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Thiết bị siêu lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phụ kiện kết nối siêu lọc",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Inox S316L /SUS304",
+     "don_vi": null,
+     "quote": "+Vật liệu lọc: PP + Kích thước: lõi 0,2 µm x 20inch + Phụ kiện kết nối trên đường ống bằng Inox S316L /SUS304",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thiết bị siêu lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:778",
+   "quote": "Thiết bị bảo vệ cảnh báo an toàn chất lương nước kết nối báo động PLC đầu dò bằng inox SUS 316L/304 hoặc tương đương",
+   "noi_dung": "Đầu dò cảnh báo chất lượng nước kết nối PLC: có kết nối báo động PLC đầu dò bằng inox SUS 316L/304 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Thiết bị bảo vệ cảnh báo chất lượng nước",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đầu dò cảnh báo chất lượng nước kết nối PLC",
+     "toan_tu": "co",
+     "gia_tri": "kết nối báo động PLC đầu dò bằng inox SUS 316L/304 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Thiết bị bảo vệ cảnh báo an toàn chất lương nước kết nối báo động PLC đầu dò bằng inox SUS 316L/304 hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thiết bị bảo vệ cảnh báo chất lượng nước"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:779",
+   "quote": "-Dải đo ≤1-≥1000µs/cm, output 4-20mA",
+   "noi_dung": "Dải đo độ dẫn: dải bao phủ ≤1-≥1000 µs/cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Thiết bị bảo vệ cảnh báo chất lượng nước",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dải đo độ dẫn",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤1-≥1000",
+     "don_vi": "µs/cm",
+     "quote": "-Dải đo ≤1-≥1000µs/cm, output 4-20mA",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thiết bị bảo vệ cảnh báo chất lượng nước"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:779",
+   "quote": "-Dải đo ≤1-≥1000µs/cm, output 4-20mA",
+   "noi_dung": "Tín hiệu output: = 4-20 mA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Thiết bị bảo vệ cảnh báo chất lượng nước",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tín hiệu output",
+     "toan_tu": "=",
+     "gia_tri": "4-20",
+     "don_vi": "mA",
+     "quote": "-Dải đo ≤1-≥1000µs/cm, output 4-20mA",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thiết bị bảo vệ cảnh báo chất lượng nước"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:781",
+   "quote": "Hệ thống rửa quả lọc (bộ rửa 6 quả lắp trên bồn rửa dài 2.000 mm dày 1,2 mm, Cao 1800)",
+   "noi_dung": "Số quả rửa trên bồn: ≥ 6 quả",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số quả rửa trên bồn",
+     "toan_tu": ">=",
+     "gia_tri": "6",
+     "don_vi": "quả",
+     "quote": "Hệ thống rửa quả lọc (bộ rửa 6 quả lắp trên bồn rửa dài 2.000 mm dày 1,2 mm, Cao 1800)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:782",
+   "quote": "kích thước: dài 2.000 mm",
+   "noi_dung": "Chậu rửa quả lọc bệnh nhân âm tính — chiều dài: = 2.000 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chậu rửa quả lọc bệnh nhân âm tính — chiều dài",
+     "toan_tu": "=",
+     "gia_tri": "2.000",
+     "don_vi": "mm",
+     "quote": "kích thước: dài 2.000 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:782",
+   "quote": "INOX dày 1,2mm",
+   "noi_dung": "Chậu rửa quả lọc bệnh nhân âm tính — độ dày inox: = 1,2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chậu rửa quả lọc bệnh nhân âm tính — độ dày inox",
+     "toan_tu": "=",
+     "gia_tri": "1,2",
+     "don_vi": "mm",
+     "quote": "INOX dày 1,2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:782",
+   "quote": "cao 1800 mm",
+   "noi_dung": "Chậu rửa quả lọc bệnh nhân âm tính — chiều cao: = 1800 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chậu rửa quả lọc bệnh nhân âm tính — chiều cao",
+     "toan_tu": "=",
+     "gia_tri": "1800",
+     "don_vi": "mm",
+     "quote": "cao 1800 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:783",
+   "quote": "kích thước: 1.000 mm",
+   "noi_dung": "Chậu rửa quả bệnh nhân dương tính — chiều dài: = 1.000 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chậu rửa quả bệnh nhân dương tính — chiều dài",
+     "toan_tu": "=",
+     "gia_tri": "1.000",
+     "don_vi": "mm",
+     "quote": "kích thước: 1.000 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:783",
+   "quote": "Inox dày 1,2mm",
+   "noi_dung": "Chậu rửa quả bệnh nhân dương tính — độ dày inox: = 1,2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chậu rửa quả bệnh nhân dương tính — độ dày inox",
+     "toan_tu": "=",
+     "gia_tri": "1,2",
+     "don_vi": "mm",
+     "quote": "Inox dày 1,2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:783",
+   "quote": "cao 1800 mm.",
+   "noi_dung": "Chậu rửa quả bệnh nhân dương tính — chiều cao: = 1800 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chậu rửa quả bệnh nhân dương tính — chiều cao",
+     "toan_tu": "=",
+     "gia_tri": "1800",
+     "don_vi": "mm",
+     "quote": "cao 1800 mm.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:784",
+   "quote": "Giữa các chậu có vách ngăn hoặc khoảng cách an toàn.",
+   "noi_dung": "Vách ngăn/khoảng cách an toàn giữa các chậu: có Giữa các chậu có vách ngăn hoặc khoảng cách an toàn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vách ngăn/khoảng cách an toàn giữa các chậu",
+     "toan_tu": "co",
+     "gia_tri": "Giữa các chậu có vách ngăn hoặc khoảng cách an toàn",
+     "don_vi": null,
+     "quote": "Giữa các chậu có vách ngăn hoặc khoảng cách an toàn.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:785",
+   "quote": "+ Vật liệu thân chậu bằng inox vi sinh SUS 304 hoặc tương đương. Linh kiện bao gồm: - Đầu nối nhanh nhựa kỹ thuật dùng kết nối quả lọc thận - Dây silicon kết nối - Đuôi chuột nhựa kỹ thuật - Van raco nhựa PPR hoặc tương đương D20 - Hệ thống đường ống - Đầu cút kết nối ren nhựa PPR hoặc tương đương - Tê thu D40/20 - Đồng hồ áp lực - Bơm hóa chất tự động ≥24VDC - Can chứa hóa chất làm kín - Máy quay hóa chất cho quả và dây",
+   "noi_dung": "Vật liệu thân chậu: một trong inox vi sinh SUS 304 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vật liệu thân chậu",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "inox vi sinh SUS 304 hoặc tương đương",
+     "don_vi": null,
+     "quote": "+ Vật liệu thân chậu bằng inox vi sinh SUS 304 hoặc tương đương. Linh kiện bao gồm: - Đầu nối nhanh nhựa kỹ thuật dùng kết nối quả lọc thận - Dây silicon kết nối - Đuôi chuột nhựa kỹ thuật - Van raco nhựa PPR hoặc tương đương D20 - Hệ thống đường ống - Đầu cút kết nối ren nhựa PPR hoặc tương đương - Tê thu D40/20 - Đồng hồ áp lực - Bơm hóa chất tự động ≥24VDC - Can chứa hóa chất làm kín - Máy quay hóa chất cho quả và dây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:785",
+   "quote": "+ Vật liệu thân chậu bằng inox vi sinh SUS 304 hoặc tương đương. Linh kiện bao gồm: - Đầu nối nhanh nhựa kỹ thuật dùng kết nối quả lọc thận - Dây silicon kết nối - Đuôi chuột nhựa kỹ thuật - Van raco nhựa PPR hoặc tương đương D20 - Hệ thống đường ống - Đầu cút kết nối ren nhựa PPR hoặc tương đương - Tê thu D40/20 - Đồng hồ áp lực - Bơm hóa chất tự động ≥24VDC - Can chứa hóa chất làm kín - Máy quay hóa chất cho quả và dây",
+   "noi_dung": "Linh kiện chậu rửa: có Đầu nối nhanh, dây silicon, đuôi chuột, van raco PPR D20, đường ống, cút ren PPR, tê thu D40/20, đồng hồ áp lực, bơm hóa chất, can chứa hóa chất, máy quay hóa chất",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Linh kiện chậu rửa",
+     "toan_tu": "co",
+     "gia_tri": "Đầu nối nhanh, dây silicon, đuôi chuột, van raco PPR D20, đường ống, cút ren PPR, tê thu D40/20, đồng hồ áp lực, bơm hóa chất, can chứa hóa chất, máy quay hóa chất",
+     "don_vi": null,
+     "quote": "+ Vật liệu thân chậu bằng inox vi sinh SUS 304 hoặc tương đương. Linh kiện bao gồm: - Đầu nối nhanh nhựa kỹ thuật dùng kết nối quả lọc thận - Dây silicon kết nối - Đuôi chuột nhựa kỹ thuật - Van raco nhựa PPR hoặc tương đương D20 - Hệ thống đường ống - Đầu cút kết nối ren nhựa PPR hoặc tương đương - Tê thu D40/20 - Đồng hồ áp lực - Bơm hóa chất tự động ≥24VDC - Can chứa hóa chất làm kín - Máy quay hóa chất cho quả và dây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:785",
+   "quote": "+ Vật liệu thân chậu bằng inox vi sinh SUS 304 hoặc tương đương. Linh kiện bao gồm: - Đầu nối nhanh nhựa kỹ thuật dùng kết nối quả lọc thận - Dây silicon kết nối - Đuôi chuột nhựa kỹ thuật - Van raco nhựa PPR hoặc tương đương D20 - Hệ thống đường ống - Đầu cút kết nối ren nhựa PPR hoặc tương đương - Tê thu D40/20 - Đồng hồ áp lực - Bơm hóa chất tự động ≥24VDC - Can chứa hóa chất làm kín - Máy quay hóa chất cho quả và dây",
+   "noi_dung": "Điện áp bơm hóa chất tự động: ≥ ≥24 VDC",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hệ thống rửa quả lọc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp bơm hóa chất tự động",
+     "toan_tu": ">=",
+     "gia_tri": "≥24",
+     "don_vi": "VDC",
+     "quote": "+ Vật liệu thân chậu bằng inox vi sinh SUS 304 hoặc tương đương. Linh kiện bao gồm: - Đầu nối nhanh nhựa kỹ thuật dùng kết nối quả lọc thận - Dây silicon kết nối - Đuôi chuột nhựa kỹ thuật - Van raco nhựa PPR hoặc tương đương D20 - Hệ thống đường ống - Đầu cút kết nối ren nhựa PPR hoặc tương đương - Tê thu D40/20 - Đồng hồ áp lực - Bơm hóa chất tự động ≥24VDC - Can chứa hóa chất làm kín - Máy quay hóa chất cho quả và dây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống rửa quả lọc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:787",
+   "quote": "Hệ thống giá đặt thiết bị bằng Inox SUS304.",
+   "noi_dung": "Hệ thống giá đặt thiết bị: = Inox SUS304",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hạng mục khác",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hệ thống giá đặt thiết bị",
+     "toan_tu": "=",
+     "gia_tri": "Inox SUS304",
+     "don_vi": null,
+     "quote": "Hệ thống giá đặt thiết bị bằng Inox SUS304.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hạng mục khác"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:789",
+   "quote": "Chi phí xét nghiệm nước theo tiêu chuẩn đạt tiêu chuẩn đầu ra theo TCVN 9856:2013 (Tương đương ISO 13959: 2009); hoặc ANSI/AAMI 13959:2014) của Hoa kỳ vị trí cuối đường hồi",
+   "noi_dung": "Xét nghiệm nước đạt TCVN 9856:2013 tại vị trí cuối đường hồi: có TCVN 9856:2013 (Tương đương ISO 13959: 2009); hoặc ANSI/AAMI 13959:2014)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hạng mục khác",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Xét nghiệm nước đạt TCVN 9856:2013 tại vị trí cuối đường hồi",
+     "toan_tu": "co",
+     "gia_tri": "TCVN 9856:2013 (Tương đương ISO 13959: 2009); hoặc ANSI/AAMI 13959:2014)",
+     "don_vi": null,
+     "quote": "Chi phí xét nghiệm nước theo tiêu chuẩn đạt tiêu chuẩn đầu ra theo TCVN 9856:2013 (Tương đương ISO 13959: 2009); hoặc ANSI/AAMI 13959:2014) của Hoa kỳ vị trí cuối đường hồi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hạng mục khác"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:791",
+   "quote": "Chi phí Vận chuyển lắp đặt",
+   "noi_dung": "Chi phí vận chuyển lắp đặt: có Chi phí Vận chuyển lắp đặt",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Hạng mục khác",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chi phí vận chuyển lắp đặt",
+     "toan_tu": "co",
+     "gia_tri": "Chi phí Vận chuyển lắp đặt",
+     "don_vi": null,
+     "quote": "Chi phí Vận chuyển lắp đặt",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hạng mục khác"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:794",
+   "quote": "Hệ thống phụ kiện đường ống Inox Vi Sinh cấp nước cho máy thận nhân tao.",
+   "noi_dung": "Hệ thống phụ kiện đường ống Inox Vi Sinh: có Hệ thống phụ kiện đường ống Inox Vi Sinh cấp nước cho máy thận nhân tao",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hệ thống phụ kiện đường ống Inox Vi Sinh",
+     "toan_tu": "co",
+     "gia_tri": "Hệ thống phụ kiện đường ống Inox Vi Sinh cấp nước cho máy thận nhân tao",
+     "don_vi": null,
+     "quote": "Hệ thống phụ kiện đường ống Inox Vi Sinh cấp nước cho máy thận nhân tao.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:795",
+   "quote": "SMS 316 ống hàn inox, 25x1.2mm (6m)",
+   "noi_dung": "Ống hàn inox SMS 316 25x1.2mm: có 25x1.2mm (6m)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống hàn inox SMS 316 25x1.2mm",
+     "toan_tu": "co",
+     "gia_tri": "25x1.2mm (6m)",
+     "don_vi": null,
+     "quote": "SMS 316 ống hàn inox, 25x1.2mm (6m)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:796",
+   "quote": "SMS 316L Co ngắn 90 WW, 25mm",
+   "noi_dung": "Co ngắn 90 WW SMS 316L 25mm: có 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Co ngắn 90 WW SMS 316L 25mm",
+     "toan_tu": "co",
+     "gia_tri": "25mm",
+     "don_vi": null,
+     "quote": "SMS 316L Co ngắn 90 WW, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:797",
+   "quote": "SMS 316L Tê đều WW, 25mm",
+   "noi_dung": "Tê đều WW SMS 316L 25mm: có 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tê đều WW SMS 316L 25mm",
+     "toan_tu": "co",
+     "gia_tri": "25mm",
+     "don_vi": null,
+     "quote": "SMS 316L Tê đều WW, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:798",
+   "quote": "SMS Ferrule Clamp Set WW, L=12.7mm, 25mm",
+   "noi_dung": "Ferrule Clamp Set WW 25mm: có L=12.7mm, 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ferrule Clamp Set WW 25mm",
+     "toan_tu": "co",
+     "gia_tri": "L=12.7mm, 25mm",
+     "don_vi": null,
+     "quote": "SMS Ferrule Clamp Set WW, L=12.7mm, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:799",
+   "quote": "SMS 316L Van bướm tay kẹp, 25mm",
+   "noi_dung": "Van bướm tay kẹp SMS 316L 25mm: có 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van bướm tay kẹp SMS 316L 25mm",
+     "toan_tu": "co",
+     "gia_tri": "25mm",
+     "don_vi": null,
+     "quote": "SMS 316L Van bướm tay kẹp, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:800",
+   "quote": "SMS 316L Ren ngoài,18mm",
+   "noi_dung": "Ren ngoài SMS 316L 18mm: có 18mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ren ngoài SMS 316L 18mm",
+     "toan_tu": "co",
+     "gia_tri": "18mm",
+     "don_vi": null,
+     "quote": "SMS 316L Ren ngoài,18mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:801",
+   "quote": "SMS 316L Ren ngoài, 25mm",
+   "noi_dung": "Ren ngoài SMS 316L 25mm: có 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ren ngoài SMS 316L 25mm",
+     "toan_tu": "co",
+     "gia_tri": "25mm",
+     "don_vi": null,
+     "quote": "SMS 316L Ren ngoài, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:802",
+   "quote": "Đai kẹp treo ống, 25,4, S304",
+   "noi_dung": "Đai kẹp treo ống 25,4 S304: có 25,4, S304",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đai kẹp treo ống 25,4 S304",
+     "toan_tu": "co",
+     "gia_tri": "25,4, S304",
+     "don_vi": null,
+     "quote": "Đai kẹp treo ống, 25,4, S304",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:803",
+   "quote": "SMS 316 Ống hàn inox, 38x1.2mm (6m)",
+   "noi_dung": "Ống hàn inox SMS 316 38x1.2mm: có 38x1.2mm (6m)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống hàn inox SMS 316 38x1.2mm",
+     "toan_tu": "co",
+     "gia_tri": "38x1.2mm (6m)",
+     "don_vi": null,
+     "quote": "SMS 316 Ống hàn inox, 38x1.2mm (6m)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:804",
+   "quote": "SMS 316L Co ngắn 90 WW, 38mm",
+   "noi_dung": "Co ngắn 90 WW SMS 316L 38mm: có 38mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Co ngắn 90 WW SMS 316L 38mm",
+     "toan_tu": "co",
+     "gia_tri": "38mm",
+     "don_vi": null,
+     "quote": "SMS 316L Co ngắn 90 WW, 38mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:805",
+   "quote": "SMS 316L Tê đều WW, 38mm",
+   "noi_dung": "Tê đều WW SMS 316L 38mm: có 38mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tê đều WW SMS 316L 38mm",
+     "toan_tu": "co",
+     "gia_tri": "38mm",
+     "don_vi": null,
+     "quote": "SMS 316L Tê đều WW, 38mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:806",
+   "quote": "SMS 316L Ferrule Clamp Set WW, 38mm",
+   "noi_dung": "Ferrule Clamp Set WW SMS 316L 38mm: có 38mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ferrule Clamp Set WW SMS 316L 38mm",
+     "toan_tu": "co",
+     "gia_tri": "38mm",
+     "don_vi": null,
+     "quote": "SMS 316L Ferrule Clamp Set WW, 38mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:807",
+   "quote": "SMS 316L Van bướm tay kẹp, 38mm",
+   "noi_dung": "Van bướm tay kẹp SMS 316L 38mm: có 38mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van bướm tay kẹp SMS 316L 38mm",
+     "toan_tu": "co",
+     "gia_tri": "38mm",
+     "don_vi": null,
+     "quote": "SMS 316L Van bướm tay kẹp, 38mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:808",
+   "quote": "SMS 316L Ren trong, 38mm",
+   "noi_dung": "Ren trong SMS 316L 38mm: có 38mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ren trong SMS 316L 38mm",
+     "toan_tu": "co",
+     "gia_tri": "38mm",
+     "don_vi": null,
+     "quote": "SMS 316L Ren trong, 38mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:809",
+   "quote": "Đai kẹp treo ống 38, Sus304",
+   "noi_dung": "Đai kẹp treo ống 38 Sus304: có 38, Sus304",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đai kẹp treo ống 38 Sus304",
+     "toan_tu": "co",
+     "gia_tri": "38, Sus304",
+     "don_vi": null,
+     "quote": "Đai kẹp treo ống 38, Sus304",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:810",
+   "quote": "SMS 316 Ống hàn inox, 51x1.2mm (6m)",
+   "noi_dung": "Ống hàn inox SMS 316 51x1.2mm: có 51x1.2mm (6m)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống hàn inox SMS 316 51x1.2mm",
+     "toan_tu": "co",
+     "gia_tri": "51x1.2mm (6m)",
+     "don_vi": null,
+     "quote": "SMS 316 Ống hàn inox, 51x1.2mm (6m)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:811",
+   "quote": "SMS 316L Co ngắn 90 WW, 51mm",
+   "noi_dung": "Co ngắn 90 WW SMS 316L 51mm: có 51mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Co ngắn 90 WW SMS 316L 51mm",
+     "toan_tu": "co",
+     "gia_tri": "51mm",
+     "don_vi": null,
+     "quote": "SMS 316L Co ngắn 90 WW, 51mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:812",
+   "quote": "SMS 316L Tê, 51x25mm",
+   "noi_dung": "Tê SMS 316L 51x25mm: có 51x25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tê SMS 316L 51x25mm",
+     "toan_tu": "co",
+     "gia_tri": "51x25mm",
+     "don_vi": null,
+     "quote": "SMS 316L Tê, 51x25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:813",
+   "quote": "SMS 316L Ferrule ngắn, L=12.7mm,51mm",
+   "noi_dung": "Ferrule ngắn SMS 316L 51mm: có L=12.7mm,51mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ferrule ngắn SMS 316L 51mm",
+     "toan_tu": "co",
+     "gia_tri": "L=12.7mm,51mm",
+     "don_vi": null,
+     "quote": "SMS 316L Ferrule ngắn, L=12.7mm,51mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:814",
+   "quote": "SMS 316 ống hàn inox, 63x1.5mm",
+   "noi_dung": "Ống hàn inox SMS 316 63x1.5mm: có 63x1.5mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống hàn inox SMS 316 63x1.5mm",
+     "toan_tu": "co",
+     "gia_tri": "63x1.5mm",
+     "don_vi": null,
+     "quote": "SMS 316 ống hàn inox, 63x1.5mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:815",
+   "quote": "SMS 316L Co ngắn 90 WW, 63mm",
+   "noi_dung": "Co ngắn 90 WW SMS 316L 63mm: có 63mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Co ngắn 90 WW SMS 316L 63mm",
+     "toan_tu": "co",
+     "gia_tri": "63mm",
+     "don_vi": null,
+     "quote": "SMS 316L Co ngắn 90 WW, 63mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:816",
+   "quote": "SMS 316L Tê đều WW, 63mm",
+   "noi_dung": "Tê đều WW SMS 316L 63mm: có 63mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tê đều WW SMS 316L 63mm",
+     "toan_tu": "co",
+     "gia_tri": "63mm",
+     "don_vi": null,
+     "quote": "SMS 316L Tê đều WW, 63mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:817",
+   "quote": "SMS 316L Ferrule Clamp Set WW, L=12.7mm, 63mm",
+   "noi_dung": "Ferrule Clamp Set WW SMS 316L 63mm: có L=12.7mm, 63mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ferrule Clamp Set WW SMS 316L 63mm",
+     "toan_tu": "co",
+     "gia_tri": "L=12.7mm, 63mm",
+     "don_vi": null,
+     "quote": "SMS 316L Ferrule Clamp Set WW, L=12.7mm, 63mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:818",
+   "quote": "U cong 316, 25x1.2m",
+   "noi_dung": "U cong 316 25x1.2: có 25x1.2m",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "U cong 316 25x1.2",
+     "toan_tu": "co",
+     "gia_tri": "25x1.2m",
+     "don_vi": null,
+     "quote": "U cong 316, 25x1.2m",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:819",
+   "quote": "Van 1 chiều, 25mm",
+   "noi_dung": "Van 1 chiều 25mm: có 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van 1 chiều 25mm",
+     "toan_tu": "co",
+     "gia_tri": "25mm",
+     "don_vi": null,
+     "quote": "Van 1 chiều, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:820",
+   "quote": "SMS 316L Van 1 chiều 51mm",
+   "noi_dung": "Van 1 chiều SMS 316L 51mm: có 51mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van 1 chiều SMS 316L 51mm",
+     "toan_tu": "co",
+     "gia_tri": "51mm",
+     "don_vi": null,
+     "quote": "SMS 316L Van 1 chiều 51mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:821",
+   "quote": "SMS 316LVan lấy mẫu hệ thống tuần hoàn 12mm",
+   "noi_dung": "Van lấy mẫu hệ thống tuần hoàn SMS 316L 12mm: có 12mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van lấy mẫu hệ thống tuần hoàn SMS 316L 12mm",
+     "toan_tu": "co",
+     "gia_tri": "12mm",
+     "don_vi": null,
+     "quote": "SMS 316LVan lấy mẫu hệ thống tuần hoàn 12mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:822",
+   "quote": "SMS 316L van điều áp 25mm",
+   "noi_dung": "Van điều áp SMS 316L 25mm: có 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van điều áp SMS 316L 25mm",
+     "toan_tu": "co",
+     "gia_tri": "25mm",
+     "don_vi": null,
+     "quote": "SMS 316L van điều áp 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:823",
+   "quote": "SMS 316L Van điểu tiết không điểm chết cấp nước máy thận",
+   "noi_dung": "Van điều tiết không điểm chết cấp nước máy thận: có SMS 316L Van điểu tiết không điểm chết cấp nước máy thận",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van điều tiết không điểm chết cấp nước máy thận",
+     "toan_tu": "co",
+     "gia_tri": "SMS 316L Van điểu tiết không điểm chết cấp nước máy thận",
+     "don_vi": null,
+     "quote": "SMS 316L Van điểu tiết không điểm chết cấp nước máy thận",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:824",
+   "quote": "Van điều khiển CIP",
+   "noi_dung": "Van điều khiển CIP: có Van điều khiển CIP",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van điều khiển CIP",
+     "toan_tu": "co",
+     "gia_tri": "Van điều khiển CIP",
+     "don_vi": null,
+     "quote": "Van điều khiển CIP",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:825",
+   "quote": "SMS 316 L Van an toàn",
+   "noi_dung": "Van an toàn SMS 316 L: có SMS 316 L Van an toàn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Van an toàn SMS 316 L",
+     "toan_tu": "co",
+     "gia_tri": "SMS 316 L Van an toàn",
+     "don_vi": null,
+     "quote": "SMS 316 L Van an toàn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:826",
+   "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 50mm",
+   "noi_dung": "Hàn vi sinh GMP-WHO ống 50mm: có Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 50mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hàn vi sinh GMP-WHO ống 50mm",
+     "toan_tu": "co",
+     "gia_tri": "Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 50mm",
+     "don_vi": null,
+     "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 50mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:827",
+   "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm",
+   "noi_dung": "Hàn vi sinh GMP-WHO ống 38mm: có Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hàn vi sinh GMP-WHO ống 38mm",
+     "toan_tu": "co",
+     "gia_tri": "Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm",
+     "don_vi": null,
+     "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:828",
+   "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 63mm",
+   "noi_dung": "Hàn vi sinh GMP-WHO ống 63mm: có Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 63mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hàn vi sinh GMP-WHO ống 63mm",
+     "toan_tu": "co",
+     "gia_tri": "Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 63mm",
+     "don_vi": null,
+     "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 63mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:829",
+   "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 25mm",
+   "noi_dung": "Hàn vi sinh GMP-WHO ống 25mm: có Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hàn vi sinh GMP-WHO ống 25mm",
+     "toan_tu": "co",
+     "gia_tri": "Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 25mm",
+     "don_vi": null,
+     "quote": "Công hàn kết nối đường ống. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:830",
+   "quote": "Mối hàn vi sinh cum RO. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm, 25mm",
+   "noi_dung": "Mối hàn vi sinh cụm RO 38mm, 25mm: có Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm, 25mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Mối hàn vi sinh cụm RO 38mm, 25mm",
+     "toan_tu": "co",
+     "gia_tri": "Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm, 25mm",
+     "don_vi": null,
+     "quote": "Mối hàn vi sinh cum RO. Hàn vi sinh theo tiêu chuẩn GMP-WHO ống inox vi sinh 38mm, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:831",
+   "quote": "Vật tư phụ, đá cắt, đá mài, nhân công đáng bóng, khí, dây mồi SS316L vv…",
+   "noi_dung": "Vật tư phụ, nhân công đánh bóng, dây mồi SS316L: có Vật tư phụ, đá cắt, đá mài, nhân công đáng bóng, khí, dây mồi SS316L",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vật tư phụ, nhân công đánh bóng, dây mồi SS316L",
+     "toan_tu": "co",
+     "gia_tri": "Vật tư phụ, đá cắt, đá mài, nhân công đáng bóng, khí, dây mồi SS316L",
+     "don_vi": null,
+     "quote": "Vật tư phụ, đá cắt, đá mài, nhân công đáng bóng, khí, dây mồi SS316L vv…",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:832",
+   "quote": "Cầu xoay 316 CIP",
+   "noi_dung": "Cầu xoay 316 CIP: có Cầu xoay 316 CIP",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h (+ Máy RO HDF Online 250 lit/h)",
+   "nhom_phu": "Vật tư hệ thống cấp nước cho máy thận",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cầu xoay 316 CIP",
+     "toan_tu": "co",
+     "gia_tri": "Cầu xoay 316 CIP",
+     "don_vi": null,
+     "quote": "Cầu xoay 316 CIP",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Vật tư hệ thống cấp nước cho máy thận"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:837",
+   "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:837",
+   "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+   "noi_dung": "Tình trạng thiết bị: có mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng thiết bị",
+     "toan_tu": "co",
+     "gia_tri": "mới 100%",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:838",
+   "quote": "Nhà sản xuất (lắp ráp) Đạt tiêu chuẩn quản lý chất lượng: ISO 9001 và TCVN9729-1:2013 & TCVN9729-5: 2013 (Tổ máy phát điện) hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất (lắp ráp): có ISO 9001 và TCVN9729-1:2013 & TCVN9729-5: 2013 (Tổ máy phát điện) hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất (lắp ráp)",
+     "toan_tu": "co",
+     "gia_tri": "ISO 9001 và TCVN9729-1:2013 & TCVN9729-5: 2013 (Tổ máy phát điện) hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất (lắp ráp) Đạt tiêu chuẩn quản lý chất lượng: ISO 9001 và TCVN9729-1:2013 & TCVN9729-5: 2013 (Tổ máy phát điện) hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:839",
+   "quote": "Nhiệt đới hoá phù hợp khí hậu Việt Nam Nhiệt độ hoạt động: từ 0- ≥ 40oC",
+   "noi_dung": "Nhiệt độ hoạt động: dải bao phủ từ 0- ≥ 40 oC",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ hoạt động",
+     "toan_tu": "bao_phu",
+     "gia_tri": "từ 0- ≥ 40",
+     "don_vi": "oC",
+     "quote": "Nhiệt đới hoá phù hợp khí hậu Việt Nam Nhiệt độ hoạt động: từ 0- ≥ 40oC",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:840",
+   "quote": "Độ ẩm: Lên đến ≥90%",
+   "noi_dung": "Độ ẩm hoạt động: ≥ ≥90 %",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm hoạt động",
+     "toan_tu": ">=",
+     "gia_tri": "≥90",
+     "don_vi": "%",
+     "quote": "Độ ẩm: Lên đến ≥90%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:843",
+   "quote": "Máy phát điện 3 pha: 01 chiếc",
+   "noi_dung": "Máy phát điện 3 pha (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy phát điện 3 pha (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Máy phát điện 3 pha: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:845",
+   "quote": "Ắc quy + dây cáp",
+   "noi_dung": "Ắc quy + dây cáp: có Ắc quy + dây cáp",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ắc quy + dây cáp",
+     "toan_tu": "co",
+     "gia_tri": "Ắc quy + dây cáp",
+     "don_vi": null,
+     "quote": "Ắc quy + dây cáp",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:846",
+   "quote": "Bộ sạc ắc quy",
+   "noi_dung": "Bộ sạc ắc quy: có Bộ sạc ắc quy",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ sạc ắc quy",
+     "toan_tu": "co",
+     "gia_tri": "Bộ sạc ắc quy",
+     "don_vi": null,
+     "quote": "Bộ sạc ắc quy",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:847",
+   "quote": "Ống xả, giảm thanh",
+   "noi_dung": "Ống xả, giảm thanh: có Ống xả, giảm thanh",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Ống xả, giảm thanh",
+     "toan_tu": "co",
+     "gia_tri": "Ống xả, giảm thanh",
+     "don_vi": null,
+     "quote": "Ống xả, giảm thanh",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:848",
+   "quote": "Khung bệ chống rung",
+   "noi_dung": "Khung bệ chống rung: có Khung bệ chống rung",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khung bệ chống rung",
+     "toan_tu": "co",
+     "gia_tri": "Khung bệ chống rung",
+     "don_vi": null,
+     "quote": "Khung bệ chống rung",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:849",
+   "quote": "Tủ ATS chuyển nguồn tự động: 01 Bộ",
+   "noi_dung": "Tủ ATS chuyển nguồn tự động (số lượng): ≥ 01 Bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tủ ATS chuyển nguồn tự động (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "Bộ",
+     "quote": "Tủ ATS chuyển nguồn tự động: 01 Bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:850",
+   "quote": "Cáp 4x150: 30 mét",
+   "noi_dung": "Cáp 4x150 (chiều dài): ≥ 30 mét",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cáp 4x150 (chiều dài)",
+     "toan_tu": ">=",
+     "gia_tri": "30",
+     "don_vi": "mét",
+     "quote": "Cáp 4x150: 30 mét",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:851",
+   "quote": "Dây cáp tín hiệu 6x2.5: 50 m",
+   "noi_dung": "Dây cáp tín hiệu 6x2.5 (chiều dài): ≥ 50 m",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây cáp tín hiệu 6x2.5 (chiều dài)",
+     "toan_tu": ">=",
+     "gia_tri": "50",
+     "don_vi": "m",
+     "quote": "Dây cáp tín hiệu 6x2.5: 50 m",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:852",
+   "quote": "Dầu Diesel chạy máy không tải và có tải trong vòng 1-2h: 100 lít",
+   "noi_dung": "Dầu Diesel chạy máy không tải và có tải 1-2h: ≥ 100 lít",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dầu Diesel chạy máy không tải và có tải 1-2h",
+     "toan_tu": ">=",
+     "gia_tri": "100",
+     "don_vi": "lít",
+     "quote": "Dầu Diesel chạy máy không tải và có tải trong vòng 1-2h: 100 lít",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:853",
+   "quote": "Hướng dẫn sử dụng tiếng Việt:01 bộ",
+   "noi_dung": "Hướng dẫn sử dụng tiếng Việt (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hướng dẫn sử dụng tiếng Việt (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Hướng dẫn sử dụng tiếng Việt:01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:858",
+   "quote": "Công suất ≥200kVA",
+   "noi_dung": "Công suất máy phát: ≥ ≥200 kVA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất máy phát",
+     "toan_tu": ">=",
+     "gia_tri": "≥200",
+     "don_vi": "kVA",
+     "quote": "Công suất ≥200kVA",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:858",
+   "quote": "Công suất ≥200kVA, ≥ 1500V/P, 50Hz",
+   "noi_dung": "Tốc độ quay: ≥ ≥ 1500 V/P",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ quay",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 1500",
+     "don_vi": "V/P",
+     "quote": "Công suất ≥200kVA, ≥ 1500V/P, 50Hz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:858",
+   "quote": "Công suất ≥200kVA, ≥ 1500V/P, 50Hz",
+   "noi_dung": "Tần số: = 50 Hz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tần số",
+     "toan_tu": "=",
+     "gia_tri": "50",
+     "don_vi": "Hz",
+     "quote": "Công suất ≥200kVA, ≥ 1500V/P, 50Hz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:859",
+   "quote": "Tổ máy phát vỏ chống ồn",
+   "noi_dung": "Tổ máy phát vỏ chống ồn: có Tổ máy phát vỏ chống ồn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tổ máy phát vỏ chống ồn",
+     "toan_tu": "co",
+     "gia_tri": "Tổ máy phát vỏ chống ồn",
+     "don_vi": null,
+     "quote": "Tổ máy phát vỏ chống ồn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:860",
+   "quote": "Công suất liên tục (KVA/KW): ≥250/200",
+   "noi_dung": "Công suất liên tục: ≥ ≥250/200 KVA/KW",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất liên tục",
+     "toan_tu": ">=",
+     "gia_tri": "≥250/200",
+     "don_vi": "KVA/KW",
+     "quote": "Công suất liên tục (KVA/KW): ≥250/200",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:862",
+   "quote": "≥ 275/220",
+   "noi_dung": "Công suất dự phòng: ≥ ≥ 275/220 KVA/KW",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất dự phòng",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 275/220",
+     "don_vi": "KVA/KW",
+     "quote": "≥ 275/220",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:863",
+   "quote": "Điện áp (V): 230/400",
+   "noi_dung": "Điện áp: = 230/400 V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp",
+     "toan_tu": "=",
+     "gia_tri": "230/400",
+     "don_vi": "V",
+     "quote": "Điện áp (V): 230/400",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:864",
+   "quote": "Tần số (Hz): 50",
+   "noi_dung": "Tần số máy phát: = 50 Hz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Máy phát điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tần số máy phát",
+     "toan_tu": "=",
+     "gia_tri": "50",
+     "don_vi": "Hz",
+     "quote": "Tần số (Hz): 50",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy phát điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:867",
+   "quote": "Công suất (Kw): ≥ 250",
+   "noi_dung": "Công suất động cơ: ≥ ≥ 250 Kw",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Động cơ máy phát",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất động cơ",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 250",
+     "don_vi": "Kw",
+     "quote": "Công suất (Kw): ≥ 250",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Động cơ máy phát"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:868",
+   "quote": "+ Loại động cơ dầu Diesel",
+   "noi_dung": "Loại động cơ: = dầu Diesel",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Động cơ máy phát",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Loại động cơ",
+     "toan_tu": "=",
+     "gia_tri": "dầu Diesel",
+     "don_vi": null,
+     "quote": "+ Loại động cơ dầu Diesel",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Động cơ máy phát"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:871",
+   "quote": "Công suất (KVA): ≥ 250",
+   "noi_dung": "Công suất đầu phát: ≥ ≥ 250 KVA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Đầu phát",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công suất đầu phát",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 250",
+     "don_vi": "KVA",
+     "quote": "Công suất (KVA): ≥ 250",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu phát"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:872",
+   "quote": "Hệ số công suất: ≥ 0.8",
+   "noi_dung": "Hệ số công suất: ≥ ≥ 0.8",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Đầu phát",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hệ số công suất",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 0.8",
+     "don_vi": null,
+     "quote": "Hệ số công suất: ≥ 0.8",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu phát"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:873",
+   "quote": "Cấp bảo vệ: IP23 hoặc tương đương",
+   "noi_dung": "Cấp bảo vệ đầu phát: một trong IP23 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Đầu phát",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cấp bảo vệ đầu phát",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "IP23 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Cấp bảo vệ: IP23 hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu phát"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:876",
+   "quote": "Có bảng điều khiển",
+   "noi_dung": "Bảng điều khiển: có Có bảng điều khiển",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bảng điều khiển",
+     "toan_tu": "co",
+     "gia_tri": "Có bảng điều khiển",
+     "don_vi": null,
+     "quote": "Có bảng điều khiển",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:877",
+   "quote": "Có cổng kết nối ATS",
+   "noi_dung": "Cổng kết nối ATS: có Có cổng kết nối ATS",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cổng kết nối ATS",
+     "toan_tu": "co",
+     "gia_tri": "Có cổng kết nối ATS",
+     "don_vi": null,
+     "quote": "Có cổng kết nối ATS",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:878",
+   "quote": "Có Aptomat bảo vệ quá tải",
+   "noi_dung": "Aptomat bảo vệ quá tải: có Có Aptomat bảo vệ quá tải",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Aptomat bảo vệ quá tải",
+     "toan_tu": "co",
+     "gia_tri": "Có Aptomat bảo vệ quá tải",
+     "don_vi": null,
+     "quote": "Có Aptomat bảo vệ quá tải",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:879",
+   "quote": "Báo công suất của tổ máy Kw/Kva/KWh: Có",
+   "noi_dung": "Báo công suất tổ máy Kw/Kva/KWh: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Báo công suất tổ máy Kw/Kva/KWh",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Báo công suất của tổ máy Kw/Kva/KWh: Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:880",
+   "quote": "Báo hệ số công suất (PF): Có",
+   "noi_dung": "Báo hệ số công suất (PF): có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Báo hệ số công suất (PF)",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Báo hệ số công suất (PF): Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:882",
+   "quote": "Báo tốc độ vòng quay động cơ (rpm): Có",
+   "noi_dung": "Báo tốc độ vòng quay động cơ: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Báo tốc độ vòng quay động cơ",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Báo tốc độ vòng quay động cơ (rpm): Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:883",
+   "quote": "Hiển thị trên màn hình LCD",
+   "noi_dung": "Hiển thị trên màn hình LCD: có Hiển thị trên màn hình LCD",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị trên màn hình LCD",
+     "toan_tu": "co",
+     "gia_tri": "Hiển thị trên màn hình LCD",
+     "don_vi": null,
+     "quote": "Hiển thị trên màn hình LCD",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:884",
+   "quote": "Áp suất dầu bôi trơn (Bar): Có",
+   "noi_dung": "Hiển thị áp suất dầu bôi trơn: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị áp suất dầu bôi trơn",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Áp suất dầu bôi trơn (Bar): Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:885",
+   "quote": "Mức nhiên liệu (%/Lít): Có",
+   "noi_dung": "Hiển thị mức nhiên liệu: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị mức nhiên liệu",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Mức nhiên liệu (%/Lít): Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:886",
+   "quote": "Điện áp bộ sạc ắc qui (Vdc): Có",
+   "noi_dung": "Hiển thị điện áp bộ sạc ắc quy: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị điện áp bộ sạc ắc quy",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Điện áp bộ sạc ắc qui (Vdc): Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:887",
+   "quote": "Số giờ hoạt động: Có",
+   "noi_dung": "Hiển thị số giờ hoạt động: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị số giờ hoạt động",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Số giờ hoạt động: Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:888",
+   "quote": "Nút dừng khẩn cấp: Có",
+   "noi_dung": "Nút dừng khẩn cấp: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Hệ thống đo lường và hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nút dừng khẩn cấp",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Nút dừng khẩn cấp: Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Hệ thống đo lường và hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:890",
+   "quote": "Nhiệt độ động cơ cao hơn ngưỡng cài đặt: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi nhiệt độ động cơ cao: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi nhiệt độ động cơ cao",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Nhiệt độ động cơ cao hơn ngưỡng cài đặt: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:891",
+   "quote": "Áp suất động cơ thấp hơn ngưỡng cài đặt: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi áp suất động cơ thấp: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi áp suất động cơ thấp",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Áp suất động cơ thấp hơn ngưỡng cài đặt: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:892",
+   "quote": "Điện áp đầu ra cao/thấp hơn ngưỡng cho phép: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi điện áp đầu ra cao/thấp: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi điện áp đầu ra cao/thấp",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Điện áp đầu ra cao/thấp hơn ngưỡng cho phép: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:893",
+   "quote": "Tần số cao/thấp hơn ngưỡng cho phép: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi tần số cao/thấp: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi tần số cao/thấp",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Tần số cao/thấp hơn ngưỡng cho phép: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:894",
+   "quote": "Quá tải: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi quá tải: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi quá tải",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Quá tải: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:895",
+   "quote": "Tác động nút dừng khẩn cấp: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi tác động nút dừng khẩn cấp: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi tác động nút dừng khẩn cấp",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Tác động nút dừng khẩn cấp: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:896",
+   "quote": "Điện áp ắc qui khởi động thấp: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi điện áp ắc quy khởi động thấp: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi điện áp ắc quy khởi động thấp",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Điện áp ắc qui khởi động thấp: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:897",
+   "quote": "Mức nhiên liệu thấp hơn ngưỡng cài đặt: Cảnh báo, tắt máy",
+   "noi_dung": "Cảnh báo, tắt máy khi mức nhiên liệu thấp: có Cảnh báo, tắt máy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Cảnh báo/bảo vệ tắt máy",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo, tắt máy khi mức nhiên liệu thấp",
+     "toan_tu": "co",
+     "gia_tri": "Cảnh báo, tắt máy",
+     "don_vi": null,
+     "quote": "Mức nhiên liệu thấp hơn ngưỡng cài đặt: Cảnh báo, tắt máy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cảnh báo/bảo vệ tắt máy"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:898",
+   "quote": "Tủ chuyển nguồn tự động ATS 630A",
+   "noi_dung": "Dòng định mức tủ ATS: ≥ 630 A",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dòng định mức tủ ATS",
+     "toan_tu": ">=",
+     "gia_tri": "630",
+     "don_vi": "A",
+     "quote": "Tủ chuyển nguồn tự động ATS 630A",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:899",
+   "quote": "Vỏ tủ: Tủ trong nhà, 1 lớp cánh, sơn tĩnh điện",
+   "noi_dung": "Vỏ tủ ATS: có Tủ trong nhà, 1 lớp cánh, sơn tĩnh điện",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vỏ tủ ATS",
+     "toan_tu": "co",
+     "gia_tri": "Tủ trong nhà, 1 lớp cánh, sơn tĩnh điện",
+     "don_vi": null,
+     "quote": "Vỏ tủ: Tủ trong nhà, 1 lớp cánh, sơn tĩnh điện",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:900",
+   "quote": "Dòng định mức (In): 630A",
+   "noi_dung": "Dòng định mức (In): ≥ 630 A",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dòng định mức (In)",
+     "toan_tu": ">=",
+     "gia_tri": "630",
+     "don_vi": "A",
+     "quote": "Dòng định mức (In): 630A",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:901",
+   "quote": "Điện áp làm việc: AC 380-415V, 3 pha, 4 dây",
+   "noi_dung": "Điện áp làm việc ATS: dải bao phủ AC 380-415V, 3 pha, 4 dây V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp làm việc ATS",
+     "toan_tu": "bao_phu",
+     "gia_tri": "AC 380-415V, 3 pha, 4 dây",
+     "don_vi": "V",
+     "quote": "Điện áp làm việc: AC 380-415V, 3 pha, 4 dây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:902",
+   "quote": "Tần số: 50/60Hz",
+   "noi_dung": "Tần số ATS: có 50/60 Hz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tần số ATS",
+     "toan_tu": "co",
+     "gia_tri": "50/60",
+     "don_vi": "Hz",
+     "quote": "Tần số: 50/60Hz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:903",
+   "quote": "Số cực: 3P hoặc 4P",
+   "noi_dung": "Số cực: một trong 3P hoặc 4P",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số cực",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "3P hoặc 4P",
+     "don_vi": null,
+     "quote": "Số cực: 3P hoặc 4P",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:904",
+   "quote": "Đèn báo pha R -G-B",
+   "noi_dung": "Đèn báo pha R-G-B: có Đèn báo pha R -G-B",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đèn báo pha R-G-B",
+     "toan_tu": "co",
+     "gia_tri": "Đèn báo pha R -G-B",
+     "don_vi": null,
+     "quote": "Đèn báo pha R -G-B",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:905",
+   "quote": "Tích hợp: Bảng điều khiển máy phát",
+   "noi_dung": "Tích hợp bảng điều khiển máy phát: có Bảng điều khiển máy phát",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tích hợp bảng điều khiển máy phát",
+     "toan_tu": "co",
+     "gia_tri": "Bảng điều khiển máy phát",
+     "don_vi": null,
+     "quote": "Tích hợp: Bảng điều khiển máy phát",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:906",
+   "quote": "Vật tư phụ: Sạc ắc quy tự động 12/24VDC, cầu đấu, dây điện, ống gen...",
+   "noi_dung": "Vật tư phụ ATS: có Sạc ắc quy tự động 12/24VDC, cầu đấu, dây điện, ống gen",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vật tư phụ ATS",
+     "toan_tu": "co",
+     "gia_tri": "Sạc ắc quy tự động 12/24VDC, cầu đấu, dây điện, ống gen",
+     "don_vi": null,
+     "quote": "Vật tư phụ: Sạc ắc quy tự động 12/24VDC, cầu đấu, dây điện, ống gen...",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:908",
+   "quote": "- Tự động (ATS): Tự chuyển sang nguồn dự phòng khi mất điện nguồn , tự chuyển lại khi có điện",
+   "noi_dung": "Chế độ tự động (ATS): có Tự chuyển sang nguồn dự phòng khi mất điện nguồn , tự chuyển lại khi có điện",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ tự động (ATS)",
+     "toan_tu": "co",
+     "gia_tri": "Tự chuyển sang nguồn dự phòng khi mất điện nguồn , tự chuyển lại khi có điện",
+     "don_vi": null,
+     "quote": "- Tự động (ATS): Tự chuyển sang nguồn dự phòng khi mất điện nguồn , tự chuyển lại khi có điện",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:909",
+   "quote": "- Bằng tay (MTS): Cho phép chọn nguồn điện theo nhu cầu",
+   "noi_dung": "Chế độ bằng tay (MTS): có Cho phép chọn nguồn điện theo nhu cầu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ bằng tay (MTS)",
+     "toan_tu": "co",
+     "gia_tri": "Cho phép chọn nguồn điện theo nhu cầu",
+     "don_vi": null,
+     "quote": "- Bằng tay (MTS): Cho phép chọn nguồn điện theo nhu cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:910",
+   "quote": "Dây cáp 4x150",
+   "noi_dung": "Dây cáp 4x150: có Dây cáp 4x150",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây cáp 4x150",
+     "toan_tu": "co",
+     "gia_tri": "Dây cáp 4x150",
+     "don_vi": null,
+     "quote": "Dây cáp 4x150",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:911",
+   "quote": "Dây cáp tín hiệu 6x2.5",
+   "noi_dung": "Dây cáp tín hiệu 6x2.5: có Dây cáp tín hiệu 6x2.5",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dây cáp tín hiệu 6x2.5",
+     "toan_tu": "co",
+     "gia_tri": "Dây cáp tín hiệu 6x2.5",
+     "don_vi": null,
+     "quote": "Dây cáp tín hiệu 6x2.5",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:912",
+   "quote": "Dầu Diesel chạy máy không tải và có tải trong vòng 1-2h",
+   "noi_dung": "Dầu Diesel chạy máy không tải và có tải trong 1-2h: có Dầu Diesel chạy máy không tải và có tải trong vòng 1-2h",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Tủ chuyển nguồn tự động ATS",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dầu Diesel chạy máy không tải và có tải trong 1-2h",
+     "toan_tu": "co",
+     "gia_tri": "Dầu Diesel chạy máy không tải và có tải trong vòng 1-2h",
+     "don_vi": null,
+     "quote": "Dầu Diesel chạy máy không tải và có tải trong vòng 1-2h",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ chuyển nguồn tự động ATS"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:917",
+   "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:917",
+   "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+   "noi_dung": "Tình trạng thiết bị: có mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng thiết bị",
+     "toan_tu": "co",
+     "gia_tri": "mới 100%",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:918",
+   "quote": "Nhà sản xuất phải đạt tiêu chuẩn quản lý chất lượng: ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: có ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "co",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất phải đạt tiêu chuẩn quản lý chất lượng: ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:919",
+   "quote": "Môi trường hoạt động: Phù hợp với điều kiện hoạt động tại Việt Nam",
+   "noi_dung": "Môi trường hoạt động: có Phù hợp với điều kiện hoạt động tại Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường hoạt động",
+     "toan_tu": "co",
+     "gia_tri": "Phù hợp với điều kiện hoạt động tại Việt Nam",
+     "don_vi": null,
+     "quote": "Môi trường hoạt động: Phù hợp với điều kiện hoạt động tại Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:922",
+   "quote": "Khung giường: 01 bộ",
+   "noi_dung": "Khung giường (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khung giường (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Khung giường: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:923",
+   "quote": "Cơ cấu hạ đầu giường: 02 tay quay thủ công",
+   "noi_dung": "Cơ cấu hạ đầu giường tay quay thủ công (số lượng): ≥ 02 tay quay",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cơ cấu hạ đầu giường tay quay thủ công (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "tay quay",
+     "quote": "Cơ cấu hạ đầu giường: 02 tay quay thủ công",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:924",
+   "quote": "Bánh xe: 04 chiếc",
+   "noi_dung": "Bánh xe (số lượng): ≥ 04 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bánh xe (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "04",
+     "don_vi": "chiếc",
+     "quote": "Bánh xe: 04 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:925",
+   "quote": "Tay chắn giường: 01 bộ",
+   "noi_dung": "Tay chắn giường (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tay chắn giường (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tay chắn giường: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:926",
+   "quote": "Khóa an toàn bánh xe: 01 bộ",
+   "noi_dung": "Khóa an toàn bánh xe (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khóa an toàn bánh xe (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Khóa an toàn bánh xe: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:927",
+   "quote": "Bệ giường: 01 bộ",
+   "noi_dung": "Bệ giường (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bệ giường (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bệ giường: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:928",
+   "quote": "Cọc truyền: 01 cái",
+   "noi_dung": "Cọc truyền (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cọc truyền (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Cọc truyền: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:929",
+   "quote": "Cọc màn: 03 cái",
+   "noi_dung": "Cọc màn (số lượng): ≥ 03 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cọc màn (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "03",
+     "don_vi": "cái",
+     "quote": "Cọc màn: 03 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:930",
+   "quote": "Móc thoát nước: 02 chiếc",
+   "noi_dung": "Móc thoát nước (số lượng): ≥ 02 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Móc thoát nước (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "chiếc",
+     "quote": "Móc thoát nước: 02 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:931",
+   "quote": "Bảng công khai thuốc: 01 chiếc",
+   "noi_dung": "Bảng công khai thuốc (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bảng công khai thuốc (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Bảng công khai thuốc: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:932",
+   "quote": "Đệm: 01 chiếc",
+   "noi_dung": "Đệm (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đệm (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Đệm: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:933",
+   "quote": "Tủ đầu giường : 01 chiếc",
+   "noi_dung": "Tủ đầu giường (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tủ đầu giường (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Tủ đầu giường : 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:936",
+   "quote": "Kích thước bên ngoài (L*W): Khoảng 2130*995 mm ± ≤5%",
+   "noi_dung": "Kích thước bên ngoài giường (L*W): = Khoảng 2130*995 ± ≤5% mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước bên ngoài giường (L*W)",
+     "toan_tu": "=",
+     "gia_tri": "Khoảng 2130*995 ± ≤5%",
+     "don_vi": "mm",
+     "quote": "Kích thước bên ngoài (L*W): Khoảng 2130*995 mm ± ≤5%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:937",
+   "quote": "Tải trọng: ≥200 kg.",
+   "noi_dung": "Tải trọng giường: ≥ ≥200 kg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tải trọng giường",
+     "toan_tu": ">=",
+     "gia_tri": "≥200",
+     "don_vi": "kg",
+     "quote": "Tải trọng: ≥200 kg.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:938",
+   "quote": "Chiều cao sàn đến mặt giường: 500 mm. ± ≤5%",
+   "noi_dung": "Chiều cao sàn đến mặt giường: = 500 ± ≤5% mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chiều cao sàn đến mặt giường",
+     "toan_tu": "=",
+     "gia_tri": "500 ± ≤5%",
+     "don_vi": "mm",
+     "quote": "Chiều cao sàn đến mặt giường: 500 mm. ± ≤5%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:939",
+   "quote": "Điều chỉnh tựa lưng: 0- ≥ 70°",
+   "noi_dung": "Điều chỉnh tựa lưng: dải bao phủ 0- ≥ 70 °",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh tựa lưng",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0- ≥ 70",
+     "don_vi": "°",
+     "quote": "Điều chỉnh tựa lưng: 0- ≥ 70°",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:940",
+   "quote": "Điều chỉnh tựa đầu gối: 0- ≥38°",
+   "noi_dung": "Điều chỉnh tựa đầu gối: dải bao phủ 0- ≥38 °",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh tựa đầu gối",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0- ≥38",
+     "don_vi": "°",
+     "quote": "Điều chỉnh tựa đầu gối: 0- ≥38°",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:942",
+   "quote": "Kích thước tủ (L x W x H): 480x465x745mm ± ≤ 10%",
+   "noi_dung": "Kích thước tủ đầu giường (L x W x H): = 480x465x745 ± ≤ 10% mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước tủ đầu giường (L x W x H)",
+     "toan_tu": "=",
+     "gia_tri": "480x465x745 ± ≤ 10%",
+     "don_vi": "mm",
+     "quote": "Kích thước tủ (L x W x H): 480x465x745mm ± ≤ 10%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ đầu giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:943",
+   "quote": "Vật liệu: Toàn bộ thân máy được làm bằng nhựa ABS nguyên chất 100%, không độc hại, bền, chống gỉ và chống ăn mòn, dễ vệ sinh, tuổi thọ sử dụng lâu dài.",
+   "noi_dung": "Vật liệu tủ đầu giường: = nhựa ABS nguyên chất 100%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Vật liệu tủ đầu giường",
+     "toan_tu": "=",
+     "gia_tri": "nhựa ABS nguyên chất 100%",
+     "don_vi": null,
+     "quote": "Vật liệu: Toàn bộ thân máy được làm bằng nhựa ABS nguyên chất 100%, không độc hại, bền, chống gỉ và chống ăn mòn, dễ vệ sinh, tuổi thọ sử dụng lâu dài.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ đầu giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:944",
+   "quote": "Mặt xe đẩy: Mặt ABS với thiết kế chìm giúp tránh đồ đạc rơi xuống",
+   "noi_dung": "Mặt xe đẩy ABS thiết kế chìm: có Mặt ABS với thiết kế chìm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Mặt xe đẩy ABS thiết kế chìm",
+     "toan_tu": "co",
+     "gia_tri": "Mặt ABS với thiết kế chìm",
+     "don_vi": null,
+     "quote": "Mặt xe đẩy: Mặt ABS với thiết kế chìm giúp tránh đồ đạc rơi xuống",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ đầu giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:945",
+   "quote": "Móc treo khăn: Móc treo khăn kiểu ẩn, chắc chắn, chống gỉ, dễ vệ sinh.",
+   "noi_dung": "Móc treo khăn kiểu ẩn: có Móc treo khăn kiểu ẩn, chắc chắn, chống gỉ, dễ vệ sinh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Móc treo khăn kiểu ẩn",
+     "toan_tu": "co",
+     "gia_tri": "Móc treo khăn kiểu ẩn, chắc chắn, chống gỉ, dễ vệ sinh",
+     "don_vi": null,
+     "quote": "Móc treo khăn: Móc treo khăn kiểu ẩn, chắc chắn, chống gỉ, dễ vệ sinh.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ đầu giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:946",
+   "quote": "Thân tủ: Một kệ, một ngăn kéo và một tủ, không gian lưu trữ lớn.",
+   "noi_dung": "Thân tủ một kệ, một ngăn kéo, một tủ: có Một kệ, một ngăn kéo và một tủ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
+   "nhom_phu": "Tủ đầu giường",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thân tủ một kệ, một ngăn kéo, một tủ",
+     "toan_tu": "co",
+     "gia_tri": "Một kệ, một ngăn kéo và một tủ",
+     "don_vi": null,
+     "quote": "Thân tủ: Một kệ, một ngăn kéo và một tủ, không gian lưu trữ lớn.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ đầu giường"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:951",
+   "quote": "Năm sản xuất: 2026 trở đi",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở đi",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:952",
+   "quote": "Chất lượng máy: Mới 100%",
+   "noi_dung": "Chất lượng máy: có Mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất lượng máy",
+     "toan_tu": "co",
+     "gia_tri": "Mới 100%",
+     "don_vi": null,
+     "quote": "Chất lượng máy: Mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:953",
+   "quote": "Hàng hóa đáp ứng tiêu chuẩn chất lượng QCVN 9: 2012/BKHCN và sửa đổi 1:2018 QCVN 9:2012/BKHCN hoặc nhà sản xuất đáp ứng tiêu chuẩn chất lượng ISO 9001",
+   "noi_dung": "Tiêu chuẩn chất lượng: một trong QCVN 9: 2012/BKHCN và sửa đổi 1:2018 hoặc nhà sản xuất ISO 9001",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "QCVN 9: 2012/BKHCN và sửa đổi 1:2018 hoặc nhà sản xuất ISO 9001",
+     "don_vi": null,
+     "quote": "Hàng hóa đáp ứng tiêu chuẩn chất lượng QCVN 9: 2012/BKHCN và sửa đổi 1:2018 QCVN 9:2012/BKHCN hoặc nhà sản xuất đáp ứng tiêu chuẩn chất lượng ISO 9001",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:954",
+   "quote": "Điều kiện, Môi trường hoạt động: phù hợp với khí hậu Việt Nam",
+   "noi_dung": "Môi trường hoạt động: có phù hợp với khí hậu Việt Nam",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Môi trường hoạt động",
+     "toan_tu": "co",
+     "gia_tri": "phù hợp với khí hậu Việt Nam",
+     "don_vi": null,
+     "quote": "Điều kiện, Môi trường hoạt động: phù hợp với khí hậu Việt Nam",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:955",
+   "quote": "Nguồn điện cung cấp : 220 V",
+   "noi_dung": "Điện áp nguồn: = 220 V",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện áp nguồn",
+     "toan_tu": "=",
+     "gia_tri": "220",
+     "don_vi": "V",
+     "quote": "Nguồn điện cung cấp : 220 V",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:955",
+   "quote": "Nguồn điện cung cấp : 220 V-50 Hz",
+   "noi_dung": "Tần số nguồn: = 50 Hz",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tần số nguồn",
+     "toan_tu": "=",
+     "gia_tri": "50",
+     "don_vi": "Hz",
+     "quote": "Nguồn điện cung cấp : 220 V-50 Hz",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:958",
+   "quote": "Tủ lạnh: 01 cái",
+   "noi_dung": "Tủ lạnh (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tủ lạnh (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Tủ lạnh: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:959",
+   "quote": "Bộ phụ kiện tiêu chuẩn đi kèm: 01 bộ",
+   "noi_dung": "Bộ phụ kiện tiêu chuẩn đi kèm (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ phụ kiện tiêu chuẩn đi kèm (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bộ phụ kiện tiêu chuẩn đi kèm: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:962",
+   "quote": "Loại tủ: Tủ đông",
+   "noi_dung": "Loại tủ: = Tủ đông",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Loại tủ",
+     "toan_tu": "=",
+     "gia_tri": "Tủ đông",
+     "don_vi": null,
+     "quote": "Loại tủ: Tủ đông",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:963",
+   "quote": "Dung tích tổng: ≥ 540 lít",
+   "noi_dung": "Dung tích tổng: ≥ ≥ 540 lít",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dung tích tổng",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 540",
+     "don_vi": "lít",
+     "quote": "Dung tích tổng: ≥ 540 lít",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:964",
+   "quote": "Ngăn đông ≥530 lít",
+   "noi_dung": "Dung tích ngăn đông: ≥ ≥530 lít",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dung tích ngăn đông",
+     "toan_tu": ">=",
+     "gia_tri": "≥530",
+     "don_vi": "lít",
+     "quote": "Ngăn đông ≥530 lít",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:965",
+   "quote": "Số cửa: ≥2 cửa",
+   "noi_dung": "Số cửa: ≥ ≥2 cửa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số cửa",
+     "toan_tu": ">=",
+     "gia_tri": "≥2",
+     "don_vi": "cửa",
+     "quote": "Số cửa: ≥2 cửa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:966",
+   "quote": "Số ngăn: ≥1 ngăn đông",
+   "noi_dung": "Số ngăn đông: ≥ ≥1 ngăn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số ngăn đông",
+     "toan_tu": ">=",
+     "gia_tri": "≥1",
+     "don_vi": "ngăn",
+     "quote": "Số ngăn: ≥1 ngăn đông",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:967",
+   "quote": "Nhiệt độ ngăn đông (độ C): ≤-18°C",
+   "noi_dung": "Nhiệt độ ngăn đông: ≤ ≤-18 °C",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ ngăn đông",
+     "toan_tu": "<=",
+     "gia_tri": "≤-18",
+     "don_vi": "°C",
+     "quote": "Nhiệt độ ngăn đông (độ C): ≤-18°C",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:968",
+   "quote": "Công nghệ tiết kiệm điện: Inverter hoặc tương đương",
+   "noi_dung": "Công nghệ tiết kiệm điện: một trong Inverter hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công nghệ tiết kiệm điện",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Inverter hoặc tương đương",
+     "don_vi": null,
+     "quote": "Công nghệ tiết kiệm điện: Inverter hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:969",
+   "quote": "Công nghệ tích hợp: Làm lạnh trực tiếp (có đóng tuyết)",
+   "noi_dung": "Công nghệ làm lạnh: = Làm lạnh trực tiếp (có đóng tuyết)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Công nghệ làm lạnh",
+     "toan_tu": "=",
+     "gia_tri": "Làm lạnh trực tiếp (có đóng tuyết)",
+     "don_vi": null,
+     "quote": "Công nghệ tích hợp: Làm lạnh trực tiếp (có đóng tuyết)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:970",
+   "quote": "Chất liệu dàn lạnh: Đồng",
+   "noi_dung": "Chất liệu dàn lạnh: = Đồng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu dàn lạnh",
+     "toan_tu": "=",
+     "gia_tri": "Đồng",
+     "don_vi": null,
+     "quote": "Chất liệu dàn lạnh: Đồng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:971",
+   "quote": "Chất liệu lòng tủ: Hợp kim nhôm sơn tĩnh điện hoặc tương đương",
+   "noi_dung": "Chất liệu lòng tủ: một trong Hợp kim nhôm sơn tĩnh điện hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu lòng tủ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Hợp kim nhôm sơn tĩnh điện hoặc tương đương",
+     "don_vi": null,
+     "quote": "Chất liệu lòng tủ: Hợp kim nhôm sơn tĩnh điện hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:972",
+   "quote": "Chất liệu bên ngoài: Thân tủ: Thép sơn tĩnh điện, Cửa tủ: Nhựa",
+   "noi_dung": "Chất liệu bên ngoài: = Thân tủ: Thép sơn tĩnh điện, Cửa tủ: Nhựa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu bên ngoài",
+     "toan_tu": "=",
+     "gia_tri": "Thân tủ: Thép sơn tĩnh điện, Cửa tủ: Nhựa",
+     "don_vi": null,
+     "quote": "Chất liệu bên ngoài: Thân tủ: Thép sơn tĩnh điện, Cửa tủ: Nhựa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:973",
+   "quote": "Tiện ích: Nút điều chỉnh nhiệt độ bên ngoài tủ",
+   "noi_dung": "Nút điều chỉnh nhiệt độ bên ngoài tủ: có Nút điều chỉnh nhiệt độ bên ngoài tủ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nút điều chỉnh nhiệt độ bên ngoài tủ",
+     "toan_tu": "co",
+     "gia_tri": "Nút điều chỉnh nhiệt độ bên ngoài tủ",
+     "don_vi": null,
+     "quote": "Tiện ích: Nút điều chỉnh nhiệt độ bên ngoài tủ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:974",
+   "quote": "Inverter tiết kiệm điện",
+   "noi_dung": "Inverter tiết kiệm điện: có Inverter tiết kiệm điện",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Inverter tiết kiệm điện",
+     "toan_tu": "co",
+     "gia_tri": "Inverter tiết kiệm điện",
+     "don_vi": null,
+     "quote": "Inverter tiết kiệm điện",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:975",
+   "quote": "Khoá cửa tủ",
+   "noi_dung": "Khóa cửa tủ: có Khoá cửa tủ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khóa cửa tủ",
+     "toan_tu": "co",
+     "gia_tri": "Khoá cửa tủ",
+     "don_vi": null,
+     "quote": "Khoá cửa tủ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:976",
+   "quote": "Giỏ đựng đồ",
+   "noi_dung": "Giỏ đựng đồ: có Giỏ đựng đồ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Giỏ đựng đồ",
+     "toan_tu": "co",
+     "gia_tri": "Giỏ đựng đồ",
+     "don_vi": null,
+     "quote": "Giỏ đựng đồ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:977",
+   "quote": "Lỗ thoát nước",
+   "noi_dung": "Lỗ thoát nước: có Lỗ thoát nước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lỗ thoát nước",
+     "toan_tu": "co",
+     "gia_tri": "Lỗ thoát nước",
+     "don_vi": null,
+     "quote": "Lỗ thoát nước",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:978",
+   "quote": "Bánh xe Loại Gas: R290",
+   "noi_dung": "Bánh xe: có Bánh xe",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bánh xe",
+     "toan_tu": "co",
+     "gia_tri": "Bánh xe",
+     "don_vi": null,
+     "quote": "Bánh xe Loại Gas: R290",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:979",
+   "quote": "Loại Gas: R290 hoặc R600a",
+   "noi_dung": "Loại gas: một trong R290 hoặc R600a",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Tủ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Loại gas",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "R290 hoặc R600a",
+     "don_vi": null,
+     "quote": "Loại Gas: R290 hoặc R600a",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Tủ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:984",
+   "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:984",
+   "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+   "noi_dung": "Tình trạng thiết bị: có mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng thiết bị",
+     "toan_tu": "co",
+     "gia_tri": "mới 100%",
+     "don_vi": null,
+     "quote": "Năm sản xuất: 2026 trở về sau, mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:985",
+   "quote": "Nhà sản xuất đạt tiêu chuẩn QL chất lượng: ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: có ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "co",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Nhà sản xuất đạt tiêu chuẩn QL chất lượng: ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:986",
+   "quote": "Hàng hóa đáp ứng tiêu chuẩn chất lượng CE hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn chất lượng hàng hóa: có CE hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng hàng hóa",
+     "toan_tu": "co",
+     "gia_tri": "CE hoặc tương đương",
+     "don_vi": null,
+     "quote": "Hàng hóa đáp ứng tiêu chuẩn chất lượng CE hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:988",
+   "quote": "Nhiệt độ hoạt động: tối đa ≥ 35oC",
+   "noi_dung": "Nhiệt độ hoạt động tối đa: ≥ ≥ 35 oC",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ hoạt động tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 35",
+     "don_vi": "oC",
+     "quote": "Nhiệt độ hoạt động: tối đa ≥ 35oC",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:989",
+   "quote": "Độ ẩm: tối đa ≥ 80%",
+   "noi_dung": "Độ ẩm hoạt động tối đa: ≥ ≥ 80 %",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm hoạt động tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 80",
+     "don_vi": "%",
+     "quote": "Độ ẩm: tối đa ≥ 80%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:992",
+   "quote": "Máy chính: 01 chiếc",
+   "noi_dung": "Máy chính (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Máy chính: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:993",
+   "quote": "Cáp điện tim: 01 bộ",
+   "noi_dung": "Cáp điện tim (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cáp điện tim (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Cáp điện tim: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:994",
+   "quote": "-Bản cực sốc ngoài cơ thể cho người lớn/trẻ em: 01 bộ",
+   "noi_dung": "Bản cực sốc ngoài cơ thể người lớn/trẻ em (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bản cực sốc ngoài cơ thể người lớn/trẻ em (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "-Bản cực sốc ngoài cơ thể cho người lớn/trẻ em: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:995",
+   "quote": "Pin sạc kèm theo máy: 01 chiếc",
+   "noi_dung": "Pin sạc kèm theo máy (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Pin sạc kèm theo máy (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Pin sạc kèm theo máy: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:996",
+   "quote": "Máy in nhiệt: 01 chiếc",
+   "noi_dung": "Máy in nhiệt (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Máy in nhiệt (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Máy in nhiệt: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:997",
+   "quote": "Gel tiếp xúc: 01 tuýp",
+   "noi_dung": "Gel tiếp xúc (số lượng): ≥ 01 tuýp",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Gel tiếp xúc (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "tuýp",
+     "quote": "Gel tiếp xúc: 01 tuýp",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:998",
+   "quote": "Giấy ghi: 01 cuộn hoặc tập",
+   "noi_dung": "Giấy ghi (số lượng): ≥ 01 cuộn hoặc tập",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Giấy ghi (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cuộn hoặc tập",
+     "quote": "Giấy ghi: 01 cuộn hoặc tập",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:999",
+   "quote": "Cáp nguồn: 01 chiếc",
+   "noi_dung": "Cáp nguồn (số lượng): ≥ 01 chiếc",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cáp nguồn (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "chiếc",
+     "quote": "Cáp nguồn: 01 chiếc",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1000",
+   "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh + Việt: 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh + Việt (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu hướng dẫn sử dụng tiếng Anh + Việt (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh + Việt: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1003",
+   "quote": "Mức Năng lượng tối đa: ≥ 270J",
+   "noi_dung": "Mức năng lượng tối đa: ≥ ≥ 270 J",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Mức năng lượng tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 270",
+     "don_vi": "J",
+     "quote": "Mức Năng lượng tối đa: ≥ 270J",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1004",
+   "quote": "Pin trong: ≥ 12 V",
+   "noi_dung": "Pin trong: ≥ ≥ 12 V",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Pin trong",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 12",
+     "don_vi": "V",
+     "quote": "Pin trong: ≥ 12 V",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1005",
+   "quote": "Phân loại an toàn: I, CF, BF hoặc tương đương",
+   "noi_dung": "Phân loại an toàn: một trong I, CF, BF hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Phân loại an toàn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "I, CF, BF hoặc tương đương",
+     "don_vi": null,
+     "quote": "Phân loại an toàn: I, CF, BF hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1006",
+   "quote": "Tiêu chuẩn an toàn: tối thiểu có IEC60601-1 hoặc EN 60601-1 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn an toàn: một trong IEC60601-1 hoặc EN 60601-1 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn an toàn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "IEC60601-1 hoặc EN 60601-1 hoặc tương đương",
+     "don_vi": null,
+     "quote": "Tiêu chuẩn an toàn: tối thiểu có IEC60601-1 hoặc EN 60601-1 hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1008",
+   "quote": "Chế độ thủ công (Bằng tay)",
+   "noi_dung": "Chế độ sốc thủ công: có Chế độ thủ công (Bằng tay)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ sốc thủ công",
+     "toan_tu": "co",
+     "gia_tri": "Chế độ thủ công (Bằng tay)",
+     "don_vi": null,
+     "quote": "Chế độ thủ công (Bằng tay)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1009",
+   "quote": "Chế độ Chế độ sốc tạo nhịp",
+   "noi_dung": "Chế độ sốc tạo nhịp: có Chế độ Chế độ sốc tạo nhịp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ sốc tạo nhịp",
+     "toan_tu": "co",
+     "gia_tri": "Chế độ Chế độ sốc tạo nhịp",
+     "don_vi": null,
+     "quote": "Chế độ Chế độ sốc tạo nhịp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1010",
+   "quote": "Chế độ theo dõi (Monitoring mode)",
+   "noi_dung": "Chế độ theo dõi: có Chế độ theo dõi (Monitoring mode)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ theo dõi",
+     "toan_tu": "co",
+     "gia_tri": "Chế độ theo dõi (Monitoring mode)",
+     "don_vi": null,
+     "quote": "Chế độ theo dõi (Monitoring mode)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1011",
+   "quote": "Chế độ tự kiểm tra",
+   "noi_dung": "Chế độ tự kiểm tra: có Chế độ tự kiểm tra",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Thông số chung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ tự kiểm tra",
+     "toan_tu": "co",
+     "gia_tri": "Chế độ tự kiểm tra",
+     "don_vi": null,
+     "quote": "Chế độ tự kiểm tra",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1013",
+   "quote": "Loại màn hình: LCD TFT màu, ≥ 6,5”",
+   "noi_dung": "Loại màn hình: = LCD TFT màu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Màn hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Loại màn hình",
+     "toan_tu": "=",
+     "gia_tri": "LCD TFT màu",
+     "don_vi": null,
+     "quote": "Loại màn hình: LCD TFT màu, ≥ 6,5”",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1013",
+   "quote": "Loại màn hình: LCD TFT màu, ≥ 6,5”",
+   "noi_dung": "Kích thước màn hình: ≥ ≥ 6,5 ”",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Màn hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước màn hình",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 6,5",
+     "don_vi": "”",
+     "quote": "Loại màn hình: LCD TFT màu, ≥ 6,5”",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1014",
+   "quote": "Độ phân giải: ≥ 640 × 480 pixel",
+   "noi_dung": "Độ phân giải màn hình: ≥ ≥ 640 × 480 pixel",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Màn hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải màn hình",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 640 × 480",
+     "don_vi": "pixel",
+     "quote": "Độ phân giải: ≥ 640 × 480 pixel",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1015",
+   "quote": "Hiển thị tham số: nhịp tim dạng số và sóng",
+   "noi_dung": "Hiển thị nhịp tim dạng số và sóng: có nhịp tim dạng số và sóng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Màn hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị nhịp tim dạng số và sóng",
+     "toan_tu": "co",
+     "gia_tri": "nhịp tim dạng số và sóng",
+     "don_vi": null,
+     "quote": "Hiển thị tham số: nhịp tim dạng số và sóng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1017",
+   "quote": "Khổ giấy: ≥ 50 mm",
+   "noi_dung": "Khổ giấy in: ≥ ≥ 50 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Máy in nhiệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khổ giấy in",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 50",
+     "don_vi": "mm",
+     "quote": "Khổ giấy: ≥ 50 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy in nhiệt"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1018",
+   "quote": "Chế độ in: in nhiệt",
+   "noi_dung": "Chế độ in: = in nhiệt",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Máy in nhiệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ in",
+     "toan_tu": "=",
+     "gia_tri": "in nhiệt",
+     "don_vi": null,
+     "quote": "Chế độ in: in nhiệt",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy in nhiệt"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1019",
+   "quote": "- Tốc độ giấy: lựa chọn 25 và 50 mm/giây",
+   "noi_dung": "Tốc độ giấy: có 25 và 50 mm/giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Máy in nhiệt",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ giấy",
+     "toan_tu": "co",
+     "gia_tri": "25 và 50",
+     "don_vi": "mm/giây",
+     "quote": "- Tốc độ giấy: lựa chọn 25 và 50 mm/giây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy in nhiệt"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1021",
+   "quote": "Số lượng vết hiển thị: tối đa ≥ 4 vết",
+   "noi_dung": "Số vết hiển thị tối đa: ≥ ≥ 4 vết",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô-đun theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số vết hiển thị tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 4",
+     "don_vi": "vết",
+     "quote": "Số lượng vết hiển thị: tối đa ≥ 4 vết",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô-đun theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1022",
+   "quote": "Tốc độ quét: ≤ 25 - ≥ 50 mm/s (cho ECG)",
+   "noi_dung": "Tốc độ quét ECG: dải bao phủ ≤ 25 - ≥ 50 mm/s",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô-đun theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ quét ECG",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 25 - ≥ 50",
+     "don_vi": "mm/s",
+     "quote": "Tốc độ quét: ≤ 25 - ≥ 50 mm/s (cho ECG)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô-đun theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1023",
+   "quote": "Có chức năng lưu trữ danh sách sự kiện và báo cáo cảnh báo; dữ liệu có thể lưu trữ trên thẻ SD.",
+   "noi_dung": "Lưu trữ sự kiện, báo cáo cảnh báo trên thẻ SD: có Có chức năng lưu trữ danh sách sự kiện và báo cáo cảnh báo; dữ liệu có thể lưu trữ trên thẻ SD",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô-đun theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lưu trữ sự kiện, báo cáo cảnh báo trên thẻ SD",
+     "toan_tu": "co",
+     "gia_tri": "Có chức năng lưu trữ danh sách sự kiện và báo cáo cảnh báo; dữ liệu có thể lưu trữ trên thẻ SD",
+     "don_vi": null,
+     "quote": "Có chức năng lưu trữ danh sách sự kiện và báo cáo cảnh báo; dữ liệu có thể lưu trữ trên thẻ SD.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô-đun theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1025",
+   "quote": "Loại sốc: bằng tay, đồng bộ và tự động sốc ngoài;",
+   "noi_dung": "Loại sốc: có bằng tay, đồng bộ và tự động sốc ngoài",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Phá rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Loại sốc",
+     "toan_tu": "co",
+     "gia_tri": "bằng tay, đồng bộ và tự động sốc ngoài",
+     "don_vi": null,
+     "quote": "Loại sốc: bằng tay, đồng bộ và tự động sốc ngoài;",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phá rung tim"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1026",
+   "quote": "Điện cực: có loại tái sử dụng và loại dùng một lần (người lớn và trẻ em)",
+   "noi_dung": "Điện cực tái sử dụng và dùng một lần (người lớn và trẻ em): có có loại tái sử dụng và loại dùng một lần (người lớn và trẻ em)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Phá rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điện cực tái sử dụng và dùng một lần (người lớn và trẻ em)",
+     "toan_tu": "co",
+     "gia_tri": "có loại tái sử dụng và loại dùng một lần (người lớn và trẻ em)",
+     "don_vi": null,
+     "quote": "Điện cực: có loại tái sử dụng và loại dùng một lần (người lớn và trẻ em)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phá rung tim"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1027",
+   "quote": "Dạng sóng ra: hai pha",
+   "noi_dung": "Dạng sóng ra: = hai pha",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Phá rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dạng sóng ra",
+     "toan_tu": "=",
+     "gia_tri": "hai pha",
+     "don_vi": null,
+     "quote": "Dạng sóng ra: hai pha",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phá rung tim"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1028",
+   "quote": "Dải mức năng lượng: 2, 3, 5, 7, 10, 15, 20, 30, 50, 70, 100, 150, 200 và 270J / hoặc 1 - 300 J",
+   "noi_dung": "Dải mức năng lượng: dải bao phủ 2, 3, 5, 7, 10, 15, 20, 30, 50, 70, 100, 150, 200 và 270J / hoặc 1 - 300 J J",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Phá rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dải mức năng lượng",
+     "toan_tu": "bao_phu",
+     "gia_tri": "2, 3, 5, 7, 10, 15, 20, 30, 50, 70, 100, 150, 200 và 270J / hoặc 1 - 300 J",
+     "don_vi": "J",
+     "quote": "Dải mức năng lượng: 2, 3, 5, 7, 10, 15, 20, 30, 50, 70, 100, 150, 200 và 270J / hoặc 1 - 300 J",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phá rung tim"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1030",
+   "quote": "Thời gian nạp chế độ phá rung bằng tay: ≤ 10 giây ở mức năng lượng tối đa",
+   "noi_dung": "Thời gian nạp phá rung bằng tay ở mức năng lượng tối đa: ≤ ≤ 10 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Phá rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian nạp phá rung bằng tay ở mức năng lượng tối đa",
+     "toan_tu": "<=",
+     "gia_tri": "≤ 10",
+     "don_vi": "giây",
+     "quote": "Thời gian nạp chế độ phá rung bằng tay: ≤ 10 giây ở mức năng lượng tối đa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phá rung tim"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1031",
+   "quote": "Có cảnh báo: bằng âm thanh và hình ảnh hoặc tương đương.",
+   "noi_dung": "Cảnh báo âm thanh và hình ảnh: có bằng âm thanh và hình ảnh hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Phá rung tim",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cảnh báo âm thanh và hình ảnh",
+     "toan_tu": "co",
+     "gia_tri": "bằng âm thanh và hình ảnh hoặc tương đương",
+     "don_vi": null,
+     "quote": "Có cảnh báo: bằng âm thanh và hình ảnh hoặc tương đương.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phá rung tim"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1033",
+   "quote": "Đạo trình: Tối thiểu có I, II, III, aVR, aVL, aVF, Vn",
+   "noi_dung": "Đạo trình: có I, II, III, aVR, aVL, aVF, Vn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đạo trình",
+     "toan_tu": "co",
+     "gia_tri": "I, II, III, aVR, aVL, aVF, Vn",
+     "don_vi": null,
+     "quote": "Đạo trình: Tối thiểu có I, II, III, aVR, aVL, aVF, Vn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1034",
+   "quote": "CMRR: ≥ 100 dB",
+   "noi_dung": "CMRR: ≥ ≥ 100 dB",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "CMRR",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 100",
+     "don_vi": "dB",
+     "quote": "CMRR: ≥ 100 dB",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1036",
+   "quote": "+ Chẩn đoán: ≤ 0.05 đến ≥ 100 Hz",
+   "noi_dung": "Tần số chẩn đoán: dải bao phủ ≤ 0.05 đến ≥ 100 Hz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tần số chẩn đoán",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 0.05 đến ≥ 100",
+     "don_vi": "Hz",
+     "quote": "+ Chẩn đoán: ≤ 0.05 đến ≥ 100 Hz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1037",
+   "quote": "+ Theo dõi: ≤ 0.5 đến ≥ 20 Hz",
+   "noi_dung": "Tần số theo dõi: dải bao phủ ≤ 0.5 đến ≥ 20 Hz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tần số theo dõi",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 0.5 đến ≥ 20",
+     "don_vi": "Hz",
+     "quote": "+ Theo dõi: ≤ 0.5 đến ≥ 20 Hz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1038",
+   "quote": "Độ nhạy: ≤ 40 mm/mV",
+   "noi_dung": "Độ nhạy: ≤ ≤ 40 mm/mV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ nhạy",
+     "toan_tu": "<=",
+     "gia_tri": "≤ 40",
+     "don_vi": "mm/mV",
+     "quote": "Độ nhạy: ≤ 40 mm/mV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1039",
+   "quote": "Dải đếm nhịp tim HR: ≤ 15 – ≥ 300 bpm",
+   "noi_dung": "Dải đếm nhịp tim HR: dải bao phủ ≤ 15 – ≥ 300 bpm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dải đếm nhịp tim HR",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 15 – ≥ 300",
+     "don_vi": "bpm",
+     "quote": "Dải đếm nhịp tim HR: ≤ 15 – ≥ 300 bpm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1040",
+   "quote": "Độ chính xác (Độ nhạy) HR: ± ≤ 2 bpm",
+   "noi_dung": "Độ chính xác HR: ≤ ± ≤ 2 bpm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ chính xác HR",
+     "toan_tu": "<=",
+     "gia_tri": "± ≤ 2",
+     "don_vi": "bpm",
+     "quote": "Độ chính xác (Độ nhạy) HR: ± ≤ 2 bpm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1041",
+   "quote": "Có hiển thị dạng sóng ECG và phát hiện QRS; có tín hiệu âm thanh/đồng bộ QRS",
+   "noi_dung": "Hiển thị sóng ECG, phát hiện QRS, tín hiệu âm thanh/đồng bộ QRS: có Có hiển thị dạng sóng ECG và phát hiện QRS; có tín hiệu âm thanh/đồng bộ QRS",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị sóng ECG, phát hiện QRS, tín hiệu âm thanh/đồng bộ QRS",
+     "toan_tu": "co",
+     "gia_tri": "Có hiển thị dạng sóng ECG và phát hiện QRS; có tín hiệu âm thanh/đồng bộ QRS",
+     "don_vi": null,
+     "quote": "Có hiển thị dạng sóng ECG và phát hiện QRS; có tín hiệu âm thanh/đồng bộ QRS",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1042",
+   "quote": "Từ chối sóng T: tối đa 1,2 mV;",
+   "noi_dung": "Từ chối sóng T: ≥ tối đa 1,2 mV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Từ chối sóng T",
+     "toan_tu": ">=",
+     "gia_tri": "tối đa 1,2",
+     "don_vi": "mV",
+     "quote": "Từ chối sóng T: tối đa 1,2 mV;",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1043",
+   "quote": "Đầu vào được bảo vệ chống phá rung và nhiễu tần số cao: Có;",
+   "noi_dung": "Đầu vào bảo vệ chống phá rung và nhiễu tần số cao: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mô đun điện tâm đồ",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đầu vào bảo vệ chống phá rung và nhiễu tần số cao",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Đầu vào được bảo vệ chống phá rung và nhiễu tần số cao: Có;",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Mô đun điện tâm đồ"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1046",
+   "quote": "Bảo hành tối thiểu: ≥ 12 tháng",
+   "noi_dung": "Thời gian bảo hành: ≥ ≥ 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "≥ 12",
+     "don_vi": "tháng",
+     "quote": "Bảo hành tối thiểu: ≥ 12 tháng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1047",
+   "quote": "Thời gian giao hàng: ≤ 70 ngày kể từ ngày ký hợp đồng tại Bệnh viện đa khoa Thanh Liêm;",
+   "noi_dung": "Thời gian giao hàng kể từ ngày ký hợp đồng: ≤ ≤ 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian giao hàng kể từ ngày ký hợp đồng",
+     "toan_tu": "<=",
+     "gia_tri": "≤ 70",
+     "don_vi": "ngày",
+     "quote": "Thời gian giao hàng: ≤ 70 ngày kể từ ngày ký hợp đồng tại Bệnh viện đa khoa Thanh Liêm;",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1048",
+   "quote": "Cam kết đảm bảo dịch vụ bảo trì 6 tháng/ lần trong thời gian bảo hành",
+   "noi_dung": "Bảo trì trong thời gian bảo hành: ≤ 6 tháng/ lần tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bảo trì trong thời gian bảo hành",
+     "toan_tu": "<=",
+     "gia_tri": "6 tháng/ lần",
+     "don_vi": "tháng",
+     "quote": "Cam kết đảm bảo dịch vụ bảo trì 6 tháng/ lần trong thời gian bảo hành",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1053",
+   "quote": "Cam kết có mặt sau 24 giờ kể từ khi nhận được yêu cầu của chủ đầu tư để khắc phục các sự cố của hàng hóa.",
+   "noi_dung": "Thời gian có mặt khắc phục sự cố: ≤ 24 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "loai_tieu_chi": "khong_ro",
+   "phan_lo": null,
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian có mặt khắc phục sự cố",
+     "toan_tu": "<=",
+     "gia_tri": "24",
+     "don_vi": "giờ",
+     "quote": "Cam kết có mặt sau 24 giờ kể từ khi nhận được yêu cầu của chủ đầu tư để khắc phục các sự cố của hàng hóa.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1049",
+   "quote": "Cam kết cung cấp tài liệu hàng hóa:",
+   "noi_dung": "Cam kết cung cấp tài liệu hàng hóa khi giao hàng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:1050",
+   "quote": "Chứng chỉ chất lượng (Tiêu chuẩn kỹ thuật xuất xưởng); Phiếu bảo hành, giấy phép lưu hành",
+   "noi_dung": "Hàng mua trong nước: chứng chỉ chất lượng xuất xưởng, phiếu bảo hành, giấy phép lưu hành",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "tai_lieu_yeu_cau": [
+    "Chứng chỉ chất lượng xuất xưởng",
+    "Phiếu bảo hành",
+    "Giấy phép lưu hành"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:1051",
+   "quote": "C/O; C/Q; Invoice; Packing lits, vận đơn, tờ khai thông quan, Chứng thư giám định hàng hóa, Bảng phân loại thiết bị y tế và giấy phép lưu hành",
+   "noi_dung": "Hàng nhập khẩu: C/O, C/Q, invoice, packing list, vận đơn, tờ khai thông quan, chứng thư giám định, bảng phân loại TBYT, giấy phép lưu hành",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "tai_lieu_yeu_cau": [
+    "C/O",
+    "C/Q",
+    "Invoice",
+    "Packing list",
+    "Vận đơn",
+    "Tờ khai hải quan",
+    "Chứng thư giám định",
+    "Bảng phân loại TBYT",
+    "Giấy phép lưu hành"
+   ],
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:1052",
+   "quote": "Hàng hóa phải có ủy quyền bán hàng của Nhà sản xuất hoặc đại lý phân phối hợp pháp tại Việt Nam",
+   "noi_dung": "Hàng hóa phải có ủy quyền bán hàng của nhà sản xuất hoặc đại lý phân phối hợp pháp (trừ Tủ bảo quản quả lọc)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hang_muc": "Các yêu cầu khác cho toàn bộ các thiết bị",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "tai_lieu_yeu_cau": [
+    "Giấy ủy quyền bán hàng"
+   ],
+   "do_tin_cay": 0.8
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:1052",
+   "loai_co": "giay_phep_ban_hang",
+   "quote": "Hàng hóa phải có ủy quyền bán hàng của Nhà sản xuất hoặc đại lý phân phối hợp pháp tại Việt Nam",
+   "giai_thich": "Chương V đòi ủy quyền bán hàng cho mọi hàng hóa (trừ tủ bảo quản quả lọc), kể cả hàng thông dụng như bình ô xy, giường; E-BDL cho phép không đính kèm và xuất trình trước ký hợp đồng.",
+   "de_xuat_lam_ro": "Đề nghị xác nhận ủy quyền bán hàng chỉ xuất trình trước ký hợp đồng, không phải lý do loại E-HSDT."
+  },
+  {
+   "block_id": "CV:1053",
+   "loai_co": "khac",
+   "quote": "Cam kết có mặt sau 24 giờ kể từ khi nhận được yêu cầu của chủ đầu tư để khắc phục các sự cố của hàng hóa.",
+   "giai_thich": "'Có mặt sau 24 giờ' mơ hồ: có thể hiểu là trong vòng 24 giờ hoặc sau mốc 24 giờ.",
+   "de_xuat_lam_ro": "Đề nghị xác nhận thời gian có mặt là trong vòng 24 giờ."
+  },
+  {
+   "block_id": "CV:858",
+   "loai_co": "khac",
+   "quote": "Công suất ≥200kVA, ≥ 1500V/P, 50Hz",
+   "giai_thich": "Máy phát điện: công suất ghi ≥200kVA nhưng công suất liên tục ≥250/200 KVA/KW, dự phòng ≥275/220, động cơ ≥250 Kw; các ngưỡng không thống nhất.",
+   "de_xuat_lam_ro": "Đề nghị xác nhận công suất liên tục yêu cầu là 250 kVA hay 200 kVA."
+  },
+  {
+   "block_id": "CV:962",
+   "loai_co": "khac",
+   "quote": "Loại tủ: Tủ đông",
+   "giai_thich": "Tủ bảo quản quả lọc yêu cầu tủ đông ≤-18°C, làm lạnh trực tiếp có đóng tuyết; cần xem lại có phù hợp điều kiện bảo quản quả lọc thận hay không.",
+   "de_xuat_lam_ro": "Đề nghị xác nhận yêu cầu tủ đông ≤ -18°C cho tủ bảo quản quả lọc."
+  },
+  {
+   "block_id": "CV:795",
+   "loai_co": "khac",
+   "quote": "SMS 316 ống hàn inox, 25x1.2mm (6m)",
+   "giai_thich": "Danh mục vật tư đường ống inox vi sinh (CV:795–832) không ghi số lượng từng vật tư.",
+   "de_xuat_lam_ro": "Đề nghị cung cấp khối lượng từng vật tư đường ống để chào giá."
+  }
+ ],
+ "khong_phai_yeu_cau": []
+}
