@@ -14,6 +14,15 @@ def test_doc_so_kieu_viet_nam(s, v):
     assert doc_so(s) == v
 
 
+@pytest.mark.parametrize("tt,gt,dv,mn,mx", [("=", "1315 ±≤2%", "mm", 1315, 1315), ("bao_phu", "520 ~ 810 ±10", "mm", 520, 810),
+                                         ("=", "220 +/- 10%", "V", 220, 220), ("bao_phu", "-10 ~ +50", "°C", -10, 50)])
+def test_sai_so_cho_phep_khong_phai_nguong(tt, gt, dv, mn, mx):
+    """Golden IB2600602040 CV:566, CV:938: ±% là sai số (người dùng chốt 11/12/2026), không làm hỏng ngưỡng."""
+    c = chuan_hoa(tt, gt, dv)
+    assert (c["trang_thai"], c["min"], c["max"]) == ("so", mn, mx)
+    assert ("sai số" in " ".join(c["ghi_chu"])) == ("±" in gt or "+/-" in gt)
+
+
 def test_so_song_khong_phai_chieu_dai():
     """Lệch golden IB2600579327 CV:76: '2,0 cm-1' bị đọc thành 20 mm."""
     c = chuan_hoa("<=", "2,0 cm-1", None)
