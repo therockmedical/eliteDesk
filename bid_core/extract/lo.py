@@ -15,7 +15,7 @@ from .goi import GoiDaParse, load_goi
 from .mat_hang import ranh_gioi
 from .phuong_phap import nhan_dien
 
-PHIEN_BAN_PROMPT = "trich-yeu-cau/v3"
+PHIEN_BAN_PROMPT = "trich-yeu-cau/v4"
 HUONG_DAN = "references/trich-yeu-cau.md"
 NGAN_SACH_KY_TU = 30_000  # ~10k token tiếng Việt mỗi lô
 

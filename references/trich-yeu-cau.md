@@ -1,4 +1,4 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v3`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v4`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
@@ -8,6 +8,8 @@ v2 (03/12/2026): dòng "### Mặt hàng n" do code chèn (ranh giới mặt hàn
 giá trị ghép đơn vị giữ nguyên văn (code chuẩn hóa, 1.6); dải đo dùng `bao_phu`.
 v3 (10/12/2026): dòng danh mục dụng cụ/vật tư có kích thước trong tên tách thành thông số riêng (golden độc lập
 IB2600584970: 12/44 dòng sai vì chỉ ghi số lượng).
+v4 (11/12/2026): câu tả khả năng ("cắt được tối đa", "đo tới", "chịu được đến") và số lượng cấu hình là `>=`
+(người dùng chốt: chào cao hơn vẫn đạt).
 
 ## Luồng
 
@@ -78,6 +80,10 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
   `=` (hoặc `>=`/`<=` nếu HSMT ghi tối thiểu/tối đa; "khoảng 235mm" vẫn là `=`), `gia_tri` chỉ phần số ("135",
   "598x297x86"), `don_vi` tách riêng ("mm", "g", "ml"). Sai số chung của bảng ("±5%") ghi vào `dieu_kien_do`.
   Không bỏ thông số số lượng.
+- Câu tả **khả năng** của thiết bị/dụng cụ ("cắt được chỉ thép tối đa 2,2mm", "có thể đo tới 150mm", "chịu
+  tải đến 200 kg", "dùng cho chỉ tới 3-0") → `>=`: chào khả năng cao hơn vẫn đạt (người dùng chốt 11/12/2026).
+  Chữ "tối đa" ở đây là giới hạn khả năng, không phải `<=`. Khác với giới hạn bất lợi ("độ ồn tối đa 50 dB",
+  "trọng lượng không quá 5 kg") vẫn là `<=`.
 
 ## Cờ (`co_phap_ly`)
 
