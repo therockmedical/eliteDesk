@@ -1,4 +1,4 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v4`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v5`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
@@ -10,6 +10,8 @@ v3 (10/12/2026): dòng danh mục dụng cụ/vật tư có kích thước trong
 IB2600584970: 12/44 dòng sai vì chỉ ghi số lượng).
 v4 (11/12/2026): câu tả khả năng ("cắt được tối đa", "đo tới", "chịu được đến") và số lượng cấu hình là `>=`
 (người dùng chốt: chào cao hơn vẫn đạt).
+v5 (11/12/2026): mọi sai số "±x%"/"±x mm" đi theo giá trị ghi vào `dieu_kien_do`, không để trong `gia_tri`
+(golden IB2600602040 CV:566, CV:938).
 
 ## Luồng
 
@@ -69,6 +71,8 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
   → `thuoc_danh_sach`. Hai ngưỡng thay thế nhau trong một thông số ("≤ 2 nhịp/phút hoặc 1%") giữ một thông số.
 - `gia_tri`: nguyên văn phần giá trị ("40-110", "≥ 5", "5 giờ 30 phút", "Halogen hoặc LED"); không tự đổi đơn vị
   hay cộng số: code chuẩn hóa (`chuan_hoa`: 5 giờ 30 phút = 5,5 h, 1 năm = 12 tháng, 17 inch → mm).
+- Sai số cho phép đi kèm giá trị ("1315 mm ±2%", "500 ±5% mm", "520 ~ 810 ±10mm"): `gia_tri` chỉ giữ phần giá
+  trị ("1315", "520 ~ 810"), sai số ghi vào `dieu_kien_do` ("sai số ±2%"). Áp cho mọi dòng, không riêng dụng cụ.
 - `don_vi`: đơn vị như HSMT; không có thì `null`. Dòng có hai đại lượng ("220V, 50Hz") là hai thông số, mỗi
   thông số một đơn vị. `dieu_kien_do`: chỉ khi HSMT ghi ("Điều kiện: thời gian chu kỳ 90s"), không đoán.
 - `quote`: dòng nguyên văn chứa thông số. `nhom_yc`, `bo_phan` theo nhóm và bộ phận của bảng.

@@ -188,6 +188,11 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
     gt = unicodedata.normalize("NFC", (gia_tri or "").strip())
     out: dict = {"trang_thai": None, "toan_tu": toan_tu, "min": None, "max": None, "danh_sach": None,
                  "don_vi": None, "dai_luong": None, "ghi_chu": []}
+    # "1315 ±2%", "520 ~ 810 ±10mm": sai số cho phép không phải ngưỡng (người dùng chốt 11/12/2026) → tách ra
+    sai_so = re.search(r"\s*(?:\(\s*)?(?:±|\+\s*/\s*-)\s*[≤<]?\s*\d+(?:[.,]\d+)?\s*(?:%|[^\d\s,;()]+)?\s*\)?\s*$", gt)
+    if sai_so and re.search(r"\d", gt[:sai_so.start()]):
+        out["ghi_chu"].append(f"sai số cho phép '{sai_so.group().strip()}' (không tính vào ngưỡng)")
+        gt = gt[:sai_so.start()].strip()
     mac_dinh = tra_don_vi(don_vi)
     if don_vi and mac_dinh is None:
         # "V, Hz": hai đơn vị trong một ô → một dòng hai thông số
