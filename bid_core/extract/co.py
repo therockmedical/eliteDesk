@@ -59,6 +59,11 @@ _NHOM_NUOC = re.compile(r"\b(G7|G20|EU|OECD|châu Âu|Châu Âu|Bắc Mỹ|Tây 
 _HUONG_DAN_KE_KHAI = re.compile(r"không ghi chung chung|kê khai|ghi rõ", re.IGNORECASE)
 _GPBH = re.compile(r"giấy phép bán hàng|ủy quyền bán hàng|uỷ quyền bán hàng|giấy ủy quyền của (nhà|hãng) sản xuất|"
                    r"chứng nhận quan hệ đối tác|cam kết hỗ trợ kỹ thuật[^.]{0,60}(nhà|hãng) sản xuất", re.IGNORECASE)
+# Câu phủ định ("Không yêu cầu giấy phép bán hàng…", "Giấy phép bán hàng: Không") không phải yêu cầu (đánh giá
+# phản xét 16/12/2026: 3/6 cờ loại này sai vì đảo ngược nghĩa)
+_GPBH_PHU_DINH = re.compile(r"không\s+(yêu cầu|bắt buộc|cần|phải)[^.;]{0,80}(giấy phép|ủy quyền|uỷ quyền)|"
+                            r"(giấy phép bán hàng|ủy quyền bán hàng|uỷ quyền bán hàng)[^.;:]{0,40}:\s*không\b",
+                            re.IGNORECASE)
 _DIA_BAN = re.compile(r"(trên|tại) địa bàn|có (văn phòng|chi nhánh|trụ sở|kho)[^.]{0,40}tại|trụ sở (đặt )?tại",
                       re.IGNORECASE)
 _MAU_RIENG_NANG_LUC = re.compile(r"(mẫu|biểu mẫu)\s*(số\s*)?21[AB]\b|báo cáo tài chính|đăng ký kinh doanh",
@@ -135,11 +140,7 @@ def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
         hits = sorted({m.group(1) for m in _NHAN_HIEU_RE.finditer(t)})
         if hits or _TM_RE.search(t):
             ten = ", ".join(hits) or "ký hiệu ™/®"
-            if _TUONG_DUONG.search(t):
-                out.append(_co("nhan_hieu_cu_the", THAM_KHAO, goi, bid, t,
-                               f"Nêu nhãn hiệu ({ten}) có kèm \"hoặc tương đương\". Kiểm HSMT đã quy định nội hàm "
-                               "tương đương chưa.", "", "nhan_hieu"))
-            else:
+            if not _TUONG_DUONG.search(t):  # có "hoặc tương đương" ngay tại dòng: không gắn cờ (16/12/2026)
                 out.append(_co("nhan_hieu_cu_the", CAN_XEM, goi, bid, t,
                                f"Nêu nhãn hiệu/tên thương mại ({ten}) mà không có \"hoặc tương đương\" ngay tại dòng.",
                                f"Đề nghị chủ đầu tư làm rõ yêu cầu \"{ten}\" có chấp nhận sản phẩm tương đương "
@@ -154,7 +155,7 @@ def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
     for c in ("01_e_bdl", "02_nang_luc_kinh_nghiem", *sorted(CHUNK_KY_THUAT)):
         for bid in goi.chunks.get(c, []):
             t = goi.khoi[bid].van_ban
-            if _GPBH.search(t):
+            if _GPBH.search(t) and not _GPBH_PHU_DINH.search(t):
                 out.append(_co("giay_phep_ban_hang", CAN_XEM, goi, bid, t,
                                "Có yêu cầu giấy phép bán hàng/ủy quyền của nhà sản xuất. Chỉ được yêu cầu với hàng "
                                "hóa đặc thù, phức tạp; kiểm có bị đòi nộp ngay trong E-HSDT hoặc dọa loại không.",
@@ -238,12 +239,10 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
         thieu = [x for x, ok in (("chứng nhận bảo hiểm bảo lãnh", "chứng nhận bảo hiểm bảo lãnh" in t),
                                  ("cam kết khi từ chối thương thảo hợp đồng (mục 5)", "thương thảo hợp đồng" in t))
                  if not ok]
-        if thieu:
-            out.append(_co("mau_04_thieu_tt134", THAM_KHAO if deu_nho else CAN_XEM, goi, m04[0].block_id,
+        if thieu and not deu_nho:  # BĐDT < 50 triệu: không nộp thư bảo lãnh, cờ bao_dam_du_thau đã nhắc (16/12)
+            out.append(_co("mau_04_thieu_tt134", CAN_XEM, goi, m04[0].block_id,
                            m04[0].van_ban,
-                           f"Mẫu số 04A trong E-HSMT chưa cập nhật theo TT 134/2026, thiếu: {'; '.join(thieu)}."
-                           + (" Bảo đảm dự thầu dưới 50 triệu nên thường không phải nộp thư bảo lãnh." if deu_nho
-                              else ""),
+                           f"Mẫu số 04A trong E-HSMT chưa cập nhật theo TT 134/2026, thiếu: {'; '.join(thieu)}.",
                            "Nếu phải nộp thư bảo lãnh, đề nghị dùng mẫu 04A theo TT 134/2026 và báo ngân hàng "
                            "phát hành đủ các cam kết.", "mau_04a_tt134"))
 
@@ -287,6 +286,7 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
             out.append(_co("khac", THAM_KHAO, goi, bid, t,
                            "Yêu cầu quy cách trình bày hồ sơ kỹ thuật (tách thư mục/file theo mặt hàng, đánh dấu "
                            "highlight trên catalogue): đưa vào việc kiểm trước khi nộp.", "", None))
+            break  # mỗi gói một ghi chú quy cách
 
     # 6. Ngày hoàn thành dịch vụ ở Mẫu 01D ghi định tính
     for k in _khoi_trang(goi, "chuong_4_mau_01"):
@@ -343,8 +343,22 @@ def lap_co(goi: GoiDaParse, co_llm: list[dict]) -> list[dict]:
     """Gộp cờ tất định và cờ LLM (khử trùng theo block_id + loại cờ), kiểm quote, tra căn cứ."""
     ds = _gop_lien_ke(goi, _co_tat_dinh(goi))
     seen = {(c["block_id"], c["loai_co"]) for c in ds}
+    khoi_co_loai = {c["block_id"] for c in ds if c["loai_co"] != "khac"}
+    co_quy_cach = any(c["loai_co"] == "khac" and _QUY_CACH.search(c["quote"]) for c in ds)
     for c in co_llm:
         key = (c["block_id"], c["loai_co"])
+        q = c.get("quote", "")
+        # Đánh giá phản xét 16/12/2026: bỏ cờ trùng / không phải cờ
+        if c["loai_co"] == "nhan_hieu_cu_the" and _TUONG_DUONG.search(q):
+            continue  # đã có "hoặc tương đương"
+        if c["loai_co"] == "giay_phep_ban_hang" and _GPBH_PHU_DINH.search(q):
+            continue
+        if c["loai_co"] == "khac" and c["block_id"] in khoi_co_loai:
+            continue  # khối đã có cờ đúng loại
+        if c["loai_co"] == "khac" and _QUY_CACH.search(q):
+            if co_quy_cach:
+                continue  # mỗi gói một ghi chú quy cách
+            co_quy_cach = True
         if key in seen:
             for x in ds:  # bổ sung giải thích của LLM vào cờ đã có
                 if (x["block_id"], x["loai_co"]) == key and c.get("de_xuat_lam_ro") and not x["de_xuat_lam_ro"]:
@@ -353,8 +367,8 @@ def lap_co(goi: GoiDaParse, co_llm: list[dict]) -> list[dict]:
         seen.add(key)
         nhom = CAN_CU_THEO_LOAI_CO.get(c["loai_co"])
         muc = CAN_XEM
-        if c["loai_co"] == "nhan_hieu_cu_the" and _TUONG_DUONG.search(c.get("quote", "")):
-            muc = THAM_KHAO
+        if c["loai_co"] != "khac":
+            khoi_co_loai.add(c["block_id"])
         ds.append(_co(c["loai_co"], muc, goi, c["block_id"], c.get("quote", ""), c.get("giai_thich", ""),
                       c.get("de_xuat_lam_ro", ""), nhom, nguon="llm"))
     cache: dict[str, list[dict]] = {}
