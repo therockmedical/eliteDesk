@@ -53,6 +53,12 @@ _WRAP = Alignment(vertical="top", wrap_text=True)
 _FILL = {"chan": "F8CBAD", "can_xem": "FFF2CC", "tham_khao": "E2EFDA", "review": "FCE4D6"}
 
 
+
+def _khoi_co(c: dict) -> str:
+    """Khối của cờ; cờ gộp nhiều khối cùng loại thì liệt kê đủ."""
+    ds = c.get("cac_khoi") or [c["block_id"]]
+    return ", ".join(ds) if len(ds) <= 6 else ", ".join(ds[:6]) + f" … (+{len(ds) - 6} khối)"
+
 def _sheet(wb: Workbook, title: str, header: list[str], widths: list[int], first: bool = False):
     ws = wb.active if first else wb.create_sheet(title)
     ws.title = title
@@ -132,7 +138,7 @@ def _sheet_can_xem(wb: Workbook, kq: dict, co: list[dict], qd_cu: dict[str, str]
             continue
         ly_do = c["giai_thich"] + ("" if c["can_cu_da_kiem"] else " (căn cứ pháp lý chưa đối chiếu được)")
         rows.append([ma_dong("co", block_id=c["block_id"], loai_co=c["loai_co"]), "Cờ pháp lý", MUC_MO_TA[c["muc"]], LOAI_CO.get(c["loai_co"], c["loai_co"]), c["quote"][:600],
-                     f"{c['nguon']} [{c['block_id']}]", ly_do, c["de_xuat_lam_ro"], c["muc"]])
+                     f"{c['nguon']} [{_khoi_co(c)}]", ly_do, c["de_xuat_lam_ro"], c["muc"]])
     pp = kq.get("phuong_phap_danh_gia")
     if pp and pp["needs_review"]:
         bc = (pp["ky_thuat"]["bang_chung"] or [{}])[0]
@@ -205,7 +211,7 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
             + (f"\n[sửa đổi: {', '.join(x['sua_doi'])}]" if x.get("sua_doi") else "")
             for x in c["can_cu"]) or "Chưa có căn cứ đã kiểm"
         ws.append([i, MUC_MO_TA[c["muc"]], LOAI_CO.get(c["loai_co"], c["loai_co"]), c["giai_thich"],
-                   f"{c['quote'][:600]}\n— {c['nguon']} [{c['block_id']}]", can_cu, c["de_xuat_lam_ro"],
+                   f"{c['quote'][:600]}\n— {c['nguon']} [{_khoi_co(c)}]", can_cu, c["de_xuat_lam_ro"],
                    "Có" if c["can_cu_da_kiem"] else "Chưa", "LLM" if c["nguon_co"] == "llm" else "Luật tất định",
                    c["muc"]])
     _finish(ws, fill_col=9)

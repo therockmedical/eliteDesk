@@ -378,3 +378,16 @@ def test_phan_tich_quyet_dinh(o, ky_vong):
     from bid_core.extract.duyet import phan_tich
 
     assert phan_tich(o) == ky_vong
+
+
+def test_gop_co_cung_loai():
+    """Chốt 16/12/2026: cờ cùng loại, cùng mức gộp một cờ kèm `cac_khoi`; "khac" và khác mức giữ riêng."""
+    from bid_core.extract.co import _gop_cung_loai
+
+    ds = [{"block_id": b, "loai_co": loai, "muc": muc, "de_xuat_lam_ro": ""} for b, loai, muc in [
+        ("CV:9", "xuat_xu_cu_the", "can_xem"), ("CV:2", "xuat_xu_cu_the", "can_xem"),
+        ("CV:5", "nhan_hieu_cu_the", "tham_khao"), ("CV:4", "nhan_hieu_cu_the", "can_xem"),
+        ("CV:6", "khac", "can_xem"), ("CV:7", "khac", "can_xem")]]
+    out = _gop_cung_loai(ds, {f"CV:{i}": i for i in range(10)})
+    assert [c["block_id"] for c in out] == ["CV:2", "CV:4", "CV:5", "CV:6", "CV:7"]
+    assert out[0]["cac_khoi"] == ["CV:2", "CV:9"]
