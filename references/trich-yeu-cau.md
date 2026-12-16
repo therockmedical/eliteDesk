@@ -1,4 +1,4 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v6`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v7`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
@@ -15,6 +15,9 @@ v5 (11/12/2026): mọi sai số "±x%"/"±x mm" đi theo giá trị ghi vào `di
 v6 (16/12/2026): "tối thiểu N <thứ>: a, b, c" tách hai thông số (`>=` N và `co` danh sách; golden IB2600579327
 CV:50); hai phương án thay thế nhau là `thuoc_danh_sach` (người dùng chốt 16/12); mỗi tính năng ưu việt/vượt
 trội có hệ số riêng là một yêu cầu riêng.
+v7 (16/12/2026): danh sách "không gắn cờ" rút từ 12 cờ sai người dùng chốt trên 10 golden (mô tả tương thích,
+thông số thông dụng, dòng trống đã có ở yêu cầu chung, lỗi đọc bảng, thông tin liên hệ, nội hàm đã định nghĩa,
+hai mốc thời gian khác nhau); bỏ ví dụ "12-48 giờ".
 
 ## Luồng
 
@@ -103,12 +106,29 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
 
 Chỉ đề xuất, mức và căn cứ do code gán (tra `bid law`). Gắn cờ khi thấy:
 
-- `nhan_hieu_cu_the`: tên thương mại/nhãn hiệu/model (PiCCO, Intel, Windows…) — ghi rõ có hay không "hoặc tương đương".
-- `tuong_duong_thieu_noi_ham`: có "hoặc tương đương" nhưng HSMT không định nghĩa nội hàm tương đương.
+- `nhan_hieu_cu_the`: tên thương mại/nhãn hiệu/model (PiCCO, Intel, Windows…) **là yêu cầu với hàng chào** và dòng
+  không có "hoặc tương đương".
+- `tuong_duong_thieu_noi_ham`: có "hoặc tương đương" nhưng **toàn bộ** HSMT không định nghĩa nội hàm tương đương
+  (tìm cả phần đầu Chương V, E-BDL trước khi gắn).
 - `xuat_xu_cu_the`: yêu cầu xuất xứ nước/nhóm nước (G7, EU…).
 - `giay_phep_ban_hang`: đòi giấy phép bán hàng/ủy quyền của hãng, nhất là đòi nộp ngay trong E-HSDT.
 - `ho_so_ngoai_webform`: đòi kê khai/scan năng lực, tài chính, hợp đồng tương tự theo mẫu riêng ngoài webform.
-- `khac`: yêu cầu địa bàn, yêu cầu mơ hồ (ví dụ "12-48 giờ"), mâu thuẫn giữa các phần — ghi `giai_thich`.
+- `khac`: yêu cầu địa bàn, yêu cầu mơ hồ không xác định được ngưỡng, mâu thuẫn giữa các phần HSMT (luôn gắn,
+  để đề nghị làm rõ), yêu cầu bất thường với công dụng thiết bị (ví dụ tủ đông ≤ -18°C để bảo quản quả lọc thận)
+  — ghi `giai_thich`.
+
+**Không gắn cờ** (người dùng chốt 16/12/2026 là cờ sai):
+- Tên hãng chỉ để mô tả **tương thích** ("dùng cho máy in Sony, Mitsubishi, Toshiba"), không phải chỉ định hàng chào.
+- Thông số **thông dụng** của loại thiết bị (bình ô xy 40 lít cao ~1315 mm, màng RO chịu 41 bar, 99,5%) chỉ vì
+  "giống datasheet một hãng"; chỉ gắn khi bộ thông số rõ ràng chỉ một hãng đáp ứng.
+- Ô để trống hoặc thiếu đơn vị khi dòng liền sau hay phần yêu cầu chung đã ghi đủ ("Nguồn điện:" trống nhưng yêu
+  cầu chung có 220V/50Hz; dung tích thiếu đơn vị nhưng dòng sau ghi ≥ 2000 lít).
+- Hai chỗ HSMT ghi **thống nhất** với nhau (chỉ gắn khi chúng lệch nhau); hai mốc thời gian cho hai việc khác nhau
+  ("12–48 giờ" có mặt xử lý sự cố, "02 ngày" khắc phục) không phải mâu thuẫn.
+- Câu đã có phương án thay thế ("của hãng sản xuất hoặc Nhà thầu").
+- Chữ bị ngắt trang, bảng đọc lệch cột, tên hạng mục bị cắt: đó là lỗi đọc, không phải lỗi HSMT; để `do_tin_cay`
+  thấp cho yêu cầu liên quan, không gắn cờ.
+- Thông tin liên hệ, địa chỉ email (kể cả email gmail), ghi chú hành chính.
 
 `de_xuat_lam_ro`: một câu hỏi làm rõ có thể gửi chủ đầu tư.
 
