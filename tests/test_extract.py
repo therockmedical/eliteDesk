@@ -256,7 +256,7 @@ def test_cham_golden():
     assert r["recall_yeu_cau_sau_hang_doi"] == round(2 / 3, 4)
     assert r["recall_loai_tru_va_cot_loi_llm"] == 1.0
     assert r["thong_so"] == {"golden": 2, "bat_duoc": 2, "sai": 1, "ty_le_sai": 0.5}
-    assert r["co"] == {"golden": 2, "bat_duoc": 1}
+    assert r["co"]["golden"] == 2 and r["co"]["bat_duoc"] == 1
 
 
 def test_cham_lech_khoi_lien_ke():
@@ -303,6 +303,18 @@ def test_cham_chuan_hoa_lai_khong_dung_ban_luu():
     golden = {"yeu_cau": [], "co": [], "thong_so": [
         {"block_id": "CV:566", "tham_so": "Chiều dài", "toan_tu": "=", "gia_tri": "1315", "don_vi": "mm"}]}
     assert cham(kq, golden)["thong_so"]["sai"] == 0
+
+
+def test_cham_co_thua():
+    """Cờ máy gắn mà golden không có (kể cả khối liền kề) là ứng viên cờ sai."""
+    kq = {"yeu_cau": [], "hang_doi_duyet": [], "thong_ke": {}, "co": [
+        {"block_id": "WF:36.1", "loai_co": "nhan_hieu", "muc": "can_xem"},
+        {"block_id": "CV:10", "loai_co": "xuat_xu", "muc": "tham_khao"},
+        {"block_id": "CV:10", "loai_co": "xuat_xu", "muc": "tham_khao"}]}
+    golden = {"yeu_cau": [], "thong_so": [], "co": [{"block_id": "WF:36.2", "co": "x", "muc": "Cần xem"}]}
+    vi_tri = {"WF:36.1": ("WF", 1), "WF:36.2": ("WF", 2), "CV:10": ("CV", 10)}
+    r = cham(kq, golden, vi_tri)
+    assert r["co"]["thua"] == 1 and r["co"]["thua_theo_muc"]["tham_khao"] == 1
 
 
 def test_cham_thong_so_sau_chuan_hoa():
