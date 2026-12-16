@@ -64,3 +64,10 @@ def test_giay_phep_ban_hang_phu_dinh():
     assert co._GPBH_PHU_DINH.search("Không yêu cầu nhà thầu nộp giấy phép bán hàng của nhà sản xuất")
     assert co._GPBH_PHU_DINH.search("Giấy phép bán hàng: Không")
     assert not co._GPBH_PHU_DINH.search("Nhà thầu phải nộp giấy phép bán hàng của nhà sản xuất")
+
+
+def test_nhan_hieu_tuong_thich():
+    """Tên hãng chỉ để mô tả tương thích không phải chỉ định nhãn hiệu (người dùng chốt 16/12/2026)."""
+    assert co._TUONG_THICH.search("Giấy in nhiệt dùng trong các máy in Sony, Mitsubishi và Toshiba")
+    assert co._TUONG_THICH.search("Đầu dò tương thích với máy Philips")
+    assert not co._TUONG_THICH.search("Máy in Sony UP-D898MD")
