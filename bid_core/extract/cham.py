@@ -6,6 +6,9 @@ Khớp theo `block_id`: một dòng golden được tính là "bắt được" k
 Lệch khối (người dùng chốt 10/12/2026): khi biết thứ tự khối (`vi_tri`), dòng golden không có ở đúng khối vẫn
 tính là bắt được nếu máy trích ở khối liền kề (cùng tài liệu, cách ≤ 2 khối) và nguyên văn trùng nội dung
 (yêu cầu) hoặc cùng là cờ (cờ). Số dòng lệch khối được báo riêng để sửa parser; recall "dung_khoi" giữ cách cũ.
+
+Cùng nội dung ở hai chỗ của HSMT (người dùng chốt 16/12/2026: tính một lần, chỗ nào cũng được): ô block_id
+của golden ghi các khối thay thế nối bằng "|" (vd `M4:27|WF:75.1`); máy trích ở khối nào trong đó cũng tính đúng.
 """
 
 from __future__ import annotations
@@ -108,6 +111,10 @@ def _lien_ke(bid: str, khoi: set[str] | dict, vi_tri: dict | None, khoang: int) 
     return [b for b in khoi if b != bid and b in vi_tri and vi_tri[b][0] == tl and abs(vi_tri[b][1] - i) <= khoang]
 
 
+def _ids(g: dict) -> list[str]:
+    return [b.strip() for b in g["block_id"].split("|") if b.strip()]
+
+
 def _ty_le(a: int, b: int) -> float | None:
     return round(a / b, 4) if b else None
 
@@ -130,9 +137,9 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
     sot, sot_sau, lech_yc = [], [], []
     theo_loai: dict[str, list[int]] = {}
     for g in golden["yeu_cau"]:
-        hit = g["block_id"] in phu
+        hit = any(b in phu for b in _ids(g))
         if not hit:
-            gan = [b for b in _lien_ke(g["block_id"], phu, vi_tri, khoang)
+            gan = [b for i in _ids(g) for b in _lien_ke(i, phu, vi_tri, khoang)
                    if any(_trung_noi_dung(g.get("quote", ""), y.get("quote", "") + " " + y.get("noi_dung", ""))
                           for y in phu[b])]
             if gan:
@@ -143,7 +150,7 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
         theo_loai[g["loai"]][0] += hit
         if not hit:
             sot.append(g)
-            if g["block_id"] not in hang_doi:
+            if not any(b in hang_doi for b in _ids(g)):
                 sot_sau.append(g)
     n = len(golden["yeu_cau"])
     cot_loi = [g for g in golden["yeu_cau"] if g["loai"] in ("dieu_kien_loai_tru", "ky_thuat_cot_loi")]
@@ -152,7 +159,7 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
     # Thông số
     ts_hit, ts_sai, ts_sot = 0, [], []
     for g in golden["thong_so"]:
-        cands = ts_theo_khoi.get(g["block_id"], [])
+        cands = [c for b in _ids(g) for c in ts_theo_khoi.get(b, [])]
         if not cands:
             ts_sot.append(g)
             continue
@@ -166,17 +173,17 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
     co_khoi = {c["block_id"] for c in kq.get("co", [])}
     co_sot, lech_co = [], []
     for g in golden["co"]:
-        if g["block_id"] in co_khoi:
+        if any(b in co_khoi for b in _ids(g)):
             continue
-        gan = _lien_ke(g["block_id"], co_khoi, vi_tri, khoang)
+        gan = [b for i in _ids(g) for b in _lien_ke(i, co_khoi, vi_tri, khoang)]
         if gan:
             lech_co.append({**g, "may_o_khoi": gan})
         else:
             co_sot.append(g)
 
     # Dòng trích ra ở tài liệu golden có gán nhãn mà golden không có (tham khảo: golden còn là bản nháp)
-    tai_lieu_golden = {g["block_id"].split(":")[0] for g in golden["yeu_cau"] + golden["thong_so"]}
-    khoi_golden = {g["block_id"] for g in golden["yeu_cau"] + golden["thong_so"]}
+    khoi_golden = {b for g in golden["yeu_cau"] + golden["thong_so"] for b in _ids(g)}
+    tai_lieu_golden = {b.split(":")[0] for b in khoi_golden}
     thua = [{"block_id": y["block_id"], "noi_dung": y["noi_dung"]} for y in kq["yeu_cau"]
             if y["block_id"].split(":")[0] in tai_lieu_golden and y["block_id"] not in khoi_golden]
 

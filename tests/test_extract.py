@@ -281,6 +281,18 @@ def test_cham_lech_khoi_lien_ke():
     assert cham(kq, golden)["lech_khoi"] == {"yeu_cau": 0, "co": 0}  # không có thứ tự khối: chấm đúng block_id
 
 
+def test_cham_khoi_thay_the():
+    """Chốt 16/12/2026: cùng nội dung ở hai chỗ HSMT tính một lần; golden ghi `M4:27|WF:75.1`."""
+    kq = {"yeu_cau": [{"block_id": "WF:75.1", "quote": "bảo trì", "noi_dung": "bảo trì 36 tháng"}],
+          "hang_doi_duyet": [], "co": [], "thong_ke": {}}
+    golden = {"yeu_cau": [{"block_id": "M4:27|WF:75.1", "quote": "bảo trì", "loai": "bat_buoc"},
+                          {"block_id": "M4:32|WF:75.2", "quote": "bóng phát tia", "loai": "bat_buoc"}],
+              "thong_so": [], "co": []}
+    r = cham(kq, golden)
+    assert r["recall_yeu_cau_llm"] == 0.5
+    assert r["chi_tiet"]["trich_them_ngoai_golden"] == []
+
+
 def test_cham_thong_so_sau_chuan_hoa():
     """Golden CV:76 ghi 5,5 giờ, LLM trích nguyên văn '5 giờ 30 phút': không còn tính là sai (1.6)."""
     kq = {"yeu_cau": [{"block_id": "CV:76", "noi_dung": "x", "thong_so": [
