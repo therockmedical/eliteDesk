@@ -318,6 +318,27 @@ def _gop_lien_ke(goi: GoiDaParse, ds: list[dict], khoang: int = 3) -> list[dict]
     return out
 
 
+def _gop_cung_loai(ds: list[dict], order: dict[str, int]) -> list[dict]:
+    """Cờ cùng loại, cùng mức ở nhiều khối (vd mỗi mặt hàng một cờ xuất xứ) gộp thành một cờ ở khối đầu, `cac_khoi`
+    liệt kê mọi khối (người dùng chốt 16/12/2026). Loại "khac" giữ mỗi khối một cờ vì nội dung từng cờ khác nhau."""
+    out: list[dict] = []
+    dau: dict[tuple[str, str], dict] = {}
+    for c in sorted(ds, key=lambda c: order.get(c["block_id"], 10**9)):
+        c.setdefault("cac_khoi", [c["block_id"]])
+        key = (c["loai_co"], c["muc"])
+        x = dau.get(key)
+        if c["loai_co"] == "khac" or x is None:
+            out.append(c)
+            if c["loai_co"] != "khac":
+                dau[key] = c
+            continue
+        if c["block_id"] not in x["cac_khoi"]:
+            x["cac_khoi"].append(c["block_id"])
+        if c.get("de_xuat_lam_ro") and not x.get("de_xuat_lam_ro"):
+            x["de_xuat_lam_ro"] = c["de_xuat_lam_ro"]
+    return out
+
+
 def lap_co(goi: GoiDaParse, co_llm: list[dict]) -> list[dict]:
     """Gộp cờ tất định và cờ LLM (khử trùng theo block_id + loại cờ), kiểm quote, tra căn cứ."""
     ds = _gop_lien_ke(goi, _co_tat_dinh(goi))
@@ -338,6 +359,7 @@ def lap_co(goi: GoiDaParse, co_llm: list[dict]) -> list[dict]:
                       c.get("de_xuat_lam_ro", ""), nhom, nguon="llm"))
     cache: dict[str, list[dict]] = {}
     order = {b: i for i, b in enumerate(goi.khoi)}
+    ds = _gop_cung_loai(ds, order)
     ds.sort(key=lambda c: ({CHAN: 0, CAN_XEM: 1, THAM_KHAO: 2}[c["muc"]], order.get(c["block_id"], 10**9)))
     for i, c in enumerate(ds, 1):
         c["id"] = f"CO-{i:03d}"
