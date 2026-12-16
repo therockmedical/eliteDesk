@@ -293,6 +293,18 @@ def test_cham_khoi_thay_the():
     assert r["chi_tiet"]["trich_them_ngoai_golden"] == []
 
 
+def test_cham_chuan_hoa_lai_khong_dung_ban_luu():
+    """ket_qua.json cũ lưu chuan_hoa còn dính sai số; bộ chấm chuẩn hóa lại bằng code hiện hành."""
+    cu = {"trang_thai": "khong_so_duoc", "toan_tu": "=", "min": None, "max": None, "danh_sach": None,
+          "don_vi": None, "dai_luong": None, "ghi_chu": []}
+    kq = {"yeu_cau": [{"block_id": "CV:566", "noi_dung": "x", "thong_so": [
+        {"tham_so": "Chiều dài", "toan_tu": "=", "gia_tri": "1315 ±≤2%", "don_vi": "mm", "chuan_hoa": cu}]}],
+        "hang_doi_duyet": [], "co": [], "thong_ke": {}}
+    golden = {"yeu_cau": [], "co": [], "thong_so": [
+        {"block_id": "CV:566", "tham_so": "Chiều dài", "toan_tu": "=", "gia_tri": "1315", "don_vi": "mm"}]}
+    assert cham(kq, golden)["thong_so"]["sai"] == 0
+
+
 def test_cham_thong_so_sau_chuan_hoa():
     """Golden CV:76 ghi 5,5 giờ, LLM trích nguyên văn '5 giờ 30 phút': không còn tính là sai (1.6)."""
     kq = {"yeu_cau": [{"block_id": "CV:76", "noi_dung": "x", "thong_so": [
