@@ -1,4 +1,4 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v5`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v6`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
@@ -12,6 +12,9 @@ v4 (11/12/2026): câu tả khả năng ("cắt được tối đa", "đo tới",
 (người dùng chốt: chào cao hơn vẫn đạt).
 v5 (11/12/2026): mọi sai số "±x%"/"±x mm" đi theo giá trị ghi vào `dieu_kien_do`, không để trong `gia_tri`
 (golden IB2600602040 CV:566, CV:938).
+v6 (16/12/2026): "tối thiểu N <thứ>: a, b, c" tách hai thông số (`>=` N và `co` danh sách; golden IB2600579327
+CV:50); hai phương án thay thế nhau là `thuoc_danh_sach` (người dùng chốt 16/12); mỗi tính năng ưu việt/vượt
+trội có hệ số riêng là một yêu cầu riêng.
 
 ## Luồng
 
@@ -69,6 +72,11 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
 - Danh sách giá trị: phải có **đủ** các giá trị liệt kê ("Tốc độ in tối thiểu có 2 mức: 25, 50 mm/giây",
   "Kích cỡ kim 27G, 30G") → `co`, `gia_tri` "25, 50"; chọn **một trong** các lựa chọn ("Halogen hoặc LED")
   → `thuoc_danh_sach`. Hai ngưỡng thay thế nhau trong một thông số ("≤ 2 nhịp/phút hoặc 1%") giữ một thông số.
+- Câu vừa có **số lượng tối thiểu** vừa liệt kê ("Có tối thiểu 03 chương trình hoạt động: tiệt trùng, hòa tan,
+  làm ấm") là **hai** thông số: "<thứ> (số lượng)" `>=` "03", và "<thứ>" `co` "tiệt trùng, hòa tan, làm ấm".
+- Hai **phương án** cấu hình thay thế nhau ("≥ 01 màn hình ≥ 55 inch hoặc ≥ 04 màn hình ≥ 27 inch", "0,1–25 mA
+  hoặc 0,1–17 V"): đạt một trong hai (người dùng chốt 16/12/2026) → một thông số `thuoc_danh_sach`, `gia_tri`
+  nguyên văn cả hai phương án, không chọn một phương án làm chính.
 - `gia_tri`: nguyên văn phần giá trị ("40-110", "≥ 5", "5 giờ 30 phút", "Halogen hoặc LED"); không tự đổi đơn vị
   hay cộng số: code chuẩn hóa (`chuan_hoa`: 5 giờ 30 phút = 5,5 h, 1 năm = 12 tháng, 17 inch → mm).
 - Sai số cho phép đi kèm giá trị ("1315 mm ±2%", "500 ±5% mm", "520 ~ 810 ±10mm"): `gia_tri` chỉ giữ phần giá
@@ -88,6 +96,8 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
   tải đến 200 kg", "dùng cho chỉ tới 3-0") → `>=`: chào khả năng cao hơn vẫn đạt (người dùng chốt 11/12/2026).
   Chữ "tối đa" ở đây là giới hạn khả năng, không phải `<=`. Khác với giới hạn bất lợi ("độ ồn tối đa 50 dB",
   "trọng lượng không quá 5 kg") vẫn là `<=`.
+- Bảng **tính năng ưu việt/vượt trội** (giảm giá đánh giá ΔGCL, mỗi tính năng có hệ số K riêng): mỗi tính năng
+  là một yêu cầu `khong_bat_buoc` riêng kèm thông số của nó; không gộp cả bảng thành một dòng.
 
 ## Cờ (`co_phap_ly`)
 
