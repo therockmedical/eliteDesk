@@ -181,6 +181,17 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
         else:
             co_sot.append(g)
 
+    # Cờ máy gắn mà golden không có ở cùng khối hay khối liền kề: ứng viên "cờ sai" (golden chỉ ghi cờ đúng,
+    # nên đây là cận trên; người duyệt xác nhận từng dòng)
+    co_golden = {b for g in golden["co"] for b in _ids(g)}
+    co_thua, da_xet = [], set()
+    for c in kq.get("co", []):
+        key = (c["block_id"], c.get("loai_co"))
+        if key in da_xet or c["block_id"] in co_golden or _lien_ke(c["block_id"], co_golden, vi_tri, khoang):
+            continue
+        da_xet.add(key)
+        co_thua.append({k: c.get(k) for k in ("block_id", "loai_co", "muc", "quote", "giai_thich")})
+
     # Dòng trích ra ở tài liệu golden có gán nhãn mà golden không có (tham khảo: golden còn là bản nháp)
     khoi_golden = {b for g in golden["yeu_cau"] + golden["thong_so"] for b in _ids(g)}
     tai_lieu_golden = {b.split(":")[0] for b in khoi_golden}
@@ -199,10 +210,11 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
                      "ty_le_sai": _ty_le(len(ts_sai), ts_hit)},
         "ty_le_quote_khop": tk.get("ty_le_quote_khop"),
         "quote_khong_khop_ma_khong_needs_review": tk.get("quote_khong_khop_ma_khong_needs_review"),
-        "co": {"golden": len(golden["co"]), "bat_duoc": len(golden["co"]) - len(co_sot)},
+        "co": {"golden": len(golden["co"]), "bat_duoc": len(golden["co"]) - len(co_sot), "thua": len(co_thua),
+               "thua_theo_muc": {m: sum(c["muc"] == m for c in co_thua) for m in ("chan", "can_xem", "tham_khao")}},
         "phuong_phap_danh_gia": cham_phuong_phap(kq, golden),
         "so_yeu_cau_trich": len(kq["yeu_cau"]),
         "chi_tiet": {"yeu_cau_sot": sot, "yeu_cau_sot_sau_hang_doi": sot_sau, "thong_so_sot": ts_sot,
-                     "thong_so_sai": ts_sai, "co_sot": co_sot, "trich_them_ngoai_golden": thua,
+                     "thong_so_sai": ts_sai, "co_sot": co_sot, "co_thua": co_thua, "trich_them_ngoai_golden": thua,
                      "lech_khoi_yeu_cau": lech_yc, "lech_khoi_co": lech_co},
     }

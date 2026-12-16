@@ -23,6 +23,8 @@ CHI_SO = [
     ("ty_le_thong_so_sai", "Dòng thông số trích sai", "<=", 0.05, 0.03),
     ("ty_le_quote_khop", "Quote khớp nguồn tự động", ">=", 0.95, 0.98),
     ("quote_khong_khop_ma_khong_needs_review", "Quote không khớp mà không needs_review", "<=", 0, 0),
+    # Cận trên: cờ máy gắn mà golden không có (golden chỉ ghi cờ đúng); người duyệt xác nhận từng dòng
+    ("co_sai", "Cờ pháp lý sai trên mỗi HSMT (cận trên)", "<=", None, 2),
 ]
 
 
@@ -44,6 +46,8 @@ def moi_nhat(thu_muc: Path = ROOT / "eval" / "results") -> dict[str, dict]:
 def _gia_tri(d: dict, khoa: str):
     if khoa == "ty_le_thong_so_sai":
         return (d.get("thong_so") or {}).get("ty_le_sai")
+    if khoa == "co_sai":
+        return (d.get("co") or {}).get("thua")
     return d.get(khoa)
 
 
@@ -59,17 +63,16 @@ def bang(kq: dict[str, dict]) -> dict:
     for khoa, ten, huong, n1a, n1b in CHI_SO:
         vals = {ib: _gia_tri(d, khoa) for ib, d in kq.items()}
         co = [v for v in vals.values() if v is not None]
-        kem = (min(co) if huong == ">=" else max(co)) if co else None
+        kem = (min(co) if huong == ">=" else max(co)) if co and len(co) == len(vals) else None  # thiếu gói: chưa đo
         dong.append({"chi_so": ten, "kem_nhat": kem, "theo_hsmt": vals,
                      "dat_1a": _dat(kem, huong, n1a), "dat_1b": _dat(kem, huong, n1b), "nguong_1b": n1b})
-    co_sai = {"chi_so": "Cờ pháp lý sai trên mỗi HSMT", "kem_nhat": None, "dat_1b": None, "nguong_1b": 2,
-              "ghi_chu": "chưa đo: golden chưa gán cờ thừa"}
     du_hsmt = len(kq) >= SO_HSMT_CONG_1
     dat_1b = du_hsmt and all(d["dat_1b"] for d in dong)
-    return {"so_hsmt": len(kq), "hsmt": list(kq), "can_cho_cong_1": SO_HSMT_CONG_1, "chi_so": dong + [co_sai],
+    return {"so_hsmt": len(kq), "hsmt": list(kq), "can_cho_cong_1": SO_HSMT_CONG_1, "chi_so": dong,
             "dat_cong_1b": dat_1b,
             "con_thieu": ([f"{SO_HSMT_CONG_1 - len(kq)} HSMT có golden"] if not du_hsmt else [])
-            + [d["chi_so"] for d in dong if d["dat_1b"] is False] + ["đo cờ sai"]}
+            + [d["chi_so"] for d in dong if d["dat_1b"] is False]
+            + [f"đo {d['chi_so']}" for d in dong if d["nguong_1b"] is not None and d["kem_nhat"] is None]}
 
 
 def main() -> int:
