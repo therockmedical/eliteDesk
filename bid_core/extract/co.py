@@ -54,6 +54,10 @@ _NHAN_HIEU_RE = re.compile(
         for x in sorted(set(NHAN_HIEU), key=len, reverse=True)) + r")(?![\w])")
 _TM_RE = re.compile(r"[™®]")
 _TUONG_DUONG = re.compile(r"hoặc\s+tương\s+đương", re.IGNORECASE)
+# Tên hãng chỉ để mô tả tương thích ("dùng cho máy in Sony, Mitsubishi và Toshiba"): không phải chỉ định hàng chào
+# (người dùng chốt 16/12/2026)
+_TUONG_THICH = re.compile(r"(dùng|sử dụng)\s+(cho|trong|với)\s+(các\s+)?(máy|thiết bị|hệ thống)|tương thích\s+(với|cho)",
+                          re.IGNORECASE)
 _XUAT_XU = re.compile(r"xuất\s+xứ", re.IGNORECASE)
 _NHOM_NUOC = re.compile(r"\b(G7|G20|EU|OECD|châu Âu|Châu Âu|Bắc Mỹ|Tây Âu|Nhật Bản|Hoa Kỳ|Mỹ|Đức|Anh|Pháp|Ý)\b")
 _HUONG_DAN_KE_KHAI = re.compile(r"không ghi chung chung|kê khai|ghi rõ", re.IGNORECASE)
@@ -140,7 +144,8 @@ def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
         hits = sorted({m.group(1) for m in _NHAN_HIEU_RE.finditer(t)})
         if hits or _TM_RE.search(t):
             ten = ", ".join(hits) or "ký hiệu ™/®"
-            if not _TUONG_DUONG.search(t):  # có "hoặc tương đương" ngay tại dòng: không gắn cờ (16/12/2026)
+            # có "hoặc tương đương" ngay tại dòng, hoặc chỉ mô tả tương thích: không gắn cờ (16/12/2026)
+            if not _TUONG_DUONG.search(t) and not _TUONG_THICH.search(t):
                 out.append(_co("nhan_hieu_cu_the", CAN_XEM, goi, bid, t,
                                f"Nêu nhãn hiệu/tên thương mại ({ten}) mà không có \"hoặc tương đương\" ngay tại dòng.",
                                f"Đề nghị chủ đầu tư làm rõ yêu cầu \"{ten}\" có chấp nhận sản phẩm tương đương "
@@ -349,8 +354,8 @@ def lap_co(goi: GoiDaParse, co_llm: list[dict]) -> list[dict]:
         key = (c["block_id"], c["loai_co"])
         q = c.get("quote", "")
         # Đánh giá phản xét 16/12/2026: bỏ cờ trùng / không phải cờ
-        if c["loai_co"] == "nhan_hieu_cu_the" and _TUONG_DUONG.search(q):
-            continue  # đã có "hoặc tương đương"
+        if c["loai_co"] == "nhan_hieu_cu_the" and (_TUONG_DUONG.search(q) or _TUONG_THICH.search(q)):
+            continue  # đã có "hoặc tương đương" / chỉ mô tả tương thích
         if c["loai_co"] == "giay_phep_ban_hang" and _GPBH_PHU_DINH.search(q):
             continue
         if c["loai_co"] == "khac" and c["block_id"] in khoi_co_loai:
