@@ -310,11 +310,15 @@ def test_cham_co_thua():
     kq = {"yeu_cau": [], "hang_doi_duyet": [], "thong_ke": {}, "co": [
         {"block_id": "WF:36.1", "loai_co": "nhan_hieu", "muc": "can_xem"},
         {"block_id": "CV:10", "loai_co": "xuat_xu", "muc": "tham_khao"},
-        {"block_id": "CV:10", "loai_co": "xuat_xu", "muc": "tham_khao"}]}
+        {"block_id": "CV:10", "loai_co": "xuat_xu", "muc": "tham_khao"},
+        {"block_id": "CV:30", "loai_co": "xuat_xu", "muc": "tham_khao"},  # cùng loại: gộp một nhóm
+        {"block_id": "CV:40", "loai_co": "khac", "muc": "can_xem"},
+        {"block_id": "CV:50", "loai_co": "khac", "muc": "can_xem"}]}
     golden = {"yeu_cau": [], "thong_so": [], "co": [{"block_id": "WF:36.2", "co": "x", "muc": "Cần xem"}]}
     vi_tri = {"WF:36.1": ("WF", 1), "WF:36.2": ("WF", 2), "CV:10": ("CV", 10)}
     r = cham(kq, golden, vi_tri)
-    assert r["co"]["thua"] == 1 and r["co"]["thua_theo_muc"]["tham_khao"] == 1
+    assert r["co"]["thua"] == 3 and r["co"]["thua_theo_muc"] == {"chan": 0, "can_xem": 2, "tham_khao": 1}
+    assert r["chi_tiet"]["co_thua"][0]["cac_khoi"] == ["CV:10", "CV:30"]
 
 
 def test_cham_thong_so_sau_chuan_hoa():

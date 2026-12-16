@@ -182,15 +182,22 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
             co_sot.append(g)
 
     # Cờ máy gắn mà golden không có ở cùng khối hay khối liền kề: ứng viên "cờ sai" (golden chỉ ghi cờ đúng,
-    # nên đây là cận trên; người duyệt xác nhận từng dòng)
+    # nên đây là cận trên; người duyệt xác nhận từng dòng). Cờ cùng loại trong một gói (vd mỗi mặt hàng một cờ
+    # xuất xứ) tính là một nhóm, liệt kê các khối; riêng loại "khac" mỗi khối là một cờ vì nội dung khác nhau.
     co_golden = {b for g in golden["co"] for b in _ids(g)}
-    co_thua, da_xet = [], set()
+    nhom_thua: dict[tuple, dict] = {}
     for c in kq.get("co", []):
-        key = (c["block_id"], c.get("loai_co"))
-        if key in da_xet or c["block_id"] in co_golden or _lien_ke(c["block_id"], co_golden, vi_tri, khoang):
+        if c["block_id"] in co_golden or _lien_ke(c["block_id"], co_golden, vi_tri, khoang):
             continue
-        da_xet.add(key)
-        co_thua.append({k: c.get(k) for k in ("block_id", "loai_co", "muc", "quote", "giai_thich")})
+        loai = c.get("loai_co")
+        key = (loai, c["block_id"]) if loai == "khac" else (loai,)
+        if key in nhom_thua:
+            if c["block_id"] not in nhom_thua[key]["cac_khoi"]:
+                nhom_thua[key]["cac_khoi"].append(c["block_id"])
+            continue
+        nhom_thua[key] = {**{k: c.get(k) for k in ("block_id", "loai_co", "muc", "quote", "giai_thich")},
+                          "cac_khoi": [c["block_id"]]}
+    co_thua = list(nhom_thua.values())
 
     # Dòng trích ra ở tài liệu golden có gán nhãn mà golden không có (tham khảo: golden còn là bản nháp)
     khoi_golden = {b for g in golden["yeu_cau"] + golden["thong_so"] for b in _ids(g)}
