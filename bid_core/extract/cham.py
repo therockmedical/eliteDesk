@@ -60,8 +60,8 @@ def _so(s: str) -> list[float]:
 
 def _khop_chuan_hoa(trich: dict, g: dict) -> bool | None:
     """So thông số trích với golden sau chuẩn hóa ("5 giờ 30 phút" = "5,5 giờ"). None nếu không so được."""
-    a = trich.get("chuan_hoa") or chuan_hoa(trich["toan_tu"], trich["gia_tri"], trich.get("don_vi"),
-                                            trich.get("tham_so", ""))
+    # Luôn chuẩn hóa lại bằng code hiện hành: `chuan_hoa` lưu trong ket_qua.json có thể từ bản cũ hơn.
+    a = chuan_hoa(trich["toan_tu"], trich["gia_tri"], trich.get("don_vi"), trich.get("tham_so", ""))
     b = chuan_hoa(g["toan_tu"], g["gia_tri"], g.get("don_vi") or None, g.get("tham_so", "").split("—")[-1].strip())
     so_duoc = {"so", "danh_sach", "kich_thuoc"}
     if a["trang_thai"] not in so_duoc or b["trang_thai"] not in so_duoc:
