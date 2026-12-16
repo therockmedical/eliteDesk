@@ -56,8 +56,7 @@ _TM_RE = re.compile(r"[™®]")
 _TUONG_DUONG = re.compile(r"hoặc\s+tương\s+đương", re.IGNORECASE)
 # Tên hãng chỉ để mô tả tương thích ("dùng cho máy in Sony, Mitsubishi và Toshiba"): không phải chỉ định hàng chào
 # (người dùng chốt 16/12/2026)
-_TUONG_THICH = re.compile(r"(dùng|sử dụng)\s+(cho|trong|với)\s+(các\s+)?(máy|thiết bị|hệ thống)|tương thích\s+(với|cho)",
-                          re.IGNORECASE)
+_TUONG_THICH = re.compile(r"(dùng|sử dụng)(\s+\S+){0,8}?\s+(máy|thiết bị|hệ thống)\b|tương thích", re.IGNORECASE)
 _XUAT_XU = re.compile(r"xuất\s+xứ", re.IGNORECASE)
 _NHOM_NUOC = re.compile(r"\b(G7|G20|EU|OECD|châu Âu|Châu Âu|Bắc Mỹ|Tây Âu|Nhật Bản|Hoa Kỳ|Mỹ|Đức|Anh|Pháp|Ý)\b")
 _HUONG_DAN_KE_KHAI = re.compile(r"không ghi chung chung|kê khai|ghi rõ", re.IGNORECASE)
