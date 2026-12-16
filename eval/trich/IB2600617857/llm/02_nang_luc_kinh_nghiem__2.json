@@ -1,8 +1,68 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:57.1",
+   "quote": "nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 934.989.000(9 VND.",
+   "noi_dung": "(Nhà sản xuất) Doanh thu bình quân 3 năm gần nhất (không VAT) tối thiểu 934.989.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:57.2",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu",
+   "noi_dung": "(Nhà sản xuất) Chứng minh năng lực sản xuất: công suất thiết kế ≥ 1,5 x (30/45) x số lượng/tháng hoặc ≥ 1,5 x (365/365) x số lượng/năm; hoặc sản lượng cao nhất 01 tháng/01 năm trong 05 năm đạt mức tương ứng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "phan_lo": null
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "Gói thầu có nhiều loại hàng hóa: Không",
+   "noi_dung": "Bảng Y: không áp dụng yêu cầu hợp đồng tương tự theo nhiều loại hàng hóa",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.7,
+   "phan_lo": null
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "Yêu cầu nhân sự chủ chốt: Không",
+   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.7,
+   "phan_lo": null
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:57.3",
+   "loai_co": "khac",
+   "quote": "1,5 x (30/45) x số lượng sản phẩm từng chủng loại hàng hóa",
+   "giai_thich": "Công thức năng lực sản xuất dùng thời gian thực hiện 45 ngày cho mức tháng nhưng 365 ngày cho mức năm (365/365) — không thống nhất thời gian thực hiện gói thầu",
+   "de_xuat_lam_ro": "Đề nghị làm rõ thời gian thực hiện dùng để tính năng lực sản xuất (45 ngày hay 365 ngày)."
+  }
+ ],
+ "khong_phai_yeu_cau": [],
  "ma_tbmt": "IB2600617857",
- "lo": "02_nang_luc_kinh_nghiem__2",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "claude-opus-5-5 (phiên Claude Code)",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:57.1",
   "WF:57.2",
@@ -61,84 +121,6 @@
   "WF:64.1",
   "WF:65.1"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:57.2",
-   "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu đáp ứng yêu cầu theo một trong hai cách sau đây:",
-   "noi_dung": "Nhà sản xuất: chứng minh năng lực sản xuất theo công suất thiết kế hoặc sản lượng tháng cao nhất (Mẫu 05B)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.75,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:57.3",
-   "quote": "- Công suất thiết kế của nhà máy, dây chuyền sản xuất đạt tối thiểu: 1,5 x (30/45) x số lượng sản phẩm từng chủng loại hàng hóa phải cung cấp theo yêu cầu của gói thầu sản phẩm/01 tháng",
-   "noi_dung": "Công suất thiết kế tối thiểu 1,5 x (30/45) x số lượng từng chủng loại/tháng hoặc tương đương theo năm",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.65,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:57.5",
-   "quote": "- Sản lượng sản xuất cao nhất của 01 tháng trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu đạt tối thiểu: 1,5 x (30/45)",
-   "noi_dung": "Hoặc sản lượng tháng cao nhất trong 05 năm ≥ 1,5 x (30/45) x số lượng từng chủng loại",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.65,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:64.1",
-   "quote": "Gói thầu có nhiều loại hàng hóa: Không",
-   "noi_dung": "Gói thầu không áp dụng Bảng Y (nhiều loại hàng hóa): Không",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.7,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:65.1",
-   "quote": "Yêu cầu nhân sự chủ chốt: Không",
-   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.8,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "WF:64.1",
-   "loai_co": "khac",
-   "quote": "Gói thầu có nhiều loại hàng hóa: Không",
-   "giai_thich": "Gói 73 mặt hàng vật tư nhưng ghi 'Gói thầu có nhiều loại hàng hóa: Không' (không lập Bảng Y): mâu thuẫn với phạm vi",
-   "de_xuat_lam_ro": "Đề nghị làm rõ vì sao không áp dụng Bảng Y cho gói 73 loại hàng hóa"
-  }
- ],
- "khong_phai_yeu_cau": [
-  "WF:59.2",
-  "WF:59.4",
-  "WF:59.9",
-  "WF:60.1",
-  "WF:60.4",
-  "WF:60.6",
-  "WF:60.7",
-  "WF:60.10",
-  "WF:61.2",
-  "WF:61.3",
-  "WF:61.4",
-  "WF:61.11",
-  "WF:62.1",
-  "WF:62.4",
-  "WF:62.9",
-  "WF:62.10",
-  "WF:63.4"
- ]
+ "lo": "02_nang_luc_kinh_nghiem__2",
+ "phien_ban_prompt": "trich-yeu-cau/v7"
 }

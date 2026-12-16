@@ -1,8 +1,218 @@
 {
+ "yeu_cau": [
+  {
+   "block_id": "WF:44.3",
+   "quote": "Nhà thầu được đánh giá đạt tất cả nội dung quy định tại Bảng số 01",
+   "noi_dung": "Phải đạt tất cả nội dung Bảng số 01 (không phải nhà sản xuất) hoặc Bảng số 02 (nhà sản xuất)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.8,
+   "phan_lo": null
+  },
+  {
+   "block_id": "WF:44.4",
+   "quote": "Bản thân nhà thầu phải đáp ứng các tiêu chí đánh giá về năng lực và kinh nghiệm.",
+   "noi_dung": "Năng lực nhà thầu phụ không được xét; bản thân nhà thầu phải đáp ứng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "phan_lo": null
+  },
+  {
+   "block_id": "WF:44.6",
+   "quote": "nhà thầu phải quy",
+   "noi_dung": "Tài liệu năng lực không bằng VND phải quy đổi về VND theo tỷ giá bán ra Vietcombank ngày ký hợp đồng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.7,
+   "phan_lo": null
+  },
+  {
+   "block_id": "WF:46.3",
+   "quote": "nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
+   "noi_dung": "Từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 07"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:46.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
+   "noi_dung": "Đã thực hiện nghĩa vụ kê khai, nộp thuế năm tài chính gần nhất (cam kết trong đơn dự thầu)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:48.9",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh đã thực hiện nghĩa vụ kê khai thuế và nộp thuế thu nhập doanh nghiệp",
+   "noi_dung": "Cung cấp tài liệu chứng minh nghĩa vụ thuế TNDN năm gần nhất để đối chiếu (nếu Hệ thống chưa cập nhật)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai thuế",
+    "Giấy nộp tiền/xác nhận của cơ quan thuế"
+   ],
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi đối chiếu tài liệu",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:46.6",
+   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
+   "noi_dung": "Giá trị tài sản ròng năm gần nhất phải dương",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:47.1",
+   "quote": "nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 934.989.000(7) VND.",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) 3 năm gần nhất tối thiểu 934.989.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:47.2",
+   "quote": "Nhà thầu đã hoàn thành tối thiểu 01 hợp đồng tương tự với tư cách là nhà thầu chính",
+   "noi_dung": "Hoàn thành tối thiểu 01 hợp đồng tương tự từ 01/01/2023 đến đóng thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:47.4",
+   "quote": "Hợp đồng cung cấp hàng hóa có tính chất tương tự với gói thầu đang xét hoặc chứng minh tương tự theo hướng dẫn tại ghi chú (10)",
+   "noi_dung": "Hợp đồng tương tự về tính chất: cung cấp hàng hóa tương tự gói thầu hoặc chứng minh theo ghi chú (10) (lĩnh vực tổng quát/mã HS)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.85,
+   "phan_lo": null
+  },
+  {
+   "block_id": "WF:47.5",
+   "quote": "- Có quy mô (giá trị) tối thiểu: 327.246.150 VND",
+   "noi_dung": "Hợp đồng tương tự giá trị tối thiểu 327.246.150 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:56.3",
+   "quote": "nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
+   "noi_dung": "(Nhà sản xuất – Bảng 02) Từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 07"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:56.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
+   "noi_dung": "(Nhà sản xuất) Đã thực hiện nghĩa vụ kê khai, nộp thuế năm gần nhất",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:56.6",
+   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
+   "noi_dung": "(Nhà sản xuất) Giá trị tài sản ròng năm gần nhất phải dương",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "loai_tieu_chi": "co_ban",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "phan_lo": null,
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "WF:44.2",
+  "WF:44.5",
+  "WF:44.7",
+  "WF:45.2",
+  "WF:48.7",
+  "WF:48.8",
+  "WF:49.4",
+  "WF:49.6",
+  "WF:49.7",
+  "WF:49.8",
+  "WF:49.9",
+  "WF:50.4",
+  "WF:50.6",
+  "WF:50.7",
+  "WF:51.2",
+  "WF:51.8",
+  "WF:51.9",
+  "WF:52.3",
+  "WF:52.7",
+  "WF:53.1",
+  "WF:53.3"
+ ],
  "ma_tbmt": "IB2600617857",
- "lo": "02_nang_luc_kinh_nghiem__1",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "claude-opus-5-5 (phiên Claude Code)",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:44.1",
   "WF:44.2",
@@ -109,180 +319,6 @@
   "WF:56.8",
   "WF:56.9"
  ],
- "yeu_cau": [
-  {
-   "block_id": "WF:44.4",
-   "quote": "Năng lực và kinh nghiệm của nhà thầu phụ sẽ không được xem xét khi đánh giá E-HSDT của nhà thầu. Bản thân nhà thầu phải đáp ứng các tiêu chí đánh giá về năng lực và kinh nghiệm.",
-   "noi_dung": "Năng lực nhà thầu phụ không được xét; bản thân nhà thầu phải đáp ứng tiêu chí năng lực - kinh nghiệm",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.75,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:44.7",
-   "quote": "Trường hợp nhà thầu tham dự thầu là công ty mẹ",
-   "noi_dung": "Công ty mẹ huy động công ty con phải kê khai cụ thể phần việc theo Mẫu 09B",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.7,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:46.3",
-   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu(3) .",
-   "noi_dung": "Nhà thầu không phải nhà sản xuất: từ 01/01/2023 đến đóng thầu không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang",
-   "tieu_chi_tong_quat": "1. Lịch sử không hoàn thành hợp đồng"
-  },
-  {
-   "block_id": "WF:46.5",
-   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
-   "noi_dung": "Đã thực hiện nghĩa vụ kê khai, nộp thuế của năm tài chính gần nhất",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Tờ khai thuế + giấy nộp tiền hoặc xác nhận của cơ quan thuế"
-   ]
-  },
-  {
-   "block_id": "WF:46.6",
-   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-   "noi_dung": "Giá trị tài sản ròng năm tài chính gần nhất phải dương",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "BCTC"
-   ]
-  },
-  {
-   "block_id": "WF:46.8",
-   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (6) năm tài chính gần",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) của 3 năm tài chính gần nhất ≥ 934.989.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:47.1",
-   "quote": "nhất so với thời điểm đóng thầu của nhà thầu có giá trị tối thiểu là 934.989.000(7) VND.",
-   "noi_dung": "Doanh thu bình quân tối thiểu 934.989.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:47.2",
-   "quote": "Nhà thầu đã hoàn thành tối thiểu 01 hợp đồng tương tự với tư cách là nhà thầu chính (độc lập hoặc thành viên liên danh) hoặc nhà thầu phụ (8) trong khoảng thời gian kể từ ngày 01 tháng 01 năm 2023(9) đến thời điểm đóng thầu.",
-   "noi_dung": "Hoàn thành tối thiểu 01 hợp đồng tương tự (nhà thầu chính hoặc phụ) từ 01/01/2023 đến đóng thầu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu 05A",
-    "Hợp đồng tương tự, biên bản nghiệm thu/thanh lý"
-   ]
-  },
-  {
-   "block_id": "WF:47.4",
-   "quote": "- Có tính chất tương tự: Hợp đồng cung cấp hàng hóa có tính chất tương tự với gói thầu đang xét hoặc chứng minh tương tự theo hướng dẫn tại ghi chú (10).(10)",
-   "noi_dung": "Hợp đồng tương tự: cung cấp hàng hóa có tính chất tương tự gói thầu (hoặc theo ghi chú 10)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:47.5",
-   "quote": "- Có quy mô (giá trị) tối thiểu: 327.246.150 VND.",
-   "noi_dung": "Hợp đồng tương tự có giá trị tối thiểu 327.246.150 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:56.3",
-   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu(3) .",
-   "noi_dung": "Nhà thầu là nhà sản xuất: từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:56.5",
-   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
-   "noi_dung": "Nhà sản xuất: đã thực hiện nghĩa vụ kê khai, nộp thuế năm tài chính gần nhất",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:56.6",
-   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-   "noi_dung": "Nhà sản xuất: giá trị tài sản ròng năm gần nhất phải dương",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:56.8",
-   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (8) năm tài chính gần",
-   "noi_dung": "Nhà sản xuất: doanh thu bình quân 3 năm (không VAT) ≥ 934.989.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang"
-  }
- ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "WF:44.5",
-  "WF:45.2",
-  "WF:48.2",
-  "WF:48.3",
-  "WF:48.9",
-  "WF:49.6",
-  "WF:49.7",
-  "WF:49.8",
-  "WF:50.4",
-  "WF:50.6",
-  "WF:50.8",
-  "WF:50.10",
-  "WF:50.13",
-  "WF:51.3",
-  "WF:51.8",
-  "WF:51.9",
-  "WF:51.10",
-  "WF:52.3",
-  "WF:52.7",
-  "WF:53.3"
- ]
+ "lo": "02_nang_luc_kinh_nghiem__1",
+ "phien_ban_prompt": "trich-yeu-cau/v7"
 }
