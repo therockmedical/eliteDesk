@@ -170,7 +170,7 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
                                            for c in cands]})
 
     # Cờ
-    co_khoi = {c["block_id"] for c in kq.get("co", [])}
+    co_khoi = {b for c in kq.get("co", []) for b in c.get("cac_khoi") or [c["block_id"]]}
     co_sot, lech_co = [], []
     for g in golden["co"]:
         if any(b in co_khoi for b in _ids(g)):
@@ -182,21 +182,21 @@ def cham(kq: dict, golden: dict, vi_tri: dict[str, tuple[str, int]] | None = Non
             co_sot.append(g)
 
     # Cờ máy gắn mà golden không có ở cùng khối hay khối liền kề: ứng viên "cờ sai" (golden chỉ ghi cờ đúng,
-    # nên đây là cận trên; người duyệt xác nhận từng dòng). Cờ cùng loại trong một gói (vd mỗi mặt hàng một cờ
+    # nên đây là cận trên; người duyệt xác nhận từng dòng). Cờ cùng loại, cùng mức trong một gói (vd mỗi mặt hàng một cờ
     # xuất xứ) tính là một nhóm, liệt kê các khối; riêng loại "khac" mỗi khối là một cờ vì nội dung khác nhau.
     co_golden = {b for g in golden["co"] for b in _ids(g)}
     nhom_thua: dict[tuple, dict] = {}
     for c in kq.get("co", []):
-        if c["block_id"] in co_golden or _lien_ke(c["block_id"], co_golden, vi_tri, khoang):
+        khoi_c = c.get("cac_khoi") or [c["block_id"]]
+        if any(b in co_golden or _lien_ke(b, co_golden, vi_tri, khoang) for b in khoi_c):
             continue
         loai = c.get("loai_co")
-        key = (loai, c["block_id"]) if loai == "khac" else (loai,)
+        key = (loai, c["block_id"]) if loai == "khac" else (loai, c.get("muc"))
         if key in nhom_thua:
-            if c["block_id"] not in nhom_thua[key]["cac_khoi"]:
-                nhom_thua[key]["cac_khoi"].append(c["block_id"])
+            nhom_thua[key]["cac_khoi"] += [b for b in khoi_c if b not in nhom_thua[key]["cac_khoi"]]
             continue
         nhom_thua[key] = {**{k: c.get(k) for k in ("block_id", "loai_co", "muc", "quote", "giai_thich")},
-                          "cac_khoi": [c["block_id"]]}
+                          "cac_khoi": list(khoi_c)}
     co_thua = list(nhom_thua.values())
 
     # Dòng trích ra ở tài liệu golden có gán nhãn mà golden không có (tham khảo: golden còn là bản nháp)
