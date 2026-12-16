@@ -59,12 +59,13 @@ def main(argv: list[str]) -> int:
             if not bid or not quote or str(row[0]).upper().startswith("VÍ DỤ"):
                 continue
             total += 1
-            hit = idx.get(str(bid).strip())
-            if hit is None:
+            # "M4:27|WF:75.1": khối thay thế (cùng nội dung ở nhiều chỗ); quote khớp một khối là đủ
+            hits = [h for h in (idx.get(b.strip()) for b in str(bid).split("|") if b.strip()) if h is not None]
+            if not hits:
                 missing += 1
                 bad.append(f"[{name}] {bid}: không có khối này | quote: {str(quote)[:70]}")
                 continue
-            s = similarity(str(quote), hit[1].van_ban)
+            s, hit = max(((similarity(str(quote), h[1].van_ban), h) for h in hits), key=lambda x: x[0])
             if s >= 0.95:
                 ok += 1
             else:
