@@ -1,0 +1,1382 @@
+{
+ "ma_tbmt": "IB2600467487",
+ "lo": "05_chuong_v_tskt__2",
+ "phien_ban_prompt": "trich-yeu-cau/v5",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "CV:618",
+  "CV:619",
+  "CV:620",
+  "CV:621",
+  "CV:622",
+  "CV:623",
+  "CV:624",
+  "CV:625",
+  "CV:626",
+  "CV:627",
+  "CV:628",
+  "CV:629",
+  "CV:630",
+  "CV:631",
+  "CV:632",
+  "CV:633",
+  "CV:634",
+  "CV:635",
+  "CV:636",
+  "CV:637",
+  "CV:638",
+  "CV:639",
+  "CV:640",
+  "CV:641",
+  "CV:642",
+  "CV:643",
+  "CV:644",
+  "CV:645",
+  "CV:646",
+  "CV:647",
+  "CV:648",
+  "CV:649",
+  "CV:650",
+  "CV:651",
+  "CV:652",
+  "CV:653",
+  "CV:654",
+  "CV:655",
+  "CV:656",
+  "CV:657",
+  "CV:658",
+  "CV:659",
+  "CV:660",
+  "CV:661",
+  "CV:662",
+  "CV:663",
+  "CV:664",
+  "CV:665",
+  "CV:666",
+  "CV:667",
+  "CV:668",
+  "CV:669",
+  "CV:670",
+  "CV:673",
+  "CV:674",
+  "CV:675",
+  "CV:676",
+  "CV:677",
+  "CV:678",
+  "CV:679",
+  "CV:680",
+  "CV:681",
+  "CV:682",
+  "CV:683",
+  "CV:684",
+  "CV:685",
+  "CV:686",
+  "CV:687",
+  "CV:688",
+  "CV:689",
+  "CV:690",
+  "CV:691",
+  "CV:692",
+  "CV:693",
+  "CV:694",
+  "CV:695",
+  "CV:696",
+  "CV:697",
+  "CV:698",
+  "CV:699",
+  "CV:700",
+  "CV:701",
+  "CV:702",
+  "CV:703",
+  "CV:704",
+  "CV:705",
+  "CV:706",
+  "CV:707",
+  "CV:708",
+  "CV:709",
+  "CV:710",
+  "CV:711",
+  "CV:712",
+  "CV:713",
+  "CV:714",
+  "CV:715",
+  "CV:716",
+  "CV:717",
+  "CV:718",
+  "CV:719",
+  "CV:720",
+  "CV:721",
+  "CV:722",
+  "CV:723",
+  "CV:724",
+  "CV:725",
+  "CV:726",
+  "CV:727",
+  "CV:728",
+  "CV:729",
+  "CV:730",
+  "CV:731",
+  "CV:732",
+  "CV:733",
+  "CV:734",
+  "CV:735",
+  "CV:736",
+  "CV:737",
+  "CV:738",
+  "CV:739",
+  "CV:740",
+  "CV:741",
+  "CV:742",
+  "CV:743",
+  "CV:744",
+  "CV:745",
+  "CV:746",
+  "CV:747",
+  "CV:748",
+  "CV:749",
+  "CV:750",
+  "CV:751",
+  "CV:752",
+  "CV:753",
+  "CV:754",
+  "CV:755",
+  "CV:756",
+  "CV:757",
+  "CV:758",
+  "CV:759",
+  "CV:760",
+  "CV:761",
+  "CV:762",
+  "CV:763",
+  "CV:764",
+  "CV:765",
+  "CV:766",
+  "CV:767",
+  "CV:768",
+  "CV:769",
+  "CV:770",
+  "CV:771",
+  "CV:772",
+  "CV:773",
+  "CV:774",
+  "CV:775",
+  "CV:776",
+  "CV:777",
+  "CV:778",
+  "CV:779",
+  "CV:780",
+  "CV:781",
+  "CV:782",
+  "CV:783",
+  "CV:784",
+  "CV:785",
+  "CV:786",
+  "CV:787",
+  "CV:788",
+  "CV:789",
+  "CV:790",
+  "CV:791",
+  "CV:792",
+  "CV:793",
+  "CV:794",
+  "CV:795",
+  "CV:796",
+  "CV:797",
+  "CV:798",
+  "CV:799",
+  "CV:800",
+  "CV:801",
+  "CV:802",
+  "CV:803",
+  "CV:804",
+  "CV:805",
+  "CV:806",
+  "CV:807",
+  "CV:808",
+  "CV:809",
+  "CV:810",
+  "CV:811",
+  "CV:812",
+  "CV:813",
+  "CV:814",
+  "CV:815",
+  "CV:816",
+  "CV:817",
+  "CV:818",
+  "CV:819",
+  "CV:820",
+  "CV:821",
+  "CV:822",
+  "CV:823",
+  "CV:824",
+  "CV:825",
+  "CV:826"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:680",
+   "quote": "Góc quay cánh tay C trái/phải: ≥ 120° LAO, ≥ 185° RAO",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,05): Góc quay cánh tay C ≥ 120° LAO, ≥ 185° RAO; nghiêng ≥ 90° CRAN/CAUD; quỹ đạo quét ≥ 240°; FOV bình diện A ≥ 48 cm (cả nhóm hệ số 0,05)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:686",
+   "quote": "Thiết kế cánh tay treo trần có ray cong đôi giúp linh hoạt định vị góc chiếu nghiêng đầu/chân độc lập với góc chiếu nghiêng trái phải (có góc nghiêng đầu/chân: 45°Cranial tới 45° Caudal với mọi tọa độ quay (LAO/RAO) của cánh tay)",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,05): Cánh tay treo trần ray cong đôi, nghiêng 45° Cranial–45° Caudal với mọi tọa độ LAO/RAO",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:689",
+   "quote": "Màn hình điều khiển cảm ứng tại bàn can thiệp: Kích thước màn hình ≥ 12 inches cho phép bác sĩ thực hiện trực tiếp ≥ 10 thao tác trong vùng vô khuẩn mà không cần rời vị trí can thiệp:",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,1): Màn hình cảm ứng tại bàn ≥ 12 inch, ≥ 10 thao tác trong vùng vô khuẩn (APC lưu ≥ 50000 vị trí...)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:703",
+   "quote": "Hệ thống có khả năng tự động hóa can thiệp:",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,1): Tự động hóa can thiệp: lưu/gọi vị trí cánh tay, bàn; chế độ lâm sàng bộc lộ stent, coil, glue",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:709",
+   "quote": "Tải trọng bàn tối đa: ≥ 325 kg",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Bàn bệnh nhân tải trọng ≥ 325 kg, dài ≥ 319 cm, xoay/nghiêng mặt bàn, hỗ trợ CPR",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:715",
+   "quote": "Màn hình phòng điều khiển: ≥ 2 màn hình LCD/LED kích thước ≥ 19 inch; ≥ (1920 x 1080) pixel",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,05): Màn hình: phòng điều khiển ≥ 2 x ≥ 19 inch ≥ (1920x1080); trạm làm việc và huyết động LCD ≥ 24 inch",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:720",
+   "quote": "Hệ thống có sử dụng trí tuệ nhân tạo để tối ưu hóa hình ảnh và liều xạ",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,1): Hệ thống sử dụng trí tuệ nhân tạo tối ưu hình ảnh và liều xạ",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:723",
+   "quote": "Hệ thống có khả năng nâng cấp về kỹ thuật hình ảnh can thiệp và quản lý liều tia:",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Khả năng nâng cấp xử lý ảnh thông minh thời gian thực, tinh chỉnh ≥ 500 thông số quản lý liều",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:730",
+   "quote": "Phần mềm hiển thị song song hình ảnh soi chiếu:",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hiển thị song song hình ảnh soi chiếu (xóa nền/gốc, phóng to/gốc)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:735",
+   "quote": "Phần mềm/chức năng hòa hình 2 thể tích 3D/CT thu từ máy chụp mạch",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hòa hình 2 thể tích 3D/CT thu từ máy chụp mạch",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:740",
+   "quote": "Phần mềm/chức năng chồng hình CT hoặc MR lên hình ảnh thu từ máy chụp mạch",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm chồng hình CT hoặc MR lên hình máy chụp mạch",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:744",
+   "quote": "Phần mềm/chức năng hỗ trợ can thiệp tim xâm lấn, cấu trúc tim; đo áp lực buồng tim",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hỗ trợ can thiệp tim xâm lấn, cấu trúc tim; đo áp lực buồng tim",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:747",
+   "quote": "Phần mềm/chức năng hỗ trợ can thiệp tim cấu trúc TAVI",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hỗ trợ can thiệp tim cấu trúc TAVI",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:750",
+   "quote": "Phần mềm/chức năng hỗ trợ workflow can thiệp đột quỵ cấp/tưới máu não",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hỗ trợ workflow can thiệp đột quỵ cấp/tưới máu não",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:753",
+   "quote": "Phần mềm/chức năng hỗ trợ xác định nhánh nuôi tổn thương trong can thiệp mạch tạng",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm xác định nhánh nuôi tổn thương trong can thiệp mạch tạng",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:756",
+   "quote": "Phần mềm/chức năng tăng cường hiển thị stent thời gian thực",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm tăng cường hiển thị stent thời gian thực",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:760",
+   "quote": "Phần mềm hỗ trợ can thiệp mạch chọn lọc có công cụ giúp dễ dàng phân tách khối u trên dữ liệu 3D/CT. Cung cấp thông tin định lượng về thể tích của tổn thương",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm can thiệp mạch chọn lọc phân tách khối u trên 3D/CT, định lượng thể tích tổn thương",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:763",
+   "quote": "Phần mềm/chức năng ghi hình và phân tích mã hóa màu dòng máu",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm ghi hình và phân tích mã hóa màu dòng máu",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:768",
+   "quote": "Bộ phần mềm,công cụ/chức năng hỗ trợ can thiệp đốt điện sinh lý",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Bộ phần mềm hỗ trợ can thiệp đốt điện sinh lý (thu hình đồng bộ ECG)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:773",
+   "quote": "Phần mềm/chức năng chụp mạch xoay đồng thời theo hai trục",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm chụp mạch xoay đồng thời theo hai trục",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:777",
+   "quote": "Phần mềm/chức năng phân tích định lượng mạch vành",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm phân tích định lượng mạch vành",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:785",
+   "quote": "Phần mềm/chức năng phân tích mạch 3D và xác định vị trí trong can thiệp mạch máu",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm phân tích mạch 3D và xác định vị trí trong can thiệp mạch máu",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:792",
+   "quote": "Bộ phần mềm,công cụ/chức năng hỗ trợ can thiệp mạch não",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Bộ phần mềm hỗ trợ can thiệp mạch não (phình mạch, stent nội sọ 3D)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:798",
+   "quote": "Phần mềm/chức năng hỗ trợ can thiệp nút mạch chọn lọc",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hỗ trợ can thiệp nút mạch chọn lọc",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:803",
+   "quote": "Phần mềm,công cụ/chức năng hỗ trợ can thiệp kim qua da",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hỗ trợ can thiệp kim qua da",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:807",
+   "quote": "Phần mềm/chức năng hỗ trợ kỹ thuật từ xa",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Phần mềm hỗ trợ kỹ thuật từ xa",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:812",
+   "quote": "Nâng cấp phiên bản mới nhất cho các phần mềm vận hành hệ thống trong 05 năm đầu (kể từ khi lắp đặt)",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0,02): Gói tối đa hóa hiệu năng: nâng cấp phần mềm vận hành 05 năm đầu, cập nhật bảo mật",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:819",
+   "quote": "Trường nhìn 2D của đầu dò Convex tần số dải rộng siêu âm bụng tổng quát: ≥ 110 độ",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0.05): Trường nhìn 2D đầu dò Convex ≥ 110 độ",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Máy siêu âm chuyên tim cao cấp dùng trong can thiệp mạch",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:822",
+   "quote": "Điều chỉnh kích thước cửa sổ lấy mẫu của tính năng Doppler phổ: ≤ 1.0 đến ≥ 20mm (tùy vào đầu dò)",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0.05): Cửa sổ lấy mẫu Doppler phổ ≤ 1.0 đến ≥ 20 mm",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Máy siêu âm chuyên tim cao cấp dùng trong can thiệp mạch",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:825",
+   "quote": "Vận tốc tối đa của tính năng Doppler liên tục: ≥ 19m/s (tùy vào đầu dò)",
+   "noi_dung": "Tính năng ưu việt (giảm giá đánh giá, KCL = 0.05): Vận tốc tối đa Doppler liên tục ≥ 19 m/s",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "hang_muc": "Máy siêu âm chuyên tim cao cấp dùng trong can thiệp mạch",
+   "nhom_phu": "Tính năng ưu việt/vượt trội (ΔGCL)",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:620",
+   "quote": "Độ khuếch đại: Có thể điều chỉnh được",
+   "noi_dung": "Độ khuếch đại điều chỉnh được: có Có thể điều chỉnh được",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode B",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ khuếch đại điều chỉnh được",
+     "toan_tu": "co",
+     "gia_tri": "Có thể điều chỉnh được",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Độ khuếch đại: Có thể điều chỉnh được",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode B"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:621",
+   "quote": "Bản đồ thang xám: Có thể điều chỉnh được",
+   "noi_dung": "Bản đồ thang xám điều chỉnh được: có Có thể điều chỉnh được",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode B",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bản đồ thang xám điều chỉnh được",
+     "toan_tu": "co",
+     "gia_tri": "Có thể điều chỉnh được",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Bản đồ thang xám: Có thể điều chỉnh được",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode B"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:622",
+   "quote": "Lọc nhiễu đốm lên đến: ≥ 5 mức",
+   "noi_dung": "Lọc nhiễu đốm: ≥ 5 mức",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode B",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lọc nhiễu đốm",
+     "toan_tu": ">=",
+     "gia_tri": "5",
+     "don_vi": "mức",
+     "dieu_kien_do": null,
+     "quote": "Lọc nhiễu đốm lên đến: ≥ 5 mức",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode B"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:625",
+   "quote": "Điều chỉnh được độ khuếch đại: Có",
+   "noi_dung": "Điều chỉnh được độ khuếch đại: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode M",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh được độ khuếch đại",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Điều chỉnh được độ khuếch đại: Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode M"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:626",
+   "quote": "Tốc độ quét: Có thể điều chỉnh được",
+   "noi_dung": "Tốc độ quét điều chỉnh được: có Có thể điều chỉnh được",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode M",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ quét điều chỉnh được",
+     "toan_tu": "co",
+     "gia_tri": "Có thể điều chỉnh được",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Tốc độ quét: Có thể điều chỉnh được",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode M"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:629",
+   "quote": "Thay đổi đường nền ≥ 11 bước",
+   "noi_dung": "Thay đổi đường nền: ≥ 11 bước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode dòng chảy màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thay đổi đường nền",
+     "toan_tu": ">=",
+     "gia_tri": "11",
+     "don_vi": "bước",
+     "dieu_kien_do": null,
+     "quote": "Thay đổi đường nền ≥ 11 bước",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode dòng chảy màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:630",
+   "quote": "Có ≥ 256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+   "noi_dung": "Số hộp màu hoặc kích thước gói: ≥ 256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode dòng chảy màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số hộp màu hoặc kích thước gói",
+     "toan_tu": ">=",
+     "gia_tri": "256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Có ≥ 256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode dòng chảy màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:631",
+   "quote": "Tần số có thể lựa chọn (với một đầu dò và tùy đầu dò) tối đa: lên đến ≥ 05 loại hoặc Tự động điều chỉnh phù hợp băng tần truyền và nhận dựa trên vị trí hộp màu",
+   "noi_dung": "Số tần số có thể lựa chọn tối đa: ≥ 05 loại hoặc Tự động điều chỉnh phù hợp băng tần truyền và nhận dựa trên vị trí hộp màu (với một đầu dò và tùy đầu dò)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode dòng chảy màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số tần số có thể lựa chọn tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "05 loại hoặc Tự động điều chỉnh phù hợp băng tần truyền và nhận dựa trên vị trí hộp màu",
+     "don_vi": null,
+     "dieu_kien_do": "với một đầu dò và tùy đầu dò",
+     "quote": "Tần số có thể lựa chọn (với một đầu dò và tùy đầu dò) tối đa: lên đến ≥ 05 loại hoặc Tự động điều chỉnh phù hợp băng tần truyền và nhận dựa trên vị trí hộp màu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode dòng chảy màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:632",
+   "quote": "Thuật toán khử nhiễu chuyển động nâng cao: thích hợp với các loại ứng dụng thăm khám khác nhau, loại bỏ hiện tượng ảnh giả do chuyển động màu hoặc nén nhiễu chớp màu",
+   "noi_dung": "Thuật toán khử nhiễu chuyển động nâng cao: có loại bỏ hiện tượng ảnh giả do chuyển động màu hoặc nén nhiễu chớp màu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode dòng chảy màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thuật toán khử nhiễu chuyển động nâng cao",
+     "toan_tu": "co",
+     "gia_tri": "loại bỏ hiện tượng ảnh giả do chuyển động màu hoặc nén nhiễu chớp màu",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Thuật toán khử nhiễu chuyển động nâng cao: thích hợp với các loại ứng dụng thăm khám khác nhau, loại bỏ hiện tượng ảnh giả do chuyển động màu hoặc nén nhiễu chớp màu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode dòng chảy màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:633",
+   "quote": "PRF: ≤ 0.1 - ≥ 23 KHz",
+   "noi_dung": "PRF: dải bao phủ ≤ 0.1 - ≥ 23 KHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode dòng chảy màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "PRF",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 0.1 - ≥ 23",
+     "don_vi": "KHz",
+     "dieu_kien_do": null,
+     "quote": "PRF: ≤ 0.1 - ≥ 23 KHz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode dòng chảy màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:634",
+   "quote": "Đảo phổ: có",
+   "noi_dung": "Đảo phổ: có có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode dòng chảy màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đảo phổ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Đảo phổ: có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode dòng chảy màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:635",
+   "quote": "Điều chỉnh góc lái tia: Có",
+   "noi_dung": "Điều chỉnh góc lái tia: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode dòng chảy màu",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh góc lái tia",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Điều chỉnh góc lái tia: Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode dòng chảy màu"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:638",
+   "quote": "Độ khuếch đại có thể điều chỉnh",
+   "noi_dung": "Độ khuếch đại có thể điều chỉnh: có Có thể điều chỉnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler xung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ khuếch đại có thể điều chỉnh",
+     "toan_tu": "co",
+     "gia_tri": "Có thể điều chỉnh",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Độ khuếch đại có thể điều chỉnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler xung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:639",
+   "quote": "Lọc thành ≥ 27 bước hoặc tự động điều chỉnh vị trí và góc hộp màu",
+   "noi_dung": "Lọc thành: ≥ 27 bước hoặc tự động điều chỉnh vị trí và góc hộp màu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler xung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Lọc thành",
+     "toan_tu": ">=",
+     "gia_tri": "27 bước hoặc tự động điều chỉnh vị trí và góc hộp màu",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Lọc thành ≥ 27 bước hoặc tự động điều chỉnh vị trí và góc hộp màu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler xung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:640",
+   "quote": "Kích thước cổng lấy mẫu: ≤ 1- ≥ 16 mm",
+   "noi_dung": "Kích thước cổng lấy mẫu: dải bao phủ ≤ 1- ≥ 16 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler xung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước cổng lấy mẫu",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 1- ≥ 16",
+     "don_vi": "mm",
+     "dieu_kien_do": null,
+     "quote": "Kích thước cổng lấy mẫu: ≤ 1- ≥ 16 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler xung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:641",
+   "quote": "Màu hóa phổ: có",
+   "noi_dung": "Màu hóa phổ: có có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler xung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Màu hóa phổ",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Màu hóa phổ: có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler xung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:642",
+   "quote": "Đảo phổ: Có",
+   "noi_dung": "Đảo phổ: có Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler xung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đảo phổ",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Đảo phổ: Có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler xung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:643",
+   "quote": "Đường nền: có",
+   "noi_dung": "Đường nền: có có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler xung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đường nền",
+     "toan_tu": "co",
+     "gia_tri": "có",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Đường nền: có",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler xung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:644",
+   "quote": "PRF: ≤ 1.1 - ≥ 26 KHz",
+   "noi_dung": "PRF: dải bao phủ ≤ 1.1 - ≥ 26 KHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler xung",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "PRF",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 1.1 - ≥ 26",
+     "don_vi": "KHz",
+     "dieu_kien_do": null,
+     "quote": "PRF: ≤ 1.1 - ≥ 26 KHz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler xung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:647",
+   "quote": "+ Có ≥ 256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+   "noi_dung": "Số hộp màu hoặc kích thước gói: ≥ 256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler năng lượng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Số hộp màu hoặc kích thước gói",
+     "toan_tu": ">=",
+     "gia_tri": "256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "+ Có ≥ 256 hộp màu hoặc kích thước gói ≤ 10 - ≥ 20",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler năng lượng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:648",
+   "quote": "+ Có thể điều chỉnh được độ khuếch đại",
+   "noi_dung": "Điều chỉnh được độ khuếch đại: có Có thể điều chỉnh được",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler năng lượng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh được độ khuếch đại",
+     "toan_tu": "co",
+     "gia_tri": "Có thể điều chỉnh được",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "+ Có thể điều chỉnh được độ khuếch đại",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler năng lượng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:649",
+   "quote": "+ PRF: ≤ 0.1 - ≥ 23 KHz",
+   "noi_dung": "PRF: dải bao phủ ≤ 0.1 - ≥ 23 KHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Thông số quét Mode Doppler năng lượng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "PRF",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 0.1 - ≥ 23",
+     "don_vi": "KHz",
+     "dieu_kien_do": null,
+     "quote": "+ PRF: ≤ 0.1 - ≥ 23 KHz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Thông số quét Mode Doppler năng lượng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:652",
+   "quote": "Đo đạc/Tính toán trong sản khoa",
+   "noi_dung": "Đo đạc/Tính toán trong sản khoa: có Đo đạc/Tính toán trong sản khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Các chức năng đo đạc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/Tính toán trong sản khoa",
+     "toan_tu": "co",
+     "gia_tri": "Đo đạc/Tính toán trong sản khoa",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Đo đạc/Tính toán trong sản khoa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chức năng đo đạc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:653",
+   "quote": "Đo đạc/Tính toán Phụ khoa",
+   "noi_dung": "Đo đạc/Tính toán Phụ khoa: có Đo đạc/Tính toán Phụ khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Các chức năng đo đạc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo đạc/Tính toán Phụ khoa",
+     "toan_tu": "co",
+     "gia_tri": "Đo đạc/Tính toán Phụ khoa",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Đo đạc/Tính toán Phụ khoa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chức năng đo đạc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:654",
+   "quote": "Đầy đủ các phép đo cơ bản: khoảng cách, chu vi, thể tích, diện tích, nhịp tim,...",
+   "noi_dung": "Các phép đo cơ bản: có khoảng cách, chu vi, thể tích, diện tích, nhịp tim",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Các chức năng đo đạc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Các phép đo cơ bản",
+     "toan_tu": "co",
+     "gia_tri": "khoảng cách, chu vi, thể tích, diện tích, nhịp tim",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Đầy đủ các phép đo cơ bản: khoảng cách, chu vi, thể tích, diện tích, nhịp tim,...",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chức năng đo đạc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:655",
+   "quote": "Các phép đo trong siêu âm mạch máu",
+   "noi_dung": "Các phép đo trong siêu âm mạch máu: có Các phép đo trong siêu âm mạch máu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Các chức năng đo đạc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Các phép đo trong siêu âm mạch máu",
+     "toan_tu": "co",
+     "gia_tri": "Các phép đo trong siêu âm mạch máu",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Các phép đo trong siêu âm mạch máu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chức năng đo đạc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:656",
+   "quote": "Đo và tính toán niệu khoa",
+   "noi_dung": "Đo và tính toán niệu khoa: có Đo và tính toán niệu khoa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Các chức năng đo đạc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đo và tính toán niệu khoa",
+     "toan_tu": "co",
+     "gia_tri": "Đo và tính toán niệu khoa",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Đo và tính toán niệu khoa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chức năng đo đạc"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:659",
+   "quote": "Khả năng kết nối: DICOM",
+   "noi_dung": "Kết nối DICOM: có DICOM",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Các thông số kết nối",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kết nối DICOM",
+     "toan_tu": "co",
+     "gia_tri": "DICOM",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Khả năng kết nối: DICOM",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số kết nối"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:660",
+   "quote": "Khả năng kết nối: Cổng ra HDMI hoặc Display port, Cổng kết nối USB, kết nối mạng Ethernet",
+   "noi_dung": "Cổng kết nối: có Cổng ra HDMI hoặc Display port, Cổng kết nối USB, kết nối mạng Ethernet",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Các thông số kết nối",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Cổng kết nối",
+     "toan_tu": "co",
+     "gia_tri": "Cổng ra HDMI hoặc Display port, Cổng kết nối USB, kết nối mạng Ethernet",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Khả năng kết nối: Cổng ra HDMI hoặc Display port, Cổng kết nối USB, kết nối mạng Ethernet",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số kết nối"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:665",
+   "quote": "Độ phân giải: ≥ 300 dpi",
+   "noi_dung": "Độ phân giải máy in: ≥ 300 dpi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Máy in nhiệt đen trắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải máy in",
+     "toan_tu": ">=",
+     "gia_tri": "300",
+     "don_vi": "dpi",
+     "dieu_kien_do": null,
+     "quote": "Độ phân giải: ≥ 300 dpi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy in nhiệt đen trắng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:666",
+   "quote": "Khổ giấy in: 110 mm",
+   "noi_dung": "Khổ giấy in: = 110 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Máy in nhiệt đen trắng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Khổ giấy in",
+     "toan_tu": "=",
+     "gia_tri": "110",
+     "don_vi": "mm",
+     "dieu_kien_do": null,
+     "quote": "Khổ giấy in: 110 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy in nhiệt đen trắng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:669",
+   "quote": "Bộ vi xử lý: Từ Core i3 trở lên hoặc tương đương",
+   "noi_dung": "Bộ vi xử lý: ≥ Core i3 hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Bộ máy tính",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Bộ vi xử lý",
+     "toan_tu": ">=",
+     "gia_tri": "Core i3 hoặc tương đương",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Bộ vi xử lý: Từ Core i3 trở lên hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ máy tính"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:669",
+   "quote": "tốc độ: ≥ 2.2 GHz",
+   "noi_dung": "Tốc độ bộ vi xử lý: ≥ 2.2 GHz",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Bộ máy tính",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ bộ vi xử lý",
+     "toan_tu": ">=",
+     "gia_tri": "2.2",
+     "don_vi": "GHz",
+     "dieu_kien_do": null,
+     "quote": "tốc độ: ≥ 2.2 GHz",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ máy tính"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:670",
+   "quote": "Màn hình LCD: ≥ 19 inch",
+   "noi_dung": "Màn hình LCD: ≥ 19 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy siêu âm tổng quát cao cấp 4 đầu dò",
+   "nhom_phu": "Bộ máy tính",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Màn hình LCD",
+     "toan_tu": ">=",
+     "gia_tri": "19",
+     "don_vi": "inch",
+     "dieu_kien_do": null,
+     "quote": "Màn hình LCD: ≥ 19 inch",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ máy tính"
+    }
+   ]
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:686",
+   "loai_co": "khac",
+   "quote": "Thiết kế cánh tay treo trần có ray cong đôi giúp linh hoạt định vị góc chiếu nghiêng đầu/chân độc lập với góc chiếu nghiêng trái phải (có góc nghiêng đầu/chân: 45°Cranial tới 45° Caudal với mọi tọa độ quay (LAO/RAO) của cánh tay)",
+   "giai_thich": "Bảng tính năng ưu việt (hệ số KCL tới 0,1/mục, tổng ~0,9 cho hệ thống chụp mạch) mô tả rất đặc thù (ray cong đôi, ≥ 50000 vị trí, ≥ 500 thông số, xoay hai trục), có dấu hiệu theo thiết kế của một hãng; ΔGCL lớn có thể đảo xếp hạng giá.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư nêu căn cứ hệ số KCL và xác nhận ít nhất 3 hãng đáp ứng các tính năng này."
+  },
+  {
+   "block_id": "CV:669",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "Bộ vi xử lý: Từ Core i3 trở lên hoặc tương đương, tốc độ: ≥ 2.2 GHz",
+   "giai_thich": "Nêu Core i3 (Intel) nhưng có 'hoặc tương đương'.",
+   "de_xuat_lam_ro": "Đề nghị nêu tiêu chí tương đương cho bộ vi xử lý."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:675"
+ ]
+}

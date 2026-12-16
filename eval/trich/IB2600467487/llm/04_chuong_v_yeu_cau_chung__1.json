@@ -1,0 +1,1224 @@
+{
+ "ma_tbmt": "IB2600467487",
+ "lo": "04_chuong_v_yeu_cau_chung__1",
+ "phien_ban_prompt": "trich-yeu-cau/v5",
+ "model": "phien-claude-code",
+ "khoi_da_doc": [
+  "CV:1",
+  "CV:2",
+  "CV:3",
+  "CV:4",
+  "CV:5",
+  "CV:6",
+  "CV:7",
+  "CV:8",
+  "CV:9",
+  "CV:10",
+  "CV:11",
+  "CV:12",
+  "CV:13",
+  "CV:14",
+  "CV:15",
+  "CV:16",
+  "CV:671",
+  "CV:672",
+  "CV:827",
+  "CV:828",
+  "CV:829",
+  "CV:830",
+  "CV:831",
+  "CV:832",
+  "CV:833",
+  "CV:834",
+  "CV:835",
+  "CV:836",
+  "CV:837",
+  "CV:838",
+  "CV:839",
+  "CV:840",
+  "CV:841",
+  "CV:842",
+  "CV:843",
+  "CV:844",
+  "CV:845",
+  "CV:846",
+  "CV:847",
+  "CV:848",
+  "CV:849",
+  "CV:850",
+  "CV:851",
+  "CV:852",
+  "CV:853",
+  "CV:854",
+  "CV:855",
+  "CV:856",
+  "CV:857",
+  "CV:858",
+  "CV:859",
+  "CV:860",
+  "CV:861",
+  "CV:862",
+  "CV:863",
+  "CV:864",
+  "CV:865",
+  "CV:866",
+  "CV:867",
+  "CV:868",
+  "CV:869",
+  "CV:870",
+  "CV:871",
+  "CV:872",
+  "CV:873",
+  "CV:874",
+  "CV:875",
+  "CV:876",
+  "CV:877",
+  "CV:878",
+  "CV:879",
+  "CV:880",
+  "CV:881",
+  "CV:882",
+  "CV:883",
+  "CV:884",
+  "CV:885",
+  "CV:886",
+  "CV:887",
+  "CV:888",
+  "CV:889",
+  "CV:890",
+  "CV:891",
+  "CV:892",
+  "CV:893",
+  "CV:894",
+  "CV:895",
+  "CV:896",
+  "CV:897",
+  "CV:898",
+  "CV:899",
+  "CV:900",
+  "CV:901",
+  "CV:902",
+  "CV:903",
+  "CV:904",
+  "CV:905",
+  "CV:906",
+  "CV:907",
+  "CV:908",
+  "CV:909",
+  "CV:910",
+  "CV:911",
+  "CV:912",
+  "CV:913",
+  "CV:914",
+  "CV:915",
+  "CV:916",
+  "CV:917",
+  "CV:918",
+  "CV:919",
+  "CV:920",
+  "CV:921",
+  "CV:922",
+  "CV:923",
+  "CV:924",
+  "CV:925",
+  "CV:926",
+  "CV:927",
+  "CV:928",
+  "CV:929",
+  "CV:930",
+  "CV:931",
+  "CV:932",
+  "CV:933",
+  "CV:934",
+  "CV:935",
+  "CV:936",
+  "CV:937",
+  "CV:938",
+  "CV:939",
+  "CV:940",
+  "CV:941",
+  "CV:942",
+  "CV:943",
+  "CV:944",
+  "CV:945",
+  "CV:946",
+  "CV:947",
+  "CV:948",
+  "CV:949",
+  "CV:950",
+  "CV:951",
+  "CV:952",
+  "CV:953",
+  "CV:954",
+  "CV:955",
+  "CV:956",
+  "CV:957",
+  "CV:958",
+  "CV:959",
+  "CV:960",
+  "CV:961",
+  "CV:962",
+  "CV:963",
+  "CV:964",
+  "CV:965",
+  "CV:966",
+  "CV:967",
+  "CV:968",
+  "CV:969",
+  "CV:970",
+  "CV:971",
+  "CV:972",
+  "CV:973",
+  "CV:974",
+  "CV:975",
+  "CV:976",
+  "CV:977",
+  "CV:978",
+  "CV:979",
+  "CV:980",
+  "CV:981",
+  "CV:982",
+  "CV:983",
+  "CV:984",
+  "CV:985",
+  "CV:986",
+  "CV:987",
+  "CV:988",
+  "CV:989",
+  "CV:990",
+  "CV:991",
+  "CV:992",
+  "CV:993",
+  "CV:994",
+  "CV:995"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:12",
+   "quote": "- Loại hợp đồng: Hợp đồng trọn gói",
+   "noi_dung": "Loại hợp đồng trọn gói",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:13",
+   "quote": "- Thời gian thực hiện hợp đồng: 150 ngày kể từ ngày hợp đồng có hiệu lực",
+   "noi_dung": "Thời gian thực hiện hợp đồng 150 ngày kể từ ngày hợp đồng có hiệu lực",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian thực hiện hợp đồng",
+     "toan_tu": "<=",
+     "gia_tri": "150",
+     "don_vi": "ngày",
+     "quote": "- Thời gian thực hiện hợp đồng: 150 ngày kể từ ngày hợp đồng có hiệu lực",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:15",
+   "quote": "Nhà thầu có thể chào thầu những hàng hóa có thông số kỹ thuật, thương hiệu, ký mã hiệu khác nhưng phải đảm bảo và chứng minh được các tiêu chuẩn kỹ thuật, đặc tính kỹ thuật, tính năng sử dụng “tương đương” hoặc “tốt hơn” so với yêu cầu của E-HSMT",
+   "noi_dung": "Thông số Chương V là tối thiểu; chào hàng khác thương hiệu phải chứng minh tương đương hoặc tốt hơn",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:843",
+   "quote": "Nhà thầu kê khai đầy đủ các thông tin yêu cầu.",
+   "noi_dung": "Bảng chào đáp ứng kê khai đủ model, hãng sản xuất, xuất xứ, hãng chủ sở hữu, số lượng từng máy",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:849",
+   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu thể hiện tính đáp ứng của hàng hóa của từng nội dung yêu cầu kỹ thuật.",
+   "noi_dung": "Bảng chào đáp ứng ghi rõ tên tài liệu, số trang và trích dẫn nội dung tham chiếu cho từng yêu cầu kỹ thuật",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:868",
+   "quote": "Nhà thầu phải chào các nội dung, cấu hình, thông số kỹ thuật theo đúng thứ tự, cấu hình, thông số kỹ thuật trong E-HSMT",
+   "noi_dung": "Chào nội dung, cấu hình, thông số đúng thứ tự E-HSMT",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:868",
+   "quote": "Cung cấp file định dạng Word kèm E-HSDT cùng file scan bản in có ký, đóng dấu, hợp lệ.",
+   "noi_dung": "Nộp bảng chào đáp ứng dạng file Word kèm file scan bản in có ký, đóng dấu; nội dung hai bản thống nhất",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:869",
+   "quote": "Có catalogue, tài liệu kỹ thuật (Technical Datasheet/Datasheet), Brochure, sách hướng dẫn sử dụng, sách hướng dẫn vận hành hoặc tài liệu hướng dẫn kỹ thuật do hãng sản xuất phát hành.",
+   "noi_dung": "Có catalogue/datasheet/brochure/HDSD hoặc tài liệu kỹ thuật do hãng sản xuất phát hành",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Catalogue",
+    "Datasheet",
+    "Hướng dẫn sử dụng"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:872",
+   "quote": "Nhà thầu phải nộp bản gốc cho chủ đầu tư trong thời hạn không quá 15 ngày làm việc kể từ ngày mở thầu",
+   "noi_dung": "Thư xác nhận/tài liệu hỗ trợ kỹ thuật của nhà sản xuất (giấy tiêu đề, chữ ký thẩm quyền/chữ ký số, gửi từ email tên miền hãng): nộp bản gốc trong ≤ 15 ngày làm việc kể từ mở thầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Thư xác nhận của nhà sản xuất (bản gốc)"
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "≤ 15 ngày làm việc kể từ mở thầu",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:873",
+   "quote": "Thư xác nhận này, phải được hợp pháp hóa lãnh sự theo quy định của pháp luật Việt Nam",
+   "noi_dung": "Tài liệu kỹ thuật đặc thù không tra cứu được/không có chữ ký số phải kèm thư xác nhận của hãng được hợp pháp hóa lãnh sự; nộp bản gốc/sao y công chứng trong ≤ 15 ngày làm việc kể từ mở thầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Thư xác nhận của hãng hợp pháp hóa lãnh sự"
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:874",
+   "quote": "- Cung cấp cả bản gốc và bản dịch, nêu rõ đối với từng loại hàng hóa:",
+   "noi_dung": "Tài liệu kỹ thuật nộp cả bản gốc và bản dịch, nêu rõ ký mã hiệu, tên nhà sản xuất, thông số, quy cách",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:879",
+   "quote": "- Nhà thầu phải có văn bản cam kết chịu trách nhiệm hoàn toàn trước pháp luật về tính trung thực và chính xác của các thông số trích dẫn.",
+   "noi_dung": "Văn bản cam kết chịu trách nhiệm về tính trung thực, chính xác của thông số trích dẫn",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Cam kết tính trung thực thông số"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:879",
+   "quote": "Nếu tài liệu nhà thầu cung cấp để tham chiếu không đáp ứng yêu cầu tại Chương V này sẽ bị đánh giá là “Không đạt về tiêu chuẩn kỹ thuật”.",
+   "noi_dung": "Tài liệu tham chiếu không đáp ứng yêu cầu Chương V thì không đạt kỹ thuật",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:880",
+   "quote": "Nhà thầu phải dùng công cụ đánh dấu (highlight) vào các nội dung cụ thể chứng minh hàng hóa đáp ứng kỹ thuật tại catalogue hoặc tài liệu kỹ thuật.",
+   "noi_dung": "Đánh dấu (highlight) nội dung chứng minh đáp ứng trong catalogue/tài liệu kỹ thuật",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:882",
+   "quote": "BẢNG DANH MỤC HÀNG HÓA DỰ THẦU",
+   "noi_dung": "Lập Bảng danh mục hàng hóa dự thầu: xuất xứ, tài liệu E-CDNT 16.2, phân loại TTBYT, số lưu hành/GPNK, tiêu chuẩn chất lượng (ISO 13485), phiếu công bố đủ điều kiện sản xuất",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:914",
+   "quote": "- Thời gian bàn giao nghiệm thu toàn bộ thiết bị : 150 ngày kể từ khi hợp đồng có hiệu lực.",
+   "noi_dung": "Bàn giao nghiệm thu toàn bộ thiết bị trong 150 ngày kể từ khi hợp đồng có hiệu lực",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bàn giao nghiệm thu toàn bộ thiết bị",
+     "toan_tu": "<=",
+     "gia_tri": "150",
+     "don_vi": "ngày",
+     "quote": "- Thời gian bàn giao nghiệm thu toàn bộ thiết bị : 150 ngày kể từ khi hợp đồng có hiệu lực.",
+     "nhom_yc": "yeu_cau_chung"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:915",
+   "quote": "- Thời gian bảo hành: ≥ 12 tháng kể từ khi toàn bộ thiết bị được bàn giao nghiệm thu đưa vào sử dụng.",
+   "noi_dung": "Bảo hành ≥ 12 tháng kể từ bàn giao nghiệm thu",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.95,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "- Thời gian bảo hành: ≥ 12 tháng kể từ khi toàn bộ thiết bị được bàn giao nghiệm thu đưa vào sử dụng.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:916",
+   "quote": "+ Đơn vị cung cấp phải có mặt khắc phục sự cố sau 24 giờ",
+   "noi_dung": "Có mặt khắc phục sự cố trong 24 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian có mặt khắc phục sự cố",
+     "toan_tu": "<=",
+     "gia_tri": "24",
+     "don_vi": "giờ",
+     "quote": "+ Đơn vị cung cấp phải có mặt khắc phục sự cố sau 24 giờ",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:917",
+   "quote": "+ Nếu sau 48 giờ không giải quyết được sự cố thì thời gian máy ngừng hoạt động sẽ được tính bù vào thời gian bảo hành.",
+   "noi_dung": "Sau 48 giờ không giải quyết được sự cố thì thời gian ngừng máy được bù vào thời gian bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian giải quyết sự cố trước khi bù bảo hành",
+     "toan_tu": "<=",
+     "gia_tri": "48",
+     "don_vi": "giờ",
+     "quote": "+ Nếu sau 48 giờ không giải quyết được sự cố thì thời gian máy ngừng hoạt động sẽ được tính bù vào thời gian bảo hành.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:919",
+   "quote": "- Nơi thực hiện: Bệnh viện quân y 211",
+   "noi_dung": "Đào tạo, chuyển giao công nghệ, hướng dẫn sử dụng thực hiện tại Bệnh viện Quân y 211",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:920",
+   "quote": "- Đào tạo sử dụng thiết bị thành thạo cho bác sỹ, kỹ thuật viên",
+   "noi_dung": "Đào tạo sử dụng thiết bị thành thạo cho bác sỹ, kỹ thuật viên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Đào tạo sử dụng thành thạo cho bác sỹ, kỹ thuật viên",
+     "toan_tu": "co",
+     "gia_tri": "Đào tạo sử dụng thiết bị thành thạo cho bác sỹ, kỹ thuật viên",
+     "don_vi": null,
+     "quote": "- Đào tạo sử dụng thiết bị thành thạo cho bác sỹ, kỹ thuật viên",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:923",
+   "quote": "- Nhà thầu phải có Bản chào giá chi tiết các dịch vụ bảo trì, bảo dưỡng, các loại phụ kiện, vật tư tiêu hao theo yêu cầu tại E-HSMT",
+   "noi_dung": "Có bản chào giá chi tiết dịch vụ bảo trì, bảo dưỡng, phụ kiện, vật tư tiêu hao; giá cố định 3 năm sau bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "tai_lieu_yeu_cau": [
+    "Bản chào giá dịch vụ bảo trì, phụ kiện, vật tư"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cố định giá dịch vụ bảo trì, phụ kiện sau bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "3",
+     "don_vi": "năm",
+     "quote": "giá này được áp dụng cố định trong 3 năm kể từ ngày kết thúc bảo hành",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Dịch vụ chăm sóc sau bán hàng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:925",
+   "quote": "+ Chu kì thực hiện: Bảo trì, bảo dưỡng định kỳ 06 tháng/lần; (02 lần/12 tháng)",
+   "noi_dung": "Cam kết bảo trì, bảo dưỡng định kỳ 06 tháng/lần (02 lần/12 tháng)",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Chu kỳ bảo trì, bảo dưỡng định kỳ",
+     "toan_tu": "<=",
+     "gia_tri": "06",
+     "don_vi": "tháng/lần",
+     "quote": "+ Chu kì thực hiện: Bảo trì, bảo dưỡng định kỳ 06 tháng/lần; (02 lần/12 tháng)",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Dịch vụ chăm sóc sau bán hàng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:926",
+   "quote": "+ Trong thời gian bảo hành nhà thầu định kỳ thực hiện bảo trì theo tiêu chuẩn của nhà sản xuất và phải có dịch vụ hỗ trợ kỹ thuật: 24/24; 7 ngày/tuần.",
+   "noi_dung": "Trong bảo hành, bảo trì theo tiêu chuẩn nhà sản xuất và có hỗ trợ kỹ thuật 24/24, 7 ngày/tuần",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Dịch vụ hỗ trợ kỹ thuật",
+     "toan_tu": "co",
+     "gia_tri": "24/24; 7 ngày/tuần",
+     "don_vi": null,
+     "quote": "phải có dịch vụ hỗ trợ kỹ thuật: 24/24; 7 ngày/tuần.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Dịch vụ chăm sóc sau bán hàng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:927",
+   "quote": "+ Có đội ngũ kỹ sư, kỹ thuật viên được đào tạo, có kinh nghiệm thực hiện các dịch vụ kỹ thuật sau bán hàng.",
+   "noi_dung": "Có đội ngũ kỹ sư, kỹ thuật viên được đào tạo, có kinh nghiệm dịch vụ sau bán hàng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Đội ngũ kỹ sư, kỹ thuật viên dịch vụ sau bán hàng",
+     "toan_tu": "co",
+     "gia_tri": "Có đội ngũ kỹ sư, kỹ thuật viên được đào tạo, có kinh nghiệm",
+     "don_vi": null,
+     "quote": "+ Có đội ngũ kỹ sư, kỹ thuật viên được đào tạo, có kinh nghiệm thực hiện các dịch vụ kỹ thuật sau bán hàng.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Dịch vụ chăm sóc sau bán hàng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:928",
+   "quote": "+ Thời gian thực hiện bảo trì, bảo dưỡng và khắc phục sự cố: ≤ 01 ngày làm việc.",
+   "noi_dung": "Thời gian bảo trì, bảo dưỡng và khắc phục sự cố ≤ 01 ngày làm việc",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian thực hiện bảo trì, bảo dưỡng và khắc phục sự cố",
+     "toan_tu": "<=",
+     "gia_tri": "01",
+     "don_vi": "ngày làm việc",
+     "quote": "+ Thời gian thực hiện bảo trì, bảo dưỡng và khắc phục sự cố: ≤ 01 ngày làm việc.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Dịch vụ chăm sóc sau bán hàng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:930",
+   "quote": "- Trước mỗi đợt bảo trì, bảo dưỡng định kỳ phải có thông báo bằng văn bản gửi Bệnh viện tối thiểu 03 ngày làm việc.",
+   "noi_dung": "Thông báo bằng văn bản trước mỗi đợt bảo trì tối thiểu 03 ngày làm việc",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian thông báo trước đợt bảo trì",
+     "toan_tu": ">=",
+     "gia_tri": "03",
+     "don_vi": "ngày làm việc",
+     "quote": "- Trước mỗi đợt bảo trì, bảo dưỡng định kỳ phải có thông báo bằng văn bản gửi Bệnh viện tối thiểu 03 ngày làm việc.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:931",
+   "quote": "+ Vệ sinh, làm sạch, căn chỉnh toàn bộ hệ thống máy chính.",
+   "noi_dung": "Quy trình bảo trì: vệ sinh, làm sạch, căn chỉnh toàn bộ hệ thống máy chính",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Vệ sinh, làm sạch, căn chỉnh hệ thống máy chính",
+     "toan_tu": "co",
+     "gia_tri": "Vệ sinh, làm sạch, căn chỉnh toàn bộ hệ thống máy chính",
+     "don_vi": null,
+     "quote": "+ Vệ sinh, làm sạch, căn chỉnh toàn bộ hệ thống máy chính.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:932",
+   "quote": "+ Cung cấp vật tư, vật liệu phụ phục vụ quá trình bảo trì, bảo dưỡng định kỳ",
+   "noi_dung": "Quy trình bảo trì: cung cấp vật tư, vật liệu phụ phục vụ bảo trì định kỳ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Cung cấp vật tư, vật liệu phụ cho bảo trì",
+     "toan_tu": "co",
+     "gia_tri": "Cung cấp vật tư, vật liệu phụ phục vụ quá trình bảo trì, bảo dưỡng định kỳ",
+     "don_vi": null,
+     "quote": "+ Cung cấp vật tư, vật liệu phụ phục vụ quá trình bảo trì, bảo dưỡng định kỳ",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:933",
+   "quote": "+ Kiểm tra các linh kiện, phần cứng thuộc hệ thống máy chính.",
+   "noi_dung": "Quy trình bảo trì: kiểm tra linh kiện, phần cứng hệ thống máy chính",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Kiểm tra linh kiện, phần cứng máy chính",
+     "toan_tu": "co",
+     "gia_tri": "Kiểm tra các linh kiện, phần cứng thuộc hệ thống máy chính",
+     "don_vi": null,
+     "quote": "+ Kiểm tra các linh kiện, phần cứng thuộc hệ thống máy chính.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:934",
+   "quote": "+ Kiểm tra các thông số chụp của hệ thống máy chính.",
+   "noi_dung": "Quy trình bảo trì: kiểm tra thông số chụp của hệ thống máy chính",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Kiểm tra thông số chụp máy chính",
+     "toan_tu": "co",
+     "gia_tri": "Kiểm tra các thông số chụp của hệ thống máy chính",
+     "don_vi": null,
+     "quote": "+ Kiểm tra các thông số chụp của hệ thống máy chính.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:935",
+   "quote": "+ Sửa chữa ngay các lỗi trong trường hợp không phát sinh linh kiện thay thế",
+   "noi_dung": "Quy trình bảo trì: sửa chữa ngay các lỗi không phát sinh linh kiện thay thế",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Sửa chữa ngay lỗi không phát sinh linh kiện",
+     "toan_tu": "co",
+     "gia_tri": "Sửa chữa ngay các lỗi trong trường hợp không phát sinh linh kiện thay thế",
+     "don_vi": null,
+     "quote": "+ Sửa chữa ngay các lỗi trong trường hợp không phát sinh linh kiện thay thế",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:936",
+   "quote": "+ Nâng cấp, cập nhật các tính năng phần mềm (nếu có)",
+   "noi_dung": "Quy trình bảo trì: nâng cấp, cập nhật tính năng phần mềm (nếu có)",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Nâng cấp, cập nhật phần mềm",
+     "toan_tu": "co",
+     "gia_tri": "Nâng cấp, cập nhật các tính năng phần mềm (nếu có)",
+     "don_vi": null,
+     "quote": "+ Nâng cấp, cập nhật các tính năng phần mềm (nếu có)",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:937",
+   "quote": "+ Cung cấp các giải pháp kỹ thuật số chính hãng sản xuất (nếu có)",
+   "noi_dung": "Quy trình bảo trì: cung cấp giải pháp kỹ thuật số chính hãng (nếu có)",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.7,
+   "thong_so": [
+    {
+     "tham_so": "Giải pháp kỹ thuật số chính hãng",
+     "toan_tu": "co",
+     "gia_tri": "Cung cấp các giải pháp kỹ thuật số chính hãng sản xuất (nếu có)",
+     "don_vi": null,
+     "quote": "+ Cung cấp các giải pháp kỹ thuật số chính hãng sản xuất (nếu có)",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:938",
+   "quote": "+ Lập báo cáo chi tiết các công việc đã thực hiện (service report) theo quy chuẩn của hãng sản xuất.",
+   "noi_dung": "Quy trình bảo trì: lập service report theo quy chuẩn hãng sản xuất",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Báo cáo dịch vụ (service report)",
+     "toan_tu": "co",
+     "gia_tri": "Lập báo cáo chi tiết các công việc đã thực hiện (service report)",
+     "don_vi": null,
+     "quote": "+ Lập báo cáo chi tiết các công việc đã thực hiện (service report) theo quy chuẩn của hãng sản xuất.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Quy trình bảo trì, bảo dưỡng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:939",
+   "quote": "- Trong thời gian bảo hành, bảo trì: Các vật tư tiêu hao và linh kiện hư hỏng phải được thay thế mới.",
+   "noi_dung": "Trong bảo hành, bảo trì: vật tư tiêu hao và linh kiện hư hỏng được thay mới",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Thay mới vật tư tiêu hao, linh kiện hư hỏng trong bảo hành",
+     "toan_tu": "co",
+     "gia_tri": "Các vật tư tiêu hao và linh kiện hư hỏng phải được thay thế mới",
+     "don_vi": null,
+     "quote": "- Trong thời gian bảo hành, bảo trì: Các vật tư tiêu hao và linh kiện hư hỏng phải được thay thế mới.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:940",
+   "quote": "- Khi có yêu cầu kiểm tra, sửa chữa đột xuất, nhà thầu có khả năng đáp ứng trong vòng 48 giờ kể từ khi nhận được thông báo của Bên mua.",
+   "noi_dung": "Đáp ứng yêu cầu kiểm tra, sửa chữa đột xuất trong vòng 48 giờ từ khi nhận thông báo",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian đáp ứng kiểm tra, sửa chữa đột xuất",
+     "toan_tu": "<=",
+     "gia_tri": "48",
+     "don_vi": "giờ",
+     "quote": "- Khi có yêu cầu kiểm tra, sửa chữa đột xuất, nhà thầu có khả năng đáp ứng trong vòng 48 giờ kể từ khi nhận được thông báo của Bên mua.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:941",
+   "quote": "- Cung cấp phụ kiện, vật tư tiêu hao trong ≥ 10 năm sau khi kết thúc bảo hành với giá ưu đãi.",
+   "noi_dung": "Cung cấp phụ kiện, vật tư tiêu hao ≥ 10 năm sau bảo hành với giá ưu đãi",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Hệ thống chụp mạch số hóa xóa nền hai bình diện cao cấp, sử dụng công nghệ trí thông minh ứng dụng",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cung cấp phụ kiện, vật tư tiêu hao sau bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "10",
+     "don_vi": "năm",
+     "quote": "- Cung cấp phụ kiện, vật tư tiêu hao trong ≥ 10 năm sau khi kết thúc bảo hành với giá ưu đãi.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:943",
+   "quote": "+ Có cam kết chịu trách nhiệm bảo dưỡng định kỳ thiết bị theo tiêu chuẩn của hãng sản xuất trong thời gian bảo hành và có mặt để xử lý sự cố trong vòng 24 giờ khi có yêu cầu của chủ đầu tư.",
+   "noi_dung": "(Thiết bị khác) Cam kết bảo dưỡng định kỳ theo tiêu chuẩn hãng trong bảo hành và có mặt xử lý sự cố trong 24 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Các thiết bị khác",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian có mặt xử lý sự cố (thiết bị khác)",
+     "toan_tu": "<=",
+     "gia_tri": "24",
+     "don_vi": "giờ",
+     "quote": "có mặt để xử lý sự cố trong vòng 24 giờ khi có yêu cầu của chủ đầu tư",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:943",
+   "quote": "Nếu thời gian để máy hỏng vượt quá 18 ngày/năm thì nhà thầu phải chịu trách nhiệm bù thời gian bảo hành với tỷ lệ 1:1",
+   "noi_dung": "(Thiết bị khác) Thời gian máy hỏng vượt 18 ngày/năm thì bù bảo hành tỷ lệ 1:1",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Các thiết bị khác",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian máy hỏng tối đa trước khi bù bảo hành",
+     "toan_tu": "<=",
+     "gia_tri": "18",
+     "don_vi": "ngày/năm",
+     "quote": "Nếu thời gian để máy hỏng vượt quá 18 ngày/năm thì nhà thầu phải chịu trách nhiệm bù thời gian bảo hành với tỷ lệ 1:1",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:944",
+   "quote": "+ Có cam kết sẵn sàng cung cấp vật tư tiêu hao, phụ kiện thay thế và dịch vụ sửa chữa trong thời gian tối thiểu 10 năm sau bảo hành",
+   "noi_dung": "(Thiết bị khác) Cam kết cung cấp vật tư tiêu hao, phụ kiện, dịch vụ sửa chữa tối thiểu 10 năm sau bảo hành",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Các thiết bị khác",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian cung cấp vật tư, phụ kiện, sửa chữa sau bảo hành (thiết bị khác)",
+     "toan_tu": ">=",
+     "gia_tri": "10",
+     "don_vi": "năm",
+     "quote": "+ Có cam kết sẵn sàng cung cấp vật tư tiêu hao, phụ kiện thay thế và dịch vụ sửa chữa trong thời gian tối thiểu 10 năm sau bảo hành",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:945",
+   "quote": "+ Có cam kết đào tạo vận hành thành thạo cho bác sĩ, kỹ thuật viên.",
+   "noi_dung": "(Thiết bị khác) Cam kết đào tạo vận hành thành thạo cho bác sĩ, kỹ thuật viên",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Các thiết bị khác",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Đào tạo vận hành cho bác sĩ, kỹ thuật viên",
+     "toan_tu": "co",
+     "gia_tri": "Đào tạo vận hành thành thạo cho bác sĩ, kỹ thuật viên",
+     "don_vi": null,
+     "quote": "+ Có cam kết đào tạo vận hành thành thạo cho bác sĩ, kỹ thuật viên.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:945",
+   "quote": "Đào tạo bảo dưỡng, sửa chữa cho cán bộ kỹ thuật.",
+   "noi_dung": "(Thiết bị khác) Đào tạo bảo dưỡng, sửa chữa cho cán bộ kỹ thuật",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Các thiết bị khác",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Đào tạo bảo dưỡng, sửa chữa cho cán bộ kỹ thuật",
+     "toan_tu": "co",
+     "gia_tri": "Đào tạo bảo dưỡng, sửa chữa cho cán bộ kỹ thuật",
+     "don_vi": null,
+     "quote": "Đào tạo bảo dưỡng, sửa chữa cho cán bộ kỹ thuật.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:945",
+   "quote": "Lắp đặt, chạy thử ngay sau khi bàn giao, được thực hiện bởi kỹ sư có đủ trình độ, kinh nghiệm.",
+   "noi_dung": "(Thiết bị khác) Lắp đặt, chạy thử ngay sau bàn giao bởi kỹ sư đủ trình độ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Các thiết bị khác",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Lắp đặt, chạy thử sau bàn giao",
+     "toan_tu": "co",
+     "gia_tri": "Lắp đặt, chạy thử ngay sau khi bàn giao",
+     "don_vi": null,
+     "quote": "Lắp đặt, chạy thử ngay sau khi bàn giao, được thực hiện bởi kỹ sư có đủ trình độ, kinh nghiệm.",
+     "nhom_yc": "dich_vu_bao_hanh"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:948",
+   "quote": "- Giấy phép/ủy quyền bán hàng hoặc các tài liệu tương đương khác theo quy định tại E-CDNT 16.2.",
+   "noi_dung": "Giấy phép/ủy quyền bán hàng hoặc tài liệu tương đương theo E-CDNT 16.2 (ủy quyền tuân thủ pháp luật dân sự)",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Giấy phép/ủy quyền bán hàng"
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:951",
+   "quote": "+ Bản phân loại trang thiết bị y tế theo quy định tại Nghị định số 98/2021/NĐ-CP, Nghị định số 07/2023/NĐ-CP và các quy định pháp luật hiện hành.",
+   "noi_dung": "Nộp bản phân loại trang thiết bị y tế theo NĐ 98/2021, NĐ 07/2023",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Bản phân loại TTBYT"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:952",
+   "quote": "+ Số lưu hành còn hạn hoặc được nhập khẩu theo quy định tại Nghị định số 98/2021/NĐ-CP",
+   "noi_dung": "Số lưu hành còn hạn hoặc được nhập khẩu theo NĐ 98/2021, NĐ 07/2023, TT 05/2022",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Số lưu hành hoặc giấy phép nhập khẩu"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:953",
+   "quote": "* Đối với trang thiết bị y tế loại A, B: Số công bố và Phiếu tiếp nhận (hoặc Phiếu thông tin) Hồ sơ công bố tiêu chuẩn áp dụng",
+   "noi_dung": "TTBYT loại A, B: số công bố và phiếu tiếp nhận/phiếu thông tin hồ sơ công bố tiêu chuẩn áp dụng trên imda.moh.gov.vn",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Phiếu tiếp nhận hồ sơ công bố tiêu chuẩn áp dụng"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:954",
+   "quote": "* Đối với trang thiết bị y tế loại C, D: Giấy chứng nhận đăng ký lưu hành hoặc được nhập khẩu",
+   "noi_dung": "TTBYT loại C, D: giấy chứng nhận đăng ký lưu hành hoặc được nhập khẩu; hàng không thuộc danh mục cấp phép NK phải kê khai rõ và nộp bản phân loại",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận đăng ký lưu hành",
+    "Bản phân loại C, D"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:955",
+   "quote": "+ Số công bố và Phiếu tiếp nhận (hoặc Phiếu thông tin) hồ sơ công bố đủ điều kiện sản xuất đối với trang thiết bị y tế sản xuất trong nước",
+   "noi_dung": "TTBYT sản xuất trong nước: số công bố và phiếu tiếp nhận hồ sơ công bố đủ điều kiện sản xuất",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Phiếu tiếp nhận hồ sơ công bố đủ điều kiện sản xuất"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:956",
+   "quote": "- Bản cam kết của nhà thầu sẽ cung cấp tài liệu khi giao hàng bao gồm:",
+   "noi_dung": "Nộp bản cam kết cung cấp tài liệu khi giao hàng",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Cam kết cung cấp tài liệu khi giao hàng"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:957",
+   "quote": "+ Bản gốc hoặc bản sao công chứng Giấy chứng nhận kết quả kiểm định đối với các thiết bị thuộc diện phải kiểm định theo quy định.",
+   "noi_dung": "Khi giao hàng: giấy chứng nhận kết quả kiểm định (bản gốc/sao công chứng) cho thiết bị phải kiểm định",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận kết quả kiểm định"
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:958",
+   "quote": "+ Đối với hàng hóa nhập khẩu: Bản gốc hoặc bản sao công chứng Giấy chứng nhận xuất xứ (CO), Giấy chứng nhận chất lượng (CQ)",
+   "noi_dung": "Khi giao hàng (hàng nhập khẩu): CO, CQ bản gốc/sao công chứng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "CO",
+    "CQ"
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:958",
+   "quote": "vận đơn, phiếu đóng gói (packing list), Giấy phép nhập khẩu nếu hàng hóa là trang thiết bị y tế",
+   "noi_dung": "Khi giao hàng (hàng nhập khẩu): vận đơn, packing list, giấy phép nhập khẩu, tờ khai hải quan chứng minh thông quan hợp pháp",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Vận đơn",
+    "Packing list",
+    "Giấy phép nhập khẩu",
+    "Tờ khai hải quan"
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:959",
+   "quote": "+ Đối với hàng hóa sản xuất tại Việt Nam: Giấy chứng nhận chất lượng xuất xưởng đối với các thiết bị sản xuất trong nước",
+   "noi_dung": "Khi giao hàng (hàng sản xuất tại Việt Nam): giấy chứng nhận chất lượng xuất xưởng, số đăng ký lưu hành",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận chất lượng xuất xưởng"
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "doi_chieu",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:961",
+   "quote": "+ Nếu là bản sao phải có công chứng, nếu tài liệu được cấp trực tuyến thì phải có dấu xác nhận của nhà thầu/đơn vị liên quan",
+   "noi_dung": "Tài liệu hợp lệ hàng hóa: bản sao phải công chứng; tài liệu cấp trực tuyến có dấu xác nhận của nhà thầu/đơn vị liên quan",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:964",
+   "quote": "Các file dữ liệu của hàng hóa đính kèm E-HSDT phải được phân chia riêng biệt theo folder như sau:",
+   "noi_dung": "File đính kèm E-HSDT chia folder: 1 Tính hợp lệ, 2 Năng lực - kinh nghiệm, 3 Kỹ thuật (theo STT mặt hàng)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:972",
+   "quote": "- File 5. Bảng kê hợp đồng tương tự theo mã HS",
+   "noi_dung": "Nộp bảng kê hợp đồng tương tự theo mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "Bảng kê hợp đồng tương tự theo mã HS"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.75
+  },
+  {
+   "block_id": "CV:977",
+   "quote": "- File 1. Bảng danh mục hàng hóa dự thầu (File scan từ bản ký, đóng dấu)",
+   "noi_dung": "Bảng danh mục hàng hóa dự thầu nộp file scan bản ký, đóng dấu và file Excel",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "CV:984",
+   "quote": "- File 5. CFS",
+   "noi_dung": "Folder kỹ thuật từng mặt hàng có file CFS",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tai_lieu_yeu_cau": [
+    "CFS"
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.6
+  },
+  {
+   "block_id": "CV:985",
+   "quote": "yêu cầu đặt tên file đúng theo tên tài liệu dùng để tham chiếu trong Bảng chào đáp ứng kỹ thuật",
+   "noi_dung": "Tài liệu kỹ thuật (bản gốc và bản dịch) đặt tên file đúng tên tài liệu tham chiếu và đánh dấu dạ quang nội dung chứng minh",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "tang_checklist": "A_truoc_dong_thau",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:994",
+   "quote": "+ Chi phí tổ chức thực hiện: do nhà thầu chi trả.",
+   "noi_dung": "Chi phí kiểm tra, thử nghiệm hàng hóa tại Bệnh viện Quân y 211 do nhà thầu chi trả",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85
+  },
+  {
+   "block_id": "CV:995",
+   "quote": "Trường hợp hàng hóa không phù hợp với đặc tính kỹ thuật theo hợp đồng thì Chủ đầu tư có quyền từ chối và Nhà thầu phải có trách nhiệm thay thế hoặc tiến hành những điều chỉnh cần thiết",
+   "noi_dung": "Hàng hóa không phù hợp đặc tính kỹ thuật thì nhà thầu phải thay thế/điều chỉnh, chịu rủi ro và chi phí",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:873",
+   "loai_co": "khac",
+   "quote": "Thư xác nhận này, phải được hợp pháp hóa lãnh sự theo quy định của pháp luật Việt Nam",
+   "giai_thich": "Đòi thư xác nhận của hãng hợp pháp hóa lãnh sự và nộp bản gốc trong 15 ngày làm việc kể từ mở thầu: thời hạn ngắn, phụ thuộc hãng, ngoài quy trình làm rõ E-HSDT.",
+   "de_xuat_lam_ro": "Thư xác nhận có chữ ký số hợp lệ của hãng (không hợp pháp hóa lãnh sự) có được chấp nhận không, và thời hạn 15 ngày tính thế nào?"
+  },
+  {
+   "block_id": "CV:984",
+   "loai_co": "khac",
+   "quote": "- File 5. CFS",
+   "giai_thich": "Cách sắp xếp file nêu CFS nhưng phần tài liệu hợp lệ (1.3) không yêu cầu CFS; không rõ CFS có bắt buộc.",
+   "de_xuat_lam_ro": "Đề nghị xác nhận CFS có phải tài liệu bắt buộc của E-HSDT hay không."
+  },
+  {
+   "block_id": "CV:916",
+   "loai_co": "khac",
+   "quote": "+ Đơn vị cung cấp phải có mặt khắc phục sự cố sau 24 giờ",
+   "giai_thich": "Thời gian xử lý sự cố mâu thuẫn trong cùng Chương V: có mặt 24 giờ, giải quyết 48 giờ (chung), khắc phục ≤ 01 ngày làm việc và đáp ứng đột xuất trong 48 giờ (hệ thống chụp mạch).",
+   "de_xuat_lam_ro": "Đề nghị thống nhất thời gian có mặt và khắc phục sự cố cho Hệ thống chụp mạch."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:28",
+  "CV:870",
+  "CV:871",
+  "CV:881",
+  "CV:903",
+  "CV:904",
+  "CV:905",
+  "CV:906",
+  "CV:909",
+  "CV:990"
+ ]
+}
