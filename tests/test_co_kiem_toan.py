@@ -34,7 +34,7 @@ def test_bo_loc_kiem_toan_bddt_nho():
     r = _theo_loai(co._co_kiem_toan(_goi()))
     assert r[("bao_dam_du_thau_mau_thuan", "WF:35.2")] == co.CAN_XEM
     assert ("bao_dam_du_thau_mau_thuan", "WF:35.4") not in r  # ngoài mục 10.8
-    assert r[("mau_04_thieu_tt134", "WF:95.1")] == co.THAM_KHAO  # thiếu mục 5, nhưng BĐDT < 50 triệu
+    assert ("mau_04_thieu_tt134", "WF:95.1") not in r  # BĐDT < 50 triệu: không gắn (đánh giá 16/12/2026)
     assert r[("phu_tung_bao_gia_an", "CV:1")] == co.CAN_XEM
     assert ("phu_tung_bao_gia_an", "CV:2") not in r  # dòng liền kề gộp vào cờ trên
     assert r[("chi_phi_an_tron_goi", "CV:3")] == co.CAN_XEM
@@ -57,3 +57,10 @@ def test_bddt_goi_mot_phan_doc_tu_ebdl():
     g = goi_gia([("WF:38.1", "Giá trị bảo đảm dự thầu: 13.200.000 VND Đối với nhà thầu...")],
                 {"phan_lo": []}, {"01_e_bdl": ["WF:38.1"]})
     assert co._gia_tri_bddt(g) == [13_200_000]
+
+
+def test_giay_phep_ban_hang_phu_dinh():
+    """Đánh giá phản xét 16/12/2026: câu "Không yêu cầu giấy phép bán hàng" không phải yêu cầu."""
+    assert co._GPBH_PHU_DINH.search("Không yêu cầu nhà thầu nộp giấy phép bán hàng của nhà sản xuất")
+    assert co._GPBH_PHU_DINH.search("Giấy phép bán hàng: Không")
+    assert not co._GPBH_PHU_DINH.search("Nhà thầu phải nộp giấy phép bán hàng của nhà sản xuất")

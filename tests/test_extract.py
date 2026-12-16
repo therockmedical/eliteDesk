@@ -161,11 +161,11 @@ def test_check_bat_bien_do_phu_co_va_xuat(tmp_path):
     assert hang_doi["CV:6"]["uu_tien"] == "cao"
     assert "01_e_bdl__1" in r["thong_ke"]["lo_chua_co_ket_qua"]
     assert "WF:35.12" in hang_doi  # khối có "phải nộp" của lô chưa trích vẫn vào hàng đợi
-    # cờ: G7, Picco (không "tương đương") cần xem; Intel có "tương đương" chỉ tham khảo
+    # cờ: G7, Picco (không "tương đương") cần xem; Intel có "tương đương" thì không gắn
     co = {(c["block_id"], c["loai_co"]): c for c in kq["co"]}
     assert co[("CV:3", "xuat_xu_cu_the")]["muc"] == "can_xem"
     assert co[("CV:4", "nhan_hieu_cu_the")]["muc"] == "can_xem"
-    assert co[("CV:5", "nhan_hieu_cu_the")]["muc"] == "tham_khao"
+    assert ("CV:5", "nhan_hieu_cu_the") not in co  # có "hoặc tương đương": không gắn cờ (16/12/2026)
     # xuất: TSKT_SO_SANH + mẫu 21C của HSMT
     assert r["mau_hsmt"] == "Mẫu số 21C"
     wb = openpyxl.load_workbook(pkg / "_parsed/extract/TSKT_SO_SANH.xlsx")
