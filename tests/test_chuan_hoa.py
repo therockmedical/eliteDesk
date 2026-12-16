@@ -23,6 +23,15 @@ def test_sai_so_cho_phep_khong_phai_nguong(tt, gt, dv, mn, mx):
     assert ("sai số" in " ".join(c["ghi_chu"])) == ("±" in gt or "+/-" in gt)
 
 
+@pytest.mark.parametrize("a,b,dv", [("60 000", "60000", "Lux"), ("140 x 180", "140x180", "cm"),
+                                    ("(1500 × 1500)", "1500x1500", None)])
+def test_khoang_trang_phan_nghin_va_dau_x(a, b, dv):
+    """IB2600467487 CV:253, CV:109, CV:164: cùng giá trị, chỉ khác khoảng trắng/dấu x."""
+    ca, cb = chuan_hoa("=", a, dv), chuan_hoa("=", b, dv)
+    assert ca["trang_thai"] == cb["trang_thai"] != "khong_doc_duoc"
+    assert (ca["min"], ca["max"], ca["danh_sach"]) == (cb["min"], cb["max"], cb["danh_sach"])
+
+
 def test_so_song_khong_phai_chieu_dai():
     """Lệch golden IB2600579327 CV:76: '2,0 cm-1' bị đọc thành 20 mm."""
     c = chuan_hoa("<=", "2,0 cm-1", None)

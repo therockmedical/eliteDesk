@@ -51,6 +51,7 @@ _BANG: dict[str, tuple[str, dict[str, float]]] = {
     "do_cap": ("độ", {"°": 1}),
     "tu_truong": ("T", {"t": 1, "tesla": 1, "mt": 1e-3}),
     # vật tư tiêu hao (IB2600617857)
+    "do_roi": ("lux", {"lux": 1, "lx": 1}),
     "luc": ("N", {"n": 1, "kn": 1e3}),
     "ung_suat": ("MPa", {"mpa": 1, "gpa": 1e3}),
     "do_cung": ("HV", {"hv": 1, "vpn": 1}),
@@ -193,6 +194,9 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
     if sai_so and re.search(r"\d", gt[:sai_so.start()]):
         out["ghi_chu"].append(f"sai số cho phép '{sai_so.group().strip()}' (không tính vào ngưỡng)")
         gt = gt[:sai_so.start()].strip()
+    # "60 000" (khoảng trắng phân nghìn) → "60000"; "1500x1500", "140 × 180" → "1500 x 1500" (IB2600467487)
+    gt = re.sub(r"(?<![\d.,])\d{1,3}(?: \d{3})+(?![\d.,])", lambda m: m.group().replace(" ", ""), gt)
+    gt = re.sub(r"(\d)\s*[x×]\s*(?=\d)", r"\1 x ", gt)
     mac_dinh = tra_don_vi(don_vi)
     if don_vi and mac_dinh is None:
         # "V, Hz": hai đơn vị trong một ô → một dòng hai thông số
