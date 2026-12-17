@@ -207,3 +207,12 @@ def test_ranh_gioi_goi_nhieu_phan_chu_bi_chen_khoang_trang():
     assert gan_mat_hang(g, rg, "CV:3.4", "QUANG K")["stt"] == 1
     assert gan_mat_hang(g, rg, "CV:11.2", "Nguồn sáng")["ten"] == "Phần 3. Hệ thống nội soi tai mũi họng"
     assert gan_mat_hang(g, rg, "CV:12.2", "BIỂU MẪU DỰ THẦU") is None  # mặt hàng cuối dừng trước ghi chú sau bảng
+
+
+def test_don_vi_G_la_co_kim():
+    """Đơn vị "G" (cỡ kim) không phải gam; golden 617857 CV:4.13 ghi co "27G, 30G" đơn vị G."""
+    from bid_core.extract.chuan_hoa import chuan_hoa
+
+    c = chuan_hoa("co", "27G, 30G", "G", "Cỡ kim")
+    assert c["danh_sach"] == [27, 30] and c["dai_luong"] == "dem"
+    assert chuan_hoa("co", "500", "g", "Khối lượng")["dai_luong"] == "khoi_luong"

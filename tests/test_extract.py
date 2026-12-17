@@ -391,3 +391,15 @@ def test_gop_co_cung_loai():
     out = _gop_cung_loai(ds, {f"CV:{i}": i for i in range(10)})
     assert [c["block_id"] for c in out] == ["CV:2", "CV:4", "CV:5", "CV:6", "CV:7"]
     assert out[0]["cac_khoi"] == ["CV:2", "CV:9"]
+
+
+def test_danh_sach_roi_khong_phai_dai():
+    """LLM ghi bao_phu cho "27G, 30G" (danh sách) thì code sửa thành co; dải "0,1 – 25" giữ nguyên."""
+    from bid_core.extract.kiem import _la_danh_sach_roi
+
+    assert _la_danh_sach_roi({"toan_tu": "bao_phu", "gia_tri": "27G, 30G"})
+    assert _la_danh_sach_roi({"toan_tu": "bao_phu", "gia_tri": '23Gx1", 25Gx1"'})
+    assert not _la_danh_sach_roi({"toan_tu": "bao_phu", "gia_tri": "0,1 – 25 mA"})
+    assert not _la_danh_sach_roi({"toan_tu": "bao_phu", "gia_tri": "40-110"})
+    assert not _la_danh_sach_roi({"toan_tu": "bao_phu", "gia_tri": "0,5"})
+    assert not _la_danh_sach_roi({"toan_tu": "co", "gia_tri": "25, 50"})
