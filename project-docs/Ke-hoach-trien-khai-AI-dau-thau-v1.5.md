@@ -173,6 +173,8 @@ Giai đoạn 1b có Tết Nguyên đán (06/02/2027). Giai đoạn 4 chạy song
 | Dòng `quote` không khớp mà không bị đưa vào `needs_review` | 0 | 0 | 0 |
 | Cờ pháp lý sai trên mỗi HSMT | — | ≤ 2 | ≤ 1 |
 
+Cách tính (người dùng chốt 17/12/2026): "Dòng thông số trích sai" lấy tổng dòng sai / tổng dòng thông số golden bắt được trên mọi HSMT (gói nhỏ 24 dòng chỉ sai 1 dòng đã vượt 3%); các chỉ số còn lại lấy HSMT kém nhất. "Cờ pháp lý sai" là cờ máy gắn mà golden không có, cờ cùng loại cùng mức trong một gói tính một.
+
 Hai dòng có ngưỡng 0 là bất biến, không hạ: hệ thống được phép chưa kiểm được, nhưng không được trình một dòng chưa kiểm như đã kiểm.
 
 Khi chưa có API, golden set chạy bằng skill trong phiên Claude Code; mỗi lần chạy ghi model, phiên bản prompt và commit vào kết quả để so được giữa các lần.
