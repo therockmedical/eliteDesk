@@ -1,0 +1,2645 @@
+{
+ "ma_tbmt": "IB2600622118",
+ "lo": "05_chuong_v_tskt__1",
+ "phien_ban_prompt": "trich-yeu-cau/v7",
+ "model": "claude-opus-5-5",
+ "khoi_da_doc": [
+  "CV:44",
+  "CV:45",
+  "CV:46",
+  "CV:47",
+  "CV:48",
+  "CV:49",
+  "CV:50",
+  "CV:51",
+  "CV:52",
+  "CV:53",
+  "CV:54",
+  "CV:55",
+  "CV:56",
+  "CV:57",
+  "CV:58",
+  "CV:59",
+  "CV:60",
+  "CV:61",
+  "CV:62",
+  "CV:63",
+  "CV:64",
+  "CV:65",
+  "CV:66",
+  "CV:67",
+  "CV:68",
+  "CV:69",
+  "CV:70",
+  "CV:71",
+  "CV:72",
+  "CV:73",
+  "CV:74",
+  "CV:75",
+  "CV:76",
+  "CV:77",
+  "CV:78",
+  "CV:79",
+  "CV:80",
+  "CV:81",
+  "CV:82",
+  "CV:83",
+  "CV:84",
+  "CV:85",
+  "CV:86",
+  "CV:87",
+  "CV:88",
+  "CV:89",
+  "CV:90",
+  "CV:91",
+  "CV:92",
+  "CV:93",
+  "CV:94",
+  "CV:95",
+  "CV:96",
+  "CV:97",
+  "CV:98",
+  "CV:99",
+  "CV:100",
+  "CV:101",
+  "CV:102",
+  "CV:103",
+  "CV:104",
+  "CV:105",
+  "CV:106",
+  "CV:107",
+  "CV:108",
+  "CV:109",
+  "CV:110",
+  "CV:111",
+  "CV:112",
+  "CV:113",
+  "CV:114",
+  "CV:115",
+  "CV:116",
+  "CV:117",
+  "CV:118",
+  "CV:119",
+  "CV:120",
+  "CV:121",
+  "CV:122",
+  "CV:123",
+  "CV:124",
+  "CV:125",
+  "CV:126",
+  "CV:127",
+  "CV:128",
+  "CV:137",
+  "CV:138",
+  "CV:139",
+  "CV:140",
+  "CV:141"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:53",
+   "quote": "- Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "noi_dung": "Loại thủy tinh thể: có mềm, đơn tiêu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Loại thủy tinh thể",
+     "toan_tu": "co",
+     "gia_tri": "mềm, đơn tiêu",
+     "don_vi": null,
+     "quote": "- Thủy tinh thể nhân tạo mềm, đơn tiêu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Số mảnh: = 1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số mảnh",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Thiết kế quang học: có phi cầu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thiết kế quang học",
+     "toan_tu": "co",
+     "gia_tri": "phi cầu",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "phi cầu, 2 càng",
+   "noi_dung": "Số càng: = 2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số càng",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": null,
+     "quote": "phi cầu, 2 càng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Chất liệu Acrylic không ngậm nước, lọc tia UV",
+   "noi_dung": "Chất liệu: = Acrylic không ngậm nước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu",
+     "toan_tu": "=",
+     "gia_tri": "Acrylic không ngậm nước",
+     "don_vi": null,
+     "quote": "Chất liệu Acrylic không ngậm nước, lọc tia UV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "lọc tia UV",
+   "noi_dung": "Lọc tia UV: có lọc tia UV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lọc tia UV",
+     "toan_tu": "co",
+     "gia_tri": "lọc tia UV",
+     "don_vi": null,
+     "quote": "lọc tia UV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Màu sắc vùng quang học: màu vàng",
+   "noi_dung": "Màu sắc vùng quang học: = màu vàng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Màu sắc vùng quang học",
+     "toan_tu": "=",
+     "gia_tri": "màu vàng",
+     "don_vi": null,
+     "quote": "Màu sắc vùng quang học: màu vàng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Chỉ số khúc xạ ≥ 1.55",
+   "noi_dung": "Chỉ số khúc xạ: ≥ 1.55",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chỉ số khúc xạ",
+     "toan_tu": ">=",
+     "gia_tri": "1.55",
+     "don_vi": null,
+     "quote": "Chỉ số khúc xạ ≥ 1.55",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+   "noi_dung": "Kích thước vết mổ đặt thủy tinh thể: ≤ 2.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước vết mổ đặt thủy tinh thể",
+     "toan_tu": "<=",
+     "gia_tri": "2.2",
+     "don_vi": "mm",
+     "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null,
+     "dieu_kien_do": "bắt buộc với công suất ≤ 24D; từ 24,5D trở lên vết mổ 2.2–2.8mm (ghi chú * CV:130)"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Kèm theo Cartridge và injector",
+   "noi_dung": "Cartridge và injector kèm theo: có Cartridge và injector",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cartridge và injector kèm theo",
+     "toan_tu": "co",
+     "gia_tri": "Cartridge và injector",
+     "don_vi": null,
+     "quote": "Kèm theo Cartridge và injector",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Cartridge xuyên qua được vết mổ 2.2mm",
+   "noi_dung": "Cartridge xuyên qua vết mổ: ≤ 2.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Cartridge xuyên qua vết mổ",
+     "toan_tu": "<=",
+     "gia_tri": "2.2",
+     "don_vi": "mm",
+     "quote": "Cartridge xuyên qua được vết mổ 2.2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:53",
+   "quote": "Đạt tiêu chuẩn FDA/CE",
+   "noi_dung": "Tiêu chuẩn chất lượng: thuộc FDA/CE",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520129",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "FDA/CE",
+     "don_vi": null,
+     "quote": "Đạt tiêu chuẩn FDA/CE",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "- Thủy tinh thể mềm, đơn tiêu",
+   "noi_dung": "Loại thủy tinh thể: có mềm, đơn tiêu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Loại thủy tinh thể",
+     "toan_tu": "co",
+     "gia_tri": "mềm, đơn tiêu",
+     "don_vi": null,
+     "quote": "- Thủy tinh thể mềm, đơn tiêu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Số mảnh: = 1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số mảnh",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Thiết kế quang học: có phi cầu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thiết kế quang học",
+     "toan_tu": "co",
+     "gia_tri": "phi cầu",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "phi cầu, 2 càng",
+   "noi_dung": "Số càng: = 2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số càng",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": null,
+     "quote": "phi cầu, 2 càng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "Chất liệu Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+   "noi_dung": "Chất liệu: thuộc Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+     "don_vi": null,
+     "quote": "Chất liệu Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "lọc tia UV",
+   "noi_dung": "Lọc tia UV: có lọc tia UV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lọc tia UV",
+     "toan_tu": "co",
+     "gia_tri": "lọc tia UV",
+     "don_vi": null,
+     "quote": "lọc tia UV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "Màu sắc vùng quang học: màu vàng",
+   "noi_dung": "Màu sắc vùng quang học: = màu vàng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Màu sắc vùng quang học",
+     "toan_tu": "=",
+     "gia_tri": "màu vàng",
+     "don_vi": null,
+     "quote": "Màu sắc vùng quang học: màu vàng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "Chỉ số khúc xạ ≥ 1.46",
+   "noi_dung": "Chỉ số khúc xạ: ≥ 1.46",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chỉ số khúc xạ",
+     "toan_tu": ">=",
+     "gia_tri": "1.46",
+     "don_vi": null,
+     "quote": "Chỉ số khúc xạ ≥ 1.46",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+   "noi_dung": "Kích thước vết mổ đặt thủy tinh thể: ≤ 2.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước vết mổ đặt thủy tinh thể",
+     "toan_tu": "<=",
+     "gia_tri": "2.2",
+     "don_vi": "mm",
+     "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null,
+     "dieu_kien_do": "bắt buộc với công suất ≤ 24D; từ 24,5D trở lên vết mổ 2.2–2.8mm (ghi chú * CV:130)"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "Kèm theo Cartridge và injector",
+   "noi_dung": "Cartridge và injector kèm theo: có Cartridge và injector",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cartridge và injector kèm theo",
+     "toan_tu": "co",
+     "gia_tri": "Cartridge và injector",
+     "don_vi": null,
+     "quote": "Kèm theo Cartridge và injector",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "Đạt tiêu chuẩn FDA/CE",
+   "noi_dung": "Tiêu chuẩn chất lượng: thuộc FDA/CE",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520130",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "FDA/CE",
+     "don_vi": null,
+     "quote": "Đạt tiêu chuẩn FDA/CE",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "- Thủy tinh thể mềm, đơn tiêu",
+   "noi_dung": "Loại thủy tinh thể: có mềm, đơn tiêu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Loại thủy tinh thể",
+     "toan_tu": "co",
+     "gia_tri": "mềm, đơn tiêu",
+     "don_vi": null,
+     "quote": "- Thủy tinh thể mềm, đơn tiêu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Số mảnh: = 1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số mảnh",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Thiết kế quang học: có phi cầu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thiết kế quang học",
+     "toan_tu": "co",
+     "gia_tri": "phi cầu",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "phi cầu, 4 càng",
+   "noi_dung": "Số càng: = 4",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số càng",
+     "toan_tu": "=",
+     "gia_tri": "4",
+     "don_vi": null,
+     "quote": "phi cầu, 4 càng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "Chất liệu Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+   "noi_dung": "Chất liệu: thuộc Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+     "don_vi": null,
+     "quote": "Chất liệu Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "lọc tia UV",
+   "noi_dung": "Lọc tia UV: có lọc tia UV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lọc tia UV",
+     "toan_tu": "co",
+     "gia_tri": "lọc tia UV",
+     "don_vi": null,
+     "quote": "lọc tia UV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "Màu sắc vùng quang học: màu vàng",
+   "noi_dung": "Màu sắc vùng quang học: = màu vàng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Màu sắc vùng quang học",
+     "toan_tu": "=",
+     "gia_tri": "màu vàng",
+     "don_vi": null,
+     "quote": "Màu sắc vùng quang học: màu vàng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "Chỉ số khúc xạ ≥ 1.46",
+   "noi_dung": "Chỉ số khúc xạ: ≥ 1.46",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chỉ số khúc xạ",
+     "toan_tu": ">=",
+     "gia_tri": "1.46",
+     "don_vi": null,
+     "quote": "Chỉ số khúc xạ ≥ 1.46",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+   "noi_dung": "Kích thước vết mổ đặt thủy tinh thể: ≤ 2.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước vết mổ đặt thủy tinh thể",
+     "toan_tu": "<=",
+     "gia_tri": "2.2",
+     "don_vi": "mm",
+     "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null,
+     "dieu_kien_do": "bắt buộc với công suất ≤ 24D; từ 24,5D trở lên vết mổ 2.2–2.8mm (ghi chú * CV:130)"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "Kèm theo Cartridge và injector",
+   "noi_dung": "Cartridge và injector kèm theo: có Cartridge và injector",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cartridge và injector kèm theo",
+     "toan_tu": "co",
+     "gia_tri": "Cartridge và injector",
+     "don_vi": null,
+     "quote": "Kèm theo Cartridge và injector",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "Đạt tiêu chuẩn FDA/CE",
+   "noi_dung": "Tiêu chuẩn chất lượng: thuộc FDA/CE",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520131",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "FDA/CE",
+     "don_vi": null,
+     "quote": "Đạt tiêu chuẩn FDA/CE",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "- Thủy tinh thể mềm, đơn tiêu",
+   "noi_dung": "Loại thủy tinh thể: có mềm, đơn tiêu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Loại thủy tinh thể",
+     "toan_tu": "co",
+     "gia_tri": "mềm, đơn tiêu",
+     "don_vi": null,
+     "quote": "- Thủy tinh thể mềm, đơn tiêu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Số mảnh: = 1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số mảnh",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Thiết kế quang học: có phi cầu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thiết kế quang học",
+     "toan_tu": "co",
+     "gia_tri": "phi cầu",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "phi cầu, 2 càng",
+   "noi_dung": "Số càng: = 2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số càng",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": null,
+     "quote": "phi cầu, 2 càng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "Chất liệu Acrylic không ngậm nước, lọc tia UV",
+   "noi_dung": "Chất liệu: = Acrylic không ngậm nước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu",
+     "toan_tu": "=",
+     "gia_tri": "Acrylic không ngậm nước",
+     "don_vi": null,
+     "quote": "Chất liệu Acrylic không ngậm nước, lọc tia UV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "lọc tia UV",
+   "noi_dung": "Lọc tia UV: có lọc tia UV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lọc tia UV",
+     "toan_tu": "co",
+     "gia_tri": "lọc tia UV",
+     "don_vi": null,
+     "quote": "lọc tia UV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "Màu sắc vùng quang học: màu vàng",
+   "noi_dung": "Màu sắc vùng quang học: = màu vàng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Màu sắc vùng quang học",
+     "toan_tu": "=",
+     "gia_tri": "màu vàng",
+     "don_vi": null,
+     "quote": "Màu sắc vùng quang học: màu vàng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "Chỉ số khúc xạ ≥ 1.46",
+   "noi_dung": "Chỉ số khúc xạ: ≥ 1.46",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chỉ số khúc xạ",
+     "toan_tu": ">=",
+     "gia_tri": "1.46",
+     "don_vi": null,
+     "quote": "Chỉ số khúc xạ ≥ 1.46",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+   "noi_dung": "Kích thước vết mổ đặt thủy tinh thể: ≤ 2.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước vết mổ đặt thủy tinh thể",
+     "toan_tu": "<=",
+     "gia_tri": "2.2",
+     "don_vi": "mm",
+     "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null,
+     "dieu_kien_do": "bắt buộc với công suất ≤ 24D; từ 24,5D trở lên vết mổ 2.2–2.8mm (ghi chú * CV:130)"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "Kèm theo Cartridge và injector",
+   "noi_dung": "Cartridge và injector kèm theo: có Cartridge và injector",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cartridge và injector kèm theo",
+     "toan_tu": "co",
+     "gia_tri": "Cartridge và injector",
+     "don_vi": null,
+     "quote": "Kèm theo Cartridge và injector",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "Đạt tiêu chuẩn FDA/CE",
+   "noi_dung": "Tiêu chuẩn chất lượng: thuộc FDA/CE",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520132",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "FDA/CE",
+     "don_vi": null,
+     "quote": "Đạt tiêu chuẩn FDA/CE",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "- Thủy tinh thể mềm, đơn tiêu",
+   "noi_dung": "Loại thủy tinh thể: có mềm, đơn tiêu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Loại thủy tinh thể",
+     "toan_tu": "co",
+     "gia_tri": "mềm, đơn tiêu",
+     "don_vi": null,
+     "quote": "- Thủy tinh thể mềm, đơn tiêu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Số mảnh: = 1",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số mảnh",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "1 mảnh, phi cầu",
+   "noi_dung": "Thiết kế quang học: có phi cầu",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thiết kế quang học",
+     "toan_tu": "co",
+     "gia_tri": "phi cầu",
+     "don_vi": null,
+     "quote": "1 mảnh, phi cầu",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "phi cầu, 4 càng",
+   "noi_dung": "Số càng: = 4",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số càng",
+     "toan_tu": "=",
+     "gia_tri": "4",
+     "don_vi": null,
+     "quote": "phi cầu, 4 càng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "Chất liệu Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+   "noi_dung": "Chất liệu: thuộc Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+     "don_vi": null,
+     "quote": "Chất liệu Acrylic không ngậm nước hoặc ngậm nước kết hợp bề mặt không ngậm nước",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "lọc tia UV",
+   "noi_dung": "Lọc tia UV: có lọc tia UV",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lọc tia UV",
+     "toan_tu": "co",
+     "gia_tri": "lọc tia UV",
+     "don_vi": null,
+     "quote": "lọc tia UV",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "Màu sắc vùng quang học: màu vàng",
+   "noi_dung": "Màu sắc vùng quang học: = màu vàng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Màu sắc vùng quang học",
+     "toan_tu": "=",
+     "gia_tri": "màu vàng",
+     "don_vi": null,
+     "quote": "Màu sắc vùng quang học: màu vàng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "Chỉ số khúc xạ ≥ 1.46",
+   "noi_dung": "Chỉ số khúc xạ: ≥ 1.46",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chỉ số khúc xạ",
+     "toan_tu": ">=",
+     "gia_tri": "1.46",
+     "don_vi": null,
+     "quote": "Chỉ số khúc xạ ≥ 1.46",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+   "noi_dung": "Kích thước vết mổ đặt thủy tinh thể: ≤ 2.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước vết mổ đặt thủy tinh thể",
+     "toan_tu": "<=",
+     "gia_tri": "2.2",
+     "don_vi": "mm",
+     "quote": "Có thể đặt qua vết mổ ≤ 2.2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null,
+     "dieu_kien_do": "bắt buộc với công suất ≤ 24D; từ 24,5D trở lên vết mổ 2.2–2.8mm (ghi chú * CV:130)"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "Lắp sẵn trong Cartridge và injector",
+   "noi_dung": "Lắp sẵn trong Cartridge và injector (preloaded): có Lắp sẵn trong Cartridge và injector",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lắp sẵn trong Cartridge và injector (preloaded)",
+     "toan_tu": "co",
+     "gia_tri": "Lắp sẵn trong Cartridge và injector",
+     "don_vi": null,
+     "quote": "Lắp sẵn trong Cartridge và injector",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:73",
+   "quote": "Đạt tiêu chuẩn FDA/CE",
+   "noi_dung": "Tiêu chuẩn chất lượng: thuộc FDA/CE",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520133",
+   "hang_muc": "Thủy tinh thể nhân tạo mềm, đơn tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn chất lượng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "FDA/CE",
+     "don_vi": null,
+     "quote": "Đạt tiêu chuẩn FDA/CE",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:78",
+   "quote": "Hydroxypropyl methyl cellulose 2.4%",
+   "noi_dung": "Thành phần: = Hydroxypropyl methyl cellulose 2.4%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520134",
+   "hang_muc": "Chất nhầy HPMC 2,4%",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần",
+     "toan_tu": "=",
+     "gia_tri": "Hydroxypropyl methyl cellulose 2.4%",
+     "don_vi": null,
+     "quote": "Hydroxypropyl methyl cellulose 2.4%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:78",
+   "quote": "Hydroxypropyl methyl cellulose 2.4%, ≥2ml",
+   "noi_dung": "Thể tích: ≥ 2 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520134",
+   "hang_muc": "Chất nhầy HPMC 2,4%",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thể tích",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "ml",
+     "quote": "Hydroxypropyl methyl cellulose 2.4%, ≥2ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:78",
+   "quote": "Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+   "noi_dung": "Đóng gói: có Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520134",
+   "hang_muc": "Chất nhầy HPMC 2,4%",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đóng gói",
+     "toan_tu": "co",
+     "gia_tri": "Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+     "don_vi": null,
+     "quote": "Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:83",
+   "quote": "Natri hyaluronat 1,6%, ≥ 1ml",
+   "noi_dung": "Thành phần: = Natri hyaluronat 1,6%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520135",
+   "hang_muc": "Chất nhầy Natri hyaluronat 1,6%",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần",
+     "toan_tu": "=",
+     "gia_tri": "Natri hyaluronat 1,6%",
+     "don_vi": null,
+     "quote": "Natri hyaluronat 1,6%, ≥ 1ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:83",
+   "quote": "Natri hyaluronat 1,6%, ≥ 1ml",
+   "noi_dung": "Thể tích: ≥ 1 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520135",
+   "hang_muc": "Chất nhầy Natri hyaluronat 1,6%",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thể tích",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": "ml",
+     "quote": "Natri hyaluronat 1,6%, ≥ 1ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:83",
+   "quote": "Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+   "noi_dung": "Đóng gói: có Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520135",
+   "hang_muc": "Chất nhầy Natri hyaluronat 1,6%",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đóng gói",
+     "toan_tu": "co",
+     "gia_tri": "Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+     "don_vi": null,
+     "quote": "Đựng sẵn trong bơm tiêm tiệt trùng kèm kim",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:88",
+   "quote": "Hộp dịch nhầy gồm 2 ống",
+   "noi_dung": "Số ống trong hộp: = 2",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520136",
+   "hang_muc": "Chất nhầy phẫu thuật phaco kết hợp",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số ống trong hộp",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": null,
+     "quote": "Hộp dịch nhầy gồm 2 ống",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:88",
+   "quote": "Ống 1: chứa natri hyaluronat 1%, ≥ 0,4ml",
+   "noi_dung": "Ống 1 — thành phần: = natri hyaluronat 1%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520136",
+   "hang_muc": "Chất nhầy phẫu thuật phaco kết hợp",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ống 1 — thành phần",
+     "toan_tu": "=",
+     "gia_tri": "natri hyaluronat 1%",
+     "don_vi": null,
+     "quote": "Ống 1: chứa natri hyaluronat 1%, ≥ 0,4ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:88",
+   "quote": "Ống 1: chứa natri hyaluronat 1%, ≥ 0,4ml",
+   "noi_dung": "Ống 1 — thể tích: ≥ 0,4 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520136",
+   "hang_muc": "Chất nhầy phẫu thuật phaco kết hợp",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ống 1 — thể tích",
+     "toan_tu": ">=",
+     "gia_tri": "0,4",
+     "don_vi": "ml",
+     "quote": "Ống 1: chứa natri hyaluronat 1%, ≥ 0,4ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:88",
+   "quote": "Ống 2: chứa gồm natri chondroitin sulfat 4% và natri hyaluronat 3%",
+   "noi_dung": "Ống 2 — thành phần: = natri chondroitin sulfat 4% và natri hyaluronat 3%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520136",
+   "hang_muc": "Chất nhầy phẫu thuật phaco kết hợp",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ống 2 — thành phần",
+     "toan_tu": "=",
+     "gia_tri": "natri chondroitin sulfat 4% và natri hyaluronat 3%",
+     "don_vi": null,
+     "quote": "Ống 2: chứa gồm natri chondroitin sulfat 4% và natri hyaluronat 3%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:88",
+   "quote": "natri hyaluronat 3% , ≥ 0,35ml",
+   "noi_dung": "Ống 2 — thể tích: ≥ 0,35 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520136",
+   "hang_muc": "Chất nhầy phẫu thuật phaco kết hợp",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ống 2 — thể tích",
+     "toan_tu": ">=",
+     "gia_tri": "0,35",
+     "don_vi": "ml",
+     "quote": "natri hyaluronat 3% , ≥ 0,35ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "Dung dịch muối sinh lý vô trùng, ≥ 500 ml",
+   "noi_dung": "Loại dung dịch: có Dung dịch muối sinh lý vô trùng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Loại dung dịch",
+     "toan_tu": "co",
+     "gia_tri": "Dung dịch muối sinh lý vô trùng",
+     "don_vi": null,
+     "quote": "Dung dịch muối sinh lý vô trùng, ≥ 500 ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "Dung dịch muối sinh lý vô trùng, ≥ 500 ml",
+   "noi_dung": "Thể tích: ≥ 500 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thể tích",
+     "toan_tu": ">=",
+     "gia_tri": "500",
+     "don_vi": "ml",
+     "quote": "Dung dịch muối sinh lý vô trùng, ≥ 500 ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "natri chloride (NaCl) 0,64%",
+   "noi_dung": "Thành phần — Natri chloride (NaCl): = 0,64%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần — Natri chloride (NaCl)",
+     "toan_tu": "=",
+     "gia_tri": "0,64%",
+     "don_vi": null,
+     "quote": "natri chloride (NaCl) 0,64%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "kali chloride (KCl) 0,075%",
+   "noi_dung": "Thành phần — Kali chloride (KCl): = 0,075%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần — Kali chloride (KCl)",
+     "toan_tu": "=",
+     "gia_tri": "0,075%",
+     "don_vi": null,
+     "quote": "kali chloride (KCl) 0,075%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "canxi chloride dihydrate (CaCl2.2H2O) 0,048%",
+   "noi_dung": "Thành phần — Canxi chloride dihydrate: = 0,048%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần — Canxi chloride dihydrate",
+     "toan_tu": "=",
+     "gia_tri": "0,048%",
+     "don_vi": null,
+     "quote": "canxi chloride dihydrate (CaCl2.2H2O) 0,048%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "magie chloride hexahydrate (MgCl2.6H2O) 0,03%",
+   "noi_dung": "Thành phần — Magie chloride hexahydrate: = 0,03%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần — Magie chloride hexahydrate",
+     "toan_tu": "=",
+     "gia_tri": "0,03%",
+     "don_vi": null,
+     "quote": "magie chloride hexahydrate (MgCl2.6H2O) 0,03%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "natri acetate trihydrate (C2H3NaO2.3H2O) 0,39%",
+   "noi_dung": "Thành phần — Natri acetate trihydrate: = 0,39%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần — Natri acetate trihydrate",
+     "toan_tu": "=",
+     "gia_tri": "0,39%",
+     "don_vi": null,
+     "quote": "natri acetate trihydrate (C2H3NaO2.3H2O) 0,39%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "natri citrate dihydrate (C6H5Na3O7.2H2O) 0,17%",
+   "noi_dung": "Thành phần — Natri citrate dihydrate: = 0,17%",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần — Natri citrate dihydrate",
+     "toan_tu": "=",
+     "gia_tri": "0,17%",
+     "don_vi": null,
+     "quote": "natri citrate dihydrate (C6H5Na3O7.2H2O) 0,17%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "natri hydroxide và/hoặc acid hydrochloric (điều chỉnh pH), và nước pha tiêm",
+   "noi_dung": "Thành phần — chất điều chỉnh pH và nước pha tiêm: có natri hydroxide và/hoặc acid hydrochloric (điều chỉnh pH), và nước pha tiêm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần — chất điều chỉnh pH và nước pha tiêm",
+     "toan_tu": "co",
+     "gia_tri": "natri hydroxide và/hoặc acid hydrochloric (điều chỉnh pH), và nước pha tiêm",
+     "don_vi": null,
+     "quote": "natri hydroxide và/hoặc acid hydrochloric (điều chỉnh pH), và nước pha tiêm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "Tương thích với Cassette Centurion chủ động",
+   "noi_dung": "Tương thích: có Cassette Centurion chủ động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520137",
+   "hang_muc": "Dung dịch hỗ trợ phẫu thuật nhãn khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích",
+     "toan_tu": "co",
+     "gia_tri": "Cassette Centurion chủ động",
+     "don_vi": null,
+     "quote": "Tương thích với Cassette Centurion chủ động",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:98",
+   "quote": "Kích thước 6 x 7cm",
+   "noi_dung": "Kích thước: = 6 x 7 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520138",
+   "hang_muc": "Miếng dán mi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước",
+     "toan_tu": "=",
+     "gia_tri": "6 x 7",
+     "don_vi": "cm",
+     "quote": "Kích thước 6 x 7cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Chất liệu dao làm bằng thép không gỉ",
+   "noi_dung": "Chất liệu lưỡi dao: = thép không gỉ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu lưỡi dao",
+     "toan_tu": "=",
+     "gia_tri": "thép không gỉ",
+     "don_vi": null,
+     "quote": "Chất liệu dao làm bằng thép không gỉ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "độ cứng ≥ 500Hv",
+   "noi_dung": "Độ cứng: ≥ 500 Hv",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ cứng",
+     "toan_tu": ">=",
+     "gia_tri": "500",
+     "don_vi": "Hv",
+     "quote": "độ cứng ≥ 500Hv",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "500Hv, phủ silicon",
+   "noi_dung": "Phủ silicon: có phủ silicon",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phủ silicon",
+     "toan_tu": "co",
+     "gia_tri": "phủ silicon",
+     "don_vi": null,
+     "quote": "500Hv, phủ silicon",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "≤ 0.14mm",
+   "noi_dung": "Độ dày lưỡi dao: ≤ 0.14 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ dày lưỡi dao",
+     "toan_tu": "<=",
+     "gia_tri": "0.14",
+     "don_vi": "mm",
+     "quote": "≤ 0.14mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "hai mặt vát",
+   "noi_dung": "Hai mặt vát: có hai mặt vát",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hai mặt vát",
+     "toan_tu": "co",
+     "gia_tri": "hai mặt vát",
+     "don_vi": null,
+     "quote": "hai mặt vát",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Tay cầm nhựa PBT chịu nhiệt cao",
+   "noi_dung": "Tay cầm: có nhựa PBT chịu nhiệt cao",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tay cầm",
+     "toan_tu": "co",
+     "gia_tri": "nhựa PBT chịu nhiệt cao",
+     "don_vi": null,
+     "quote": "Tay cầm nhựa PBT chịu nhiệt cao",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Kích thước lưỡi dao ngang 2.2 mm",
+   "noi_dung": "Kích thước lưỡi dao ngang: = 2.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước lưỡi dao ngang",
+     "toan_tu": "=",
+     "gia_tri": "2.2",
+     "don_vi": "mm",
+     "quote": "Kích thước lưỡi dao ngang 2.2 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "gập góc 45 độ",
+   "noi_dung": "Góc gập: = 45 độ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Góc gập",
+     "toan_tu": "=",
+     "gia_tri": "45",
+     "don_vi": "độ",
+     "quote": "gập góc 45 độ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Công nghệ chống chói đầu lưỡi dao",
+   "noi_dung": "Công nghệ chống chói đầu lưỡi dao: có Công nghệ chống chói đầu lưỡi dao",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Công nghệ chống chói đầu lưỡi dao",
+     "toan_tu": "co",
+     "gia_tri": "Công nghệ chống chói đầu lưỡi dao",
+     "don_vi": null,
+     "quote": "Công nghệ chống chói đầu lưỡi dao",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Lưỡi dao dược đánh dấu tại vị trí 1.5mm và 2.0 mm",
+   "noi_dung": "Vạch đánh dấu trên lưỡi dao: có 1.5, 2.0 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vạch đánh dấu trên lưỡi dao",
+     "toan_tu": "co",
+     "gia_tri": "1.5, 2.0",
+     "don_vi": "mm",
+     "quote": "Lưỡi dao dược đánh dấu tại vị trí 1.5mm và 2.0 mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "Tiệt trùng",
+   "noi_dung": "Tiệt trùng: có Tiệt trùng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520139",
+   "hang_muc": "Dao mổ phaco 2,2mm",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiệt trùng",
+     "toan_tu": "co",
+     "gia_tri": "Tiệt trùng",
+     "don_vi": null,
+     "quote": "Tiệt trùng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "Chất liệu lưỡi dao làm bằng thép không rỉ",
+   "noi_dung": "Chất liệu lưỡi dao: = thép không rỉ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chất liệu lưỡi dao",
+     "toan_tu": "=",
+     "gia_tri": "thép không rỉ",
+     "don_vi": null,
+     "quote": "Chất liệu lưỡi dao làm bằng thép không rỉ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "độ cứng ≥ 500Hv",
+   "noi_dung": "Độ cứng: ≥ 500 Hv",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ cứng",
+     "toan_tu": ">=",
+     "gia_tri": "500",
+     "don_vi": "Hv",
+     "quote": "độ cứng ≥ 500Hv",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "500Hv, phủ silicon",
+   "noi_dung": "Phủ silicon: có phủ silicon",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phủ silicon",
+     "toan_tu": "co",
+     "gia_tri": "phủ silicon",
+     "don_vi": null,
+     "quote": "500Hv, phủ silicon",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "≤ 0.14mm",
+   "noi_dung": "Độ dày lưỡi dao: ≤ 0.14 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ dày lưỡi dao",
+     "toan_tu": "<=",
+     "gia_tri": "0.14",
+     "don_vi": "mm",
+     "quote": "≤ 0.14mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "hai mặt vát",
+   "noi_dung": "Hai mặt vát: có hai mặt vát",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hai mặt vát",
+     "toan_tu": "co",
+     "gia_tri": "hai mặt vát",
+     "don_vi": null,
+     "quote": "hai mặt vát",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "Tay cầm nhựa PBT chịu nhiệt cao",
+   "noi_dung": "Tay cầm: có nhựa PBT chịu nhiệt cao",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tay cầm",
+     "toan_tu": "co",
+     "gia_tri": "nhựa PBT chịu nhiệt cao",
+     "don_vi": null,
+     "quote": "Tay cầm nhựa PBT chịu nhiệt cao",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "Dao thẳng",
+   "noi_dung": "Kiểu dao: có Dao thẳng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kiểu dao",
+     "toan_tu": "co",
+     "gia_tri": "Dao thẳng",
+     "don_vi": null,
+     "quote": "Dao thẳng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "lưỡi dao có các kích cỡ 15 độ",
+   "noi_dung": "Góc lưỡi dao: = 15 độ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Góc lưỡi dao",
+     "toan_tu": "=",
+     "gia_tri": "15",
+     "don_vi": "độ",
+     "quote": "lưỡi dao có các kích cỡ 15 độ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "Vạch đánh dấu chiều sâu 1.0mm và 1.2mm",
+   "noi_dung": "Vạch đánh dấu chiều sâu: có 1.0, 1.2 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vạch đánh dấu chiều sâu",
+     "toan_tu": "co",
+     "gia_tri": "1.0, 1.2",
+     "don_vi": "mm",
+     "quote": "Vạch đánh dấu chiều sâu 1.0mm và 1.2mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:108",
+   "quote": "Tiệt trùng",
+   "noi_dung": "Tiệt trùng: có Tiệt trùng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520140",
+   "hang_muc": "Dao chọc tiền phòng 15 độ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiệt trùng",
+     "toan_tu": "co",
+     "gia_tri": "Tiệt trùng",
+     "don_vi": null,
+     "quote": "Tiệt trùng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:113",
+   "quote": "Cassette sử dụng cho hệ thống Phaco Infinity",
+   "noi_dung": "Tương thích: có hệ thống Phaco Infinity",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520141",
+   "hang_muc": "Cassette Infinity",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích",
+     "toan_tu": "co",
+     "gia_tri": "hệ thống Phaco Infinity",
+     "don_vi": null,
+     "quote": "Cassette sử dụng cho hệ thống Phaco Infinity",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:113",
+   "quote": "Đầu típ Phaco 0.9mm/1.1mm - Clê - Phaco sleeve - I/A sleeve",
+   "noi_dung": "Thành phần bộ cassette: có Đầu típ Phaco 0.9mm/1.1mm, Clê, Phaco sleeve, I/A sleeve",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520141",
+   "hang_muc": "Cassette Infinity",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần bộ cassette",
+     "toan_tu": "co",
+     "gia_tri": "Đầu típ Phaco 0.9mm/1.1mm, Clê, Phaco sleeve, I/A sleeve",
+     "don_vi": null,
+     "quote": "Đầu típ Phaco 0.9mm/1.1mm - Clê - Phaco sleeve - I/A sleeve",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:118",
+   "quote": "Cassette sử dụng cho máy Centurion",
+   "noi_dung": "Tương thích: có máy Centurion",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520142",
+   "hang_muc": "Cassette Centurion chủ động",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích",
+     "toan_tu": "co",
+     "gia_tri": "máy Centurion",
+     "don_vi": null,
+     "quote": "Cassette sử dụng cho máy Centurion",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:118",
+   "quote": "Đầu típ U/S - Dụng cụ giữ/ clê đầu típ. - Clê vặn đầu típ I/A - Bầu kiểm tra. - Hệ thống quản lý dịch FMS",
+   "noi_dung": "Thành phần bộ cassette: có Đầu típ U/S, Dụng cụ giữ/clê đầu típ, Clê vặn đầu típ I/A, Bầu kiểm tra, Hệ thống quản lý dịch FMS, Kim chọc FMS chủ động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520142",
+   "hang_muc": "Cassette Centurion chủ động",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần bộ cassette",
+     "toan_tu": "co",
+     "gia_tri": "Đầu típ U/S, Dụng cụ giữ/clê đầu típ, Clê vặn đầu típ I/A, Bầu kiểm tra, Hệ thống quản lý dịch FMS, Kim chọc FMS chủ động",
+     "don_vi": null,
+     "quote": "Đầu típ U/S - Dụng cụ giữ/ clê đầu típ. - Clê vặn đầu típ I/A - Bầu kiểm tra. - Hệ thống quản lý dịch FMS",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:118",
+   "quote": "02 sleeve",
+   "noi_dung": "Sleeve (số lượng): ≥ 02",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520142",
+   "hang_muc": "Cassette Centurion chủ động",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Sleeve (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": null,
+     "quote": "02 sleeve",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:118",
+   "quote": "Kim chọc FMS chủ động",
+   "noi_dung": "Kim chọc FMS: có Kim chọc FMS chủ động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520142",
+   "hang_muc": "Cassette Centurion chủ động",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kim chọc FMS",
+     "toan_tu": "co",
+     "gia_tri": "Kim chọc FMS chủ động",
+     "don_vi": null,
+     "quote": "Kim chọc FMS chủ động",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "Cassette sử dụng cho máy Centurion",
+   "noi_dung": "Tương thích: có máy Centurion",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520143",
+   "hang_muc": "Cassette Centurion Gravity",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích",
+     "toan_tu": "co",
+     "gia_tri": "máy Centurion",
+     "don_vi": null,
+     "quote": "Cassette sử dụng cho máy Centurion",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "Đầu típ U/S - Dụng cụ giữ/ clê đầu típ. - Clê vặn đầu típ I/A - Bầu kiểm tra. - Hệ thống quản lý dịch FMS",
+   "noi_dung": "Thành phần bộ cassette: có Đầu típ U/S, Dụng cụ giữ/clê đầu típ, Clê vặn đầu típ I/A, Bầu kiểm tra, Hệ thống quản lý dịch FMS, Kim chọc FMS trọng lực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520143",
+   "hang_muc": "Cassette Centurion Gravity",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Thành phần bộ cassette",
+     "toan_tu": "co",
+     "gia_tri": "Đầu típ U/S, Dụng cụ giữ/clê đầu típ, Clê vặn đầu típ I/A, Bầu kiểm tra, Hệ thống quản lý dịch FMS, Kim chọc FMS trọng lực",
+     "don_vi": null,
+     "quote": "Đầu típ U/S - Dụng cụ giữ/ clê đầu típ. - Clê vặn đầu típ I/A - Bầu kiểm tra. - Hệ thống quản lý dịch FMS",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "02 sleeve",
+   "noi_dung": "Sleeve (số lượng): ≥ 02",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520143",
+   "hang_muc": "Cassette Centurion Gravity",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Sleeve (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": null,
+     "quote": "02 sleeve",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "Kim chọc FMS trọng lực",
+   "noi_dung": "Kim chọc FMS: có Kim chọc FMS trọng lực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520143",
+   "hang_muc": "Cassette Centurion Gravity",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kim chọc FMS",
+     "toan_tu": "co",
+     "gia_tri": "Kim chọc FMS trọng lực",
+     "don_vi": null,
+     "quote": "Kim chọc FMS trọng lực",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:128",
+   "quote": "Cassette sử dụng cho hệ thống Phaco Whitestar Signature Pro",
+   "noi_dung": "Tương thích: có hệ thống Phaco Whitestar Signature Pro",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": "PP2600520144",
+   "hang_muc": "Cassette Whitestar Signature Pro",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích",
+     "toan_tu": "co",
+     "gia_tri": "hệ thống Phaco Whitestar Signature Pro",
+     "don_vi": null,
+     "quote": "Cassette sử dụng cho hệ thống Phaco Whitestar Signature Pro",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:53",
+   "quote": "Đạt tiêu chuẩn FDA/CE",
+   "loai_co": "khac",
+   "giai_thich": "Tiêu chuẩn ghi \"FDA/CE\" (bản sửa đổi 01 đổi từ \"FDA, CE\" của bản 00) ở cả 5 phần thủy tinh thể nhân tạo: không rõ phải đạt cả FDA và CE hay chỉ cần một trong hai.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ \"Đạt tiêu chuẩn FDA/CE\" là phải có đồng thời FDA và CE hay chỉ cần một trong hai."
+  }
+ ],
+ "khong_phai_yeu_cau": []
+}
