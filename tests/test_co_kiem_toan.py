@@ -70,4 +70,7 @@ def test_nhan_hieu_tuong_thich():
     """Tên hãng chỉ để mô tả tương thích không phải chỉ định nhãn hiệu (người dùng chốt 16/12/2026)."""
     assert co._TUONG_THICH.search("Giấy in nhiệt dùng trong các máy in Sony, Mitsubishi và Toshiba")
     assert co._TUONG_THICH.search("Đầu dò tương thích với máy Philips")
+    # câu thật của IB2600617857 CV:7.25, CV:10.10
+    assert co._TUONG_THICH.search("Có thể sử dụng phổ biến trong tất cả các dòng máy in Sony, Mitsubishi và Toshiba")
+    assert co._TUONG_THICH.search("Phim tương thích máy in phim khô laser Konica")
     assert not co._TUONG_THICH.search("Máy in Sony UP-D898MD")
