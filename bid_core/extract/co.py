@@ -28,12 +28,17 @@ CAN_CU = {
     "bao_dam_du_thau": [("Mẫu 4A", "E-CDNT", "18", "8")],
     "phu_tung": [("Mẫu 4A", "E-CDNT", "15", "10")],
     "hop_dong_tron_goi": [("Luật Đấu thầu", "64", "1", None)],
+    # Cờ "khac" (mâu thuẫn, mơ hồ, bất thường) và tiến độ định tính: căn cứ là quyền đề nghị làm rõ E-HSMT
+    "lam_ro_hsmt": [("Mẫu 4A", "E-CDNT", "7", "2")],
+    # Ghi chú quy cách trình bày: nhà thầu chuẩn bị E-HSDT theo đúng yêu cầu E-HSMT
+    "quy_cach_hsdt": [("Mẫu 4A", "E-CDNT", "6", "3")],
 }
 CAN_CU_THEO_LOAI_CO = {
     "nhan_hieu_cu_the": "nhan_hieu", "tuong_duong_thieu_noi_ham": "nhan_hieu", "xuat_xu_cu_the": "xuat_xu",
     "giay_phep_ban_hang": "giay_phep_ban_hang", "ho_so_ngoai_webform": "ngoai_webform",
     "mau_04_thieu_tt134": "mau_04a_tt134", "bao_dam_du_thau_mau_thuan": "bao_dam_du_thau",
     "phu_tung_bao_gia_an": "phu_tung", "chi_phi_an_tron_goi": "hop_dong_tron_goi",
+    "khac": "lam_ro_hsmt", "tien_do_dich_vu_dinh_tinh": "lam_ro_hsmt",
 }
 
 # Nhãn hiệu hay gặp trong HSMT thiết bị y tế và CNTT kèm theo. Danh sách mồi: LLM bổ sung cờ ngoài danh sách.
@@ -262,7 +267,7 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
         if _QUY_CACH.search(t):
             out.append(_co("khac", THAM_KHAO, goi, bid, t,
                            "Yêu cầu quy cách trình bày hồ sơ kỹ thuật (tách thư mục/file theo mặt hàng, đánh dấu "
-                           "highlight trên catalogue): đưa vào việc kiểm trước khi nộp.", "", None))
+                           "highlight trên catalogue): đưa vào việc kiểm trước khi nộp.", "", "quy_cach_hsdt"))
             break  # mỗi gói một ghi chú quy cách
 
     # 6. Ngày hoàn thành dịch vụ ở Mẫu 01D ghi định tính
@@ -271,7 +276,7 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
             out.append(_co("tien_do_dich_vu_dinh_tinh", THAM_KHAO, goi, k.block_id, k.van_ban,
                            "Ngày hoàn thành dịch vụ ở Mẫu 01D ghi định tính, chưa có số ngày cụ thể.",
                            "Đề nghị làm rõ lắp đặt, chạy thử, đào tạo nằm trong tổng thời gian thực hiện gói thầu "
-                           "hay tính thêm sau ngày giao hàng.", None))
+                           "hay tính thêm sau ngày giao hàng.", "lam_ro_hsmt"))
             break
     return out
 
@@ -343,6 +348,8 @@ def lap_co(goi: GoiDaParse, co_llm: list[dict]) -> list[dict]:
             continue
         seen.add(key)
         nhom = CAN_CU_THEO_LOAI_CO.get(c["loai_co"])
+        if c["loai_co"] == "khac" and _DIA_BAN.search(c.get("quote", "")):
+            nhom = "han_che_canh_tranh"
         muc = CAN_XEM
         if c["loai_co"] != "khac":
             khoi_co_loai.add(c["block_id"])
