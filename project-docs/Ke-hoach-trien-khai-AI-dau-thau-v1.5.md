@@ -68,7 +68,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 
 **Giai đoạn 1b: hoàn thiện (25/01 – 21/02/2027)**
 
-- [~] 1.7 Cờ pháp lý: luật tất định (nhãn hiệu, xuất xứ, giấy phép bán hàng, địa bàn, hồ sơ ngoài webform) + 8 bộ lọc kiểm toán của script (xong 03/12/2026); golden cờ 6/6, 4/4, 5/5; căn cứ Luật Đấu thầu và Mục E-CDNT Mẫu 4A tra được qua `law_*` (04/12/2026)
+- [x] 1.7 Cờ pháp lý: luật tất định (nhãn hiệu, xuất xứ, giấy phép bán hàng, địa bàn, hồ sơ ngoài webform) + 8 bộ lọc kiểm toán của script (xong 03/12/2026); golden cờ 6/6, 4/4, 5/5; căn cứ Luật Đấu thầu và Mục E-CDNT Mẫu 4A tra được qua `law_*` (04/12/2026)
 - [~] 1.9 Kho năng lực tối thiểu (khung nhập bảng kê xong 07/12/2026, chờ bảng kê thật)
 - [~] 1.10 Rules engine + lọc sơ bộ nên dự thầu (Bảng số 01 xong 07/12/2026 với dữ liệu giả)
 - [x] 1.11 Nhật ký đối chiếu (04/12/2026)
@@ -216,7 +216,7 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 
 | Mã | Hạng mục | Phụ thuộc | Xong khi | Trạng thái |
 | --- | --- | --- | --- | --- |
-| 1.7 | Cờ pháp lý và kiểm toán, mỗi cờ có mức (chặn / cần xem / tham khảo) và nội dung dự kiến hỏi làm rõ. Bộ luật ban đầu là 8 bộ lọc của quy chuẩn bóc tách cộng nhãn hiệu cụ thể, "tương đương" thiếu nội hàm; so với Mẫu 4A TT 79 (Chương I, VI không được sửa). Mỗi căn cứ phải được `law_*` đối chiếu nguyên văn trước khi hiện | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2/HSMT; 100% căn cứ đã qua `law_*` | 🔄 8 bộ lọc đã chuyển; golden cờ 6/6, 4/4, 5/5 |
+| 1.7 | Cờ pháp lý và kiểm toán, mỗi cờ có mức (chặn / cần xem / tham khảo) và nội dung dự kiến hỏi làm rõ. Bộ luật ban đầu là 8 bộ lọc của quy chuẩn bóc tách cộng nhãn hiệu cụ thể, "tương đương" thiếu nội hàm; so với Mẫu 4A TT 79 (Chương I, VI không được sửa). Mỗi căn cứ phải được `law_*` đối chiếu nguyên văn trước khi hiện | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2/HSMT; 100% căn cứ đã qua `law_*` | ✅ 17/12/2026: cờ sai ≤ 2/HSMT trên 12 gói; mọi cờ có căn cứ tra qua `law_*` (cờ "khac" dùng Mục 7.2 E-CDNT) |
 | 1.9 | Kho năng lực tối thiểu (SQLite). Hồ sơ năng lực là **bản scan (bạn gửi sau)**: OCR (so Tesseract `vie`, PaddleOCR, mô hình thị giác trong phiên Claude, công cụ OCR của xlvp) + trích vào mẫu Excel, bạn xác nhận từng dòng; file gốc giữ ở `data/` kèm mã băm; thông tin cá nhân che trước khi gửi LLM | 0.9, 1.1 | Dữ liệu thật đã nhập và bạn xác nhận | 🔄 07/12/2026 nhập bảng kê Excel (mẫu TT 79) xong; đầu vào là bảng kê thay cho scan, scan bổ sung sau làm bằng chứng |
 | 1.10 | Rules engine (JSONLogic hoặc CEL) + lọc sơ bộ nên dự thầu | 1.2, 1.9 | Đạt/Không đạt/Thiếu dữ liệu khớp đánh giá tay trên 10 gói | 🔄 07/12/2026 Bảng số 01 + Bảng X (Python, không JSONLogic/CEL), chờ bảng kê thật để đo |
 | 1.11 | Nhật ký đối chiếu theo tiêu chí (chỉ ghi thêm), đánh dấu kiểm lại khi bằng chứng đổi | 1.8, 1.10 | Sửa một file bằng chứng thì kết luận liên quan chuyển "cần kiểm lại" | ✅ 04/12/2026 (`bid doi-chieu`, test) |
