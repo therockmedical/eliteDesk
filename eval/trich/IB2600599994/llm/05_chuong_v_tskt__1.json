@@ -1,0 +1,4460 @@
+{
+ "ma_tbmt": "IB2600599994",
+ "lo": "05_chuong_v_tskt__1",
+ "phien_ban_prompt": "trich-yeu-cau/v7",
+ "model": "claude-opus-5-5",
+ "khoi_da_doc": [
+  "CV:20",
+  "CV:21",
+  "CV:22",
+  "CV:23",
+  "CV:24",
+  "CV:25",
+  "CV:26",
+  "CV:27",
+  "CV:28",
+  "CV:29",
+  "CV:30",
+  "CV:31",
+  "CV:32",
+  "CV:33",
+  "CV:34",
+  "CV:35",
+  "CV:36",
+  "CV:37",
+  "CV:38",
+  "CV:39",
+  "CV:40",
+  "CV:41",
+  "CV:42",
+  "CV:43",
+  "CV:44",
+  "CV:45",
+  "CV:46",
+  "CV:47",
+  "CV:48",
+  "CV:49",
+  "CV:50",
+  "CV:51",
+  "CV:52",
+  "CV:53",
+  "CV:54",
+  "CV:55",
+  "CV:56",
+  "CV:57",
+  "CV:58",
+  "CV:59",
+  "CV:60",
+  "CV:61",
+  "CV:62",
+  "CV:63",
+  "CV:64",
+  "CV:65",
+  "CV:66",
+  "CV:67",
+  "CV:68",
+  "CV:69",
+  "CV:70",
+  "CV:71",
+  "CV:72",
+  "CV:73",
+  "CV:74",
+  "CV:75",
+  "CV:76",
+  "CV:77",
+  "CV:78",
+  "CV:79",
+  "CV:80",
+  "CV:81",
+  "CV:82",
+  "CV:83",
+  "CV:84",
+  "CV:85",
+  "CV:86",
+  "CV:87",
+  "CV:88",
+  "CV:89",
+  "CV:90",
+  "CV:91",
+  "CV:92",
+  "CV:93",
+  "CV:94",
+  "CV:95",
+  "CV:96",
+  "CV:97",
+  "CV:98",
+  "CV:99",
+  "CV:100",
+  "CV:101",
+  "CV:102",
+  "CV:103",
+  "CV:104",
+  "CV:105",
+  "CV:106",
+  "CV:107",
+  "CV:108",
+  "CV:109",
+  "CV:110",
+  "CV:111",
+  "CV:112",
+  "CV:113",
+  "CV:114",
+  "CV:115",
+  "CV:116",
+  "CV:117",
+  "CV:118",
+  "CV:119",
+  "CV:120",
+  "CV:121",
+  "CV:122",
+  "CV:123",
+  "CV:124",
+  "CV:125",
+  "CV:126",
+  "CV:127",
+  "CV:128",
+  "CV:129",
+  "CV:130",
+  "CV:131",
+  "CV:132",
+  "CV:133",
+  "CV:134",
+  "CV:135",
+  "CV:136",
+  "CV:137",
+  "CV:138",
+  "CV:139",
+  "CV:140",
+  "CV:141",
+  "CV:142",
+  "CV:143",
+  "CV:144",
+  "CV:145",
+  "CV:146",
+  "CV:147",
+  "CV:148",
+  "CV:149",
+  "CV:150",
+  "CV:151",
+  "CV:152",
+  "CV:153",
+  "CV:154",
+  "CV:155",
+  "CV:156",
+  "CV:157",
+  "CV:158",
+  "CV:159",
+  "CV:160",
+  "CV:162",
+  "CV:163",
+  "CV:164",
+  "CV:165",
+  "CV:166",
+  "CV:167",
+  "CV:168",
+  "CV:169",
+  "CV:170",
+  "CV:171",
+  "CV:172",
+  "CV:173",
+  "CV:174",
+  "CV:175",
+  "CV:176",
+  "CV:177",
+  "CV:178",
+  "CV:179",
+  "CV:180",
+  "CV:181",
+  "CV:182",
+  "CV:183",
+  "CV:184",
+  "CV:185",
+  "CV:186",
+  "CV:187",
+  "CV:188",
+  "CV:189",
+  "CV:190",
+  "CV:191",
+  "CV:192",
+  "CV:193",
+  "CV:194",
+  "CV:195",
+  "CV:196",
+  "CV:197",
+  "CV:198",
+  "CV:199",
+  "CV:200",
+  "CV:201",
+  "CV:202",
+  "CV:203",
+  "CV:204",
+  "CV:205",
+  "CV:206",
+  "CV:207",
+  "CV:208",
+  "CV:209",
+  "CV:210",
+  "CV:211",
+  "CV:212",
+  "CV:213",
+  "CV:214",
+  "CV:215",
+  "CV:216",
+  "CV:217",
+  "CV:218",
+  "CV:219",
+  "CV:220",
+  "CV:221",
+  "CV:222",
+  "CV:223",
+  "CV:224",
+  "CV:225",
+  "CV:226",
+  "CV:227",
+  "CV:228",
+  "CV:229",
+  "CV:230",
+  "CV:231",
+  "CV:232",
+  "CV:233",
+  "CV:234",
+  "CV:235",
+  "CV:236",
+  "CV:237",
+  "CV:238",
+  "CV:239",
+  "CV:240",
+  "CV:241",
+  "CV:242",
+  "CV:243",
+  "CV:244",
+  "CV:245",
+  "CV:246",
+  "CV:247",
+  "CV:248",
+  "CV:249",
+  "CV:250",
+  "CV:251",
+  "CV:252",
+  "CV:253",
+  "CV:254",
+  "CV:266",
+  "CV:267",
+  "CV:268",
+  "CV:269",
+  "CV:270",
+  "CV:271",
+  "CV:272",
+  "CV:273",
+  "CV:274",
+  "CV:275",
+  "CV:276"
+ ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:22",
+   "quote": "- Năm sản xuất: 2026 trở về sau",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "- Năm sản xuất: 2026 trở về sau",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:23",
+   "quote": "- Tình trạng hàng hóa: Sản phẩm mới 100%",
+   "noi_dung": "Tình trạng hàng hóa: có Sản phẩm mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng hàng hóa",
+     "toan_tu": "co",
+     "gia_tri": "Sản phẩm mới 100%",
+     "don_vi": null,
+     "quote": "- Tình trạng hàng hóa: Sản phẩm mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:24",
+   "quote": "- Nhà sản xuất đạt tiêu chuẩn quản lý chất lượng: ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: = ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "=",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "- Nhà sản xuất đạt tiêu chuẩn quản lý chất lượng: ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:25",
+   "quote": "- Nguồn điện sử dụng: 100-240VAC, 50/60Hz",
+   "noi_dung": "Nguồn điện sử dụng (điện áp): = 100-240 VAC",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn điện sử dụng (điện áp)",
+     "toan_tu": "=",
+     "gia_tri": "100-240",
+     "don_vi": "VAC",
+     "quote": "- Nguồn điện sử dụng: 100-240VAC, 50/60Hz",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Nguồn điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:25",
+   "quote": "- Nguồn điện sử dụng: 100-240VAC, 50/60Hz",
+   "noi_dung": "Nguồn điện sử dụng (tần số): = 50/60 Hz",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn điện sử dụng (tần số)",
+     "toan_tu": "=",
+     "gia_tri": "50/60",
+     "don_vi": "Hz",
+     "quote": "- Nguồn điện sử dụng: 100-240VAC, 50/60Hz",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Nguồn điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:26",
+   "quote": "- Xuất xứ: Các nước thuộc nhóm G7 và Châu Âu",
+   "noi_dung": "Xuất xứ: thuộc Các nước thuộc nhóm G7 và Châu Âu",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Xuất xứ",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Các nước thuộc nhóm G7 và Châu Âu",
+     "don_vi": null,
+     "quote": "- Xuất xứ: Các nước thuộc nhóm G7 và Châu Âu",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:28",
+   "quote": "+ Nhiệt độ tối thiểu: 10-40oC",
+   "noi_dung": "Nhiệt độ: trong khoảng 10-40 oC",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Điều kiện môi trường hoạt động",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "10-40",
+     "don_vi": "oC",
+     "quote": "+ Nhiệt độ tối thiểu: 10-40oC",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Điều kiện môi trường hoạt động"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:29",
+   "quote": "+ Độ ẩm tương đối: 30-80%",
+   "noi_dung": "Độ ẩm tương đối: trong khoảng 30-80 %",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Điều kiện môi trường hoạt động",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm tương đối",
+     "toan_tu": "trong_khoang",
+     "gia_tri": "30-80",
+     "don_vi": "%",
+     "quote": "+ Độ ẩm tương đối: 30-80%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Điều kiện môi trường hoạt động"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:33",
+   "quote": "Hệ thống máy chính: 01 hệ thống, bao gồm:",
+   "noi_dung": "Hệ thống máy chính (số lượng): ≥ 01 hệ thống",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hệ thống máy chính (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "hệ thống",
+     "quote": "Hệ thống máy chính: 01 hệ thống, bao gồm:",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:35",
+   "quote": "Bộ xử lý hình ảnh full HD: 01 bộ",
+   "noi_dung": "Bộ xử lý hình ảnh full HD (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ xử lý hình ảnh full HD (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Bộ xử lý hình ảnh full HD: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:37",
+   "quote": "Đầu Camera full HD: 01 cái",
+   "noi_dung": "Đầu Camera full HD (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đầu Camera full HD (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Đầu Camera full HD: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:39",
+   "quote": "Nguồn sáng lạnh nội soi: 01 bộ",
+   "noi_dung": "Nguồn sáng lạnh nội soi (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn sáng lạnh nội soi (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Nguồn sáng lạnh nội soi: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:41",
+   "quote": "Cáp dẫn sáng: 01 cái",
+   "noi_dung": "Cáp dẫn sáng (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cáp dẫn sáng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Cáp dẫn sáng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:43",
+   "quote": "Màn hình full HD chuyên dụng: 01 cái",
+   "noi_dung": "Màn hình full HD chuyên dụng (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Màn hình full HD chuyên dụng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Màn hình full HD chuyên dụng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:45",
+   "quote": "Máy bơm khí CO2 lưu lượng cao: 01 cái",
+   "noi_dung": "Máy bơm khí CO2 lưu lượng cao (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Máy bơm khí CO2 lưu lượng cao (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Máy bơm khí CO2 lưu lượng cao: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:47",
+   "quote": "Dao mổ điện cao tần: 01 bộ",
+   "noi_dung": "Dao mổ điện cao tần (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dao mổ điện cao tần (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Dao mổ điện cao tần: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:49",
+   "quote": "Xe đẩy chuyên dụng: 01 cái",
+   "noi_dung": "Xe đẩy chuyên dụng (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy chuyên dụng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Xe đẩy chuyên dụng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:51",
+   "quote": "BỘ DỤNG CỤ PHẪU THUẬT NỘI SOI Ổ BỤNG: 01 bộ (đồng bộ với hệ thống và dao mổ điện)",
+   "noi_dung": "Bộ dụng cụ phẫu thuật nội soi ổ bụng (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ dụng cụ phẫu thuật nội soi ổ bụng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "BỘ DỤNG CỤ PHẪU THUẬT NỘI SOI Ổ BỤNG: 01 bộ (đồng bộ với hệ thống và dao mổ điện)",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:58",
+   "quote": "- Tương thích với nhiều loại đầu camera và ống soi mềm video khác nhau",
+   "noi_dung": "Tương thích nhiều loại đầu camera và ống soi mềm video: có Tương thích với nhiều loại đầu camera và ống soi mềm video khác nhau",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích nhiều loại đầu camera và ống soi mềm video",
+     "toan_tu": "co",
+     "gia_tri": "Tương thích với nhiều loại đầu camera và ống soi mềm video khác nhau",
+     "don_vi": null,
+     "quote": "- Tương thích với nhiều loại đầu camera và ống soi mềm video khác nhau",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:59",
+   "quote": "- Có ≥ 2 cổng kết nối camera hoặc giải pháp tương đương cho phép sử dụng các loại camera tương thích",
+   "noi_dung": "Cổng kết nối camera: ≥ 2 cổng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cổng kết nối camera",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "cổng",
+     "quote": "- Có ≥ 2 cổng kết nối camera hoặc giải pháp tương đương cho phép sử dụng các loại camera tương thích",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:60",
+   "quote": "- Hỗ trợ kết hợp giữa ống soi cứng và ống soi mềm phù hợp với hệ thống",
+   "noi_dung": "Hỗ trợ kết hợp ống soi cứng và ống soi mềm: có Hỗ trợ kết hợp giữa ống soi cứng và ống soi mềm phù hợp với hệ thống",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hỗ trợ kết hợp ống soi cứng và ống soi mềm",
+     "toan_tu": "co",
+     "gia_tri": "Hỗ trợ kết hợp giữa ống soi cứng và ống soi mềm phù hợp với hệ thống",
+     "don_vi": null,
+     "quote": "- Hỗ trợ kết hợp giữa ống soi cứng và ống soi mềm phù hợp với hệ thống",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:61",
+   "quote": "- Có các chức năng xử lý hình ảnh cơ bản: xoay hình, lật/gương hình; có thể có chức năng hình trong hình (PIP) hoặc tương đương",
+   "noi_dung": "Chức năng xử lý hình ảnh cơ bản: có xoay hình, lật/gương hình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng xử lý hình ảnh cơ bản",
+     "toan_tu": "co",
+     "gia_tri": "xoay hình, lật/gương hình",
+     "don_vi": null,
+     "quote": "- Có các chức năng xử lý hình ảnh cơ bản: xoay hình, lật/gương hình; có thể có chức năng hình trong hình (PIP) hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:61",
+   "quote": "- Có các chức năng xử lý hình ảnh cơ bản: xoay hình, lật/gương hình; có thể có chức năng hình trong hình (PIP) hoặc tương đương",
+   "noi_dung": "Chức năng hình trong hình (PIP): có có thể có chức năng hình trong hình (PIP) hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "khong_bat_buoc",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.7,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng hình trong hình (PIP)",
+     "toan_tu": "co",
+     "gia_tri": "có thể có chức năng hình trong hình (PIP) hoặc tương đương",
+     "don_vi": null,
+     "quote": "- Có các chức năng xử lý hình ảnh cơ bản: xoay hình, lật/gương hình; có thể có chức năng hình trong hình (PIP) hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:62",
+   "quote": "- Điều chỉnh được độ sáng của hình ảnh",
+   "noi_dung": "Điều chỉnh độ sáng hình ảnh: có Điều chỉnh được độ sáng của hình ảnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh độ sáng hình ảnh",
+     "toan_tu": "co",
+     "gia_tri": "Điều chỉnh được độ sáng của hình ảnh",
+     "don_vi": null,
+     "quote": "- Điều chỉnh được độ sáng của hình ảnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:63",
+   "quote": "- Có bộ lọc dành cho ống soi mềm fiber",
+   "noi_dung": "Bộ lọc dành cho ống soi mềm fiber: có Có bộ lọc dành cho ống soi mềm fiber",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ lọc dành cho ống soi mềm fiber",
+     "toan_tu": "co",
+     "gia_tri": "Có bộ lọc dành cho ống soi mềm fiber",
+     "don_vi": null,
+     "quote": "- Có bộ lọc dành cho ống soi mềm fiber",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:64",
+   "quote": "- Có chức năng phóng đại hình ảnh tối đa ≥ 2x hoặc tương đương",
+   "noi_dung": "Phóng đại hình ảnh tối đa: ≥ 2 x",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phóng đại hình ảnh tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "x",
+     "quote": "- Có chức năng phóng đại hình ảnh tối đa ≥ 2x hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:65",
+   "quote": "- Lưu trữ hình ảnh/video phù hợp (có thể sử dụng bộ nhớ trong hoặc thiết bị lưu trữ ngoài)",
+   "noi_dung": "Lưu trữ hình ảnh/video: có Lưu trữ hình ảnh/video phù hợp (bộ nhớ trong hoặc thiết bị lưu trữ ngoài)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ xử lý hình ảnh full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lưu trữ hình ảnh/video",
+     "toan_tu": "co",
+     "gia_tri": "Lưu trữ hình ảnh/video phù hợp (bộ nhớ trong hoặc thiết bị lưu trữ ngoài)",
+     "don_vi": null,
+     "quote": "- Lưu trữ hình ảnh/video phù hợp (có thể sử dụng bộ nhớ trong hoặc thiết bị lưu trữ ngoài)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Bộ xử lý hình ảnh full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:68",
+   "quote": "- Cảm biến hình ảnh 1 chip CMOS hoặc tốt hơn",
+   "noi_dung": "Cảm biến hình ảnh: có 1 chip CMOS hoặc tốt hơn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Đầu Camera full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cảm biến hình ảnh",
+     "toan_tu": "co",
+     "gia_tri": "1 chip CMOS hoặc tốt hơn",
+     "don_vi": null,
+     "quote": "- Cảm biến hình ảnh 1 chip CMOS hoặc tốt hơn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu Camera full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:69",
+   "quote": "- Độ phân giải tối thiểu ≥ 1920 x 1080 pixels",
+   "noi_dung": "Độ phân giải: ≥ 1920 x 1080 pixels",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Đầu Camera full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải",
+     "toan_tu": ">=",
+     "gia_tri": "1920 x 1080",
+     "don_vi": "pixels",
+     "quote": "- Độ phân giải tối thiểu ≥ 1920 x 1080 pixels",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu Camera full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:70",
+   "quote": "- Tiêu cự của đầu camera cố định hoặc có thể điều chỉnh",
+   "noi_dung": "Tiêu cự đầu camera: thuộc cố định hoặc có thể điều chỉnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Đầu Camera full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu cự đầu camera",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "cố định hoặc có thể điều chỉnh",
+     "don_vi": null,
+     "quote": "- Tiêu cự của đầu camera cố định hoặc có thể điều chỉnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu Camera full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:71",
+   "quote": "- Có ≥ 2 phím điều khiển chức năng trên đầu camera hoặc tương đương",
+   "noi_dung": "Phím điều khiển chức năng trên đầu camera: ≥ 2 phím",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Đầu Camera full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phím điều khiển chức năng trên đầu camera",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "phím",
+     "quote": "- Có ≥ 2 phím điều khiển chức năng trên đầu camera hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu Camera full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:72",
+   "quote": "- Có khả năng xử lý, khử khuẩn hoặc tiệt khuẩn theo phương pháp được nhà sản xuất quy định",
+   "noi_dung": "Khả năng xử lý, khử khuẩn/tiệt khuẩn: có Có khả năng xử lý, khử khuẩn hoặc tiệt khuẩn theo phương pháp được nhà sản xuất quy định",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Đầu Camera full HD",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khả năng xử lý, khử khuẩn/tiệt khuẩn",
+     "toan_tu": "co",
+     "gia_tri": "Có khả năng xử lý, khử khuẩn hoặc tiệt khuẩn theo phương pháp được nhà sản xuất quy định",
+     "don_vi": null,
+     "quote": "- Có khả năng xử lý, khử khuẩn hoặc tiệt khuẩn theo phương pháp được nhà sản xuất quy định",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Đầu Camera full HD"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:75",
+   "quote": "- Công nghệ LED hoặc công nghệ tương đương/tốt hơn",
+   "noi_dung": "Công nghệ nguồn sáng: thuộc LED hoặc công nghệ tương đương/tốt hơn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn sáng lạnh nội soi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Công nghệ nguồn sáng",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "LED hoặc công nghệ tương đương/tốt hơn",
+     "don_vi": null,
+     "quote": "- Công nghệ LED hoặc công nghệ tương đương/tốt hơn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Nguồn sáng lạnh nội soi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:76",
+   "quote": "- Tuổi thọ phù hợp với nhu cầu sử dụng: ≥30.000 giờ",
+   "noi_dung": "Tuổi thọ: ≥ 30.000 giờ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn sáng lạnh nội soi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tuổi thọ",
+     "toan_tu": ">=",
+     "gia_tri": "30.000",
+     "don_vi": "giờ",
+     "quote": "- Tuổi thọ phù hợp với nhu cầu sử dụng: ≥30.000 giờ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Nguồn sáng lạnh nội soi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:77",
+   "quote": "- Nguồn sáng hoạt động ổn định có độ ồn thấp",
+   "noi_dung": "Hoạt động ổn định, độ ồn thấp: có Nguồn sáng hoạt động ổn định có độ ồn thấp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn sáng lạnh nội soi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hoạt động ổn định, độ ồn thấp",
+     "toan_tu": "co",
+     "gia_tri": "Nguồn sáng hoạt động ổn định có độ ồn thấp",
+     "don_vi": null,
+     "quote": "- Nguồn sáng hoạt động ổn định có độ ồn thấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Nguồn sáng lạnh nội soi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:78",
+   "quote": "- Có khả năng điều chỉnh được cường độ sáng",
+   "noi_dung": "Điều chỉnh cường độ sáng: có Có khả năng điều chỉnh được cường độ sáng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn sáng lạnh nội soi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh cường độ sáng",
+     "toan_tu": "co",
+     "gia_tri": "Có khả năng điều chỉnh được cường độ sáng",
+     "don_vi": null,
+     "quote": "- Có khả năng điều chỉnh được cường độ sáng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Nguồn sáng lạnh nội soi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:79",
+   "quote": "- Nhiệt độ màu phù hợp quan sát nội soi: ≤6500K",
+   "noi_dung": "Nhiệt độ màu: ≤ 6500 K",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn sáng lạnh nội soi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ màu",
+     "toan_tu": "<=",
+     "gia_tri": "6500",
+     "don_vi": "K",
+     "quote": "- Nhiệt độ màu phù hợp quan sát nội soi: ≤6500K",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Nguồn sáng lạnh nội soi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:80",
+   "quote": "- Tương thích với ống soi và cáp dẫn sáng của hệ thống",
+   "noi_dung": "Tương thích ống soi và cáp dẫn sáng: có Tương thích với ống soi và cáp dẫn sáng của hệ thống",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Nguồn sáng lạnh nội soi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích ống soi và cáp dẫn sáng",
+     "toan_tu": "co",
+     "gia_tri": "Tương thích với ống soi và cáp dẫn sáng của hệ thống",
+     "don_vi": null,
+     "quote": "- Tương thích với ống soi và cáp dẫn sáng của hệ thống",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Nguồn sáng lạnh nội soi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:83",
+   "quote": "- Tương thích với nguồn sáng và ống soi của hệ thống",
+   "noi_dung": "Tương thích nguồn sáng và ống soi: có Tương thích với nguồn sáng và ống soi của hệ thống",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Cáp dẫn sáng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích nguồn sáng và ống soi",
+     "toan_tu": "co",
+     "gia_tri": "Tương thích với nguồn sáng và ống soi của hệ thống",
+     "don_vi": null,
+     "quote": "- Tương thích với nguồn sáng và ống soi của hệ thống",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cáp dẫn sáng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:84",
+   "quote": "- Đường kính và chiều dài phù hợp với hệ thống",
+   "noi_dung": "Đường kính và chiều dài phù hợp: có Đường kính và chiều dài phù hợp với hệ thống",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Cáp dẫn sáng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Đường kính và chiều dài phù hợp",
+     "toan_tu": "co",
+     "gia_tri": "Đường kính và chiều dài phù hợp với hệ thống",
+     "don_vi": null,
+     "quote": "- Đường kính và chiều dài phù hợp với hệ thống",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cáp dẫn sáng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:85",
+   "quote": "- Chiều dài tối thiểu ≥ 250 cm",
+   "noi_dung": "Chiều dài: ≥ 250 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Cáp dẫn sáng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chiều dài",
+     "toan_tu": ">=",
+     "gia_tri": "250",
+     "don_vi": "cm",
+     "quote": "- Chiều dài tối thiểu ≥ 250 cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cáp dẫn sáng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:86",
+   "quote": "- Chịu được điều kiện nhiệt/khử khuẩn theo hướng dẫn của nhà sản xuất",
+   "noi_dung": "Chịu điều kiện nhiệt/khử khuẩn: có Chịu được điều kiện nhiệt/khử khuẩn theo hướng dẫn của nhà sản xuất",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Cáp dẫn sáng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chịu điều kiện nhiệt/khử khuẩn",
+     "toan_tu": "co",
+     "gia_tri": "Chịu được điều kiện nhiệt/khử khuẩn theo hướng dẫn của nhà sản xuất",
+     "don_vi": null,
+     "quote": "- Chịu được điều kiện nhiệt/khử khuẩn theo hướng dẫn của nhà sản xuất",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cáp dẫn sáng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:87",
+   "quote": "- Có cơ cấu kết nối và khóa an toàn phù hợp",
+   "noi_dung": "Cơ cấu kết nối và khóa an toàn: có Có cơ cấu kết nối và khóa an toàn phù hợp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Cáp dẫn sáng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cơ cấu kết nối và khóa an toàn",
+     "toan_tu": "co",
+     "gia_tri": "Có cơ cấu kết nối và khóa an toàn phù hợp",
+     "don_vi": null,
+     "quote": "- Có cơ cấu kết nối và khóa an toàn phù hợp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Cáp dẫn sáng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:90",
+   "quote": "- Màn hình công nghệ LCD với tấm nền IPS hoặc tương đương/tốt hơn",
+   "noi_dung": "Công nghệ màn hình: thuộc LCD với tấm nền IPS hoặc tương đương/tốt hơn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Màn hình Full HD chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Công nghệ màn hình",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "LCD với tấm nền IPS hoặc tương đương/tốt hơn",
+     "don_vi": null,
+     "quote": "- Màn hình công nghệ LCD với tấm nền IPS hoặc tương đương/tốt hơn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình Full HD chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:91",
+   "quote": "- Độ phân giải tối thiểu: ≥ 1920 x 1080 pixels",
+   "noi_dung": "Độ phân giải: ≥ 1920 x 1080 pixels",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Màn hình Full HD chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải",
+     "toan_tu": ">=",
+     "gia_tri": "1920 x 1080",
+     "don_vi": "pixels",
+     "quote": "- Độ phân giải tối thiểu: ≥ 1920 x 1080 pixels",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình Full HD chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:92",
+   "quote": "- Kích thước màn hình tối thiểu: ≥27 inch",
+   "noi_dung": "Kích thước màn hình: ≥ 27 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Màn hình Full HD chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước màn hình",
+     "toan_tu": ">=",
+     "gia_tri": "27",
+     "don_vi": "inch",
+     "quote": "- Kích thước màn hình tối thiểu: ≥27 inch",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình Full HD chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:93",
+   "quote": "- Góc nhìn phù hợp với việc quan sát trong phòng mổ: ≥178 độ (trái/phải; trên/dưới)",
+   "noi_dung": "Góc nhìn: ≥ 178 độ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Màn hình Full HD chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Góc nhìn",
+     "toan_tu": ">=",
+     "gia_tri": "178",
+     "don_vi": "độ",
+     "quote": "- Góc nhìn phù hợp với việc quan sát trong phòng mổ: ≥178 độ (trái/phải; trên/dưới)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình Full HD chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:94",
+   "quote": "- Có các cổng kết nối cần thiết để nhận tín hiệu từ hệ thống xử lý hình ảnh",
+   "noi_dung": "Cổng kết nối nhận tín hiệu: có Có các cổng kết nối cần thiết để nhận tín hiệu từ hệ thống xử lý hình ảnh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Màn hình Full HD chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cổng kết nối nhận tín hiệu",
+     "toan_tu": "co",
+     "gia_tri": "Có các cổng kết nối cần thiết để nhận tín hiệu từ hệ thống xử lý hình ảnh",
+     "don_vi": null,
+     "quote": "- Có các cổng kết nối cần thiết để nhận tín hiệu từ hệ thống xử lý hình ảnh",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Màn hình Full HD chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:98",
+   "quote": "- Thiết bị ứng dụng được tối thiểu trong phẫu thuật nội soi ổ bụng, lồng ngực, phẫu thuật tim mạch",
+   "noi_dung": "Ứng dụng phẫu thuật nội soi: có ổ bụng, lồng ngực, phẫu thuật tim mạch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ứng dụng phẫu thuật nội soi",
+     "toan_tu": "co",
+     "gia_tri": "ổ bụng, lồng ngực, phẫu thuật tim mạch",
+     "don_vi": null,
+     "quote": "- Thiết bị ứng dụng được tối thiểu trong phẫu thuật nội soi ổ bụng, lồng ngực, phẫu thuật tim mạch",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:99",
+   "quote": "- Điều khiển bằng màn hình cảm ứng hoặc tương đương, kích thước ≥7 inch",
+   "noi_dung": "Điều khiển bằng màn hình cảm ứng: có màn hình cảm ứng hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Điều khiển bằng màn hình cảm ứng",
+     "toan_tu": "co",
+     "gia_tri": "màn hình cảm ứng hoặc tương đương",
+     "don_vi": null,
+     "quote": "- Điều khiển bằng màn hình cảm ứng hoặc tương đương, kích thước ≥7 inch",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:99",
+   "quote": "- Điều khiển bằng màn hình cảm ứng hoặc tương đương, kích thước ≥7 inch",
+   "noi_dung": "Kích thước màn hình điều khiển: ≥ 7 inch",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích thước màn hình điều khiển",
+     "toan_tu": ">=",
+     "gia_tri": "7",
+     "don_vi": "inch",
+     "quote": "- Điều khiển bằng màn hình cảm ứng hoặc tương đương, kích thước ≥7 inch",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:100",
+   "quote": "- Có khả năng hiển thị tối thiểu thông tin của chế độ bơm khí và các thông số bơm khí cài đặt và thực tế",
+   "noi_dung": "Hiển thị thông tin bơm khí: có chế độ bơm khí và các thông số bơm khí cài đặt và thực tế",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị thông tin bơm khí",
+     "toan_tu": "co",
+     "gia_tri": "chế độ bơm khí và các thông số bơm khí cài đặt và thực tế",
+     "don_vi": null,
+     "quote": "- Có khả năng hiển thị tối thiểu thông tin của chế độ bơm khí và các thông số bơm khí cài đặt và thực tế",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:101",
+   "quote": "- Có tính năng tự động điều chỉnh lưu lượng bơm",
+   "noi_dung": "Tự động điều chỉnh lưu lượng bơm: có Có tính năng tự động điều chỉnh lưu lượng bơm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tự động điều chỉnh lưu lượng bơm",
+     "toan_tu": "co",
+     "gia_tri": "Có tính năng tự động điều chỉnh lưu lượng bơm",
+     "don_vi": null,
+     "quote": "- Có tính năng tự động điều chỉnh lưu lượng bơm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:102",
+   "quote": "- Có chế độ bơm đặc biệt cho trẻ em",
+   "noi_dung": "Chế độ bơm đặc biệt cho trẻ em: có Có chế độ bơm đặc biệt cho trẻ em",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ bơm đặc biệt cho trẻ em",
+     "toan_tu": "co",
+     "gia_tri": "Có chế độ bơm đặc biệt cho trẻ em",
+     "don_vi": null,
+     "quote": "- Có chế độ bơm đặc biệt cho trẻ em",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:103",
+   "quote": "- Có báo động khi xảy ra quá áp",
+   "noi_dung": "Báo động quá áp: có Có báo động khi xảy ra quá áp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Báo động quá áp",
+     "toan_tu": "co",
+     "gia_tri": "Có báo động khi xảy ra quá áp",
+     "don_vi": null,
+     "quote": "- Có báo động khi xảy ra quá áp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:104",
+   "quote": "- Lưu lượng bơm có thể đến tối đa: 40 lít/phút",
+   "noi_dung": "Lưu lượng bơm tối đa: ≥ 40 lít/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lưu lượng bơm tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "40",
+     "don_vi": "lít/phút",
+     "quote": "- Lưu lượng bơm có thể đến tối đa: 40 lít/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:105",
+   "quote": "- Áp lực bơm có thể lên đến tối đa: 30 mmHg",
+   "noi_dung": "Áp lực bơm tối đa: ≥ 30 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Áp lực bơm tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "30",
+     "don_vi": "mmHg",
+     "quote": "- Áp lực bơm có thể lên đến tối đa: 30 mmHg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:106",
+   "quote": "- Có khả năng kết nối, sử dụng đồng bộ với các thành phần của hệ thống",
+   "noi_dung": "Kết nối, sử dụng đồng bộ với hệ thống: có Có khả năng kết nối, sử dụng đồng bộ với các thành phần của hệ thống",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Máy bơm khí CO2 lưu lượng cao",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kết nối, sử dụng đồng bộ với hệ thống",
+     "toan_tu": "co",
+     "gia_tri": "Có khả năng kết nối, sử dụng đồng bộ với các thành phần của hệ thống",
+     "don_vi": null,
+     "quote": "- Có khả năng kết nối, sử dụng đồng bộ với các thành phần của hệ thống",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Máy bơm khí CO2 lưu lượng cao"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:109",
+   "quote": "- Sử dụng trong phẫu thuật thông thường và phẫu thuật nội soi",
+   "noi_dung": "Phạm vi sử dụng: có phẫu thuật thông thường và phẫu thuật nội soi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phạm vi sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "phẫu thuật thông thường và phẫu thuật nội soi",
+     "don_vi": null,
+     "quote": "- Sử dụng trong phẫu thuật thông thường và phẫu thuật nội soi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:110",
+   "quote": "- Công suất tối đa ≥350 W.",
+   "noi_dung": "Công suất tối đa: ≥ 350 W",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Công suất tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "350",
+     "don_vi": "W",
+     "quote": "- Công suất tối đa ≥350 W.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:111",
+   "quote": "- Khả năng lưu trữ ≥ 10 chế độ",
+   "noi_dung": "Khả năng lưu trữ chế độ: ≥ 10 chế độ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khả năng lưu trữ chế độ",
+     "toan_tu": ">=",
+     "gia_tri": "10",
+     "don_vi": "chế độ",
+     "quote": "- Khả năng lưu trữ ≥ 10 chế độ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:112",
+   "quote": "- Tự động giám sát công suất sử dụng và tự kiểm tra, phát hiện lỗi tự động",
+   "noi_dung": "Tự động giám sát công suất, tự kiểm tra lỗi: có Tự động giám sát công suất sử dụng và tự kiểm tra, phát hiện lỗi tự động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tự động giám sát công suất, tự kiểm tra lỗi",
+     "toan_tu": "co",
+     "gia_tri": "Tự động giám sát công suất sử dụng và tự kiểm tra, phát hiện lỗi tự động",
+     "don_vi": null,
+     "quote": "- Tự động giám sát công suất sử dụng và tự kiểm tra, phát hiện lỗi tự động",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:113",
+   "quote": "- Chế độ cắt: Có tối thiểu cắt đơn cực, đông đơn cực và đông lưỡng cực",
+   "noi_dung": "Chế độ cắt: có cắt đơn cực, đông đơn cực và đông lưỡng cực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ cắt",
+     "toan_tu": "co",
+     "gia_tri": "cắt đơn cực, đông đơn cực và đông lưỡng cực",
+     "don_vi": null,
+     "quote": "- Chế độ cắt: Có tối thiểu cắt đơn cực, đông đơn cực và đông lưỡng cực",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:114",
+   "quote": "+ Chế độ cắt đơn cực: Có tối thiểu Cut và Blend hoặc tương đương",
+   "noi_dung": "Chế độ cắt đơn cực: có Cut và Blend hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ cắt đơn cực",
+     "toan_tu": "co",
+     "gia_tri": "Cut và Blend hoặc tương đương",
+     "don_vi": null,
+     "quote": "+ Chế độ cắt đơn cực: Có tối thiểu Cut và Blend hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:115",
+   "quote": "+ Chế độ đông đơn cực: Có tối thiểu Coagulation hoặc tương đương",
+   "noi_dung": "Chế độ đông đơn cực: có Coagulation hoặc tương đương",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ đông đơn cực",
+     "toan_tu": "co",
+     "gia_tri": "Coagulation hoặc tương đương",
+     "don_vi": null,
+     "quote": "+ Chế độ đông đơn cực: Có tối thiểu Coagulation hoặc tương đương",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:116",
+   "quote": "+ Chế độ lưỡng cực: Có tối thiểu Bipolar coagulation; tương thích trong phẫu thuật nội soi",
+   "noi_dung": "Chế độ lưỡng cực: có Bipolar coagulation; tương thích trong phẫu thuật nội soi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ lưỡng cực",
+     "toan_tu": "co",
+     "gia_tri": "Bipolar coagulation; tương thích trong phẫu thuật nội soi",
+     "don_vi": null,
+     "quote": "+ Chế độ lưỡng cực: Có tối thiểu Bipolar coagulation; tương thích trong phẫu thuật nội soi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:117",
+   "quote": "- Có khả năng kết nối với các dụng cụ phẫu thuật dùng trong nội soi",
+   "noi_dung": "Kết nối dụng cụ phẫu thuật nội soi: có Có khả năng kết nối với các dụng cụ phẫu thuật dùng trong nội soi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kết nối dụng cụ phẫu thuật nội soi",
+     "toan_tu": "co",
+     "gia_tri": "Có khả năng kết nối với các dụng cụ phẫu thuật dùng trong nội soi",
+     "don_vi": null,
+     "quote": "- Có khả năng kết nối với các dụng cụ phẫu thuật dùng trong nội soi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:118",
+   "quote": "- Có đầy đủ dây cáp, bàn đạp và phụ kiện cần thiết để sử dụng với bộ dụng cụ nội soi được cung cấp",
+   "noi_dung": "Dây cáp, bàn đạp, phụ kiện: có Có đầy đủ dây cáp, bàn đạp và phụ kiện cần thiết",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dây cáp, bàn đạp, phụ kiện",
+     "toan_tu": "co",
+     "gia_tri": "Có đầy đủ dây cáp, bàn đạp và phụ kiện cần thiết",
+     "don_vi": null,
+     "quote": "- Có đầy đủ dây cáp, bàn đạp và phụ kiện cần thiết để sử dụng với bộ dụng cụ nội soi được cung cấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:119",
+   "quote": "- Có khả năng kích hoạt bằng bàn đạp chân.",
+   "noi_dung": "Kích hoạt bằng bàn đạp chân: có Có khả năng kích hoạt bằng bàn đạp chân",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kích hoạt bằng bàn đạp chân",
+     "toan_tu": "co",
+     "gia_tri": "Có khả năng kích hoạt bằng bàn đạp chân",
+     "don_vi": null,
+     "quote": "- Có khả năng kích hoạt bằng bàn đạp chân.",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:120",
+   "quote": "- Tương thích với bộ dụng cụ nội soi",
+   "noi_dung": "Tương thích bộ dụng cụ nội soi: có Tương thích với bộ dụng cụ nội soi",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dao mổ điện cao tần",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tương thích bộ dụng cụ nội soi",
+     "toan_tu": "co",
+     "gia_tri": "Tương thích với bộ dụng cụ nội soi",
+     "don_vi": null,
+     "quote": "- Tương thích với bộ dụng cụ nội soi",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Dao mổ điện cao tần"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "- Di chuyển trên 4 bánh xe, 4 bánh có khóa",
+   "noi_dung": "Số bánh xe: = 4 bánh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Xe đẩy chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số bánh xe",
+     "toan_tu": "=",
+     "gia_tri": "4",
+     "don_vi": "bánh",
+     "quote": "- Di chuyển trên 4 bánh xe, 4 bánh có khóa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Xe đẩy chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:123",
+   "quote": "- Di chuyển trên 4 bánh xe, 4 bánh có khóa",
+   "noi_dung": "Số bánh có khóa: = 4 bánh",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Xe đẩy chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số bánh có khóa",
+     "toan_tu": "=",
+     "gia_tri": "4",
+     "don_vi": "bánh",
+     "quote": "- Di chuyển trên 4 bánh xe, 4 bánh có khóa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Xe đẩy chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:124",
+   "quote": "- Có tay treo màn hình",
+   "noi_dung": "Tay treo màn hình: có Có tay treo màn hình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Xe đẩy chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tay treo màn hình",
+     "toan_tu": "co",
+     "gia_tri": "Có tay treo màn hình",
+     "don_vi": null,
+     "quote": "- Có tay treo màn hình",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Xe đẩy chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:125",
+   "quote": "- Có ngăn kéo đựng đồ",
+   "noi_dung": "Ngăn kéo đựng đồ: có Có ngăn kéo đựng đồ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Xe đẩy chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ngăn kéo đựng đồ",
+     "toan_tu": "co",
+     "gia_tri": "Có ngăn kéo đựng đồ",
+     "don_vi": null,
+     "quote": "- Có ngăn kéo đựng đồ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Xe đẩy chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:126",
+   "quote": "- Có ≥ 03 ngăn để máy và phụ kiện",
+   "noi_dung": "Ngăn để máy và phụ kiện: ≥ 03 ngăn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Xe đẩy chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ngăn để máy và phụ kiện",
+     "toan_tu": ">=",
+     "gia_tri": "03",
+     "don_vi": "ngăn",
+     "quote": "- Có ≥ 03 ngăn để máy và phụ kiện",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Xe đẩy chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:127",
+   "quote": "- Tích hợp ≥ 8 ổ cắm điện chống nước",
+   "noi_dung": "Ổ cắm điện chống nước tích hợp: ≥ 8 ổ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Xe đẩy chuyên dụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ổ cắm điện chống nước tích hợp",
+     "toan_tu": ">=",
+     "gia_tri": "8",
+     "don_vi": "ổ",
+     "quote": "- Tích hợp ≥ 8 ổ cắm điện chống nước",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Xe đẩy chuyên dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:130",
+   "quote": "Ống kính nội soi 30° hoặc tương đương: 01 cái.",
+   "noi_dung": "Ống kính nội soi 30° (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ống kính nội soi 30° (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Ống kính nội soi 30° hoặc tương đương: 01 cái.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:130",
+   "quote": "Ống kính nội soi 30° hoặc tương đương: 01 cái.",
+   "noi_dung": "Ống kính nội soi — góc nhìn: = 30 °",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Ống kính nội soi — góc nhìn",
+     "toan_tu": "=",
+     "gia_tri": "30",
+     "don_vi": "°",
+     "quote": "Ống kính nội soi 30° hoặc tương đương: 01 cái.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:131",
+   "quote": "Van Trocar và Vỏ Trocar phù hợp: 04 bộ",
+   "noi_dung": "Van Trocar và Vỏ Trocar (số lượng): ≥ 04 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Van Trocar và Vỏ Trocar (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "04",
+     "don_vi": "bộ",
+     "quote": "Van Trocar và Vỏ Trocar phù hợp: 04 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:132",
+   "quote": "Nòng trocar phù hợp: 04 cái",
+   "noi_dung": "Nòng trocar (số lượng): ≥ 04 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nòng trocar (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "04",
+     "don_vi": "cái",
+     "quote": "Nòng trocar phù hợp: 04 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:133",
+   "quote": "Bộ phận van/đệm kín trocar: 02 gói",
+   "noi_dung": "Bộ phận van/đệm kín trocar (số lượng): ≥ 02 gói",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ phận van/đệm kín trocar (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "gói",
+     "quote": "Bộ phận van/đệm kín trocar: 02 gói",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:134",
+   "quote": "Nắp giảm khẩu kính: 01 cái",
+   "noi_dung": "Nắp giảm khẩu kính (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nắp giảm khẩu kính (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Nắp giảm khẩu kính: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:136",
+   "quote": "6.1. Tay cầm nội soi có khóa: ≥02 cái",
+   "noi_dung": "Tay cầm nội soi có khóa (số lượng): ≥ 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dụng cụ kẹp/ giữ mô",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tay cầm nội soi có khóa (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "6.1. Tay cầm nội soi có khóa: ≥02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Dụng cụ kẹp/ giữ mô"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:137",
+   "quote": "6.2. Vỏ ngoài cách điện, có vạch chia cm: ≥02 cái",
+   "noi_dung": "Vỏ ngoài cách điện, có vạch chia cm (số lượng): ≥ 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dụng cụ kẹp/ giữ mô",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vỏ ngoài cách điện, có vạch chia cm (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "6.2. Vỏ ngoài cách điện, có vạch chia cm: ≥02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Dụng cụ kẹp/ giữ mô"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:138",
+   "quote": "6.3. Hàm forceps kẹp clickline nhiều răng: ≥01 cái",
+   "noi_dung": "Hàm forceps kẹp clickline nhiều răng (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dụng cụ kẹp/ giữ mô",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hàm forceps kẹp clickline nhiều răng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "6.3. Hàm forceps kẹp clickline nhiều răng: ≥01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Dụng cụ kẹp/ giữ mô"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:139",
+   "quote": "6.4. Hàm forceps kẹp clickline có lỗ mở: ≥01 cái",
+   "noi_dung": "Hàm forceps kẹp clickline có lỗ mở (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dụng cụ kẹp/ giữ mô",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hàm forceps kẹp clickline có lỗ mở (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "6.4. Hàm forceps kẹp clickline có lỗ mở: ≥01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Dụng cụ kẹp/ giữ mô"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:141",
+   "quote": "7.1. Tay cầm không khóa: ≥01 cái",
+   "noi_dung": "Tay cầm không khóa (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dụng cụ phẫu tích/bóc tách",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tay cầm không khóa (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "7.1. Tay cầm không khóa: ≥01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Dụng cụ phẫu tích/bóc tách"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:142",
+   "quote": "7.2. Vỏ ngoài cách điện, có vạch chia cm: ≥01 cái",
+   "noi_dung": "Vỏ ngoài cách điện, có vạch chia cm (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dụng cụ phẫu tích/bóc tách",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vỏ ngoài cách điện, có vạch chia cm (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "7.2. Vỏ ngoài cách điện, có vạch chia cm: ≥01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Dụng cụ phẫu tích/bóc tách"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:143",
+   "quote": "7.3. Hàm forceps kẹp và phẫu tích clickline: ≥01 cái",
+   "noi_dung": "Hàm forceps kẹp và phẫu tích clickline (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Dụng cụ phẫu tích/bóc tách",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hàm forceps kẹp và phẫu tích clickline (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "7.3. Hàm forceps kẹp và phẫu tích clickline: ≥01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Dụng cụ phẫu tích/bóc tách"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:144",
+   "quote": "Kéo phẫu thuật nội soi: ≥01 cái (bao gồm: tay cầm, cỏ ngoài, ruột kéo)",
+   "noi_dung": "Kéo phẫu thuật nội soi (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kéo phẫu thuật nội soi (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Kéo phẫu thuật nội soi: ≥01 cái (bao gồm: tay cầm, cỏ ngoài, ruột kéo)",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:145",
+   "quote": "Dụng cụ cầm máu đơn cực: ≥01 cái.",
+   "noi_dung": "Dụng cụ cầm máu đơn cực (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dụng cụ cầm máu đơn cực (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Dụng cụ cầm máu đơn cực: ≥01 cái.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:146",
+   "quote": "Ống tưới hút: ≥01 cái.",
+   "noi_dung": "Ống tưới hút (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ống tưới hút (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "Ống tưới hút: ≥01 cái.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:147",
+   "quote": "Dụng cụ kẹp kim: ≥02 cái",
+   "noi_dung": "Dụng cụ kẹp kim (số lượng): ≥ 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dụng cụ kẹp kim (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Dụng cụ kẹp kim: ≥02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:148",
+   "quote": "Dụng cụ lưỡng cực: ≥01 bộ (01 bộ bao gồm: tay cầm, vỏ ngoài, vỏ trong, hàm kẹp)",
+   "noi_dung": "Dụng cụ lưỡng cực (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dụng cụ lưỡng cực (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "Dụng cụ lưỡng cực: ≥01 bộ (01 bộ bao gồm: tay cầm, vỏ ngoài, vỏ trong, hàm kẹp)",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:149",
+   "quote": "Cáp cao tần đơn cực: ≥02 cái.",
+   "noi_dung": "Cáp cao tần đơn cực (số lượng): ≥ 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cáp cao tần đơn cực (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Cáp cao tần đơn cực: ≥02 cái.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:150",
+   "quote": "Cáp cao tần lưỡng cực: ≥02 cái.",
+   "noi_dung": "Cáp cao tần lưỡng cực (số lượng): ≥ 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cáp cao tần lưỡng cực (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "Cáp cao tần lưỡng cực: ≥02 cái.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:151",
+   "quote": "Dụng cụ vệ sinh dụng cụ: ≥05 cái.",
+   "noi_dung": "Dụng cụ vệ sinh dụng cụ (số lượng): ≥ 05 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dụng cụ vệ sinh dụng cụ (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "05",
+     "don_vi": "cái",
+     "quote": "Dụng cụ vệ sinh dụng cụ: ≥05 cái.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:152",
+   "quote": "*Các dụng cụ, phụ kiện nêu trên phải đồng bộ, tương thích với nhau và phù hợp sử dụng cho phẫu thuật nội soi ổ bụng.",
+   "noi_dung": "Dụng cụ đồng bộ, tương thích: có đồng bộ, tương thích với nhau và phù hợp sử dụng cho phẫu thuật nội soi ổ bụng; dụng cụ đốt điện và cáp tương thích dao mổ điện",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dụng cụ đồng bộ, tương thích",
+     "toan_tu": "co",
+     "gia_tri": "đồng bộ, tương thích với nhau và phù hợp sử dụng cho phẫu thuật nội soi ổ bụng; dụng cụ đốt điện và cáp tương thích dao mổ điện",
+     "don_vi": null,
+     "quote": "*Các dụng cụ, phụ kiện nêu trên phải đồng bộ, tương thích với nhau và phù hợp sử dụng cho phẫu thuật nội soi ổ bụng.",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Bộ dụng cụ phẫu thuật nội soi ổ bụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:155",
+   "quote": "- Địa điểm lắp đặt và bàn giao: Tại nơi sử dụng",
+   "noi_dung": "Địa điểm lắp đặt và bàn giao: = Tại nơi sử dụng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Địa điểm lắp đặt và bàn giao",
+     "toan_tu": "=",
+     "gia_tri": "Tại nơi sử dụng",
+     "don_vi": null,
+     "quote": "- Địa điểm lắp đặt và bàn giao: Tại nơi sử dụng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:156",
+   "quote": "- Thời gian bảo hành ≥ 12 tháng sau khi nghiệm thu đưa vào sử dụng.",
+   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "- Thời gian bảo hành ≥ 12 tháng sau khi nghiệm thu đưa vào sử dụng.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null,
+     "dieu_kien_do": "sau khi nghiệm thu đưa vào sử dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:157",
+   "quote": "- Bảo trì trong thời gian bảo hành: Theo tiêu chuẩn của hãng sản xuất",
+   "noi_dung": "Bảo trì trong thời gian bảo hành: có Theo tiêu chuẩn của hãng sản xuất",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bảo trì trong thời gian bảo hành",
+     "toan_tu": "co",
+     "gia_tri": "Theo tiêu chuẩn của hãng sản xuất",
+     "don_vi": null,
+     "quote": "- Bảo trì trong thời gian bảo hành: Theo tiêu chuẩn của hãng sản xuất",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:158",
+   "quote": "- Có cung cấp tài liệu hướng dẫn sử dụng bằng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Có cung cấp tài liệu hướng dẫn sử dụng bằng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:159",
+   "quote": "- Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+   "noi_dung": "Hướng dẫn KTV sử dụng thành thạo: có Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hướng dẫn KTV sử dụng thành thạo",
+     "toan_tu": "co",
+     "gia_tri": "Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+     "don_vi": null,
+     "quote": "- Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:160",
+   "quote": "- Hồ sơ pháp lý và tài liệu kèm theo: cung cấp đầy đủ hồ sơ, tài liệu theo quy định hiện hành đối với trang thiết bị y tế",
+   "noi_dung": "Hồ sơ pháp lý và tài liệu kèm theo: có nguồn gốc, xuất xứ, chất lượng, lưu hành, phân loại trang thiết bị y tế",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hồ sơ pháp lý và tài liệu kèm theo",
+     "toan_tu": "co",
+     "gia_tri": "nguồn gốc, xuất xứ, chất lượng, lưu hành, phân loại trang thiết bị y tế",
+     "don_vi": null,
+     "quote": "- Hồ sơ pháp lý và tài liệu kèm theo: cung cấp đầy đủ hồ sơ, tài liệu theo quy định hiện hành đối với trang thiết bị y tế",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:164",
+   "quote": "- Năm sản xuất: Từ năm 2026 trở đi",
+   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năm sản xuất",
+     "toan_tu": ">=",
+     "gia_tri": "2026",
+     "don_vi": null,
+     "quote": "- Năm sản xuất: Từ năm 2026 trở đi",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:165",
+   "quote": "- Tình trạng: mới 100%",
+   "noi_dung": "Tình trạng: có mới 100%",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tình trạng",
+     "toan_tu": "co",
+     "gia_tri": "mới 100%",
+     "don_vi": null,
+     "quote": "- Tình trạng: mới 100%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:166",
+   "quote": "- Nhà sản xuất đạt tiêu chuẩn quản lý chất lượng: ISO 13485 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: = ISO 13485 hoặc tương đương",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "=",
+     "gia_tri": "ISO 13485 hoặc tương đương",
+     "don_vi": null,
+     "quote": "- Nhà sản xuất đạt tiêu chuẩn quản lý chất lượng: ISO 13485 hoặc tương đương",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:167",
+   "quote": "- Nguồn điện sử dụng: 100-240V, 50/60Hz",
+   "noi_dung": "Nguồn điện sử dụng (điện áp): = 100-240 V",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Nguồn điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn điện sử dụng (điện áp)",
+     "toan_tu": "=",
+     "gia_tri": "100-240",
+     "don_vi": "V",
+     "quote": "- Nguồn điện sử dụng: 100-240V, 50/60Hz",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Nguồn điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:167",
+   "quote": "- Nguồn điện sử dụng: 100-240V, 50/60Hz",
+   "noi_dung": "Nguồn điện sử dụng (tần số): = 50/60 Hz",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Nguồn điện",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Nguồn điện sử dụng (tần số)",
+     "toan_tu": "=",
+     "gia_tri": "50/60",
+     "don_vi": "Hz",
+     "quote": "- Nguồn điện sử dụng: 100-240V, 50/60Hz",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Nguồn điện"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:169",
+   "quote": "+ Nhiệt độ tối đa đến 40oC",
+   "noi_dung": "Nhiệt độ tối đa: ≥ 40 oC",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Điều kiện môi trường hoạt động",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Nhiệt độ tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "40",
+     "don_vi": "oC",
+     "quote": "+ Nhiệt độ tối đa đến 40oC",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Điều kiện môi trường hoạt động"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:170",
+   "quote": "+ Độ ẩm tối đa đến 95%",
+   "noi_dung": "Độ ẩm tối đa: ≥ 95 %",
+   "nhom": "yeu_cau_chung",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Điều kiện môi trường hoạt động",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Độ ẩm tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "95",
+     "don_vi": "%",
+     "quote": "+ Độ ẩm tối đa đến 95%",
+     "nhom_yc": "yeu_cau_chung",
+     "bo_phan": "Điều kiện môi trường hoạt động"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:175",
+   "quote": "* Máy chính kèm phụ kiện tiêu chuẩn: 01 bộ, trong đó bao gồm:",
+   "noi_dung": "Máy chính kèm phụ kiện tiêu chuẩn (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính kèm phụ kiện tiêu chuẩn (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "* Máy chính kèm phụ kiện tiêu chuẩn: 01 bộ, trong đó bao gồm:",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:176",
+   "quote": "- Máy chính kèm màn hình cảm ứng: 01 cái",
+   "noi_dung": "Máy chính kèm màn hình cảm ứng (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Máy chính kèm màn hình cảm ứng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "- Máy chính kèm màn hình cảm ứng: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:177",
+   "quote": "- Bộ dây cấp khí nén: 01 bộ",
+   "noi_dung": "Bộ dây cấp khí nén (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ dây cấp khí nén (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Bộ dây cấp khí nén: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:178",
+   "quote": "- Bộ dây cấp Oxy: 01 bộ",
+   "noi_dung": "Bộ dây cấp Oxy (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ dây cấp Oxy (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Bộ dây cấp Oxy: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:179",
+   "quote": "- Hệ thống hấp thụ CO2: 01 bộ",
+   "noi_dung": "Hệ thống hấp thụ CO2 (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hệ thống hấp thụ CO2 (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Hệ thống hấp thụ CO2: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:180",
+   "quote": "- Bộ thải khí mê: 01 bộ",
+   "noi_dung": "Bộ thải khí mê (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ thải khí mê (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Bộ thải khí mê: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:181",
+   "quote": "- Cảm biến đo lưu lượng, sử dụng nhiều lần: 02 cái",
+   "noi_dung": "Cảm biến đo lưu lượng, sử dụng nhiều lần (số lượng): ≥ 02 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cảm biến đo lưu lượng, sử dụng nhiều lần (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "02",
+     "don_vi": "cái",
+     "quote": "- Cảm biến đo lưu lượng, sử dụng nhiều lần: 02 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:182",
+   "quote": "- Bình bốc hơi: 01 bình",
+   "noi_dung": "Bình bốc hơi (số lượng): ≥ 01 bình",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bình bốc hơi (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bình",
+     "quote": "- Bình bốc hơi: 01 bình",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:183",
+   "quote": "- Ắc quy tự nạp dự phòng trong máy đảm bảo máy hoạt động đến 120 phút",
+   "noi_dung": "Ắc quy tự nạp dự phòng — thời gian hoạt động: ≥ 120 phút",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ắc quy tự nạp dự phòng — thời gian hoạt động",
+     "toan_tu": ">=",
+     "gia_tri": "120",
+     "don_vi": "phút",
+     "quote": "- Ắc quy tự nạp dự phòng trong máy đảm bảo máy hoạt động đến 120 phút",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:184",
+   "quote": "- Xe đẩy đồng bộ chính hãng: 01 bộ",
+   "noi_dung": "Xe đẩy đồng bộ chính hãng (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Xe đẩy đồng bộ chính hãng (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Xe đẩy đồng bộ chính hãng: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:185",
+   "quote": "- Khối EtCO2 kèm phụ kiện: 01 bộ",
+   "noi_dung": "Khối EtCO2 kèm phụ kiện (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Cấu hình",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối EtCO2 kèm phụ kiện (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Khối EtCO2 kèm phụ kiện: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Cấu hình"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:187",
+   "quote": "- Bộ cung cấp oxy phụ trợ: 01 bộ",
+   "noi_dung": "Bộ cung cấp oxy phụ trợ (số lượng): ≥ 01 bộ",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Thiết bị, vật tư kèm theo",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bộ cung cấp oxy phụ trợ (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Bộ cung cấp oxy phụ trợ: 01 bộ",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Thiết bị, vật tư kèm theo"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:188",
+   "quote": "- Mặt nạ gây mê người lớn, trẻ em sử dụng nhiều lần: 01 bộ (02 cái)",
+   "noi_dung": "Mặt nạ gây mê người lớn, trẻ em sử dụng nhiều lần (số lượng): ≥ 01 bộ (02 cái)",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Thiết bị, vật tư kèm theo",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Mặt nạ gây mê người lớn, trẻ em sử dụng nhiều lần (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ (02 cái)",
+     "quote": "- Mặt nạ gây mê người lớn, trẻ em sử dụng nhiều lần: 01 bộ (02 cái)",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Thiết bị, vật tư kèm theo"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:189",
+   "quote": "- Dây gây mê người lớn, trẻ em sử dụng nhiều lần: 01 bộ (02 cái)",
+   "noi_dung": "Dây gây mê người lớn, trẻ em sử dụng nhiều lần (số lượng): ≥ 01 bộ (02 cái)",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Thiết bị, vật tư kèm theo",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dây gây mê người lớn, trẻ em sử dụng nhiều lần (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ (02 cái)",
+     "quote": "- Dây gây mê người lớn, trẻ em sử dụng nhiều lần: 01 bộ (02 cái)",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Thiết bị, vật tư kèm theo"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:190",
+   "quote": "- Bóng bóp: 01 cái",
+   "noi_dung": "Bóng bóp (số lượng): ≥ 01 cái",
+   "nhom": "cau_hinh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Thiết bị, vật tư kèm theo",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bóng bóp (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "cái",
+     "quote": "- Bóng bóp: 01 cái",
+     "nhom_yc": "cau_hinh",
+     "bo_phan": "Thiết bị, vật tư kèm theo"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:194",
+   "quote": "- Sử dụng được cho người lớn và trẻ em",
+   "noi_dung": "Đối tượng sử dụng: có người lớn và trẻ em",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đối tượng sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "người lớn và trẻ em",
+     "don_vi": null,
+     "quote": "- Sử dụng được cho người lớn và trẻ em",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:195",
+   "quote": "- Lắp được ít nhất 2 bình bốc hơi, có cơ cấu khóa bình",
+   "noi_dung": "Số bình bốc hơi lắp được: ≥ 2 bình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Số bình bốc hơi lắp được",
+     "toan_tu": ">=",
+     "gia_tri": "2",
+     "don_vi": "bình",
+     "quote": "- Lắp được ít nhất 2 bình bốc hơi, có cơ cấu khóa bình",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:195",
+   "quote": "- Lắp được ít nhất 2 bình bốc hơi, có cơ cấu khóa bình",
+   "noi_dung": "Cơ cấu khóa bình bốc hơi: có có cơ cấu khóa bình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cơ cấu khóa bình bốc hơi",
+     "toan_tu": "co",
+     "gia_tri": "có cơ cấu khóa bình",
+     "don_vi": null,
+     "quote": "- Lắp được ít nhất 2 bình bốc hơi, có cơ cấu khóa bình",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:196",
+   "quote": "- Có van giới hạn áp lực điều chỉnh áp lực: Từ ≤ 5 đến ≥ 70 cmH2O",
+   "noi_dung": "Van giới hạn áp lực điều chỉnh áp lực: bao phủ ≤ 5 đến ≥ 70 cmH2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Van giới hạn áp lực điều chỉnh áp lực",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 5 đến ≥ 70",
+     "don_vi": "cmH2O",
+     "quote": "- Có van giới hạn áp lực điều chỉnh áp lực: Từ ≤ 5 đến ≥ 70 cmH2O",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:197",
+   "quote": "- Bình chứa vôi sođa khoảng 1500 ml",
+   "noi_dung": "Bình chứa vôi sođa — dung tích: = 1500 ml",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.8,
+   "thong_so": [
+    {
+     "tham_so": "Bình chứa vôi sođa — dung tích",
+     "toan_tu": "=",
+     "gia_tri": "1500",
+     "don_vi": "ml",
+     "quote": "- Bình chứa vôi sođa khoảng 1500 ml",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:198",
+   "quote": "- Có khả năng bù hở khí và bù giãn nở đường ống tự động",
+   "noi_dung": "Bù hở khí và bù giãn nở đường ống tự động: có Có khả năng bù hở khí và bù giãn nở đường ống tự động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bù hở khí và bù giãn nở đường ống tự động",
+     "toan_tu": "co",
+     "gia_tri": "Có khả năng bù hở khí và bù giãn nở đường ống tự động",
+     "don_vi": null,
+     "quote": "- Có khả năng bù hở khí và bù giãn nở đường ống tự động",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:199",
+   "quote": "- Có khả năng làm ấm khí thở so với nhiệt độ môi trường",
+   "noi_dung": "Làm ấm khí thở: có Có khả năng làm ấm khí thở so với nhiệt độ môi trường",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Làm ấm khí thở",
+     "toan_tu": "co",
+     "gia_tri": "Có khả năng làm ấm khí thở so với nhiệt độ môi trường",
+     "don_vi": null,
+     "quote": "- Có khả năng làm ấm khí thở so với nhiệt độ môi trường",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:200",
+   "quote": "- Có nút cấp O2 nhanh tối đa đến 75 Lít/phút",
+   "noi_dung": "Nút cấp O2 nhanh tối đa: ≥ 75 Lít/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Nút cấp O2 nhanh tối đa",
+     "toan_tu": ">=",
+     "gia_tri": "75",
+     "don_vi": "Lít/phút",
+     "quote": "- Có nút cấp O2 nhanh tối đa đến 75 Lít/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:201",
+   "quote": "- Bộ thải khí mê: Có cổng thải khí mê thừa",
+   "noi_dung": "Cổng thải khí mê thừa: có Có cổng thải khí mê thừa",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cổng thải khí mê thừa",
+     "toan_tu": "co",
+     "gia_tri": "Có cổng thải khí mê thừa",
+     "don_vi": null,
+     "quote": "- Bộ thải khí mê: Có cổng thải khí mê thừa",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:202",
+   "quote": "- Có hệ thống cung cấp khí Oxy phụ trợ tích hợp đồng bộ với máy chính",
+   "noi_dung": "Hệ thống cung cấp khí Oxy phụ trợ tích hợp: có Có hệ thống cung cấp khí Oxy phụ trợ tích hợp đồng bộ với máy chính",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hệ thống cung cấp khí Oxy phụ trợ tích hợp",
+     "toan_tu": "co",
+     "gia_tri": "Có hệ thống cung cấp khí Oxy phụ trợ tích hợp đồng bộ với máy chính",
+     "don_vi": null,
+     "quote": "- Có hệ thống cung cấp khí Oxy phụ trợ tích hợp đồng bộ với máy chính",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:203",
+   "quote": "- Có chế độ kiểm soát PEEP bằng điện tử",
+   "noi_dung": "Chế độ kiểm soát PEEP bằng điện tử: có Có chế độ kiểm soát PEEP bằng điện tử",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Phần gây mê",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ kiểm soát PEEP bằng điện tử",
+     "toan_tu": "co",
+     "gia_tri": "Có chế độ kiểm soát PEEP bằng điện tử",
+     "don_vi": null,
+     "quote": "- Có chế độ kiểm soát PEEP bằng điện tử",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Phần gây mê"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:205",
+   "quote": "- Có chế độ kiểm soát bằng tay/thở tự nhiên",
+   "noi_dung": "Chế độ kiểm soát bằng tay/thở tự nhiên: có Có chế độ kiểm soát bằng tay/thở tự nhiên",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các chế độ thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ kiểm soát bằng tay/thở tự nhiên",
+     "toan_tu": "co",
+     "gia_tri": "Có chế độ kiểm soát bằng tay/thở tự nhiên",
+     "don_vi": null,
+     "quote": "- Có chế độ kiểm soát bằng tay/thở tự nhiên",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chế độ thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:206",
+   "quote": "- Có chế độ kiểm soát thể tích",
+   "noi_dung": "Chế độ kiểm soát thể tích: có Có chế độ kiểm soát thể tích",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các chế độ thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ kiểm soát thể tích",
+     "toan_tu": "co",
+     "gia_tri": "Có chế độ kiểm soát thể tích",
+     "don_vi": null,
+     "quote": "- Có chế độ kiểm soát thể tích",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chế độ thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:207",
+   "quote": "- Có chế độ kiểm soát áp lực",
+   "noi_dung": "Chế độ kiểm soát áp lực: có Có chế độ kiểm soát áp lực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các chế độ thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ kiểm soát áp lực",
+     "toan_tu": "co",
+     "gia_tri": "Có chế độ kiểm soát áp lực",
+     "don_vi": null,
+     "quote": "- Có chế độ kiểm soát áp lực",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chế độ thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:208",
+   "quote": "- Có chế độ thở kiểm soát thể tích bắt buộc, ngắt quãng",
+   "noi_dung": "Chế độ thở kiểm soát thể tích bắt buộc, ngắt quãng: có Có chế độ thở kiểm soát thể tích bắt buộc, ngắt quãng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các chế độ thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ thở kiểm soát thể tích bắt buộc, ngắt quãng",
+     "toan_tu": "co",
+     "gia_tri": "Có chế độ thở kiểm soát thể tích bắt buộc, ngắt quãng",
+     "don_vi": null,
+     "quote": "- Có chế độ thở kiểm soát thể tích bắt buộc, ngắt quãng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chế độ thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:209",
+   "quote": "- Chế độ thở kiểm soát áp lực bắt buộc, ngắt quãng",
+   "noi_dung": "Chế độ thở kiểm soát áp lực bắt buộc, ngắt quãng: có Chế độ thở kiểm soát áp lực bắt buộc, ngắt quãng",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các chế độ thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ thở kiểm soát áp lực bắt buộc, ngắt quãng",
+     "toan_tu": "co",
+     "gia_tri": "Chế độ thở kiểm soát áp lực bắt buộc, ngắt quãng",
+     "don_vi": null,
+     "quote": "- Chế độ thở kiểm soát áp lực bắt buộc, ngắt quãng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các chế độ thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:211",
+   "quote": "- Thể tích khí lưu thông Vt: ≤ 5 đến ≥ 1500 mL",
+   "noi_dung": "Thể tích khí lưu thông Vt: bao phủ ≤ 5 đến ≥ 1500 mL",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thể tích khí lưu thông Vt",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 5 đến ≥ 1500",
+     "don_vi": "mL",
+     "quote": "- Thể tích khí lưu thông Vt: ≤ 5 đến ≥ 1500 mL",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:212",
+   "quote": "- Dải áp lực hít vào: từ ≤ 3 đến ≥ 80 cmH2O",
+   "noi_dung": "Dải áp lực hít vào: bao phủ ≤ 3 đến ≥ 80 cmH2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dải áp lực hít vào",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 3 đến ≥ 80",
+     "don_vi": "cmH2O",
+     "quote": "- Dải áp lực hít vào: từ ≤ 3 đến ≥ 80 cmH2O",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:213",
+   "quote": "- Dải giới hạn áp lực: từ ≤ 10 đến ≥ 100 cmH2O",
+   "noi_dung": "Dải giới hạn áp lực: bao phủ ≤ 10 đến ≥ 100 cmH2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dải giới hạn áp lực",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 10 đến ≥ 100",
+     "don_vi": "cmH2O",
+     "quote": "- Dải giới hạn áp lực: từ ≤ 10 đến ≥ 100 cmH2O",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:214",
+   "quote": "- Dải áp lực hỗ trợ: Từ ≤ 3 đến ≥ 60 cmH2O",
+   "noi_dung": "Dải áp lực hỗ trợ: bao phủ ≤ 3 đến ≥ 60 cmH2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dải áp lực hỗ trợ",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 3 đến ≥ 60",
+     "don_vi": "cmH2O",
+     "quote": "- Dải áp lực hỗ trợ: Từ ≤ 3 đến ≥ 60 cmH2O",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:215",
+   "quote": "- Tần số thở: Từ ≤ 2 đến ≥ 100 nhịp/phút",
+   "noi_dung": "Tần số thở: bao phủ ≤ 2 đến ≥ 100 nhịp/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tần số thở",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 2 đến ≥ 100",
+     "don_vi": "nhịp/phút",
+     "quote": "- Tần số thở: Từ ≤ 2 đến ≥ 100 nhịp/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:216",
+   "quote": "- Thời gian hít vào: từ ≤ 0,2 đến ≥ 10 giây",
+   "noi_dung": "Thời gian hít vào: bao phủ ≤ 0,2 đến ≥ 10 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian hít vào",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 0,2 đến ≥ 10",
+     "don_vi": "giây",
+     "quote": "- Thời gian hít vào: từ ≤ 0,2 đến ≥ 10 giây",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:217",
+   "quote": "- Độ nhạy trigger dòng: từ ≤ 0,2 đến ≥ 15 L/ phút",
+   "noi_dung": "Độ nhạy trigger dòng: bao phủ ≤ 0,2 đến ≥ 15 L/ phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ nhạy trigger dòng",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 0,2 đến ≥ 15",
+     "don_vi": "L/ phút",
+     "quote": "- Độ nhạy trigger dòng: từ ≤ 0,2 đến ≥ 15 L/ phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:218",
+   "quote": "- Ngưỡng kết thúc kỳ hít vào/ chuyển sang kỳ thở ra: từ ≤ 5% đến ≥ 80%",
+   "noi_dung": "Ngưỡng kết thúc kỳ hít vào/chuyển sang kỳ thở ra: bao phủ ≤ 5% đến ≥ 80% %",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Ngưỡng kết thúc kỳ hít vào/chuyển sang kỳ thở ra",
+     "toan_tu": "bao_phu",
+     "gia_tri": "≤ 5% đến ≥ 80%",
+     "don_vi": "%",
+     "quote": "- Ngưỡng kết thúc kỳ hít vào/ chuyển sang kỳ thở ra: từ ≤ 5% đến ≥ 80%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:219",
+   "quote": "- Áp lực dương cuối kỳ thở ra: PEEP: Tắt, từ 2 – 50 cm H2O",
+   "noi_dung": "Áp lực dương cuối kỳ thở ra PEEP: bao phủ Tắt, từ 2 – 50 cm H2O",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Áp lực dương cuối kỳ thở ra PEEP",
+     "toan_tu": "bao_phu",
+     "gia_tri": "Tắt, từ 2 – 50",
+     "don_vi": "cm H2O",
+     "quote": "- Áp lực dương cuối kỳ thở ra: PEEP: Tắt, từ 2 – 50 cm H2O",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:220",
+   "quote": "- Mức lưu lượng đỉnh: 180 lít/phút",
+   "noi_dung": "Mức lưu lượng đỉnh: ≥ 180 lít/phút",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số thở",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Mức lưu lượng đỉnh",
+     "toan_tu": ">=",
+     "gia_tri": "180",
+     "don_vi": "lít/phút",
+     "quote": "- Mức lưu lượng đỉnh: 180 lít/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số thở"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:222",
+   "quote": "- Dải thông khí",
+   "noi_dung": "Theo dõi dải thông khí: có Dải thông khí",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Theo dõi dải thông khí",
+     "toan_tu": "co",
+     "gia_tri": "Dải thông khí",
+     "don_vi": null,
+     "quote": "- Dải thông khí",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:223",
+   "quote": "- Thể tích khí lưu thông",
+   "noi_dung": "Theo dõi thể tích khí lưu thông: có Thể tích khí lưu thông",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Theo dõi thể tích khí lưu thông",
+     "toan_tu": "co",
+     "gia_tri": "Thể tích khí lưu thông",
+     "don_vi": null,
+     "quote": "- Thể tích khí lưu thông",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:224",
+   "quote": "- Nồng độ oxy hít vào (FiO2)",
+   "noi_dung": "Theo dõi nồng độ oxy hít vào (FiO2): có Nồng độ oxy hít vào (FiO2)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Theo dõi nồng độ oxy hít vào (FiO2)",
+     "toan_tu": "co",
+     "gia_tri": "Nồng độ oxy hít vào (FiO2)",
+     "don_vi": null,
+     "quote": "- Nồng độ oxy hít vào (FiO2)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:225",
+   "quote": "Áp lực Tần số thở",
+   "noi_dung": "Theo dõi áp lực: có Áp lực",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.7,
+   "thong_so": [
+    {
+     "tham_so": "Theo dõi áp lực",
+     "toan_tu": "co",
+     "gia_tri": "Áp lực",
+     "don_vi": null,
+     "quote": "Áp lực Tần số thở",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:226",
+   "quote": "Tần số thở",
+   "noi_dung": "Theo dõi tần số thở: có Tần số thở",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số theo dõi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Theo dõi tần số thở",
+     "toan_tu": "co",
+     "gia_tri": "Tần số thở",
+     "don_vi": null,
+     "quote": "Tần số thở",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số theo dõi"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:228",
+   "quote": "- Hiển thị các thông số cài đặt và báo động nhịp thở, thể tích lưu thông, thể tích khí phút, PEEP,…)",
+   "noi_dung": "Hiển thị thông số cài đặt và báo động: có nhịp thở, thể tích lưu thông, thể tích khí phút, PEEP",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hiển thị thông số cài đặt và báo động",
+     "toan_tu": "co",
+     "gia_tri": "nhịp thở, thể tích lưu thông, thể tích khí phút, PEEP",
+     "don_vi": null,
+     "quote": "- Hiển thị các thông số cài đặt và báo động nhịp thở, thể tích lưu thông, thể tích khí phút, PEEP,…)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:229",
+   "quote": "- Có thể điều chỉnh độ sáng và hẹn giờ trên màn hình",
+   "noi_dung": "Điều chỉnh độ sáng và hẹn giờ trên màn hình: có Có thể điều chỉnh độ sáng và hẹn giờ trên màn hình",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Các thông số hiển thị",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Điều chỉnh độ sáng và hẹn giờ trên màn hình",
+     "toan_tu": "co",
+     "gia_tri": "Có thể điều chỉnh độ sáng và hẹn giờ trên màn hình",
+     "don_vi": null,
+     "quote": "- Có thể điều chỉnh độ sáng và hẹn giờ trên màn hình",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Các thông số hiển thị"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:231",
+   "quote": "- Có chức năng báo động",
+   "noi_dung": "Chức năng báo động: có Có chức năng báo động",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Chức năng cảnh báo an toàn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chức năng báo động",
+     "toan_tu": "co",
+     "gia_tri": "Có chức năng báo động",
+     "don_vi": null,
+     "quote": "- Có chức năng báo động",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Chức năng cảnh báo an toàn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:232",
+   "quote": "- Thể tích thông khí: Cao/Thấp",
+   "noi_dung": "Báo động thể tích thông khí: có Cao/Thấp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Chức năng cảnh báo an toàn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Báo động thể tích thông khí",
+     "toan_tu": "co",
+     "gia_tri": "Cao/Thấp",
+     "don_vi": null,
+     "quote": "- Thể tích thông khí: Cao/Thấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Chức năng cảnh báo an toàn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:233",
+   "quote": "- Thông khí phút: Cao/Thấp",
+   "noi_dung": "Báo động thông khí phút: có Cao/Thấp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Chức năng cảnh báo an toàn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Báo động thông khí phút",
+     "toan_tu": "co",
+     "gia_tri": "Cao/Thấp",
+     "don_vi": null,
+     "quote": "- Thông khí phút: Cao/Thấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Chức năng cảnh báo an toàn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:234",
+   "quote": "- Báo động ngừng thở",
+   "noi_dung": "Báo động ngừng thở: có Báo động ngừng thở",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Chức năng cảnh báo an toàn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Báo động ngừng thở",
+     "toan_tu": "co",
+     "gia_tri": "Báo động ngừng thở",
+     "don_vi": null,
+     "quote": "- Báo động ngừng thở",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Chức năng cảnh báo an toàn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:235",
+   "quote": "- Áp lực đường thở: Cao hoặc thấp",
+   "noi_dung": "Báo động áp lực đường thở: có Cao hoặc thấp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Chức năng cảnh báo an toàn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Báo động áp lực đường thở",
+     "toan_tu": "co",
+     "gia_tri": "Cao hoặc thấp",
+     "don_vi": null,
+     "quote": "- Áp lực đường thở: Cao hoặc thấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Chức năng cảnh báo an toàn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:236",
+   "quote": "- Nồng độ EtO2 hoặc FiO2 cao/thấp",
+   "noi_dung": "Báo động nồng độ EtO2 hoặc FiO2: có cao/thấp",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Chức năng cảnh báo an toàn",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Báo động nồng độ EtO2 hoặc FiO2",
+     "toan_tu": "co",
+     "gia_tri": "cao/thấp",
+     "don_vi": null,
+     "quote": "- Nồng độ EtO2 hoặc FiO2 cao/thấp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Chức năng cảnh báo an toàn"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:238",
+   "quote": "- Chế độ đo: Slide Stream",
+   "noi_dung": "Chế độ đo: = Slide Stream",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Chế độ đo",
+     "toan_tu": "=",
+     "gia_tri": "Slide Stream",
+     "don_vi": null,
+     "quote": "- Chế độ đo: Slide Stream",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:239",
+   "quote": "- Phạm vi đo CO2: 0 đến 150 mmHg",
+   "noi_dung": "Phạm vi đo CO2: bao phủ 0 đến 150 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phạm vi đo CO2",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0 đến 150",
+     "don_vi": "mmHg",
+     "quote": "- Phạm vi đo CO2: 0 đến 150 mmHg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:240",
+   "quote": "- Độ chính xác: ±2 mmHg (0-40 mmHg); ±5 % giá trị đo thực tế (41- khoảng 75 mmHg); ±10 % giá trị đo thực tế (76 - khoảng 150 mmHg)",
+   "noi_dung": "Độ chính xác CO2: ≤ ±2 mmHg (0-40 mmHg); ±5 % giá trị đo thực tế (41- khoảng 75 mmHg); ±10 % giá trị đo thực tế (76 - khoảng 150 mmHg)",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Độ chính xác CO2",
+     "toan_tu": "<=",
+     "gia_tri": "±2 mmHg (0-40 mmHg); ±5 % giá trị đo thực tế (41- khoảng 75 mmHg); ±10 % giá trị đo thực tế (76 - khoảng 150 mmHg)",
+     "don_vi": null,
+     "quote": "- Độ chính xác: ±2 mmHg (0-40 mmHg); ±5 % giá trị đo thực tế (41- khoảng 75 mmHg); ±10 % giá trị đo thực tế (76 - khoảng 150 mmHg)",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:241",
+   "quote": "- Độ phân giải CO2: 1 mmHg",
+   "noi_dung": "Độ phân giải CO2: ≤ 1 mmHg",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải CO2",
+     "toan_tu": "<=",
+     "gia_tri": "1",
+     "don_vi": "mmHg",
+     "quote": "- Độ phân giải CO2: 1 mmHg",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:242",
+   "quote": "- Phạm vi đo O2: 0 đến 100%",
+   "noi_dung": "Phạm vi đo O2: bao phủ 0 đến 100 %",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Phạm vi đo O2",
+     "toan_tu": "bao_phu",
+     "gia_tri": "0 đến 100",
+     "don_vi": "%",
+     "quote": "- Phạm vi đo O2: 0 đến 100%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:243",
+   "quote": "- Độ chính xác O2: ±1% (0-25%); ±2% (25-80%);±3% (80-100%);",
+   "noi_dung": "Độ chính xác O2: ≤ ±1% (0-25%); ±2% (25-80%);±3% (80-100%);",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Độ chính xác O2",
+     "toan_tu": "<=",
+     "gia_tri": "±1% (0-25%); ±2% (25-80%);±3% (80-100%);",
+     "don_vi": null,
+     "quote": "- Độ chính xác O2: ±1% (0-25%); ±2% (25-80%);±3% (80-100%);",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:244",
+   "quote": "- Độ phân giải O2: 1%",
+   "noi_dung": "Độ phân giải O2: ≤ 1 %",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ phân giải O2",
+     "toan_tu": "<=",
+     "gia_tri": "1",
+     "don_vi": "%",
+     "quote": "- Độ phân giải O2: 1%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:245",
+   "quote": "- Tốc độ bơm: trẻ em/người lớn",
+   "noi_dung": "Tốc độ bơm: có trẻ em/người lớn",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tốc độ bơm",
+     "toan_tu": "co",
+     "gia_tri": "trẻ em/người lớn",
+     "don_vi": null,
+     "quote": "- Tốc độ bơm: trẻ em/người lớn",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:246",
+   "quote": "- Thời gian phản hồi: khoảng 4,5 giây ở mức 100 mL/phút; khoảng 5 giây ở mức 120 mL/phút",
+   "noi_dung": "Thời gian phản hồi: = 4,5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian phản hồi",
+     "toan_tu": "=",
+     "gia_tri": "4,5",
+     "don_vi": "giây",
+     "quote": "- Thời gian phản hồi: khoảng 4,5 giây ở mức 100 mL/phút; khoảng 5 giây ở mức 120 mL/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2",
+     "dieu_kien_do": "ở mức 100 mL/phút"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:246",
+   "quote": "- Thời gian phản hồi: khoảng 4,5 giây ở mức 100 mL/phút; khoảng 5 giây ở mức 120 mL/phút",
+   "noi_dung": "Thời gian phản hồi: = 5 giây",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": "Module CO2",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.6,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian phản hồi",
+     "toan_tu": "=",
+     "gia_tri": "5",
+     "don_vi": "giây",
+     "quote": "- Thời gian phản hồi: khoảng 4,5 giây ở mức 100 mL/phút; khoảng 5 giây ở mức 120 mL/phút",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": "Module CO2",
+     "dieu_kien_do": "ở mức 120 mL/phút"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:249",
+   "quote": "- Địa điểm lắp đặt và bàn giao: Tại nơi sử dụng",
+   "noi_dung": "Địa điểm lắp đặt và bàn giao: = Tại nơi sử dụng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Địa điểm lắp đặt và bàn giao",
+     "toan_tu": "=",
+     "gia_tri": "Tại nơi sử dụng",
+     "don_vi": null,
+     "quote": "- Địa điểm lắp đặt và bàn giao: Tại nơi sử dụng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:250",
+   "quote": "- Thời gian bảo hành ≥ 12 tháng sau khi nghiệm thu đưa vào sử dụng.",
+   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian bảo hành",
+     "toan_tu": ">=",
+     "gia_tri": "12",
+     "don_vi": "tháng",
+     "quote": "- Thời gian bảo hành ≥ 12 tháng sau khi nghiệm thu đưa vào sử dụng.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null,
+     "dieu_kien_do": "sau khi nghiệm thu đưa vào sử dụng"
+    }
+   ]
+  },
+  {
+   "block_id": "CV:251",
+   "quote": "- Bảo trì trong thời gian bảo hành: Theo tiêu chuẩn của hãng sản xuất",
+   "noi_dung": "Bảo trì trong thời gian bảo hành: có Theo tiêu chuẩn của hãng sản xuất",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Bảo trì trong thời gian bảo hành",
+     "toan_tu": "co",
+     "gia_tri": "Theo tiêu chuẩn của hãng sản xuất",
+     "don_vi": null,
+     "quote": "- Bảo trì trong thời gian bảo hành: Theo tiêu chuẩn của hãng sản xuất",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:252",
+   "quote": "- Có cung cấp tài liệu hướng dẫn sử dụng bằng tiếng Anh và tiếng Việt: 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "01",
+     "don_vi": "bộ",
+     "quote": "- Có cung cấp tài liệu hướng dẫn sử dụng bằng tiếng Anh và tiếng Việt: 01 bộ",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:253",
+   "quote": "- Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+   "noi_dung": "Hướng dẫn KTV sử dụng thành thạo: có Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hướng dẫn KTV sử dụng thành thạo",
+     "toan_tu": "co",
+     "gia_tri": "Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+     "don_vi": null,
+     "quote": "- Có hướng dẫn KTV sử dụng thành thạo thiết bị",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:254",
+   "quote": "- Hồ sơ pháp lý và tài liệu kèm theo: cung cấp đầy đủ hồ sơ, tài liệu theo quy định hiện hành đối với trang thiết bị y tế",
+   "noi_dung": "Hồ sơ pháp lý và tài liệu kèm theo: có nguồn gốc, xuất xứ, chất lượng, lưu hành, phân loại trang thiết bị y tế",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "ky_thuat_cot_loi",
+   "phan_lo": null,
+   "hang_muc": "Máy gây mê",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Hồ sơ pháp lý và tài liệu kèm theo",
+     "toan_tu": "co",
+     "gia_tri": "nguồn gốc, xuất xứ, chất lượng, lưu hành, phân loại trang thiết bị y tế",
+     "don_vi": null,
+     "quote": "- Hồ sơ pháp lý và tài liệu kèm theo: cung cấp đầy đủ hồ sơ, tài liệu theo quy định hiện hành đối với trang thiết bị y tế",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:152",
+   "quote": "Các dụng cụ đốt điện và cáp kết nối phải tương thích với dao mổ điện sử dụng trong hệ thống.",
+   "noi_dung": "Dụng cụ đốt điện và cáp kết nối tương thích với dao mổ điện của hệ thống",
+   "nhom": "cau_hinh",
+   "loai": "bat_buoc",
+   "hang_muc": "Hệ thống phẫu thuật nội soi",
+   "nhom_phu": "Bộ dụng cụ phẫu thuật nội soi ổ bụng",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.85,
+   "phan_lo": null
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:26",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "- Xuất xứ: Các nước thuộc nhóm G7 và Châu Âu",
+   "giai_thich": "Hệ thống phẫu thuật nội soi yêu cầu xuất xứ nhóm nước G7 và Châu Âu",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ căn cứ yêu cầu xuất xứ G7 và Châu Âu (khoản 2 Điều 44 Luật Đấu thầu) hoặc bỏ yêu cầu."
+  },
+  {
+   "block_id": "CV:138",
+   "loai_co": "nhan_hieu_cu_the",
+   "quote": "6.3. Hàm forceps kẹp clickline nhiều răng: ≥01 cái",
+   "giai_thich": "\"clickline\" là tên thương mại (CLICKline) của một hãng dụng cụ nội soi, dùng ở CV:138, CV:139, CV:143, không kèm \"hoặc tương đương\"",
+   "de_xuat_lam_ro": "Đề nghị thay \"clickline\" bằng mô tả kiểu hàm tháo lắp, hoặc thêm \"hoặc tương đương\"."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:266",
+  "CV:268",
+  "CV:269",
+  "CV:270",
+  "CV:273",
+  "CV:274",
+  "CV:275",
+  "CV:276"
+ ]
+}
