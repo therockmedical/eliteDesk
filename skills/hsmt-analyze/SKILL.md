@@ -11,7 +11,7 @@ Gọi: `/hsmt-analyze <mã IB hoặc HSMT-HSDT/<IB>>`. Quy tắc bắt buộc �
 Dùng MCP `sidecar-doc` nếu có (`hsmt_*`), không thì CLI `bid` tương ứng. Đường dẫn `references/...`, `eval/...` tính từ
 gốc plugin (hai cấp trên thư mục skill này); `HSMT-HSDT/<IB>` tính từ `BID_HOME`.
 
-0. **Kiểm môi trường:** `bid_status`. Có `canh_bao` (chưa đặt `BID_HOME`, không thấy law-wiki) thì báo người dùng và
+0. **Kiểm môi trường:** `bid_status` / `bid status`. Có `canh_bao` (chưa đặt `BID_HOME`, không thấy law-wiki) thì báo người dùng và
    dừng, vì kết quả sẽ ghi sai chỗ hoặc cờ thiếu căn cứ.
 
 1. **Có HSMT chưa.** Thư mục `HSMT-HSDT/<IB>/` phải có PDF E-HSMT (và Excel/zip nếu có). Chưa có thì tải theo
@@ -24,11 +24,15 @@ gốc plugin (hai cấp trên thư mục skill này); `HSMT-HSDT/<IB>` tính t�
    chép sang thay vì trích lại, trừ khi người dùng yêu cầu trích lại). Đọc **trọn** file lô, trích theo
    `references/trich-yeu-cau.md`, lưu bằng `hsmt_extract_save` / `bid extract-save`. Quote không khớp thì sửa đúng
    nguyên văn rồi lưu lại. Không xem golden hay kết quả cũ trước khi trích (giữ đo độc lập).
+   Không có MCP thì ghi kết quả mỗi lô ra một file JSON (theo schema trong `references/trich-yeu-cau.md`) rồi
+   `bid extract-save HSMT-HSDT/<IB> <mã lô> <file.json>`.
 5. **Kiểm và xuất:** `hsmt_extract_check` / `bid extract-check`. Phải còn `lo_chua_co_ket_qua = []` và
    `quote_khong_khop_ma_khong_needs_review = 0`; không thì quay lại bước 4.
-6. **Golden (nếu có):** `python eval/run.py HSMT-HSDT/<IB> --golden project-docs/golden/<IB>-gan-nhan.xlsx`.
-7. **Quyết định đã ghi:** cột I sheet `Can_xem` có nội dung thì `hsmt_duyet_nhap` / `bid duyet-nhap`.
-8. **Báo người dùng** ngắn: phương pháp đánh giá, số yêu cầu/thông số, quote khớp, số dòng `Can_xem`, cờ cần xem
+6. **HSMT sửa đổi (nếu có bản cũ ở `HSMT-HSDT/<IB>/_ban_<số>/`):** `hsmt_sua_doi` /
+   `bid sua-doi HSMT-HSDT/<IB> --cu HSMT-HSDT/<IB>/_ban_<số>`; báo khối đổi và yêu cầu cần xem lại (`sua_doi.md`).
+7. **Golden (nếu có):** `python eval/run.py HSMT-HSDT/<IB> --golden project-docs/golden/<IB>-gan-nhan.xlsx`.
+8. **Quyết định đã ghi:** cột I sheet `Can_xem` có nội dung thì `hsmt_duyet_nhap` / `bid duyet-nhap`.
+9. **Báo người dùng** ngắn: phương pháp đánh giá, số yêu cầu/thông số, quote khớp, số dòng `Can_xem`, cờ cần xem
    và cờ chưa kiểm căn cứ, checklist A/B/C. Đưa `_parsed/extract/TOM_TAT.html` (trang tóm tắt; đăng làm artifact
    nếu người dùng muốn xem trên web, vì HSMT là tài liệu công khai) và `TSKT_SO_SANH.xlsx` (bảng làm việc).
 

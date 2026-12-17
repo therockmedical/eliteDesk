@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid sua-doi`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -131,6 +131,7 @@ def main(argv: list[str] | None = None) -> int:
     kc = sub.add_parser("kiem-chap-nhan", help="Đếm 'Chấp nhận được' trên TSKT_SO_SANH.xlsx đã điền, so ngưỡng %% của HSMT")
     kc.add_argument("target", help="Thư mục gói (có _parsed/extract/ket_qua.json)")
     kc.add_argument("--file", help="Bảng đã điền (mặc định _parsed/extract/TSKT_SO_SANH.xlsx)")
+    sub.add_parser("status", help="Kiểm môi trường: BID_HOME, law-wiki (như MCP bid_status)")
     sd = sub.add_parser("sua-doi", help="So HSMT sửa đổi với bản cũ (theo nội dung khối), đánh dấu yêu cầu bị ảnh hưởng")
     sd.add_argument("target", help="Thư mục gói bản mới (đã bid parse)")
     sd.add_argument("--cu", required=True, help="Thư mục gói bản cũ (đã bid parse)")
@@ -160,6 +161,16 @@ def main(argv: list[str] | None = None) -> int:
         r = kiem(args.target, args.file)
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r["can_xem"] else 0
+    if args.cmd == "status":
+        import os
+
+        from bid_core.paths import HOME_ENV, bid_home, canh_bao_moi_truong, law_wiki_dir
+
+        cb = canh_bao_moi_truong()
+        print(json.dumps({"version": __version__, "bid_home": str(bid_home()),
+                          "bid_home_dat": bool(os.environ.get(HOME_ENV)), "law_wiki": str(law_wiki_dir()),
+                          "canh_bao": cb}, ensure_ascii=False, indent=1))
+        return 1 if cb else 0
     if args.cmd == "sua-doi":
         from bid_core.sua_doi import chay
 
