@@ -133,6 +133,15 @@ def hsmt_kiem_chap_nhan(pkg_dir: str, file: str = "") -> dict:
 
 
 @mcp.tool()
+def hsmt_sua_doi(pkg_dir: str, pkg_dir_cu: str) -> dict:
+    """So HSMT sửa đổi (bản mới, đã parse) với bản cũ: dóng khối theo nội dung từng tài liệu, liệt kê khối đổi/thêm/bớt
+    và yêu cầu đã trích chạm vào chúng ("cần xem lại"). Ghi sua_doi.json, sua_doi.md trong _parsed của bản mới."""
+    from bid_core.sua_doi import chay
+
+    return chay(pkg_dir, pkg_dir_cu)
+
+
+@mcp.tool()
 def hsmt_duyet_nhap(pkg_dir: str, db: str = "") -> dict:
     """Nhập quyết định người duyệt ghi ở cột I sheet Can_xem (Đúng / Sai / "Sửa: ..." / "Hỏi CĐT: ...") vào bảng
     nhat_ky của SQLite (chỉ ghi thêm, bỏ qua dòng đã nhập y hệt) và quyet_dinh.json. Không tự sửa yêu cầu hay cờ."""

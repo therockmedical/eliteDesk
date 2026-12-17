@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid sua-doi`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -131,6 +131,9 @@ def main(argv: list[str] | None = None) -> int:
     kc = sub.add_parser("kiem-chap-nhan", help="Đếm 'Chấp nhận được' trên TSKT_SO_SANH.xlsx đã điền, so ngưỡng %% của HSMT")
     kc.add_argument("target", help="Thư mục gói (có _parsed/extract/ket_qua.json)")
     kc.add_argument("--file", help="Bảng đã điền (mặc định _parsed/extract/TSKT_SO_SANH.xlsx)")
+    sd = sub.add_parser("sua-doi", help="So HSMT sửa đổi với bản cũ (theo nội dung khối), đánh dấu yêu cầu bị ảnh hưởng")
+    sd.add_argument("target", help="Thư mục gói bản mới (đã bid parse)")
+    sd.add_argument("--cu", required=True, help="Thư mục gói bản cũ (đã bid parse)")
     dn = sub.add_parser("duyet-nhap", help="Nhập quyết định ở cột I sheet Can_xem vào nhật ký SQLite")
     dn.add_argument("target", help="Thư mục gói (có _parsed/extract/TSKT_SO_SANH.xlsx)")
     dn.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
@@ -157,6 +160,11 @@ def main(argv: list[str] | None = None) -> int:
         r = kiem(args.target, args.file)
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r["can_xem"] else 0
+    if args.cmd == "sua-doi":
+        from bid_core.sua_doi import chay
+
+        print(json.dumps(chay(args.target, args.cu), ensure_ascii=False, indent=1))
+        return 0
     if args.cmd == "duyet-nhap":
         from bid_core.extract.duyet import nhap
         from bid_core.muasamcong import db_mac_dinh
