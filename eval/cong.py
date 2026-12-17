@@ -58,12 +58,20 @@ def _dat(v, huong, nguong) -> bool | None:
 
 
 def bang(kq: dict[str, dict]) -> dict:
-    """Mỗi chỉ số: giá trị kém nhất trên các HSMT, đạt cổng 1a / 1b. Cổng 1b còn cần đủ 10 HSMT."""
+    """Mỗi chỉ số: giá trị kém nhất trên các HSMT (riêng thông số sai: tổng mọi HSMT), đạt cổng 1a / 1b.
+
+    Cổng 1b còn cần đủ 10 HSMT.
+    """
     dong = []
     for khoa, ten, huong, n1a, n1b in CHI_SO:
         vals = {ib: _gia_tri(d, khoa) for ib, d in kq.items()}
         co = [v for v in vals.values() if v is not None]
         kem = (min(co) if huong == ">=" else max(co)) if co and len(co) == len(vals) else None  # thiếu gói: chưa đo
+        if khoa == "ty_le_thong_so_sai" and kem is not None:
+            # Người dùng chốt 17/12/2026: tính theo tổng dòng của mọi HSMT (gói 24 dòng sai 1 đã vượt 3%)
+            ts = [d.get("thong_so") or {} for d in kq.values()]
+            tong = sum(t.get("bat_duoc", 0) for t in ts)
+            kem = round(sum(t.get("sai", 0) for t in ts) / tong, 4) if tong else None
         dong.append({"chi_so": ten, "kem_nhat": kem, "theo_hsmt": vals,
                      "dat_1a": _dat(kem, huong, n1a), "dat_1b": _dat(kem, huong, n1b), "nguong_1b": n1b})
     du_hsmt = len(kq) >= SO_HSMT_CONG_1
