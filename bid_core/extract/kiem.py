@@ -33,6 +33,15 @@ _SO_DON_VI = re.compile(r"\d+([.,]\d+)?\s*(%|tháng|năm|ngày|giờ|kv|ma|kw|ma
 DO_DAI_TOI_THIEU = 15
 
 
+_DAI = re.compile(r"[–—~÷]|\d\s*-\s*\d|\bđến\b|\btới\b", re.IGNORECASE)
+
+
+def _la_danh_sach_roi(ts: dict) -> bool:
+    """bao_phu mà giá trị là các giá trị rời nối bằng ", " hoặc ";" (không có dấu khoảng)."""
+    g = str(ts.get("gia_tri") or "")
+    return ts.get("toan_tu") == "bao_phu" and len(re.split(r",\s+|;\s*", g)) >= 2 and not _DAI.search(g)
+
+
 @lru_cache(maxsize=1)
 def _validator():
     import jsonschema
@@ -99,7 +108,11 @@ def kiem_yeu_cau(goi: GoiDaParse, yc: dict, khoi_lo: set[str] | None = None) -> 
         t.update(r)
         if r["trang_thai_quote"] == KHONG_KHOP:
             ly_do.append(f"quote thông số '{ts['tham_so'][:40]}' không khớp")
-        c = chuan_hoa(ts["toan_tu"], ts["gia_tri"], ts.get("don_vi"), ts["tham_so"])
+        if _la_danh_sach_roi(t):
+            # "27G, 30G" là danh sách giá trị phải có, không phải dải: LLM ghi bao_phu thì code sửa (17/12/2026)
+            t["toan_tu"] = "co"
+            t["sua_boi_code"] = "bao_phu → co: giá trị là danh sách rời, không phải dải"
+        c = chuan_hoa(t["toan_tu"], t["gia_tri"], t.get("don_vi"), t["tham_so"])
         t["chuan_hoa"] = c
         if c["trang_thai"] == "can_tach":
             ly_do.append(f"thông số '{ts['tham_so'][:40]}': {c['ghi_chu'][0]}")

@@ -83,6 +83,8 @@ def tra_don_vi(don_vi: str | None) -> tuple[str, str, float] | None:
     """'giờ' → ('thoi_gian', 'h', 1.0); đơn vị đếm → ('dem', đơn vị, 1.0); lạ → None."""
     if not don_vi:
         return None
+    if don_vi.strip() == "G":  # cỡ kim (gauge), không phải gam
+        return "dem", "G", 1.0
     k = _khoa(don_vi)
     if k in _ALIAS:
         dl, f = _ALIAS[k]
