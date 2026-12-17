@@ -32,8 +32,7 @@ def _theo_loai(ds):
 
 def test_bo_loc_kiem_toan_bddt_nho():
     r = _theo_loai(co._co_kiem_toan(_goi()))
-    assert r[("bao_dam_du_thau_mau_thuan", "WF:35.2")] == co.CAN_XEM
-    assert ("bao_dam_du_thau_mau_thuan", "WF:35.4") not in r  # ngoài mục 10.8
+    assert not any(k[0] == "bao_dam_du_thau_mau_thuan" for k in r)  # người dùng chốt 17/12/2026: luôn là cờ sai
     assert ("mau_04_thieu_tt134", "WF:95.1") not in r  # BĐDT < 50 triệu: không gắn (đánh giá 16/12/2026)
     assert r[("phu_tung_bao_gia_an", "CV:1")] == co.CAN_XEM
     assert ("phu_tung_bao_gia_an", "CV:2") not in r  # dòng liền kề gộp vào cờ trên
