@@ -78,8 +78,6 @@ _MAU_RIENG_NANG_LUC = re.compile(r"(mẫu|biểu mẫu)\s*(số\s*)?21[AB]\b|bá
 NGUONG_BDDT = 50_000_000  # E-CDNT 18.8 Mẫu 4A TT 79: dưới mức này nhà thầu cam kết trong đơn dự thầu
 _SO_TIEN = re.compile(r"\d{1,3}(?:\.\d{3})+")
 _BDDT_GIA_TRI = re.compile(r"Giá trị bảo đảm dự thầu:\s*(\d{1,3}(?:\.\d{3})+)", re.IGNORECASE)
-_BAO_LANH = re.compile(r"04A|04B|bảo lãnh dự thầu|chứng nhận bảo hiểm bảo lãnh", re.IGNORECASE)
-_E_CDNT = re.compile(r"^E-CDNT\s+\d")
 _01E_KHONG = re.compile(r"Có yêu cầu cụ thể về vật tư, phụ tùng thay thế:\s*Không", re.IGNORECASE)
 _BAO_GIA_AN = re.compile(r"báo giá (chi tiết )?(các )?(phụ kiện|vật tư)|báo giá chi phí bảo trì", re.IGNORECASE)
 _DIEU_CHINH_GIA = re.compile(r"thương lượng[^.]{0,40}điều chỉnh[^.]{0,10}giá|xem xét điều chỉnh (lại )?giá",
@@ -203,38 +201,13 @@ def _gia_tri_bddt(goi: GoiDaParse) -> list[int]:
     return []
 
 
-def _muc_10_8(goi: GoiDaParse) -> list[str]:
-    """Các khối của E-BDL mục E-CDNT 10.8 (tài liệu nộp cùng E-HSDT), tới tiêu đề E-CDNT kế tiếp."""
-    ids = goi.chunks.get("01_e_bdl", [])
-    out: list[str] = []
-    for i, bid in enumerate(ids):
-        if goi.khoi[bid].van_ban.strip().startswith("E-CDNT 10.8"):
-            for b in ids[i + 1:]:
-                if _E_CDNT.match(goi.khoi[b].van_ban.strip()):
-                    break
-                out.append(b)
-            break
-    return out
-
-
 def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
     out: list[dict] = []
     bddt = _gia_tri_bddt(goi)
     deu_nho = bool(bddt) and all(x < NGUONG_BDDT for x in bddt)
-    ds_bddt = ", ".join(f"{x:,}".replace(",", ".") for x in bddt)
 
-    # 1. Bảo đảm dự thầu < 50 triệu nhưng E-BDL 10.8 vẫn đòi thư bảo lãnh / Mẫu 04A
-    if deu_nho:
-        for bid in _muc_10_8(goi):
-            t = goi.khoi[bid].van_ban
-            if _BAO_LANH.search(t):
-                out.append(_co("bao_dam_du_thau_mau_thuan", CAN_XEM, goi, bid, t,
-                               f"Giá trị bảo đảm dự thầu ({ds_bddt} đồng) dưới 50 triệu: theo E-CDNT 18.8 Mẫu 4A "
-                               "(TT 79/2025) nhà thầu chỉ cam kết trong đơn dự thầu, nhưng E-BDL 10.8 vẫn liệt kê "
-                               "thư bảo lãnh / Mẫu 04A.",
-                               "Đề nghị chủ đầu tư xác nhận nhà thầu không thuộc diện vi phạm (nộp gấp 3 lần) thì "
-                               "không phải nộp thư bảo lãnh dự thầu Mẫu 04A/04B.", "bao_dam_du_thau"))
-                break
+    # 1. (Bỏ 16/12/2026, người dùng chốt 17/12: "BĐDT < 50 triệu mà E-BDL 10.8 vẫn liệt kê thư bảo lãnh" luôn là
+    #    cờ sai — nhà thầu chỉ cần cam kết trong đơn, không phải điểm cần làm rõ.)
 
     # 2. Mẫu 04A trong E-HSMT chưa theo TT 134/2026 (thiếu cam kết số 5 về thương thảo hợp đồng)
     m04 = _khoi_trang(goi, "mau_04a")
