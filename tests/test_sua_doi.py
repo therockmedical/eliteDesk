@@ -55,3 +55,12 @@ def test_danh_dau_yeu_cau_cham_khoi_doi(tmp_path):
     y = out["yeu_cau_anh_huong"][0]
     assert y["id"] == "YC-0002" and {t["block_id"] for t in y["thay_doi"]} == {"CV:2", "CV:3"}
     assert "FDA/CE" in (m / "_parsed" / "sua_doi.md").read_text(encoding="utf-8")
+
+
+def test_bid_status_cli(monkeypatch, capsys):
+    from bid_core.cli import main
+
+    monkeypatch.delenv("BID_HOME", raising=False)
+    rc = main(["status"])
+    out = json.loads(capsys.readouterr().out)
+    assert rc == 1 and out["bid_home_dat"] is False and any("BID_HOME" in c for c in out["canh_bao"])

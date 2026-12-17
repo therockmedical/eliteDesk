@@ -28,3 +28,14 @@ def law_wiki_dir() -> Path:
         return Path(env)
     o_home = bid_home() / LAW_WIKI_REL
     return o_home if o_home.is_dir() else REPO_ROOT / LAW_WIKI_REL
+
+
+def canh_bao_moi_truong() -> list[str]:
+    """Cảnh báo cấu hình (dùng chung cho MCP `bid_status` và CLI `bid status`)."""
+    canh_bao = []
+    if not os.environ.get(HOME_ENV):
+        canh_bao.append("Chưa đặt BID_HOME: dữ liệu ghi vào thư mục mã nguồn. Khi chạy từ plugin, đặt BID_HOME "
+                        "trỏ tới thư mục làm việc (vd E:\\bidding-AI-assist) rồi mở lại Claude Code.")
+    if not law_wiki_dir().is_dir():
+        canh_bao.append(f"Không thấy law-wiki ở {law_wiki_dir()}: đặt BID_LAW_WIKI_DIR, công cụ law_* chưa dùng được.")
+    return canh_bao
