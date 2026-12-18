@@ -79,7 +79,7 @@ def _doanh_thu(ng, kho, phan) -> dict:
     return _kq("3.2", ten, "dat" if bq >= nguong else "khong_dat", ct, nguon, dt)
 
 
-def _hop_dong(ng, kho, phan_ma, quy_mo_ng) -> dict:
+def _hop_dong(ng, kho, phan_ma, quy_mo_ng, ngay_moc: str | None = None) -> dict:
     tc = "4" if phan_ma is None else f"4:{phan_ma}"
     ten = "Hợp đồng tương tự" + ("" if phan_ma is None else f" ({phan_ma})")
     tu = (ng.get("hop_dong_tu_nam") or {}).get("gia_tri")
@@ -90,25 +90,32 @@ def _hop_dong(ng, kho, phan_ma, quy_mo_ng) -> dict:
     nguon = [ng["hop_dong_tu_nam"], ng["so_hop_dong"], quy_mo_ng]
     if not kho["hop_dong"]:
         return _kq(tc, ten, "thieu_du_lieu", "Mẫu 05A chưa kê hợp đồng nào", nguon)
-    dat, thieu = [], []
+    dat, thieu, sau_moc = [], [], []
     for h in kho["hop_dong"]:
         if str(h.get("tu_danh_gia") or "").strip().lower().startswith("không"):
             continue
         if not h.get("ngay_hoan_thanh") or h.get("gia_tri_xet") is None:
             thieu.append(h.get("ten"))
         elif h["ngay_hoan_thanh"] >= f"{tu}-01-01" and h["gia_tri_xet"] >= quy_mo:
-            dat.append(h)
+            # Bảng số 01: hoàn thành "đến thời điểm đóng thầu". HSMT không ghi thời điểm đóng thầu (nằm ở E-TBMT),
+            # nên HĐ hoàn thành sau ngày phát hành E-HSMT không được tính tự động mà để người kiểm.
+            (sau_moc if ngay_moc and h["ngay_hoan_thanh"] > ngay_moc else dat).append(h)
     tinh_chat = (ng.get("tinh_chat") or {}).get("gia_tri") or "theo Bảng X / HSMT"
     luu_y = f"Tính chất tương tự ({tinh_chat}) do người lập tự khai, cần người xác nhận"
     ct = (f"{len(dat)} HĐ hoàn thành từ 01/01/{tu}, giá trị ≥ {_vnd(quy_mo)} (cần {so})"
-          + (f"; {len(thieu)} HĐ thiếu ngày hoàn thành/giá trị" if thieu else ""))
+          + (f"; {len(thieu)} HĐ thiếu ngày hoàn thành/giá trị" if thieu else "")
+          + (f"; {len(sau_moc)} HĐ hoàn thành sau ngày phát hành E-HSMT ({ngay_moc}), kiểm lại so với thời điểm "
+             "đóng thầu" if sau_moc else ""))
     if len(dat) >= so:
         return _kq(tc, ten, "dat", ct, nguon, [h.get("ten") for h in dat], luu_y)
+    if len(dat) + len(sau_moc) >= so:
+        return _kq(tc, ten, "can_xem", ct, nguon, [h.get("ten") for h in dat + sau_moc], luu_y)
     return _kq(tc, ten, "thieu_du_lieu" if thieu else "khong_dat", ct, nguon, [h.get("ten") for h in dat], luu_y)
 
 
-def danh_gia(ng: dict, kho: dict, phan: list[str] | None = None) -> list[dict]:
-    """Đánh giá 5 tiêu chí Bảng số 01. `phan` = mã phần dự thầu (gói nhiều phần dùng Bảng X)."""
+def danh_gia(ng: dict, kho: dict, phan: list[str] | None = None, ngay_moc: str | None = None) -> list[dict]:
+    """Đánh giá 5 tiêu chí Bảng số 01. `phan` = mã phần dự thầu (gói nhiều phần dùng Bảng X). `ngay_moc`
+    (YYYY-MM-DD, thường là ngày phát hành E-HSMT): HĐ hoàn thành sau mốc này không tự tính là đạt."""
     phan = phan or []
     out = [_khong_ht(ng, kho),
            _kq("2", "Thực hiện nghĩa vụ kê khai, nộp thuế", "can_xem", "Cam kết trong đơn dự thầu; code không kiểm"),
@@ -121,9 +128,9 @@ def danh_gia(ng: dict, kho: dict, phan: list[str] | None = None) -> list[dict]:
                 out.append(_kq(f"4:{p}", f"Hợp đồng tương tự ({p})", "thieu_du_lieu",
                                f"Không đọc được Bảng X cho phần {p}: ghi ngưỡng vào file ghi đè"))
             else:
-                out.append(_hop_dong(ng, kho, p, ng["theo_phan"][p]["quy_mo"]))
+                out.append(_hop_dong(ng, kho, p, ng["theo_phan"][p]["quy_mo"], ngay_moc))
     else:
-        out.append(_hop_dong(ng, kho, None, ng.get("quy_mo")))
+        out.append(_hop_dong(ng, kho, None, ng.get("quy_mo"), ngay_moc))
     out.append(_kq("5", "Khả năng bảo hành, bảo trì, dịch vụ sau bán hàng", "can_xem",
                    "Cam kết hoặc hợp đồng nguyên tắc; code không kiểm"))
     return out
@@ -143,7 +150,10 @@ def chay(pkg_dir: str | Path, conn, phan: list[str] | None = None, ghi_nhat_ky: 
     if kho is None:
         return {"ma_tbmt": goi.ma_tbmt, "loi": "Chưa nhập bảng kê năng lực (bid nang-luc-nhap <file.xlsx>)",
                 "nguong": ng}
-    kq = danh_gia(ng, kho, phan)
+    ph = str((goi.summary.get("meta") or {}).get("ngay_phat_hanh") or "")
+    d = ph.split("/")
+    ngay_moc = f"{d[2]}-{int(d[1]):02d}-{int(d[0]):02d}" if len(d) == 3 and all(x.isdigit() for x in d) else None
+    kq = danh_gia(ng, kho, phan, ngay_moc)
     if ghi_nhat_ky:
         f = Path(kho["file"])
         bc = [{"file": f.name, "loai_nguon": "ncc_tu_soan"}] if f.is_file() else []
