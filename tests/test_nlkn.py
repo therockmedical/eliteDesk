@@ -84,6 +84,9 @@ def test_nhap_bang_ke_va_danh_gia(tmp_path):
     kho = hien_hanh(conn)
     kq = {k["tieu_chi"]: k["ket_qua"] for k in danh_gia(doc_nguong(_goi(KHOI_1)), kho)}
     assert kq == {"1": "dat", "2": "can_xem", "3.1": "dat", "3.2": "dat", "4": "dat", "5": "can_xem"}
+    # HĐ hoàn thành sau ngày phát hành E-HSMT: không tự tính đạt, để người kiểm với thời điểm đóng thầu
+    hd = {k["tieu_chi"]: k for k in danh_gia(doc_nguong(_goi(KHOI_1)), kho, ngay_moc="2020-01-01")}["4"]
+    assert hd["ket_qua"] == "can_xem" and "sau ngày phát hành E-HSMT" in hd["chi_tiet"]
     conn.close()
 
 
