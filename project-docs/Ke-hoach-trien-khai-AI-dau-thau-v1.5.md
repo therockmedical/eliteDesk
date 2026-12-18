@@ -227,7 +227,7 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | 1.16 | Duyệt qua XLSX hai chiều: xuất `needs_review` và bảng đáp ứng, bạn sửa, script nhập lại và ghi nhật ký | 1.3, 1.8 | Phản hồi trên 3 HSMT về được SQLite mà không ai nhập tay | 🔄 code xong 04/12/2026, chờ phản hồi thật |
 | 1.17 | Checklist nộp thầu 3 tầng (A nộp trước đóng thầu, B đối chiếu và ký hợp đồng, C lỗi loại thẳng) sinh từ yêu cầu đã trích | 1.2, 1.7 | Trên 3 HSMT golden, bạn không phải thêm mục nào thuộc tầng C | ✅ |
 | 1.18 | **Cấu hình chào tối thiểu (đưa vào GĐ1, chốt 01/12/2026):** cây cấu hình chào cho một phần từ catalogue (LLM đề xuất, bạn xác nhận từng dòng), liên kết dòng với yêu cầu HSMT, điền cột "Đề xuất chào" của TSKT_SoSanh, gắn bằng chứng theo thứ tự ưu tiên pháp lý > hãng > báo giá, khóa phiên bản bằng mã băm | 0.9, 1.6, 1.8 | Khóa được cấu hình chào thật cho 2 phần (X-quang di động, monitor 5 thông số của IB2600622367) | ✅ 18/12/2026 bạn chốt đạt; `bid cau-hinh-khoa` nhập sheet CauHinh_Chao và khóa bằng mã băm (dữ liệu ở `data/`, không commit) |
-| 1.19 | Bắt đầu thư viện cấu hình chuẩn hãng: 3–5 model bạn hay chào | 1.18 | 3–5 model "đã xác nhận với catalogue hiện hành" | ⬜ |
+| 1.19 | Bắt đầu thư viện cấu hình chuẩn hãng: 3–5 model bạn hay chào | 1.18 | 3–5 model "đã xác nhận với catalogue hiện hành" | 🔄 18/12/2026 chọn 5 model (MX9, RADspeed Pro, STERRAD 100NX, BSM-3562, Affiniti 70) |
 
 LightRAG chưa cần ở giai đoạn 1: Luồng 1 không dùng RAG, tra luật đi thẳng vào file Điều.
 

@@ -52,3 +52,22 @@ def test_khoa_cau_hinh(tmp_path):
     assert r2["PP1"]["phien_ban"] == 2 and r2["PP1"]["sha256"] != r["PP1"]["sha256"]
     assert r2["PP2"].get("da_co")
     assert conn.execute("SELECT COUNT(*) FROM nhat_ky WHERE hanh_dong='khoa'").fetchone()[0] == 3
+
+
+def test_khoa_chuan_hang(tmp_path):
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "CauHinh_ChuanHang"
+    ws.append(HDR)
+    ws.append(["MX9", 0, "máy chính", "X-quang di động", "Shimadzu", "MX9", "Nhật Bản", 1, "bộ", "", "Spec (hãng) tr.3",
+               "catalogue 2024", ""])
+    ws.append(["MX9", 1, "phụ kiện tiêu chuẩn", "  Bóng", "Shimadzu", "U163C", "Nhật Bản", 1, "cái", "P-01",
+               "Spec (hãng) tr.5", "", ""])
+    p = tmp_path / "mx9.xlsx"
+    wb.save(p)
+    conn = connect(":memory:")
+    r = khoa(conn, "-", p, "Người duyệt", "chuan_hang")
+    assert r["MX9"]["phien_ban"] == 1 and not r["MX9"]["chua_co_bang_chung"]
+    row = conn.execute("SELECT ma_tbmt, giai_doan, nguon FROM dong_cau_hinh WHERE model='U163C'").fetchone()
+    assert row == (None, "chuan_hang", "Mã hàng P-01")
+    assert khoa(conn, "-", p, "Người duyệt", "chuan_hang")["MX9"].get("da_co")
