@@ -231,6 +231,24 @@ def test_can_cu_tra_law_wiki():
     assert tra_can_cu("giay_phep_ban_hang")[0]["trang_thai"] in ("active", "amended")
 
 
+
+def test_co_khac_co_can_cu(tmp_path):
+    """Cờ LLM loại "khac" luôn có căn cứ đã kiểm (Mục 7.2 E-CDNT; địa bàn → hạn chế cạnh tranh)."""
+    if not (ROOT / "vendor/law-wiki-bidding-v2/wiki").is_dir():
+        pytest.skip("chưa có submodule law-wiki")
+    from bid_core.extract.co import lap_co
+
+    goi = load_goi(_make_parsed(tmp_path))
+    ds = lap_co(goi, [
+        {"loai_co": "khac", "block_id": "CV:6", "quote": "Bảo hành tối thiểu: 12 tháng kể từ ngày nghiệm thu",
+         "giai_thich": "lệch E-BDL"},
+        {"loai_co": "khac", "block_id": "CV:2", "quote": "Có văn phòng đại diện tại tỉnh", "giai_thich": "địa bàn"},
+    ])
+    khac = {c["block_id"]: c for c in ds if c["loai_co"] == "khac"}
+    assert khac["CV:6"]["can_cu_da_kiem"] and "7.2" in khac["CV:6"]["can_cu"][0]["trich_dan"]
+    assert khac["CV:2"]["can_cu_da_kiem"] and "Điều 26" in khac["CV:2"]["can_cu"][0]["trich_dan"]
+
+
 # ---------------------------------------------------------------- chấm golden
 
 
