@@ -1,0 +1,24 @@
+[
+  {
+    "ten": "08-vbhn-byt-2026.pdf",
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/08-vbhn-byt.pdf",
+    "tai_luc": "2026-12-18T08:25:58+07:00",
+    "bytes": 2642312,
+    "sha256": "ede593a3a2ad7a99f424b83646efc1c277deff1e4d819517cfc12da77d926188",
+    "so_trang": 119,
+    "so_ky_tu": 268818,
+    "trang_gan_trong": 17,
+    "file_txt": "08-vbhn-byt-2026.txt"
+  },
+  {
+    "ten": "luat-91-2025-qh15.pdf",
+    "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45578/57730-1-2025971-97291-2025-qh15.pdf",
+    "tai_luc": "2026-12-18T08:25:58+07:00",
+    "bytes": 357221,
+    "sha256": "226dd6da66a6eea348e04db0f8c496d884021b730298991c6f6683720a0dfa2e",
+    "so_trang": 25,
+    "so_ky_tu": 54481,
+    "trang_gan_trong": 0,
+    "file_txt": "luat-91-2025-qh15.txt"
+  }
+]
