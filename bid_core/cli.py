@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid sua-doi`, `bid status`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -147,6 +147,11 @@ def main(argv: list[str] | None = None) -> int:
     nl.add_argument("--ghi-de", help="File JSON ghi đè ngưỡng khi code không đọc được")
     nl.add_argument("--ghi", action="store_true", help="Ghi kết quả vào nhật ký đối chiếu")
     nl.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    ck = sub.add_parser("cau-hinh-khoa", help="Nhập sheet CauHinh_Chao đã duyệt vào SQLite và khóa bằng mã băm (1.18)")
+    ck.add_argument("ma_tbmt", help="Mã IB")
+    ck.add_argument("xlsx", help="Bảng cấu hình chào đã duyệt (có sheet CauHinh_Chao)")
+    ck.add_argument("--nguoi", required=True, help="Người duyệt")
+    ck.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
     dc = sub.add_parser("doi-chieu", help="Kiểm lại nhật ký đối chiếu: bằng chứng đổi/mất thì kết luận cần kiểm lại")
     dc.add_argument("ma_tbmt", help="Mã IB")
     dc.add_argument("--goc", default=".", help="Thư mục gốc của đường dẫn file bằng chứng (mặc định thư mục hiện tại)")
@@ -194,6 +199,15 @@ def main(argv: list[str] | None = None) -> int:
             from bid_core.rules_nlkn import chay
 
             r = chay(args.target, conn, [x.strip() for x in args.phan.split(",") if x.strip()], args.ghi, args.ghi_de)
+        conn.close()
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if "loi" in r else 0
+    if args.cmd == "cau-hinh-khoa":
+        from bid_core.cau_hinh import khoa
+        from bid_core.muasamcong import db_mac_dinh
+
+        conn = connect(args.db or db_mac_dinh())
+        r = khoa(conn, args.ma_tbmt, args.xlsx, args.nguoi)
         conn.close()
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if "loi" in r else 0
