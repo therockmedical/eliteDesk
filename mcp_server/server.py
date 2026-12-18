@@ -35,8 +35,8 @@ def bid_status() -> dict:
 def law_get_article(van_ban: str, dieu: str, khoan: str | None = None, diem: str | None = None,
                     ngay: str | None = None) -> dict:
     """Nguyên văn Điều/khoản/điểm của Luật Đấu thầu (bản hợp nhất), NĐ 214/2025, NĐ 349/2026, TT 79/2025,
-    TT 134/2026 (đọc thẳng law-wiki,
-    không RAG), kèm vị trí, trạng thái hiệu lực và nguyên văn phần sửa đổi. van_ban nhận 'NĐ 214/2025',
+    TT 134/2026 (đọc thẳng law-wiki), NĐ 98/2021 về quản lý thiết bị y tế (bản hợp nhất 2026) và Luật 91/2025
+    bảo vệ dữ liệu cá nhân (không RAG), kèm vị trí, trạng thái hiệu lực và nguyên văn phần sửa đổi. van_ban nhận 'NĐ 214/2025',
     '214/2025/NĐ-CP' hoặc 'nd-214-2025'. ngay (YYYY-MM-DD) là mốc gói thầu để cảnh báo chuyển tiếp."""
     return tra_cuu.get_article(van_ban, dieu, khoan, diem, ngay=ngay)
 

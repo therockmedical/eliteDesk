@@ -49,7 +49,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [x] 0.5 Tách 216 Điều NĐ 214, NĐ 349, TT 79, TT 134 lúc tra; 20/20 Điều mẫu đạt
 - [x] 0.6 `law_get_article`, `law_check_status`, `law_verify_quote`, CLI `bid law`
 - [x] 0.7 Lỗi dữ liệu law-wiki (Điều 4 Luật: đọc bản hợp nhất `raw/`, 04/12/2026)
-- [ ] 0.8 Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025
+- [x] 0.8 Nguyên văn NĐ 98/2021 + sửa đổi (bản hợp nhất 2026), Luật 91/2025; TT 14/2023/TT-BYT hết hiệu lực, không nạp
 - [x] 0.9 Schema (v0.2, phần trích yêu cầu lên v0.3)
 - [x] 0.10 Golden set 3 HSMT: đã duyệt cả 3 (IB2600622367 02/12; IB2600622133, IB2600617857 chấp nhận nguyên bản nháp 03/12/2026)
 - [!] 0.10 Một bộ gán nhãn độc lập (trước khi xem kết quả máy)
@@ -192,7 +192,7 @@ Ký hiệu trạng thái: ✅ xong · 🔄 đang làm · ⏳ chờ bạn · ⬜ 
 | 0.5 | Tách Điều NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 **lúc tra** (chỉ mục trong eliteDesk, không ghi vào law-wiki); anchor Điều/khoản/điểm; quan hệ "NĐ 349 sửa Điều X NĐ 214" theo khoản | 0.1 | `bid_core/law/corpus.py` | 20 Điều mẫu tra đúng, rồi tách hết | ✅ 216 Điều, 20/20 |
 | 0.6 | Nhóm `law_*`: `law_get_article`, `law_check_status`, `law_verify_quote`; CLI `bid law` | 0.5 | Công cụ MCP + CLI | Trả nguyên văn + trạng thái theo Điều/khoản + nguyên văn phần sửa đổi | ✅ |
 | 0.7 | Lỗi dữ liệu law-wiki: xử lý trong lớp tra luật của eliteDesk (không sửa law-wiki) | 0.5 | Xử lý trong `bid_core/law/` | Cả 3 lỗi được xử lý hoặc ghi rõ | ✅ Điều 4 Luật: đọc bản hợp nhất `raw/` (04/12/2026) |
-| 0.8 | Nguyên văn NĐ 98/2021 và văn bản sửa (NĐ 07/2023, NĐ 04/2025), TT 14/2023/TT-BYT, Luật 91/2025 | — | Nguồn chuyên ngành, đọc như law-wiki | Điều 4, 21 NĐ 98 và điều khoản công khai giá có nguyên văn và trạng thái | ⬜ |
+| 0.8 | Nguyên văn NĐ 98/2021 và văn bản sửa (NĐ 07/2023, NĐ 04/2025), TT 14/2023/TT-BYT, Luật 91/2025 | — | Nguồn chuyên ngành, đọc như law-wiki | Điều 4, 21 NĐ 98 và điều khoản công khai giá có nguyên văn và trạng thái | ✅ 18/12/2026: VBHN 08/VBHN-BYT 2026 + Luật 91/2025 trong `references/luat-y-te/`; TT 14/2023/TT-BYT hết hiệu lực 31/12/2023, không nạp |
 | 0.9 | Schema v0.2 theo quy chuẩn bóc tách (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình, `loai_nguon` bằng chứng) | — | `bid_core/schema.sql`, `references/hsmt_extract.schema.json` | Bạn duyệt schema | ✅ |
 | 0.10 | Golden set ban đầu: 3 HSMT thật, đa dạng (khác nhóm thiết bị, có giá đánh giá); sheet gán nhãn giữ nguyên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` | 0.9 | `eval/golden/` | Mỗi HSMT có danh sách yêu cầu bắt buộc đã duyệt | ✅ 3/3 đã duyệt (03/12/2026); chưa có bộ gán nhãn độc lập ⏳ |
 | 0.11 | Khảo sát tải HSMT | — | `references/tai-hsmt.md` | Biết đường tải | ✅ không cần HAR: E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trang công khai |
@@ -346,7 +346,7 @@ Phía phát triển:
 - [x] 1.7: chuyển nốt 8 bộ lọc kiểm toán của quy chuẩn bóc tách (03/12/2026).
 - [ ] 0.3 / 1.15: tra cứu + tải thêm 4 mã IB/PL mẫu qua trình duyệt.
 - [x] 0.7: xử lý lỗi Điều 4 Luật trong lớp tra luật (04/12/2026).
-- [ ] 0.8: bắt đầu nguồn NĐ 98/2021, TT 14/2023/TT-BYT.
+- [x] 0.8: NĐ 98/2021 (bản hợp nhất 2026), Luật 91/2025 (18/12/2026).
 
 Phía bạn:
 
