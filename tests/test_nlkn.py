@@ -39,6 +39,18 @@ KHOI_X = [  # gói nhiều phần: Bảng 01 dẫn sang Bảng X (rút từ IB26
 ]
 
 
+@pytest.mark.parametrize("khoi, gia_tri, block", [  # nguyên văn 4 gói thật (18/12/2026)
+    (["- Có quy mô (giá trị) tối thiểu: 1.606.800.000 đồng.(11) Trường hợp gói thầu"], 1_606_800_000, "WF:1.1"),
+    (["- Có quy mô (giá trị) tối thiểu: 1.869.000.000 VNĐ .(11) Trường hợp gói thầu"], 1_869_000_000, "WF:1.1"),
+    (["- Có quy mô (giá trị) tối thiểu:", "24.750.000.000 VND .(11) Trường hợp gói thầu"], 24_750_000_000, "WF:2.1"),
+    (["- Có quy mô (giá trị) tối thiểu:", "1.477.250.000 .(11) Trường hợp gói thầu"], 1_477_250_000, "WF:2.1"),
+])
+def test_quy_mo_cac_kieu_viet(khoi, gia_tri, block):
+    ng = doc_nguong(_goi([KHOI_1[0], *khoi, KHOI_1[6]]))
+    q = ng["quy_mo"]
+    assert q["gia_tri"] == gia_tri and q["block_id"] == block  # khối đầu là KHOI_1[0]
+
+
 def _goi(van_ban: list[str]) -> GoiDaParse:
     khoi = {f"WF:{i}.1": Khoi(f"WF:{i}.1", "wf", "HSMT.pdf", t) for i, t in enumerate(van_ban)}
     return GoiDaParse(Path("."), {"meta": {"ma_tbmt": "IB0000000001"}}, khoi, {}, {},

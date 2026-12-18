@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+from itertools import pairwise
 
 from .goi import GoiDaParse
 
@@ -19,7 +20,10 @@ _DOANH_THU = re.compile(r"giá trị tối thiểu là ([\d.\s]+?)\s*\(7\)\s*VND
 _DOANH_THU_X = re.compile(r"giá trị tối thiểu quy định tại bảng X", re.IGNORECASE)
 _HD_SO = re.compile(r"hoàn thành tối thiểu (\d+) hợp đồng tương tự")
 _HD_TU = re.compile(r"kể từ ngày \d{1,2} tháng \d{1,2} năm (\d{4})\s*\(9\)")
-_QUY_MO = re.compile(r"quy mô \(giá trị\) tối thiểu:\s*([\d.\s]+?)\s*VND")
+# Đơn vị viết "VND", "VNĐ", "đồng" hoặc bỏ trống (chỉ còn chú thích "(11)"); giá trị có thể nằm ở khối sau nhãn
+_QUY_MO = re.compile(r"quy mô \(giá trị\) tối thiểu:\s*(\d[\d.\s]*?)\s*(?:VND|VNĐ|đồng|\.?\s*\(11\))")
+_QUY_MO_NHAN = re.compile(r"quy mô \(giá trị\) tối thiểu:\s*$")
+_QUY_MO_SAU = re.compile(r"^\s*(\d[\d.\s]*?)\s*(?:VND|VNĐ|đồng|\.?\s*\(11\))")
 _QUY_MO_X = re.compile(r"quy mô \(giá trị\) tối thiểu quy định tại bảng X", re.IGNORECASE)
 _TINH_CHAT = re.compile(r"Có tính chất tương tự:\s*(.+?)(?:\s*\(10\)|$)")
 _MA_PHAN = re.compile(r"\b(PP\d{8,})\b")
@@ -94,6 +98,11 @@ def doc_nguong(goi: GoiDaParse) -> dict:
     bid, m = _tim(_HD_TU, b)
     r["hop_dong_tu_nam"] = _nguon(bid, m, m and int(m.group(1)))
     bid, m = _tim(_QUY_MO, b)
+    if m is None:  # nhãn đứng riêng một khối, số ở đầu khối kế tiếp
+        for (_, t1), (b2, t2) in pairwise(b):
+            if _QUY_MO_NHAN.search(t1) and (m := _QUY_MO_SAU.search(t2)):
+                bid = b2
+                break
     r["quy_mo"] = _nguon(bid, m, m and _so(m.group(1)))
     bid, m = _tim(_TINH_CHAT, b)
     r["tinh_chat"] = _nguon(bid, m, m and m.group(1).strip())
