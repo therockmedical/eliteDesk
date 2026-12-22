@@ -424,12 +424,17 @@ def test_gop_co_xuat_xu_giu_moi_nhom_nuoc():
     from bid_core.extract.co import _gop_cung_loai
 
     ds = [{"block_id": b, "loai_co": "xuat_xu_cu_the", "muc": "can_xem", "de_xuat_lam_ro": "", "giai_thich": "x",
-           "nhom_nuoc": n} for b, n in [("CV:2", ["G7"]), ("CV:5", ["EU", "UK"]), ("CV:8", ["OECD"]),
+           "chi_tiet": n} for b, n in [("CV:2", ["G7"]), ("CV:5", ["EU", "UK"]), ("CV:8", ["OECD"]),
                                          ("CV:9", ["OECD"])]]
     out = _gop_cung_loai(ds, {f"CV:{i}": i for i in range(10)})
     assert len(out) == 1 and out[0]["cac_khoi"] == ["CV:2", "CV:5", "CV:8", "CV:9"]
     g = out[0]["giai_thich"]
-    assert "G7 (CV:2)" in g and "EU/UK (CV:5)" in g and "OECD (CV:8, CV:9)" in g and "nhom_nuoc" not in out[0]
+    assert "G7 (CV:2)" in g and "EU/UK (CV:5)" in g and "OECD (CV:8, CV:9)" in g and "chi_tiet" not in out[0]
+    # nhãn hiệu: cờ gộp nêu đúng tên theo khối (IB2600622367: "Win dow" CV:81, "Picco" CV:132)
+    nh = [{"block_id": b, "loai_co": "nhan_hieu_cu_the", "muc": "can_xem", "de_xuat_lam_ro": "y", "giai_thich": "x",
+           "chi_tiet": [t]} for b, t in [("CV:81", "Win dow"), ("CV:132", "Picco")]]
+    o = _gop_cung_loai(nh, {"CV:81": 81, "CV:132": 132})[0]
+    assert "Win dow (CV:81)" in o["giai_thich"] and "Picco (CV:132)" in o["giai_thich"] and "Picco" in o["de_xuat_lam_ro"]
 
 
 def test_danh_sach_roi_khong_phai_dai():
@@ -442,3 +447,22 @@ def test_danh_sach_roi_khong_phai_dai():
     assert not _la_danh_sach_roi({"toan_tu": "bao_phu", "gia_tri": "40-110"})
     assert not _la_danh_sach_roi({"toan_tu": "bao_phu", "gia_tri": "0,5"})
     assert not _la_danh_sach_roi({"toan_tu": "co", "gia_tri": "25, 50"})
+
+
+def test_cau_dan_da_phu_khong_vao_hang_doi():
+    """Phản hồi 1.16 (22/12/2026): câu dẫn "…: tối thiểu có" có ý con đã trích thì không đưa vào Can_xem."""
+    from types import SimpleNamespace as NS
+
+    from bid_core.extract.kiem import _cau_dan_da_phu
+
+    vb = {"CV:86": "Gì đó", "CV:87": "9. Các thông số Doppler màu: tối thiểu có", "CV:88": "- Tốc độ ≥ 20",
+          "CV:111": "Yêu cầu chi tiết về Tính năng ưu việt/ vượt trội", "CV:112": "- Tính năng A",
+          "WF:59.1": "nhà thầu nộp các tài liệu như sau:", "WF:59.2": "- Tờ khai thuế"}
+    ds = [NS(block_id=b) for b in vb]
+    goi = NS(khoi={b: NS(van_ban=t, tai_lieu="d") for b, t in vb.items()}, theo_tai_lieu={"d": ds},
+             vi_tri={b: i for i, b in enumerate(vb)})
+    phu = {"CV:88", "CV:112"}
+    assert _cau_dan_da_phu(goi, "CV:87", phu, set())
+    assert _cau_dan_da_phu(goi, "CV:111", phu, {"CV:111"})  # tiêu đề ngắn LLM xếp không phải yêu cầu
+    assert not _cau_dan_da_phu(goi, "CV:111", phu, set())
+    assert not _cau_dan_da_phu(goi, "WF:59.1", phu, set())  # ý con chưa trích: vẫn phải xem (IB2600622118)

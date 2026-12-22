@@ -180,6 +180,22 @@ def _la_ung_vien(text: str) -> str | None:
     return None
 
 
+# Câu dẫn/tiêu đề mục ("N. Các thông số Doppler màu: tối thiểu có", "… bao gồm:"): ý con ở các khối sau
+_CAU_DAN = re.compile(r"(:|tối thiểu (có|gồm)|bao gồm)\s*:?\s*$", re.IGNORECASE)
+
+
+def _cau_dan_da_phu(goi: GoiDaParse, bid: str, phu: set[str], khong_phai: set[str]) -> bool:
+    """Khối là câu dẫn (kết thúc ":"/"tối thiểu có", hoặc tiêu đề ngắn LLM xếp không phải yêu cầu) mà khối liền sau
+    đã gắn yêu cầu → không đưa vào hàng đợi (phản hồi 1.16 ngày 22/12/2026: 9 dòng "Sai" ở 622133, 622367)."""
+    k = goi.khoi[bid]
+    t = k.van_ban.strip()
+    if not (_CAU_DAN.search(t) or (bid in khong_phai and len(t) <= 80)):
+        return False
+    ds = goi.theo_tai_lieu[k.tai_lieu]
+    i = goi.vi_tri[bid]
+    return any(x.block_id in phu for x in ds[i + 1:i + 3])
+
+
 def kiem_do_phu(goi: GoiDaParse, yeu_cau: list[dict], khong_phai: set[str], da_doc: set[str],
                 khoi_da_giao: set[str]) -> list[dict]:
     """Hàng đợi duyệt: khối có dấu hiệu yêu cầu (từ khóa, toán tử, dòng TSKT regex) mà chưa gắn yêu cầu nào."""
@@ -196,7 +212,7 @@ def kiem_do_phu(goi: GoiDaParse, yeu_cau: list[dict], khong_phai: set[str], da_d
     tskt = {r["block_id"] for r in goi.dong_tskt}
     hang_doi = []
     for bid in khoi_da_giao:
-        if bid in phu:
+        if bid in phu or _cau_dan_da_phu(goi, bid, phu, khong_phai):
             continue
         k = goi.khoi[bid]
         muc = "cao" if bid in tskt else _la_ung_vien(k.van_ban)

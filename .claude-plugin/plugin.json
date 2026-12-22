@@ -1,6 +1,6 @@
 {
   "name": "bid-assistant",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Hỗ trợ nhà thầu thiết bị y tế: đọc E-HSMT, trích yêu cầu có trích dẫn đã kiểm, cờ pháp lý, bảng đáp ứng nháp. Mọi đầu ra là bản dự thảo; không tự nộp, không tự ký HSDT.",
   "author": {
     "name": "therockmedical"

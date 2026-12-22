@@ -152,17 +152,19 @@ def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
             ten = ", ".join(hits) or "ký hiệu ™/®"
             # có "hoặc tương đương" ngay tại dòng, hoặc chỉ mô tả tương thích: không gắn cờ (16/12/2026)
             if not _TUONG_DUONG.search(t) and not _TUONG_THICH.search(t):
-                out.append(_co("nhan_hieu_cu_the", CAN_XEM, goi, bid, t,
-                               f"Nêu nhãn hiệu/tên thương mại ({ten}) mà không có \"hoặc tương đương\" ngay tại dòng.",
-                               f"Đề nghị chủ đầu tư làm rõ yêu cầu \"{ten}\" có chấp nhận sản phẩm tương đương "
-                               "không và nội hàm tương đương là gì.", "nhan_hieu"))
+                c = _co("nhan_hieu_cu_the", CAN_XEM, goi, bid, t,
+                        f"Nêu nhãn hiệu/tên thương mại ({ten}) mà không có \"hoặc tương đương\" ngay tại dòng.",
+                        f"Đề nghị chủ đầu tư làm rõ yêu cầu \"{ten}\" có chấp nhận sản phẩm tương đương "
+                        "không và nội hàm tương đương là gì.", "nhan_hieu")
+                c["chi_tiet"] = [ten]
+                out.append(c)
         if _XUAT_XU.search(t) and _NHOM_NUOC.search(t) and not _HUONG_DAN_KE_KHAI.search(t):
             nhom = list(dict.fromkeys(m.group(1) for m in _NHOM_NUOC.finditer(t)))
             c = _co("xuat_xu_cu_the", CAN_XEM, goi, bid, t,
                     f"Yêu cầu xuất xứ theo nhóm nước/quốc gia ({'/'.join(nhom)}). {_XX_GHI_CHU}",
                     "Đề nghị làm rõ yêu cầu xuất xứ áp dụng cho máy chính hay cả phụ kiện, và xác nhận hàng "
                     "hóa xuất xứ Việt Nam vẫn được đánh giá.", "xuat_xu")
-            c["nhom_nuoc"] = nhom
+            c["chi_tiet"] = nhom
             out.append(c)
     for c in ("01_e_bdl", "02_nang_luc_kinh_nghiem", *sorted(CHUNK_KY_THUAT)):
         for bid in goi.chunks.get(c, []):
@@ -323,17 +325,24 @@ def _gop_cung_loai(ds: list[dict], order: dict[str, int]) -> list[dict]:
             x["cac_khoi"].append(c["block_id"])
         if c.get("de_xuat_lam_ro") and not x.get("de_xuat_lam_ro"):
             x["de_xuat_lam_ro"] = c["de_xuat_lam_ro"]
-        if "nhom_nuoc" in c:  # xuất xứ: giữ nhóm nước của từng khối (IB2600622118: G7, EU/UK, OECD theo phần)
-            x.setdefault("_theo_khoi", [(x["block_id"], x.get("nhom_nuoc", []))]).append((c["block_id"], c["nhom_nuoc"]))
+        if "chi_tiet" in c:  # giữ chi tiết từng khối: nhóm nước (IB2600622118), nhãn hiệu (IB2600622367 Windows/PiCCO)
+            x.setdefault("_theo_khoi", [(x["block_id"], x.get("chi_tiet", []))]).append((c["block_id"], c["chi_tiet"]))
     for c in out:
-        c.pop("nhom_nuoc", None)
+        c.pop("chi_tiet", None)
         theo = c.pop("_theo_khoi", None)
-        if theo and len({tuple(n) for _, n in theo}) > 1:
-            nhom: dict[str, list[str]] = {}
-            for b, n in theo:
-                nhom.setdefault("/".join(n), []).append(b)
-            c["giai_thich"] = ("Yêu cầu xuất xứ theo nhóm nước khác nhau giữa các khối: "
-                               + "; ".join(f"{k} ({', '.join(v)})" for k, v in nhom.items()) + ". " + _XX_GHI_CHU)
+        if not theo or len({tuple(n) for _, n in theo}) < 2:
+            continue
+        nhom: dict[str, list[str]] = {}
+        for b, n in theo:
+            nhom.setdefault("/".join(n), []).append(b)
+        ds = "; ".join(f"{k} ({', '.join(v)})" for k, v in nhom.items())
+        if c["loai_co"] == "xuat_xu_cu_the":
+            c["giai_thich"] = f"Yêu cầu xuất xứ theo nhóm nước khác nhau giữa các khối: {ds}. {_XX_GHI_CHU}"
+        else:
+            ten = ", ".join(nhom)
+            c["giai_thich"] = f"Nêu nhãn hiệu/tên thương mại mà không có \"hoặc tương đương\" ngay tại dòng: {ds}."
+            c["de_xuat_lam_ro"] = (f"Đề nghị chủ đầu tư làm rõ các yêu cầu \"{ten}\" có chấp nhận sản phẩm tương "
+                                   "đương không và nội hàm tương đương là gì.")
     return out
 
 
