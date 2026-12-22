@@ -1,650 +1,6 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "WF:59.3",
-   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu(3)",
-   "noi_dung": "Nhà sản xuất: từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 07"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:59.5",
-   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
-   "noi_dung": "Nhà sản xuất: đã thực hiện nghĩa vụ kê khai, nộp thuế năm gần nhất",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:59.6",
-   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-   "noi_dung": "Nhà sản xuất: giá trị tài sản ròng năm gần nhất phải dương",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:59.8",
-   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (8) năm tài chính gần",
-   "noi_dung": "Nhà sản xuất: doanh thu bình quân 3 năm tối thiểu theo Bảng X",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:60.1",
-   "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu đáp ứng yêu cầu theo một trong hai cách sau đây:",
-   "noi_dung": "Nhà sản xuất: chứng minh công suất thiết kế hoặc sản lượng cao nhất 01 tháng/01 năm trong 05 năm theo Bảng X (Mẫu 05B)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 05B"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:60.7",
-   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng bằng một trong các cách sau đây:",
-   "noi_dung": "Nhà sản xuất: chứng minh khả năng bảo hành, phụ tùng, dịch vụ sau bán hàng (cam kết hoặc hợp đồng nguyên tắc)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:67.3",
-   "quote": "1 PP2600443852 Máy gây mê kèm thở 2.687.000.00 0 3.838.571.42 9 Thiết bị y tế 1.343.500.00 0",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) ≥ 3.838.571.429 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443852",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Báo cáo tài chính",
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm",
-     "toan_tu": ">=",
-     "gia_tri": "3.838.571.429",
-     "don_vi": "VND",
-     "quote": "1 PP2600443852 Máy gây mê kèm thở 2.687.000.00 0 3.838.571.42 9 Thiết bị y tế 1.343.500.00 0",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:67.3",
-   "quote": "1 PP2600443852 Máy gây mê kèm thở 2.687.000.00 0 3.838.571.42 9 Thiết bị y tế 1.343.500.00 0",
-   "noi_dung": "Hợp đồng tương tự lĩnh vực thiết bị y tế, giá trị ≥ 1.343.500.000 VND (nhà thầu thương mại)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443852",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Hợp đồng tương tự",
-    "Mẫu số 05A"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hợp đồng tương tự",
-     "toan_tu": ">=",
-     "gia_tri": "1.343.500.000",
-     "don_vi": "VND",
-     "quote": "1 PP2600443852 Máy gây mê kèm thở 2.687.000.00 0 3.838.571.42 9 Thiết bị y tế 1.343.500.00 0",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:67.3",
-   "quote": "2 PP2600443853 Máy siêu âm chuyên tim mạch 2.540.000.00 0 3.628.571.42 9 Thiết bị y tế 1.270.000.00 0",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) ≥ 3.628.571.429 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443853",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Báo cáo tài chính",
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm",
-     "toan_tu": ">=",
-     "gia_tri": "3.628.571.429",
-     "don_vi": "VND",
-     "quote": "2 PP2600443853 Máy siêu âm chuyên tim mạch 2.540.000.00 0 3.628.571.42 9 Thiết bị y tế 1.270.000.00 0",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:67.3",
-   "quote": "2 PP2600443853 Máy siêu âm chuyên tim mạch 2.540.000.00 0 3.628.571.42 9 Thiết bị y tế 1.270.000.00 0",
-   "noi_dung": "Hợp đồng tương tự lĩnh vực thiết bị y tế, giá trị ≥ 1.270.000.000 VND (nhà thầu thương mại)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443853",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Hợp đồng tương tự",
-    "Mẫu số 05A"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hợp đồng tương tự",
-     "toan_tu": ">=",
-     "gia_tri": "1.270.000.000",
-     "don_vi": "VND",
-     "quote": "2 PP2600443853 Máy siêu âm chuyên tim mạch 2.540.000.00 0 3.628.571.42 9 Thiết bị y tế 1.270.000.00 0",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:67.3",
-   "quote": "748.485.800 1.069.265.42 9 Thiết bị y tế 374.242.900",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) ≥ 1.069.265.429 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443854",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Báo cáo tài chính",
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm",
-     "toan_tu": ">=",
-     "gia_tri": "1.069.265.429",
-     "don_vi": "VND",
-     "quote": "748.485.800 1.069.265.42 9 Thiết bị y tế 374.242.900",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:67.3",
-   "quote": "748.485.800 1.069.265.42 9 Thiết bị y tế 374.242.900",
-   "noi_dung": "Hợp đồng tương tự lĩnh vực thiết bị y tế, giá trị ≥ 374.242.900 VND (nhà thầu thương mại)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443854",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Hợp đồng tương tự",
-    "Mẫu số 05A"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hợp đồng tương tự",
-     "toan_tu": ">=",
-     "gia_tri": "374.242.900",
-     "don_vi": "VND",
-     "quote": "748.485.800 1.069.265.42 9 Thiết bị y tế 374.242.900",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:68.1",
-   "quote": "(Bộ dụng cụ kết hợp xương chi trên) 352.000.900 502.858.429 Thiết bị y tế 176.000.450",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) ≥ 502.858.429 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443855",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Báo cáo tài chính",
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm",
-     "toan_tu": ">=",
-     "gia_tri": "502.858.429",
-     "don_vi": "VND",
-     "quote": "(Bộ dụng cụ kết hợp xương chi trên) 352.000.900 502.858.429 Thiết bị y tế 176.000.450",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:68.1",
-   "quote": "(Bộ dụng cụ kết hợp xương chi trên) 352.000.900 502.858.429 Thiết bị y tế 176.000.450",
-   "noi_dung": "Hợp đồng tương tự lĩnh vực thiết bị y tế, giá trị ≥ 176.000.450 VND (nhà thầu thương mại)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443855",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Hợp đồng tương tự",
-    "Mẫu số 05A"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hợp đồng tương tự",
-     "toan_tu": ">=",
-     "gia_tri": "176.000.450",
-     "don_vi": "VND",
-     "quote": "(Bộ dụng cụ kết hợp xương chi trên) 352.000.900 502.858.429 Thiết bị y tế 176.000.450",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:68.1",
-   "quote": "(Bộ dụng cụ kết hợp xương chi dưới) 490.532.525 700.760.750 Thiết bị y tế 245.266.262, 5",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) ≥ 700.760.750 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443856",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Báo cáo tài chính",
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm",
-     "toan_tu": ">=",
-     "gia_tri": "700.760.750",
-     "don_vi": "VND",
-     "quote": "(Bộ dụng cụ kết hợp xương chi dưới) 490.532.525 700.760.750 Thiết bị y tế 245.266.262, 5",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:68.1",
-   "quote": "(Bộ dụng cụ kết hợp xương chi dưới) 490.532.525 700.760.750 Thiết bị y tế 245.266.262, 5",
-   "noi_dung": "Hợp đồng tương tự lĩnh vực thiết bị y tế, giá trị ≥ 245.266.262,5 VND (nhà thầu thương mại)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443856",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Hợp đồng tương tự",
-    "Mẫu số 05A"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hợp đồng tương tự",
-     "toan_tu": ">=",
-     "gia_tri": "245.266.262,5",
-     "don_vi": "VND",
-     "quote": "(Bộ dụng cụ kết hợp xương chi dưới) 490.532.525 700.760.750 Thiết bị y tế 245.266.262, 5",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:68.1",
-   "quote": "1.5 x (Số lượng yêu cầu của gói thầu) x 30/60",
-   "noi_dung": "Nhà sản xuất: năng lực sản xuất ≥ 1,5 x số lượng x 30/60 mỗi phần",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:68.4",
-   "quote": "(*) Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với",
-   "noi_dung": "Dự nhiều phần: doanh thu phải đáp ứng tổng yêu cầu các phần tham dự",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:69.2",
-   "quote": "(**) Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về hợp đồng tương tự tương ứng với từng phần mà nhà thầu tham dự, nhà thầu không phải đáp ứng tổng quy mô hợp đồng tương tự",
-   "noi_dung": "Dự nhiều phần: hợp đồng tương tự đánh giá riêng từng phần, không cộng tổng",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:70.1",
-   "quote": "1.1 Máy gây mê kèm thở Thiết bị y tế 1.343.500.000",
-   "noi_dung": "Bảng Y: hạng mục Máy gây mê kèm thở tương tự lĩnh vực thiết bị y tế, giá trị ≥ 1.343.500.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600443852",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hạng mục tương tự (Bảng Y)",
-     "toan_tu": ">=",
-     "gia_tri": "1.343.500.000",
-     "don_vi": "VND",
-     "quote": "1.1 Máy gây mê kèm thở Thiết bị y tế 1.343.500.000",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:70.1",
-   "quote": "2.1 Máy siêu âm Thiết bị y tế 1.270.000.000",
-   "noi_dung": "Bảng Y: hạng mục Máy siêu âm chuyên tim mạch tương tự lĩnh vực thiết bị y tế, giá trị ≥ 1.270.000.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600443853",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hạng mục tương tự (Bảng Y)",
-     "toan_tu": ">=",
-     "gia_tri": "1.270.000.000",
-     "don_vi": "VND",
-     "quote": "2.1 Máy siêu âm Thiết bị y tế 1.270.000.000",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:71.1",
-   "quote": "(Bộ dụng cụ phẫu thuật mở bụng tổng quát) Thiết bị y tế 374.242.900",
-   "noi_dung": "Bảng Y: hạng mục Bộ dụng cụ mổ mở tổng quát tương tự lĩnh vực thiết bị y tế, giá trị ≥ 374.242.900 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600443854",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hạng mục tương tự (Bảng Y)",
-     "toan_tu": ">=",
-     "gia_tri": "374.242.900",
-     "don_vi": "VND",
-     "quote": "(Bộ dụng cụ phẫu thuật mở bụng tổng quát) Thiết bị y tế 374.242.900",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:71.1",
-   "quote": "(Bộ dụng cụ kết hợp xương chi trên) Thiết bị y tế 176.000.450",
-   "noi_dung": "Bảng Y: hạng mục Bộ dụng cụ kết hợp xương chi trên tương tự lĩnh vực thiết bị y tế, giá trị ≥ 176.000.450 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600443855",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hạng mục tương tự (Bảng Y)",
-     "toan_tu": ">=",
-     "gia_tri": "176.000.450",
-     "don_vi": "VND",
-     "quote": "(Bộ dụng cụ kết hợp xương chi trên) Thiết bị y tế 176.000.450",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:72.1",
-   "quote": "(Bộ dụng cụ kết hợp xương chi dưới) Thiết bị y tế 245.266.262,5",
-   "noi_dung": "Bảng Y: hạng mục Bộ dụng cụ kết hợp xương chi dưới tương tự lĩnh vực thiết bị y tế, giá trị ≥ 245.266.262,5 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600443856",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị hạng mục tương tự (Bảng Y)",
-     "toan_tu": ">=",
-     "gia_tri": "245.266.262,5",
-     "don_vi": "VND",
-     "quote": "(Bộ dụng cụ kết hợp xương chi dưới) Thiết bị y tế 245.266.262,5",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:74.1",
-   "quote": "1 Cán bộ phụ trách chung 1 Tối thiểu 3 năm hoặc 2 Hợp đồng Tốt nghiệp Đại học trở lên chuyên ngành Điện tử y sinh; Điện; Điện tử, Cơ điện, Điện tử viễn thông hoặc ngành kỹ thuật có liên quan.",
-   "noi_dung": "01 cán bộ phụ trách chung: ≥ 3 năm hoặc 2 hợp đồng; đại học Điện tử y sinh/Điện/Điện tử/Cơ điện/ĐTVT (Mẫu 06A-C)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 06A, 06B, 06C",
-    "Bằng đại học"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Kinh nghiệm cán bộ phụ trách chung",
-     "toan_tu": ">=",
-     "gia_tri": "3",
-     "don_vi": "năm",
-     "quote": "Tối thiểu 3 năm hoặc 2 Hợp đồng",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:74.2",
-   "quote": "2 Cán bộ kỹ thuật lắp đặt, đào tạo và hướng dẫn sử dụng 1 Tối thiểu 2 năm hoặc 1 Hợp đồng Tốt nghiệp Đại học trở lên chuyên ngành Điện tử y sinh; Điện; Điện tử, Cơ điện, Điện tử viễn thông hoặc ngành kỹ thuật có liên quan.",
-   "noi_dung": "01 cán bộ kỹ thuật lắp đặt, đào tạo: ≥ 2 năm hoặc 1 hợp đồng; đại học Điện tử y sinh/Điện/Điện tử/Cơ điện/ĐTVT",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 06A, 06B, 06C",
-    "Bằng đại học"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Kinh nghiệm cán bộ kỹ thuật lắp đặt",
-     "toan_tu": ">=",
-     "gia_tri": "2",
-     "don_vi": "năm",
-     "quote": "Tối thiểu 2 năm hoặc 1 Hợp đồng",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:73.3",
-   "quote": "Nhà thầu chỉ được phép bổ sung, thay thế một lần đối với từng vị trí nhân sự chủ chốt",
-   "noi_dung": "Nhân sự chủ chốt chỉ được bổ sung, thay thế một lần mỗi vị trí; không có thay thế đạt thì bị loại",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
-  },
-  {
-   "block_id": "WF:73.3",
-   "quote": "Nhà thầu phải cung cấp thông tin chi tiết về các nhân sự chủ chốt được đề xuất và hồ sơ kinh nghiệm của nhân sự theo các Mẫu số 06A, 06B, 06C Chương IV.",
-   "noi_dung": "Kê khai nhân sự chủ chốt theo Mẫu 06A, 06B, 06C",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "A_truoc_dong_thau",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 06A, 06B, 06C"
-   ]
-  }
- ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "WF:59.4",
-  "WF:59.7",
-  "WF:59.9",
-  "WF:60.2",
-  "WF:60.3",
-  "WF:60.4",
-  "WF:60.5",
-  "WF:60.6",
-  "WF:60.8",
-  "WF:60.9",
-  "WF:61.1",
-  "WF:62.1",
-  "WF:62.2",
-  "WF:62.3",
-  "WF:62.4",
-  "WF:62.5",
-  "WF:62.6",
-  "WF:62.7",
-  "WF:62.8",
-  "WF:62.9",
-  "WF:63.1",
-  "WF:63.2",
-  "WF:63.3",
-  "WF:63.4",
-  "WF:63.5",
-  "WF:63.6",
-  "WF:63.7",
-  "WF:63.8",
-  "WF:63.9",
-  "WF:63.10",
-  "WF:63.11",
-  "WF:64.1",
-  "WF:64.2",
-  "WF:64.3",
-  "WF:64.4",
-  "WF:64.5",
-  "WF:64.6",
-  "WF:64.7",
-  "WF:64.8",
-  "WF:64.9",
-  "WF:64.10",
-  "WF:64.11",
-  "WF:64.12",
-  "WF:65.1",
-  "WF:65.2",
-  "WF:65.3",
-  "WF:65.4",
-  "WF:65.5",
-  "WF:65.6",
-  "WF:65.7",
-  "WF:65.8",
-  "WF:65.9",
-  "WF:65.10",
-  "WF:66.1",
-  "WF:66.2",
-  "WF:66.3",
-  "WF:66.4",
-  "WF:66.5",
-  "WF:67.1",
-  "WF:67.2",
-  "WF:68.2",
-  "WF:68.3",
-  "WF:69.1",
-  "WF:72.2",
-  "WF:72.3",
-  "WF:72.4",
-  "WF:72.5",
-  "WF:73.1",
-  "WF:73.2",
-  "WF:73.4",
-  "WF:73.5",
-  "WF:74.3",
-  "WF:74.4",
-  "WF:74.5"
- ],
  "ma_tbmt": "IB2600584970",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-6",
  "khoi_da_doc": [
   "WF:59.3",
   "WF:59.4",
@@ -737,6 +93,687 @@
   "WF:74.4",
   "WF:74.5"
  ],
+ "yeu_cau": [
+  {
+   "block_id": "WF:59.3",
+   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
+   "noi_dung": "Bảng số 02 (nhà sản xuất): từ 01/01/2023 đến thời điểm đóng thầu không có từ 02 hợp đồng trở lên không hoàn thành do lỗi của nhà thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 07"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:59.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu",
+   "noi_dung": "Bảng số 02: đã kê khai thuế, nộp thuế của năm tài chính gần nhất",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết trong đơn dự thầu"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:59.6",
+   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương",
+   "noi_dung": "Bảng số 02: giá trị tài sản ròng năm tài chính gần nhất phải dương",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:59.8",
+   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (8) năm tài chính gần",
+   "noi_dung": "Bảng số 02: doanh thu bình quân hằng năm (không VAT) của 3 năm tài chính gần nhất đạt mức tối thiểu tại Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.1",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu đáp ứng yêu cầu theo một trong hai cách sau đây",
+   "noi_dung": "Bảng số 02: cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa theo một trong hai cách (công suất thiết kế hoặc sản lượng cao nhất)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.2",
+   "quote": "+ Công suất thiết kế của nhà máy, dây chuyền sản xuất tối thiểu của 01 tháng hoặc tối thiểu của 01 năm theo quy định tại Bảng X.",
+   "noi_dung": "Công suất thiết kế của nhà máy, dây chuyền tối thiểu 01 tháng hoặc 01 năm theo Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B",
+    "Tài liệu công suất thiết kế"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.4",
+   "quote": "+ Sản lượng sản xuất cao nhất của 01 tháng trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu hoặc sản lượng sản xuất cao nhất của 01 năm trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu đạt tối thiểu theo quy định tại Bảng X.",
+   "noi_dung": "Hoặc sản lượng sản xuất cao nhất 01 tháng/01 năm trong 05 năm gần nhất đạt tối thiểu theo Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B",
+    "Tài liệu sản lượng"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.7",
+   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng bằng một trong các cách sau đây",
+   "noi_dung": "Bảng số 02: chứng minh khả năng bảo hành, cung cấp phụ tùng, dịch vụ sau bán hàng bằng cam kết tự thực hiện hoặc hợp đồng nguyên tắc",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu",
+    "Hợp đồng nguyên tắc"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:60.8",
+   "quote": "- Nhà thầu cam kết có năng lực tự thực hiện các nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của E-HSMT.",
+   "noi_dung": "Bảng số 02, cách 1: cam kết có năng lực tự thực hiện bảo hành, cung cấp phụ tùng, dịch vụ sau bán hàng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:61.1",
+   "quote": "- Nhà thầu ký hợp đồng nguyên tắc với đơn vị có đủ khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của EHSMT.",
+   "noi_dung": "Bảng số 02, cách 2: ký hợp đồng nguyên tắc với đơn vị đủ khả năng bảo hành, cung cấp phụ tùng, dịch vụ sau bán hàng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Hợp đồng nguyên tắc"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:62.9",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh đã thực hiện nghĩa vụ kê khai thuế và nộp thuế thu nhập doanh nghiệp (thuế thu nhập cá nhân đối với nhà thầu là hộ kinh doanh) của năm tài chính gần nhất so với thời điểm đóng thầu (đối với trường hợp Hệ thống chưa cập nhật thông tin về nghĩa vụ nộp thuế) để đối chiếu khi được mời vào đối chiếu tài liệu",
+   "noi_dung": "Bảng số 02: cung cấp tài liệu chứng minh kê khai và nộp thuế năm tài chính gần nhất để đối chiếu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh kê khai, nộp thuế"
+   ],
+   "thoi_diem_ap_dung": "khi được mời đối chiếu tài liệu",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:63.1",
+   "quote": "Trường hợp Hệ thống chưa trích xuất tự động thông tin về nghĩa vụ nộp thuế của nhà thầu thì nhà thầu nộp các tài liệu như sau",
+   "noi_dung": "Bảng số 02: khi Hệ thống chưa trích xuất thông tin nghĩa vụ thuế, nộp tờ khai thuế kèm giấy nộp tiền có xác nhận hoặc xác nhận của cơ quan thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai thuế",
+    "Giấy nộp tiền có xác nhận của cơ quan thuế",
+    "Xác nhận thực hiện nghĩa vụ thuế"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:64.4",
+   "quote": "Đối với nhà thầu là hộ kinh doanh, không bắt buộc phải nộp báo cáo tài chính nhưng nhà thầu phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế.",
+   "noi_dung": "Bảng số 02: hộ kinh doanh phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh doanh thu"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:65.9",
+   "quote": "Trường hợp hàng hóa là sản phẩm do nhà thầu Việt Nam sản xuất trong nước (có thể đã bán ra thị trường hoặc chưa bán ra thị trường), nhà thầu phải chứng minh công suất thiết kế hoặc sản lượng sản xuất đáp ứng yêu cầu.",
+   "noi_dung": "Hàng hóa do nhà thầu Việt Nam sản xuất trong nước: phải chứng minh công suất thiết kế hoặc sản lượng sản xuất đáp ứng yêu cầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu công suất thiết kế hoặc sản lượng"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:65.10",
+   "quote": "nhà thầu còn phải kê khai về kinh nghiệm thực hiện hợp đồng tương tự theo nội dung quy định tại Mục 4 Bảng số 01 Chương này",
+   "noi_dung": "Nhà thầu vừa sản xuất vừa cung cấp phải kê khai thêm hợp đồng tương tự theo Mục 4 Bảng số 01",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:66.2",
+   "quote": "Nhà thầu có thể sử dụng các tài liệu như hóa đơn bán hàng, số lượng hàng tồn kho… để chứng minh sản lượng đã sản xuất trong 01 tháng hoặc 01 năm; sử dụng tài liệu chứng minh công suất thiết kế của nhà máy, dây chuyền sản xuất để chứng minh năng lực sản xuất.",
+   "noi_dung": "Tài liệu chứng minh năng lực sản xuất: hóa đơn bán hàng, số lượng hàng tồn kho (sản lượng); tài liệu công suất thiết kế của nhà máy, dây chuyền",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Hóa đơn bán hàng",
+    "Số lượng hàng tồn kho",
+    "Tài liệu công suất thiết kế"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:66.5",
+   "quote": "(11) Trường hợp nhà thầu thiếu cam kết thì được bổ sung trong quá trình đánh giá E-HSDT. Trường hợp nhà thầu không bổ sung cam kết trong khoảng thời gian hợp lý theo yêu cầu của Chủ đầu tư thì E-HSDT của nhà thầu được coi là không đáp ứng yêu cầu về khả năng bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng khác và bị loại",
+   "noi_dung": "Bảng số 02: thiếu cam kết bảo hành, dịch vụ sau bán hàng được bổ sung; không bổ sung thì bị loại",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Cam kết bảo hành, dịch vụ sau bán hàng"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "PP2600443852 Máy gây mê kèm thở 2.687.000.00 0 3.838.571.42 9",
+   "noi_dung": "Doanh thu bình quân hằng năm tối thiểu phần Máy gây mê kèm thở: 3.838.571.429 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443852"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "3.838.571.42 9 Thiết bị y tế 1.343.500.00 0",
+   "noi_dung": "Hợp đồng tương tự phần Máy gây mê kèm thở: lĩnh vực thiết bị y tế, quy mô tối thiểu 1.343.500.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443852"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "1.343.500.00 0 1.5 x (Số lượng yêu cầu của gói thầu) x 30/60",
+   "noi_dung": "Năng lực sản xuất (nhà sản xuất) phần Máy gây mê kèm thở: tối thiểu 1.5 x (số lượng yêu cầu) x 30/60",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443852"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "PP2600443853 Máy siêu âm chuyên tim mạch 2.540.000.00 0 3.628.571.42 9",
+   "noi_dung": "Doanh thu bình quân hằng năm tối thiểu phần Máy siêu âm chuyên tim mạch: 3.628.571.429 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443853"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "3.628.571.42 9 Thiết bị y tế 1.270.000.00 0",
+   "noi_dung": "Hợp đồng tương tự phần Máy siêu âm chuyên tim mạch: lĩnh vực thiết bị y tế, quy mô tối thiểu 1.270.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443853"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "1.270.000.00 0 1.5 x (Số lượng yêu cầu của gói thầu) x 30/60",
+   "noi_dung": "Năng lực sản xuất (nhà sản xuất) phần Máy siêu âm chuyên tim mạch: tối thiểu 1.5 x (số lượng yêu cầu) x 30/60",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443853"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "748.485.800 1.069.265.42 9",
+   "noi_dung": "Doanh thu bình quân hằng năm tối thiểu phần Bộ dụng cụ mổ mở tổng quát: 1.069.265.429 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443854"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "1.069.265.42 9 Thiết bị y tế 374.242.900",
+   "noi_dung": "Hợp đồng tương tự phần Bộ dụng cụ mổ mở tổng quát: lĩnh vực thiết bị y tế, quy mô tối thiểu 374.242.900 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443854"
+  },
+  {
+   "block_id": "WF:67.3",
+   "quote": "374.242.900 1.5 x (Số lượng yêu cầu của gói thầu) x 30/60",
+   "noi_dung": "Năng lực sản xuất (nhà sản xuất) phần Bộ dụng cụ mổ mở tổng quát: tối thiểu 1.5 x (số lượng yêu cầu) x 30/60",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443854"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "352.000.900 502.858.429",
+   "noi_dung": "Doanh thu bình quân hằng năm tối thiểu phần Bộ dụng cụ kết hợp xương chi trên: 502.858.429 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443855"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "502.858.429 Thiết bị y tế 176.000.450",
+   "noi_dung": "Hợp đồng tương tự phần Bộ dụng cụ kết hợp xương chi trên: lĩnh vực thiết bị y tế, quy mô tối thiểu 176.000.450 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443855"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "176.000.450 1.5 x (Số lượng yêu cầu của gói thầu) x 30/60",
+   "noi_dung": "Năng lực sản xuất (nhà sản xuất) phần Bộ dụng cụ kết hợp xương chi trên: tối thiểu 1.5 x (số lượng yêu cầu) x 30/60",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443855"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "490.532.525 700.760.750",
+   "noi_dung": "Doanh thu bình quân hằng năm tối thiểu phần Bộ dụng cụ kết hợp xương chi dưới: 700.760.750 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443856"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "700.760.750 Thiết bị y tế 245.266.262, 5",
+   "noi_dung": "Hợp đồng tương tự phần Bộ dụng cụ kết hợp xương chi dưới: lĩnh vực thiết bị y tế, quy mô tối thiểu 245.266.262,5 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443856"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "245.266.262, 5 1.5 x (Số lượng yêu cầu của gói thầu) x 30/60",
+   "noi_dung": "Năng lực sản xuất (nhà sản xuất) phần Bộ dụng cụ kết hợp xương chi dưới: tối thiểu 1.5 x (số lượng yêu cầu) x 30/60",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443856"
+  },
+  {
+   "block_id": "WF:68.4",
+   "quote": "(*) Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với",
+   "noi_dung": "Tham dự nhiều phần: doanh thu bình quân phải đạt tổng mức yêu cầu của các phần tham dự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:69.2",
+   "quote": "(**) Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về hợp đồng tương tự tương ứng với từng phần mà nhà thầu tham dự, nhà thầu không phải đáp ứng tổng quy mô hợp đồng tương tự đối với các phần mà nhà thầu tham dự",
+   "noi_dung": "Tham dự nhiều phần: hợp đồng tương tự đánh giá theo từng phần, không phải đáp ứng tổng quy mô",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:70.1",
+   "quote": "1.1 Máy gây mê kèm thở Thiết bị y tế 1.343.500.000",
+   "noi_dung": "Bảng Y: giá trị hàng hóa tương tự phần Máy gây mê kèm thở tối thiểu 1.343.500.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443852"
+  },
+  {
+   "block_id": "WF:70.1",
+   "quote": "2.1 Máy siêu âm Thiết bị y tế 1.270.000.000",
+   "noi_dung": "Bảng Y: giá trị hàng hóa tương tự phần Máy siêu âm chuyên tim mạch tối thiểu 1.270.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443853"
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "Thiết bị y tế 374.242.900",
+   "noi_dung": "Bảng Y: giá trị hàng hóa tương tự phần Bộ dụng cụ mổ mở tổng quát tối thiểu 374.242.900 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443854"
+  },
+  {
+   "block_id": "WF:71.1",
+   "quote": "Thiết bị y tế 176.000.450",
+   "noi_dung": "Bảng Y: giá trị hàng hóa tương tự phần Bộ dụng cụ kết hợp xương chi trên tối thiểu 176.000.450 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443855"
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "Thiết bị y tế 245.266.262,5",
+   "noi_dung": "Bảng Y: giá trị hàng hóa tương tự phần Bộ dụng cụ kết hợp xương chi dưới tối thiểu 245.266.262,5 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9,
+   "phan_lo": "PP2600443856"
+  },
+  {
+   "block_id": "WF:73.2",
+   "quote": "Trường hợp E-HSMT yêu cầu về nhân sự chủ chốt thì nhà thầu phải chứng minh khả năng huy động các nhân sự chủ chốt đã đề xuất.",
+   "noi_dung": "Nhà thầu phải chứng minh khả năng huy động nhân sự chủ chốt đã đề xuất",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh khả năng huy động"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:73.3",
+   "quote": "Nhà thầu phải cung cấp thông tin chi tiết về các nhân sự chủ chốt được đề xuất và hồ sơ kinh nghiệm của nhân sự theo các Mẫu số 06A, 06B, 06C Chương IV",
+   "noi_dung": "Kê khai nhân sự chủ chốt và hồ sơ kinh nghiệm theo Mẫu số 06A, 06B, 06C",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 06A",
+    "Mẫu số 06B",
+    "Mẫu số 06C"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:73.3",
+   "quote": "Trường hợp nhà thầu không có nhân sự chủ chốt thay thế đáp ứng yêu cầu của E-HSMT thì nhà thầu bị loại",
+   "noi_dung": "Nhân sự chủ chốt không đáp ứng được thay thế một lần; không có nhân sự thay thế đáp ứng thì bị loại",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "1 Cán bộ phụ trách chung 1 Tối thiểu 3 năm hoặc 2 Hợp đồng",
+   "noi_dung": "Cán bộ phụ trách chung: 01 người, kinh nghiệm công việc tương tự tối thiểu 3 năm hoặc 2 hợp đồng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 06A",
+    "Mẫu số 06B",
+    "Mẫu số 06C"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "Tốt nghiệp Đại học trở lên chuyên ngành Điện tử y sinh; Điện; Điện tử, Cơ điện, Điện tử viễn thông hoặc ngành kỹ thuật có liên quan.",
+   "noi_dung": "Cán bộ phụ trách chung: tốt nghiệp Đại học trở lên chuyên ngành Điện tử y sinh, Điện, Điện tử, Cơ điện, Điện tử viễn thông hoặc ngành kỹ thuật liên quan",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bằng tốt nghiệp"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.2",
+   "quote": "2 Cán bộ kỹ thuật lắp đặt, đào tạo và hướng dẫn sử dụng 1 Tối thiểu 2 năm hoặc 1 Hợp đồng",
+   "noi_dung": "Cán bộ kỹ thuật lắp đặt, đào tạo, hướng dẫn sử dụng: 01 người, kinh nghiệm tối thiểu 2 năm hoặc 1 hợp đồng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 06A",
+    "Mẫu số 06B",
+    "Mẫu số 06C"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.2",
+   "quote": "Tốt nghiệp Đại học trở lên chuyên ngành Điện tử y sinh; Điện; Điện tử, Cơ điện, Điện tử viễn thông hoặc ngành kỹ thuật có liên quan.",
+   "noi_dung": "Cán bộ kỹ thuật: tốt nghiệp Đại học trở lên chuyên ngành Điện tử y sinh, Điện, Điện tử, Cơ điện, Điện tử viễn thông hoặc ngành kỹ thuật liên quan",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bằng tốt nghiệp"
+   ],
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "WF:59.4",
+  "WF:59.7",
+  "WF:60.5",
+  "WF:60.6",
+  "WF:60.9",
+  "WF:62.2",
+  "WF:62.3",
+  "WF:62.4",
+  "WF:62.5",
+  "WF:62.6",
+  "WF:62.7",
+  "WF:62.8",
+  "WF:63.2",
+  "WF:63.3",
+  "WF:63.4",
+  "WF:63.5",
+  "WF:63.6",
+  "WF:63.7",
+  "WF:63.8",
+  "WF:63.9",
+  "WF:63.10",
+  "WF:63.11",
+  "WF:64.1",
+  "WF:64.2",
+  "WF:64.3",
+  "WF:64.5",
+  "WF:64.6",
+  "WF:64.7",
+  "WF:64.8",
+  "WF:64.9",
+  "WF:64.10",
+  "WF:64.11",
+  "WF:64.12",
+  "WF:65.1",
+  "WF:65.2",
+  "WF:65.3",
+  "WF:65.4",
+  "WF:65.5",
+  "WF:65.6",
+  "WF:65.7",
+  "WF:65.8",
+  "WF:66.1",
+  "WF:66.3",
+  "WF:66.4",
+  "WF:68.2",
+  "WF:69.1",
+  "WF:72.3",
+  "WF:72.4",
+  "WF:72.5",
+  "WF:73.1",
+  "WF:73.5",
+  "WF:74.4",
+  "WF:74.5"
+ ],
  "lo": "02_nang_luc_kinh_nghiem__2",
- "phien_ban_prompt": "trich-yeu-cau/v2"
+ "phien_ban_prompt": "trich-yeu-cau/v9"
 }

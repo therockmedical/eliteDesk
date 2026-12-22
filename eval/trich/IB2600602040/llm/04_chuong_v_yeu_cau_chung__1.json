@@ -1,223 +1,6 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "CV:9",
-   "quote": "- Địa điểm lắp đặt: Bệnh viện đa khoa Thanh Liêm, Non, xã Tân Thanh, tỉnh Ninh Bình",
-   "noi_dung": "Địa điểm lắp đặt: Bệnh viện đa khoa Thanh Liêm, xã Tân Thanh, tỉnh Ninh Bình",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:10",
-   "quote": "- Thời gian thực hiện gói thầu: ≤ 70 ngày",
-   "noi_dung": "Thời gian thực hiện gói thầu ≤ 70 ngày",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Thời gian thực hiện gói thầu",
-     "toan_tu": "<=",
-     "gia_tri": "70",
-     "don_vi": "ngày",
-     "quote": "- Thời gian thực hiện gói thầu: ≤ 70 ngày",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ],
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:12",
-   "quote": "nhà thầu phải giải trình, chứng minh mặt hàng dự thầu có tính năng, thông số kỹ thuật tương đương hoặc tốt hơn so với yêu cầu của E-HSMT",
-   "noi_dung": "Thông số Chương V là tối thiểu; nhãn hiệu chỉ minh họa; chào hàng tương đương hoặc tốt hơn thì phải giải trình, chứng minh",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1055",
-   "quote": "- Bảng chào đặc tính, thông số kỹ thuật của hàng hóa đáp ứng theo yêu cầu, theo mẫu sau:",
-   "noi_dung": "Lập bảng chào đặc tính, thông số kỹ thuật theo mẫu (yêu cầu E-HSMT – đáp ứng E-HSDT – tài liệu tham chiếu)",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Bảng chào đáp ứng kỹ thuật"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1071",
-   "quote": "Nhà thầu kê khai đầy đủ các thông tin yêu cầu.",
-   "noi_dung": "Kê khai đủ tên thiết bị, số lượng, model, hãng sản xuất, hãng chủ sở hữu, xuất xứ trong bảng chào",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1075",
-   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu",
-   "noi_dung": "Bảng chào ghi rõ tên tài liệu, số trang và trích dẫn nội dung tham chiếu cho từng yêu cầu chung",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1081",
-   "quote": "Nhà thầu chào thầu đủ nội dung theo yêu cầu của E-HSMT hoặc tốt hơn.",
-   "noi_dung": "Chào đủ cấu hình theo yêu cầu hoặc tốt hơn",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1087",
-   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu (catalogue kỹ thuật, datasheet…)",
-   "noi_dung": "Bảng chào ghi rõ tài liệu, số trang, trích dẫn catalogue/datasheet cho từng yêu cầu kỹ thuật",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1093",
-   "quote": "Nhà thầu cam kết theo yêu cầu của E-HSMT hoặc đề xuất tốt hơn.",
-   "noi_dung": "Cam kết yêu cầu khác theo E-HSMT hoặc tốt hơn",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1094",
-   "quote": "Tài liệu kỹ thuật, catalogue, datasheet, Giấy ủy quyền thuộc bản quyền của nhà sản xuất",
-   "noi_dung": "Nộp tài liệu kỹ thuật, catalogue, datasheet, giấy ủy quyền của nhà sản xuất (tiếng Anh và bản dịch tiếng Việt) chứng minh đáp ứng kỹ thuật",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Catalogue",
-    "Datasheet",
-    "Giấy ủy quyền nhà sản xuất",
-    "Bản dịch tiếng Việt"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1097",
-   "quote": "Các bản gốc chứng thư giám định về nguồn gốc xuất xứ, số lượng và tình trạng tất cả các loại hàng hóa",
-   "noi_dung": "Hàng nhập khẩu: cam kết giao bản gốc chứng thư giám định xuất xứ, số lượng, tình trạng hàng hóa khi giao hàng",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Chứng thư giám định"
-   ],
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "thoi_diem_ap_dung": "khi giao hàng",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1096",
-   "quote": "nhà thầu phải cho kiểm định trước khi ký nghiệm thu. Chi phí kiểm định do nhà thầu chịu.",
-   "noi_dung": "Hàng thuộc danh mục bắt buộc kiểm định phải kiểm định trước nghiệm thu, chi phí nhà thầu chịu",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "thoi_diem_ap_dung": "trước nghiệm thu",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1098",
-   "quote": "Đối với Trang thiết bị y tế phải chứng minh được phép lưu hành theo quy định hiện hành",
-   "noi_dung": "TTBYT phải chứng minh được phép lưu hành và có phiếu tiếp nhận hồ sơ công bố tiêu chuẩn áp dụng",
-   "nhom": "ky_thuat",
-   "loai": "bat_buoc",
-   "tai_lieu_yeu_cau": [
-    "Số lưu hành",
-    "Phiếu tiếp nhận công bố tiêu chuẩn áp dụng"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1103",
-   "quote": "Việc kiểm tra, thử nghiệm phải được tiến hành tại Bệnh viện đa khoa Thanh Liêm",
-   "noi_dung": "Kiểm tra, thử nghiệm tại Bệnh viện trước bàn giao nghiệm thu; chi phí do nhà thầu chịu",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "thoi_diem_ap_dung": "trước nghiệm thu",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1104",
-   "quote": "Trường hợp hàng hóa không đạt yêu cầu qua kiểm tra, thử nghiệm thì nhà thầu phải thay mới",
-   "noi_dung": "Hàng không đạt qua kiểm tra phải thay mới, chịu chi phí; không thay được thì hoàn tiền và bồi thường",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "CV:1105",
-   "quote": "Nhà thầu phải thực hiện kiểm định trước khi nghiệm thu đưa vào sử dụng, chi phí kiểm định là của nhà thầu.",
-   "noi_dung": "Thiết bị thuộc danh mục phải kiểm định an toàn, tính năng: nhà thầu kiểm định trước nghiệm thu, chịu chi phí",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "thoi_diem_ap_dung": "trước nghiệm thu",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "CV:1094",
-   "loai_co": "giay_phep_ban_hang",
-   "quote": "Tài liệu kỹ thuật, catalogue, datasheet, Giấy ủy quyền thuộc bản quyền của nhà sản xuất",
-   "giai_thich": "Mục 1.3 Chương V đòi giấy ủy quyền của nhà sản xuất trong bộ tài liệu chứng minh kỹ thuật nộp kèm E-HSDT, trong khi E-BDL 16.2 cho phép xuất trình trước ký hợp đồng",
-   "de_xuat_lam_ro": "Đề nghị xác nhận giấy ủy quyền nhà sản xuất không bắt buộc nộp trong E-HSDT mà xuất trình trước khi ký hợp đồng theo E-CDNT 16.2."
-  }
- ],
- "khong_phai_yeu_cau": [
-  "CV:1101"
- ],
  "ma_tbmt": "IB2600602040",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-6",
  "khoi_da_doc": [
   "CV:1",
   "CV:2",
@@ -284,6 +67,321 @@
   "CV:1104",
   "CV:1105"
  ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:9",
+   "quote": "- Địa điểm lắp đặt: Bệnh viện đa khoa Thanh Liêm, Non, xã Tân Thanh, tỉnh Ninh Bình",
+   "noi_dung": "Địa điểm lắp đặt: Bệnh viện đa khoa Thanh Liêm, Non, xã Tân Thanh, tỉnh Ninh Bình",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:10",
+   "quote": "- Thời gian thực hiện gói thầu: ≤ 70 ngày",
+   "noi_dung": "Thời gian thực hiện gói thầu: ≤ 70 ngày",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:12",
+   "quote": "Yêu cầu thông số kỹ thuật quy định trong mục này là tối thiểu",
+   "noi_dung": "Yêu cầu thông số kỹ thuật là mức tối thiểu",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:12",
+   "quote": "nhà thầu có thể chào thầu những hàng hóa có thông số kỹ thuật tương đương hoặc tốt hơn",
+   "noi_dung": "Thương hiệu, ký mã hiệu chỉ để minh họa; được chào hàng hóa tương đương hoặc tốt hơn",
+   "nhom": "yeu_cau_chung",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:12",
+   "quote": "nhà thầu phải giải trình, chứng minh mặt hàng dự thầu có tính năng, thông số kỹ thuật tương đương hoặc tốt hơn so với yêu cầu của E-HSMT",
+   "noi_dung": "Phải giải trình, chứng minh hàng hóa tương đương hoặc tốt hơn",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh tương đương hoặc tốt hơn"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1055",
+   "quote": "- Bảng chào đặc tính, thông số kỹ thuật của hàng hóa đáp ứng theo yêu cầu, theo mẫu sau:",
+   "noi_dung": "Lập Bảng chào đặc tính, thông số kỹ thuật của hàng hóa theo mẫu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng chào đáp ứng kỹ thuật"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1071",
+   "quote": "Nhà thầu kê khai đầy đủ các thông tin yêu cầu.",
+   "noi_dung": "Bảng chào: kê khai đầy đủ tên, số lượng, model, hãng sản xuất, hãng chủ sở hữu, xuất xứ",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng chào đáp ứng kỹ thuật"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1075",
+   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu thể hiện tính đáp ứng của hàng hóa của từng nội dung yêu cầu chung.",
+   "noi_dung": "Bảng chào: ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn cho từng nội dung yêu cầu chung",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng chào đáp ứng kỹ thuật"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1081",
+   "quote": "Nhà thầu chào thầu đủ nội dung theo yêu cầu của E-HSMT hoặc tốt hơn.",
+   "noi_dung": "Chào thầu đủ nội dung cấu hình theo yêu cầu E-HSMT hoặc tốt hơn",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng chào đáp ứng kỹ thuật"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1087",
+   "quote": "Ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn nội dung cụ thể trong tài liệu tham chiếu (catalogue kỹ thuật, datasheet…) thể hiện tính đáp ứng của hàng hóa của từng nội dung yêu cầu kỹ thuật.",
+   "noi_dung": "Bảng chào: ghi rõ tên tài liệu, số trang tham chiếu và trích dẫn (catalogue, datasheet) cho từng yêu cầu kỹ thuật",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng chào đáp ứng kỹ thuật",
+    "Catalogue",
+    "Datasheet"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1093",
+   "quote": "Nhà thầu cam kết theo yêu cầu của E-HSMT hoặc đề xuất tốt hơn.",
+   "noi_dung": "Cam kết các yêu cầu khác theo E-HSMT hoặc đề xuất tốt hơn",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1094",
+   "quote": "- Tài liệu kỹ thuật, catalogue, datasheet, Giấy ủy quyền thuộc bản quyền của nhà sản xuất … (tiếng Anh và bản dịch tiếng Việt) dùng để chứng minh sự đáp ứng tiêu chuẩn kỹ thuật của thiết bị dự thầu.",
+   "noi_dung": "Nộp tài liệu kỹ thuật, catalogue, datasheet, giấy ủy quyền thuộc bản quyền của nhà sản xuất (tiếng Anh và bản dịch tiếng Việt)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Catalogue",
+    "Datasheet",
+    "Giấy ủy quyền",
+    "Bản dịch tiếng Việt"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1095",
+   "quote": "- Đối với hàng hóa nhập khẩu nhà thầu có cam kết giao cho chủ đầu tư khi giao hàng:",
+   "noi_dung": "Cam kết giao cho chủ đầu tư chứng từ hàng hóa nhập khẩu khi giao hàng",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết giao chứng từ"
+   ],
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1096",
+   "quote": "nhà thầu phải cho kiểm định trước khi ký nghiệm thu",
+   "noi_dung": "Hàng hóa thuộc danh mục bắt buộc kiểm định phải được kiểm định trước khi ký nghiệm thu",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận kiểm định"
+   ],
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1096",
+   "quote": "Chi phí kiểm định do nhà thầu chịu",
+   "noi_dung": "Chi phí kiểm định do nhà thầu chịu",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1097",
+   "quote": "- Các bản gốc chứng thư giám định về nguồn gốc xuất xứ, số lượng và tình trạng tất cả các loại hàng hóa của đơn vị có chức năng giám định theo quy định của pháp luật Việt Nam.",
+   "noi_dung": "Giao bản gốc chứng thư giám định về nguồn gốc xuất xứ, số lượng và tình trạng tất cả hàng hóa",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "tai_lieu_yeu_cau": [
+    "Chứng thư giám định"
+   ],
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1098",
+   "quote": "- Đối với Trang thiết bị y tế phải chứng minh được phép lưu hành theo quy định hiện hành và có Phiếu tiếp nhận hồ sơ công bố tiêu chuẩn áp dụng của trang thiết bị y tế.",
+   "noi_dung": "TBYT phải chứng minh được phép lưu hành và có Phiếu tiếp nhận hồ sơ công bố tiêu chuẩn áp dụng",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Phiếu tiếp nhận hồ sơ công bố tiêu chuẩn áp dụng",
+    "Số lưu hành"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1103",
+   "quote": "- Việc kiểm tra, thử nghiệm phải được tiến hành tại Bệnh viện đa khoa Thanh Liêm. Địa chỉ: Non, xã Tân Thanh, tỉnh Ninh Bình và được tiến hành trước khi bàn giao nghiệm thu",
+   "noi_dung": "Kiểm tra, thử nghiệm tại Bệnh viện đa khoa Thanh Liêm trước khi bàn giao nghiệm thu",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1103",
+   "quote": "Toàn bộ chi phí cho việc kiểm tra, thử nghiệm do nhà thầu chịu",
+   "noi_dung": "Toàn bộ chi phí kiểm tra, thử nghiệm do nhà thầu chịu",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1104",
+   "quote": "- Trường hợp hàng hóa không đạt yêu cầu qua kiểm tra, thử nghiệm thì nhà thầu phải thay mới và phải chịu mọi chi phí phát sinh cho việc thay thế",
+   "noi_dung": "Hàng hóa không đạt kiểm tra, thử nghiệm: nhà thầu thay mới và chịu mọi chi phí phát sinh",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1104",
+   "quote": "Nếu việc thay thế không thành công, nhà thầu phải hoàn trả lại toàn bộ tiền của các hàng hóa không đạt và phải bồi thường các thiệt hại cho chủ đầu tư theo đúng các quy định đã nêu trong mục E-ĐKC 22",
+   "noi_dung": "Thay thế không thành công: hoàn trả toàn bộ tiền hàng không đạt và bồi thường thiệt hại",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "khong_nop",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1105",
+   "quote": "- Các thiết bị có trong danh mục phải kiểm định về an toàn và tính năng kỹ thuật (theo quy định của các bộ, ngành chức năng), Nhà thầu phải thực hiện kiểm định trước khi nghiệm thu đưa vào sử dụng, chi phí kiểm định là của nhà thầu.",
+   "noi_dung": "Thiết bị thuộc danh mục phải kiểm định về an toàn và tính năng: kiểm định trước nghiệm thu, chi phí của nhà thầu",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận kiểm định"
+   ],
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "CV:3",
+  "CV:4",
+  "CV:5",
+  "CV:6",
+  "CV:7",
+  "CV:8",
+  "CV:11",
+  "CV:1054",
+  "CV:1057",
+  "CV:1059",
+  "CV:1061",
+  "CV:1063",
+  "CV:1064",
+  "CV:1065",
+  "CV:1066",
+  "CV:1067",
+  "CV:1068",
+  "CV:1069",
+  "CV:1070",
+  "CV:1073",
+  "CV:1074",
+  "CV:1077",
+  "CV:1078",
+  "CV:1083",
+  "CV:1084",
+  "CV:1089",
+  "CV:1090",
+  "CV:1100",
+  "CV:1101"
+ ],
  "lo": "04_chuong_v_yeu_cau_chung__1",
- "phien_ban_prompt": "trich-yeu-cau/v7"
+ "phien_ban_prompt": "trich-yeu-cau/v9"
 }

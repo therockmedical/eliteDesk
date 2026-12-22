@@ -74,6 +74,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 22/12/2026: trích lại độc lập 7 HSMT golden bằng prompt v9 (không mở golden trước khi trích xong). Cổng 1b trên 12 HSMT (7 gói v9 + 5 gói v8): recall LLM 98,5%, sau hàng đợi 99,0%, loại trừ + cốt lõi 99,0%, thông số sai 1,13%, quote khớp 100%, cờ thừa tối đa 3/HSMT (IB2600617857) → **chưa đạt** (ngưỡng 2). Mốc chính thức vẫn là kết quả v7 ngày 17/12/2026.
 - 18/12/2026: 0.8 xong (NĐ 98/2021 bản hợp nhất 2026, Luật 91/2025 tra qua `law_*`; TT 14/2023/TT-BYT hết hiệu lực, không nạp).
 - 17/12/2026: 1.7 xong (mọi cờ có căn cứ đã tra `law_*`).
 - 17/12/2026: 1.12, 1.14, 1.15 xong. Trọn luồng trên gói mới IB2600622118; so HSMT sửa đổi trên 2 bộ; tải đủ mã mẫu. Plugin 0.2.0 chờ người dùng cập nhật trên máy (P.3).
