@@ -1,4 +1,4 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v7`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v8`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
@@ -18,6 +18,10 @@ trội có hệ số riêng là một yêu cầu riêng.
 v7 (16/12/2026): danh sách "không gắn cờ" rút từ 12 cờ sai người dùng chốt trên 10 golden (mô tả tương thích,
 thông số thông dụng, dòng trống đã có ở yêu cầu chung, lỗi đọc bảng, thông tin liên hệ, nội hàm đã định nghĩa,
 hai mốc thời gian khác nhau); bỏ ví dụ "12-48 giờ".
+v8 (22/12/2026): phản hồi duyệt thật trên 3 HSMT (1.16: IB2600622118, IB2600622367, IB2600622133): dấu ≥/≤ chỉ
+thuộc ý chứa nó; câu dẫn chiếu, dòng tiêu đề, mẫu đặt tên file không phải yêu cầu; không sót điều khoản E-ĐKCT
+(hoàn trả bảo đảm thực hiện hợp đồng, hòa giải), tài liệu thuế khi Hệ thống chưa trích xuất, tài liệu chứng minh
+năng lực sản xuất; yêu cầu xuất xứ gắn đúng phần; "FDA/CE" là "FDA hoặc CE" (người dùng chốt).
 
 ## Luồng
 
@@ -43,6 +47,17 @@ hai mốc thời gian khác nhau); bỏ ví dụ "12-48 giờ".
 - Không chắc thì vẫn trích và để `do_tin_cay` < 0,8; không bỏ qua.
 - Chỉ dẫn mẫu, ghi chú cách điền, tiêu đề, nội dung cố định của mẫu TT 79 không phải yêu cầu của gói: đưa block_id
   vào `khong_phai_yeu_cau` nếu khối có từ "phải / yêu cầu / ≥ ..." (bước kiểm độ phủ vẫn xem lại).
+- Cũng **không phải yêu cầu** (đưa vào `khong_phai_yeu_cau`): dòng tiêu đề/câu dẫn kết thúc bằng ":" hay "tối thiểu
+  có" ("Phương pháp giá đánh giá:", "9. Các thông số Doppler màu: tối thiểu có"): trích các ý con ở khối sau; câu
+  **dẫn chiếu** ("Theo yêu cầu kỹ thuật tại Chương V"): yêu cầu thật nằm ở chỗ được dẫn; **mẫu đặt tên file** có chỗ
+  trống hay ví dụ ("File 1. Báo cáo tài chính năm ___ (ví dụ: 2020)"): không phải yêu cầu nộp tài liệu năm đó, tối
+  đa là một yêu cầu quy cách tên file (`ho_so_nop`).
+- **Đừng sót** (phản hồi duyệt 22/12/2026), kể cả khi nằm trong E-ĐKCT hay chỉ dẫn của Chương III:
+  thời hạn hoàn trả bảo đảm thực hiện hợp đồng; các mốc tranh chấp ("hòa giải tối đa 30 ngày"); danh mục tài liệu
+  là một phần của hợp đồng (ba loại này `nhom` `hop_dong`, `tang_checklist` `B_doi_chieu_ky_hd`, không phải tiêu chí
+  Mục 3); tài liệu thuế phải nộp "trường hợp Hệ thống chưa trích xuất" (cả cho nhà sản xuất ở Bảng số 02, gộp một
+  yêu cầu mỗi bảng); tài liệu được chấp nhận để chứng minh năng lực sản xuất (hóa đơn, tồn kho, công suất thiết kế).
+- Yêu cầu chỉ ghi cho một số phần (xuất xứ G7 chỉ ở Phần 2) thì `phan_lo` đúng phần đó; không áp sang phần khác.
 
 ## Trường của một yêu cầu
 
@@ -80,6 +95,10 @@ Dòng Chương V có ngưỡng/giá trị: một yêu cầu `nhom` = `cau_hinh`/
 - Hai **phương án** cấu hình thay thế nhau ("≥ 01 màn hình ≥ 55 inch hoặc ≥ 04 màn hình ≥ 27 inch", "0,1–25 mA
   hoặc 0,1–17 V"): đạt một trong hai (người dùng chốt 16/12/2026) → một thông số `thuoc_danh_sach`, `gia_tri`
   nguyên văn cả hai phương án, không chọn một phương án làm chính.
+- Ô bảng nhiều gạch đầu dòng: dấu ≥/≤/"tối đa" chỉ thuộc **ý chứa nó**. "Có thể đặt qua vết mổ ≤ 2.2mm - Kèm
+  Cartridge, Cartridge xuyên qua được vết mổ 2.2mm" là hai thông số; thông số cartridge không mang dấu ≤ của ý
+  trước, `gia_tri` ghi nguyên văn "xuyên qua được vết mổ 2.2mm".
+- "FDA/CE", "A/B" giữa hai chứng nhận/tiêu chuẩn là "FDA hoặc CE" (`thuoc_danh_sach`, người dùng chốt 22/12/2026).
 - `gia_tri`: nguyên văn phần giá trị ("40-110", "≥ 5", "5 giờ 30 phút", "Halogen hoặc LED"); không tự đổi đơn vị
   hay cộng số: code chuẩn hóa (`chuan_hoa`: 5 giờ 30 phút = 5,5 h, 1 năm = 12 tháng, 17 inch → mm).
 - Sai số cho phép đi kèm giá trị ("1315 mm ±2%", "500 ±5% mm", "520 ~ 810 ±10mm"): `gia_tri` chỉ giữ phần giá

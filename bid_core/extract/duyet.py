@@ -71,8 +71,32 @@ def doc_quyet_dinh(xlsx: str | Path) -> list[dict]:
     return out
 
 
-def nhap(pkg_dir: str | Path, db: str | Path, nguoi: str = "nguoi_duyet") -> dict:
-    """Ghi quyết định vào `nhat_ky` (bang='can_xem', dong_id='<IB>:<mã>'), bỏ qua dòng đã ghi y hệt lần trước."""
+def chep_sang(qd: list[dict], dst: Path) -> dict:
+    """Chép quyết định (theo mã cột J) vào cột I sheet Can_xem của `dst`, để lần chạy lại `extract-check` giữ được.
+
+    Chỉ ghi ô của mã có quyết định; mã không có trong `dst` được trả về để người duyệt biết.
+    """
+    from openpyxl import load_workbook
+
+    wb = load_workbook(dst)
+    ws = wb["Can_xem"]
+    hang = {str(ws.cell(row=r, column=COT_MA).value): r for r in range(DONG_DAU, ws.max_row + 1)
+            if ws.cell(row=r, column=COT_MA).value}
+    thieu = []
+    for q in qd:
+        if q["ma"] in hang:
+            ws.cell(row=hang[q["ma"]], column=COT_QUYET_DINH).value = q["o"]
+        else:
+            thieu.append(q["ma"])
+    wb.save(dst)
+    return {"da_chep": len(qd) - len(thieu), "ma_khong_co": thieu}
+
+
+def nhap(pkg_dir: str | Path, db: str | Path, nguoi: str = "nguoi_duyet", file: str | Path | None = None) -> dict:
+    """Ghi quyết định vào `nhat_ky` (bang='can_xem', dong_id='<IB>:<mã>'), bỏ qua dòng đã ghi y hệt lần trước.
+
+    `file`: bảng người duyệt đã điền nhưng đặt tên khác; quyết định được đọc từ đó và chép sang TSKT_SO_SANH.xlsx.
+    """
     from bid_core.db import connect
 
     from .goi import load_goi
@@ -80,7 +104,12 @@ def nhap(pkg_dir: str | Path, db: str | Path, nguoi: str = "nguoi_duyet") -> dic
 
     goi = load_goi(pkg_dir)
     ed = extract_dir(goi)
-    qd = doc_quyet_dinh(ed / "TSKT_SO_SANH.xlsx")
+    goc = ed / "TSKT_SO_SANH.xlsx"
+    nguon = Path(file) if file else goc
+    if not nguon.exists():
+        return {"loi": f"Không thấy {nguon}"}
+    qd = doc_quyet_dinh(nguon)
+    chep = chep_sang(qd, goc) if nguon.resolve() != goc.resolve() and goc.exists() else None
     conn = connect(db)
     moi = trung = 0
     with conn:
@@ -102,5 +131,8 @@ def nhap(pkg_dir: str | Path, db: str | Path, nguoi: str = "nguoi_duyet") -> dic
     dem: dict[str, int] = {}
     for q in qd:
         dem[q["hanh_dong"]] = dem.get(q["hanh_dong"], 0) + 1
-    return {"ma_tbmt": goi.ma_tbmt, "so_quyet_dinh": len(qd), "theo_hanh_dong": dem, "ghi_moi": moi,
-            "da_co": trung, "db": str(db), "file": str(ed / "quyet_dinh.json")}
+    r = {"ma_tbmt": goi.ma_tbmt, "nguon": str(nguon), "so_quyet_dinh": len(qd), "theo_hanh_dong": dem,
+         "ghi_moi": moi, "da_co": trung, "db": str(db), "file": str(ed / "quyet_dinh.json")}
+    if chep is not None:
+        r["chep_sang_tskt"] = chep
+    return r

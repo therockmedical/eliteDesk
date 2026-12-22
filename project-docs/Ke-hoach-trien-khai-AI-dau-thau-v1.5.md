@@ -49,7 +49,7 @@ Ký hiệu: [x] xong · [~] đang làm · [!] chờ bạn · [ ] chưa làm · [
 - [x] 0.5 Tách 216 Điều NĐ 214, NĐ 349, TT 79, TT 134 lúc tra; 20/20 Điều mẫu đạt
 - [x] 0.6 `law_get_article`, `law_check_status`, `law_verify_quote`, CLI `bid law`
 - [x] 0.7 Lỗi dữ liệu law-wiki (Điều 4 Luật: đọc bản hợp nhất `raw/`, 04/12/2026)
-- [ ] 0.8 Nguyên văn NĐ 98/2021 + sửa đổi, TT 14/2023/TT-BYT, Luật 91/2025
+- [x] 0.8 Nguyên văn NĐ 98/2021 + sửa đổi (bản hợp nhất 2026), Luật 91/2025; TT 14/2023/TT-BYT hết hiệu lực, không nạp
 - [x] 0.9 Schema (v0.2, phần trích yêu cầu lên v0.3)
 - [x] 0.10 Golden set 3 HSMT: đã duyệt cả 3 (IB2600622367 02/12; IB2600622133, IB2600617857 chấp nhận nguyên bản nháp 03/12/2026)
 - [!] 0.10 Một bộ gán nhãn độc lập (trước khi xem kết quả máy)
@@ -192,7 +192,7 @@ Ký hiệu trạng thái: ✅ xong · 🔄 đang làm · ⏳ chờ bạn · ⬜ 
 | 0.5 | Tách Điều NĐ 214/2025, NĐ 349/2026, TT 79/2025, TT 134/2026 **lúc tra** (chỉ mục trong eliteDesk, không ghi vào law-wiki); anchor Điều/khoản/điểm; quan hệ "NĐ 349 sửa Điều X NĐ 214" theo khoản | 0.1 | `bid_core/law/corpus.py` | 20 Điều mẫu tra đúng, rồi tách hết | ✅ 216 Điều, 20/20 |
 | 0.6 | Nhóm `law_*`: `law_get_article`, `law_check_status`, `law_verify_quote`; CLI `bid law` | 0.5 | Công cụ MCP + CLI | Trả nguyên văn + trạng thái theo Điều/khoản + nguyên văn phần sửa đổi | ✅ |
 | 0.7 | Lỗi dữ liệu law-wiki: xử lý trong lớp tra luật của eliteDesk (không sửa law-wiki) | 0.5 | Xử lý trong `bid_core/law/` | Cả 3 lỗi được xử lý hoặc ghi rõ | ✅ Điều 4 Luật: đọc bản hợp nhất `raw/` (04/12/2026) |
-| 0.8 | Nguyên văn NĐ 98/2021 và văn bản sửa (NĐ 07/2023, NĐ 04/2025), TT 14/2023/TT-BYT, Luật 91/2025 | — | Nguồn chuyên ngành, đọc như law-wiki | Điều 4, 21 NĐ 98 và điều khoản công khai giá có nguyên văn và trạng thái | ⬜ |
+| 0.8 | Nguyên văn NĐ 98/2021 và văn bản sửa (NĐ 07/2023, NĐ 04/2025), TT 14/2023/TT-BYT, Luật 91/2025 | — | Nguồn chuyên ngành, đọc như law-wiki | Điều 4, 21 NĐ 98 và điều khoản công khai giá có nguyên văn và trạng thái | ✅ 18/12/2026: VBHN 08/VBHN-BYT 2026 + Luật 91/2025 trong `references/luat-y-te/`; TT 14/2023/TT-BYT hết hiệu lực 31/12/2023, không nạp |
 | 0.9 | Schema v0.2 theo quy chuẩn bóc tách (nhóm yêu cầu, checklist 3 tầng, bảng cấu hình, `loai_nguon` bằng chứng) | — | `bid_core/schema.sql`, `references/hsmt_extract.schema.json` | Bạn duyệt schema | ✅ |
 | 0.10 | Golden set ban đầu: 3 HSMT thật, đa dạng (khác nhóm thiết bị, có giá đánh giá); sheet gán nhãn giữ nguyên `Mau-gan-nhan-golden-set-HSMT-v1.1.xlsx` | 0.9 | `eval/golden/` | Mỗi HSMT có danh sách yêu cầu bắt buộc đã duyệt | ✅ 3/3 đã duyệt (03/12/2026); chưa có bộ gán nhãn độc lập ⏳ |
 | 0.11 | Khảo sát tải HSMT | — | `references/tai-hsmt.md` | Biết đường tải | ✅ không cần HAR: E-HSMT là 1 PDF hệ thống sinh + Excel phạm vi cung cấp, tải trên trang công khai |
@@ -217,17 +217,17 @@ Bước LLM (1.2, 1.5, 1.6) chạy dạng skill `hsmt-analyze` trong phiên Clau
 | Mã | Hạng mục | Phụ thuộc | Xong khi | Trạng thái |
 | --- | --- | --- | --- | --- |
 | 1.7 | Cờ pháp lý và kiểm toán, mỗi cờ có mức (chặn / cần xem / tham khảo) và nội dung dự kiến hỏi làm rõ. Bộ luật ban đầu là 8 bộ lọc của quy chuẩn bóc tách cộng nhãn hiệu cụ thể, "tương đương" thiếu nội hàm; so với Mẫu 4A TT 79 (Chương I, VI không được sửa). Mỗi căn cứ phải được `law_*` đối chiếu nguyên văn trước khi hiện | 0.6, 1.2 | HSMT mẫu có lỗi cài sẵn: bắt đủ, cờ sai ≤ 2/HSMT; 100% căn cứ đã qua `law_*` | ✅ 17/12/2026: cờ sai ≤ 2/HSMT trên 12 gói; mọi cờ có căn cứ tra qua `law_*` (cờ "khac" dùng Mục 7.2 E-CDNT) |
-| 1.9 | Kho năng lực tối thiểu (SQLite). Hồ sơ năng lực là **bản scan (bạn gửi sau)**: OCR (so Tesseract `vie`, PaddleOCR, mô hình thị giác trong phiên Claude, công cụ OCR của xlvp) + trích vào mẫu Excel, bạn xác nhận từng dòng; file gốc giữ ở `data/` kèm mã băm; thông tin cá nhân che trước khi gửi LLM | 0.9, 1.1 | Dữ liệu thật đã nhập và bạn xác nhận | 🔄 07/12/2026 nhập bảng kê Excel (mẫu TT 79) xong; đầu vào là bảng kê thay cho scan, scan bổ sung sau làm bằng chứng |
-| 1.10 | Rules engine (JSONLogic hoặc CEL) + lọc sơ bộ nên dự thầu | 1.2, 1.9 | Đạt/Không đạt/Thiếu dữ liệu khớp đánh giá tay trên 10 gói | 🔄 07/12/2026 Bảng số 01 + Bảng X (Python, không JSONLogic/CEL), chờ bảng kê thật để đo |
+| 1.9 | Kho năng lực tối thiểu (SQLite). Hồ sơ năng lực là **bản scan (bạn gửi sau)**: OCR (so Tesseract `vie`, PaddleOCR, mô hình thị giác trong phiên Claude, công cụ OCR của xlvp) + trích vào mẫu Excel, bạn xác nhận từng dòng; file gốc giữ ở `data/` kèm mã băm; thông tin cá nhân che trước khi gửi LLM | 0.9, 1.1 | Dữ liệu thật đã nhập và bạn xác nhận | ✅ 18/12/2026 nhập bảng kê Excel (mẫu TT 79), người dùng xác nhận; đầu vào là bảng kê thay cho scan, scan bổ sung sau làm bằng chứng |
+| 1.10 | Rules engine (JSONLogic hoặc CEL) + lọc sơ bộ nên dự thầu | 1.2, 1.9 | Đạt/Không đạt/Thiếu dữ liệu khớp đánh giá tay trên 10 gói | ✅ 18/12/2026 Bảng số 01 + Bảng X (Python, không JSONLogic/CEL); 19 gói/187 dòng khớp đánh giá tay 100% |
 | 1.11 | Nhật ký đối chiếu theo tiêu chí (chỉ ghi thêm), đánh dấu kiểm lại khi bằng chứng đổi | 1.8, 1.10 | Sửa một file bằng chứng thì kết luận liên quan chuyển "cần kiểm lại" | ✅ 04/12/2026 (`bid doi-chieu`, test) |
 | 1.12 | Skill `hsmt-analyze` trọn luồng + artifact checklist và bảng đáp ứng | 1.8 | Chạy trọn luồng bằng một lệnh trong phiên Claude Code | ✅ 17/12/2026 trên IB2600622118 |
 | 1.13 | Mở rộng golden set lên 10 HSMT, `eval/run.py`, đo cổng 1 | 1.1–1.16 | Đạt bảng cổng đo | ✅ 17/12/2026 trên 12 HSMT |
 | 1.14 | HSMT sửa đổi, văn bản làm rõ: so khác biệt theo `block_id`, đánh dấu lại yêu cầu và dòng đáp ứng bị ảnh hưởng | 1.3, 1.11 | Trên 2 bộ HSMT có sửa đổi, mọi yêu cầu đổi đều được đánh dấu | ✅ 17/12/2026 (`bid sua-doi`) |
 | 1.15 | **Tải HSMT (làm sớm từ GĐ0):** agent mở trang công khai trên Chrome, bấm tải; `bid hsmt-import` / `msc_hsmt_import` kiểm (PDF đúng mã IB, Excel theo mã IB trong tên), tính sha256, ghi `manifest.json` (URL + thời điểm tải), lưu `HSMT-HSDT/<IB>/`, không ghi đè; không gọi API agent | 0.3, 0.11 | Tải đúng bộ file của 5 mã IB mẫu | ✅ 17/12/2026 |
-| 1.16 | Duyệt qua XLSX hai chiều: xuất `needs_review` và bảng đáp ứng, bạn sửa, script nhập lại và ghi nhật ký | 1.3, 1.8 | Phản hồi trên 3 HSMT về được SQLite mà không ai nhập tay | 🔄 code xong 04/12/2026, chờ phản hồi thật |
+| 1.16 | Duyệt qua XLSX hai chiều: xuất `needs_review` và bảng đáp ứng, bạn sửa, script nhập lại và ghi nhật ký | 1.3, 1.8 | Phản hồi trên 3 HSMT về được SQLite mà không ai nhập tay | ✅ 22/12/2026 phản hồi thật 3 HSMT (622118, 622367, 622133) về SQLite; sửa theo phản hồi ở prompt v8 |
 | 1.17 | Checklist nộp thầu 3 tầng (A nộp trước đóng thầu, B đối chiếu và ký hợp đồng, C lỗi loại thẳng) sinh từ yêu cầu đã trích | 1.2, 1.7 | Trên 3 HSMT golden, bạn không phải thêm mục nào thuộc tầng C | ✅ |
-| 1.18 | **Cấu hình chào tối thiểu (đưa vào GĐ1, chốt 01/12/2026):** cây cấu hình chào cho một phần từ catalogue (LLM đề xuất, bạn xác nhận từng dòng), liên kết dòng với yêu cầu HSMT, điền cột "Đề xuất chào" của TSKT_SoSanh, gắn bằng chứng theo thứ tự ưu tiên pháp lý > hãng > báo giá, khóa phiên bản bằng mã băm | 0.9, 1.6, 1.8 | Khóa được cấu hình chào thật cho 2 phần (X-quang di động, monitor 5 thông số của IB2600622367) | 🔄 bản nháp làm tay ở `data/` (không commit), giả định tạm đã chốt; chờ bạn duyệt rồi khóa; code dựng cây chưa viết |
-| 1.19 | Bắt đầu thư viện cấu hình chuẩn hãng: 3–5 model bạn hay chào | 1.18 | 3–5 model "đã xác nhận với catalogue hiện hành" | ⬜ |
+| 1.18 | **Cấu hình chào tối thiểu (đưa vào GĐ1, chốt 01/12/2026):** cây cấu hình chào cho một phần từ catalogue (LLM đề xuất, bạn xác nhận từng dòng), liên kết dòng với yêu cầu HSMT, điền cột "Đề xuất chào" của TSKT_SoSanh, gắn bằng chứng theo thứ tự ưu tiên pháp lý > hãng > báo giá, khóa phiên bản bằng mã băm | 0.9, 1.6, 1.8 | Khóa được cấu hình chào thật cho 2 phần (X-quang di động, monitor 5 thông số của IB2600622367) | ✅ 18/12/2026 bạn chốt đạt; `bid cau-hinh-khoa` nhập sheet CauHinh_Chao và khóa bằng mã băm (dữ liệu ở `data/`, không commit) |
+| 1.19 | Bắt đầu thư viện cấu hình chuẩn hãng: 3–5 model bạn hay chào | 1.18 | 3–5 model "đã xác nhận với catalogue hiện hành" | ✅ 18/12/2026 5 model (MX9, RADspeed Pro, STERRAD 100NX, BSM-3562, Affiniti 70) đã khóa, theo tài liệu hãng |
 
 LightRAG chưa cần ở giai đoạn 1: Luồng 1 không dùng RAG, tra luật đi thẳng vào file Điều.
 
@@ -346,7 +346,7 @@ Phía phát triển:
 - [x] 1.7: chuyển nốt 8 bộ lọc kiểm toán của quy chuẩn bóc tách (03/12/2026).
 - [ ] 0.3 / 1.15: tra cứu + tải thêm 4 mã IB/PL mẫu qua trình duyệt.
 - [x] 0.7: xử lý lỗi Điều 4 Luật trong lớp tra luật (04/12/2026).
-- [ ] 0.8: bắt đầu nguồn NĐ 98/2021, TT 14/2023/TT-BYT.
+- [x] 0.8: NĐ 98/2021 (bản hợp nhất 2026), Luật 91/2025 (18/12/2026).
 
 Phía bạn:
 

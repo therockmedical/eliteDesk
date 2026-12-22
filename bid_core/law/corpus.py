@@ -23,7 +23,7 @@ from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
 
-from bid_core.paths import law_wiki_dir
+from bid_core.paths import REPO_ROOT, law_wiki_dir
 
 # ---------------------------------------------------------------- văn bản
 
@@ -42,6 +42,7 @@ class VanBan:
     bi_thay_the_boi: str | None = None
     ngay_het_hieu_luc: str | None = None
     ghi_chu: tuple[str, ...] = ()
+    goc: str = "law_wiki"  # law_wiki: files tính từ gốc law-wiki | repo: tính từ gốc repo eliteDesk
 
 
 VAN_BAN: dict[str, VanBan] = {
@@ -116,6 +117,37 @@ VAN_BAN: dict[str, VanBan] = {
             ngay_hieu_luc="2026-09-09",
             files=("raw/tt-134-btc.md",),
         ),
+        # Văn bản chuyên ngành y tế (0.8): lớp chữ PDF chính thức → markdown bằng `scripts/luat_y_te_md.py`,
+        # nguồn (URL, ngày tải, sha256) ở `references/luat-y-te/nguon.json`.
+        VanBan(
+            id="nd-98-2021",
+            so_hieu="98/2021/NĐ-CP",
+            ten_ngan="NĐ 98/2021",
+            ten="Nghị định về quản lý thiết bị y tế (văn bản hợp nhất số 08/VBHN-BYT năm 2026)",
+            loai="nghi_dinh",
+            ngay_ban_hanh="2021-11-08",
+            ngay_hieu_luc="2022-01-01",
+            files=("references/luat-y-te/nd-98-2021-vbhn-08-2026.md",),
+            goc="repo",
+            ghi_chu=((
+                "Văn bản hợp nhất 08/VBHN-BYT (NĐ 98/2021 sửa đổi bởi NĐ 07/2023, NĐ 96/2023, NĐ 85/2024, "
+                "NĐ 04/2025, NĐ 342/2025), lớp chữ PDF tại datafiles.chinhphu.vn, tải 18/12/2026. Văn bản hợp nhất "
+                "không thay thế văn bản gốc; chú thích sửa đổi ghi ở `chu_thich_sua_doi`. Phụ lục cuối PDF là ảnh, "
+                "chưa có chữ."
+            ),),
+        ),
+        VanBan(
+            id="luat-91-2025",
+            so_hieu="91/2025/QH15",
+            ten_ngan="Luật 91/2025",
+            ten="Luật Bảo vệ dữ liệu cá nhân",
+            loai="luat",
+            ngay_ban_hanh="2025-06-26",
+            ngay_hieu_luc="2026-01-01",
+            files=("references/luat-y-te/luat-91-2025.md",),
+            goc="repo",
+            ghi_chu=("Lớp chữ PDF Công báo số 971 + 972 ngày 24/7/2025 (congbaocdn.chinhphu.vn), tải 18/12/2026.",),
+        ),
         # Văn bản đã hết hiệu lực: chỉ giữ trạng thái để chặn trích dẫn nhầm, không nạp nguyên văn.
         VanBan(
             id="nd-24-2024",
@@ -169,6 +201,8 @@ def resolve_van_ban(ref: str) -> VanBan:
     s = _strip_marks(ref)
     if "luat dau thau" in s:
         return VAN_BAN["luat-22-2023"]
+    if "bao ve du lieu ca nhan" in s:
+        return VAN_BAN["luat-91-2025"]
     m = re.search(r"(\d{1,4})\s*/\s*(\d{4})", s) or re.search(r"(\d{1,4})-(\d{4})", s)
     if not m:
         raise KeyError(f"Không nhận ra văn bản: {ref!r}")
@@ -408,7 +442,8 @@ def load_kho(root: str | None = None) -> Kho:
     chu_thich: dict[str, dict[str, str]] = {}
     for vb in VAN_BAN.values():
         for rel in vb.files:
-            text, notes = tach_chu_thich((base / rel).read_text(encoding="utf-8-sig"))
+            goc = REPO_ROOT if vb.goc == "repo" else base
+            text, notes = tach_chu_thich((goc / rel).read_text(encoding="utf-8-sig"))
             if notes:
                 chu_thich.setdefault(vb.id, {}).update(notes)
             for d in split_articles(text, vb.id, rel):
