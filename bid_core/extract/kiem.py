@@ -182,6 +182,8 @@ def _la_ung_vien(text: str) -> str | None:
 
 # Câu dẫn/tiêu đề mục ("N. Các thông số Doppler màu: tối thiểu có", "… bao gồm:"): ý con ở các khối sau
 _CAU_DAN = re.compile(r"(:|tối thiểu (có|gồm)|bao gồm)\s*:?\s*$", re.IGNORECASE)
+# Câu dẫn nêu nghĩa vụ ("…phải cung cấp đầy đủ các chứng từ sau:") là yêu cầu thật (golden IB2600594240 CV:13.17)
+_NGHIA_VU = re.compile(r"\b(phải|bắt buộc)\b", re.IGNORECASE)
 
 
 def _cau_dan_da_phu(goi: GoiDaParse, bid: str, phu: set[str], khong_phai: set[str]) -> bool:
@@ -189,7 +191,7 @@ def _cau_dan_da_phu(goi: GoiDaParse, bid: str, phu: set[str], khong_phai: set[st
     đã gắn yêu cầu → không đưa vào hàng đợi (phản hồi 1.16 ngày 22/12/2026: 9 dòng "Sai" ở 622133, 622367)."""
     k = goi.khoi[bid]
     t = k.van_ban.strip()
-    if not (_CAU_DAN.search(t) or (bid in khong_phai and len(t) <= 80)):
+    if _NGHIA_VU.search(t) or not (_CAU_DAN.search(t) or (bid in khong_phai and len(t) <= 80)):
         return False
     ds = goi.theo_tai_lieu[k.tai_lieu]
     i = goi.vi_tri[bid]
