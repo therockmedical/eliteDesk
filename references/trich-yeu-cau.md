@@ -1,4 +1,4 @@
-# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v8`
+# Hướng dẫn trích yêu cầu HSMT — `trich-yeu-cau/v9`
 
 Bước LLM của hạng mục 1.2. Chạy trong phiên Claude Code (không dùng API key). Lõi Python làm phần tất định:
 chia lô, kiểm `quote`, kiểm độ phủ, cờ có căn cứ, xuất bảng. Sửa file này thì tăng phiên bản (`v2`...) và chạy
@@ -22,6 +22,8 @@ v8 (22/12/2026): phản hồi duyệt thật trên 3 HSMT (1.16: IB2600622118, I
 thuộc ý chứa nó; câu dẫn chiếu, dòng tiêu đề, mẫu đặt tên file không phải yêu cầu; không sót điều khoản E-ĐKCT
 (hoàn trả bảo đảm thực hiện hợp đồng, hòa giải), tài liệu thuế khi Hệ thống chưa trích xuất, tài liệu chứng minh
 năng lực sản xuất; yêu cầu xuất xứ gắn đúng phần; "FDA/CE" là "FDA hoặc CE" (người dùng chốt).
+v9 (22/12/2026): câu dẫn **nêu nghĩa vụ** ("Đối với TBYT có yêu cầu ISO 13485, phải cung cấp đầy đủ các chứng từ
+sau:") là một yêu cầu (golden IB2600594240 CV:13.17, CV:14.1); chỉ câu dẫn kiểu tiêu đề mới không phải yêu cầu.
 
 ## Luồng
 
@@ -48,7 +50,10 @@ năng lực sản xuất; yêu cầu xuất xứ gắn đúng phần; "FDA/CE" l
 - Chỉ dẫn mẫu, ghi chú cách điền, tiêu đề, nội dung cố định của mẫu TT 79 không phải yêu cầu của gói: đưa block_id
   vào `khong_phai_yeu_cau` nếu khối có từ "phải / yêu cầu / ≥ ..." (bước kiểm độ phủ vẫn xem lại).
 - Cũng **không phải yêu cầu** (đưa vào `khong_phai_yeu_cau`): dòng tiêu đề/câu dẫn kết thúc bằng ":" hay "tối thiểu
-  có" ("Phương pháp giá đánh giá:", "9. Các thông số Doppler màu: tối thiểu có"): trích các ý con ở khối sau; câu
+  có" ("Phương pháp giá đánh giá:", "9. Các thông số Doppler màu: tối thiểu có"): trích các ý con ở khối sau. Ngoại
+  lệ: câu dẫn **nêu nghĩa vụ** có "phải"/"bắt buộc" kèm phạm vi áp dụng ("Đối với các thiết bị y tế có yêu cầu
+  chứng chỉ ISO 13485, phải cung cấp đầy đủ các chứng từ sau:", "Tài liệu chứng minh TBYT đáp ứng điều kiện lưu
+  hành theo NĐ 98/2021…:") **là** một yêu cầu, ngoài các ý con; câu
   **dẫn chiếu** ("Theo yêu cầu kỹ thuật tại Chương V"): yêu cầu thật nằm ở chỗ được dẫn; **mẫu đặt tên file** có chỗ
   trống hay ví dụ ("File 1. Báo cáo tài chính năm ___ (ví dụ: 2020)"): không phải yêu cầu nộp tài liệu năm đó, tối
   đa là một yêu cầu quy cách tên file (`ho_so_nop`).

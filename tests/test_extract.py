@@ -457,12 +457,15 @@ def test_cau_dan_da_phu_khong_vao_hang_doi():
 
     vb = {"CV:86": "Gì đó", "CV:87": "9. Các thông số Doppler màu: tối thiểu có", "CV:88": "- Tốc độ ≥ 20",
           "CV:111": "Yêu cầu chi tiết về Tính năng ưu việt/ vượt trội", "CV:112": "- Tính năng A",
-          "WF:59.1": "nhà thầu nộp các tài liệu như sau:", "WF:59.2": "- Tờ khai thuế"}
+          "WF:59.1": "nhà thầu nộp các tài liệu như sau:", "WF:59.2": "- Tờ khai thuế",
+          "CV:13.17": "- Đối với TBYT có yêu cầu chứng chỉ Iso 13485, phải cung cấp đầy đủ các chứng từ sau:",
+          "CV:13.18": "+ Bản kết quả phân loại"}
     ds = [NS(block_id=b) for b in vb]
     goi = NS(khoi={b: NS(van_ban=t, tai_lieu="d") for b, t in vb.items()}, theo_tai_lieu={"d": ds},
              vi_tri={b: i for i, b in enumerate(vb)})
-    phu = {"CV:88", "CV:112"}
+    phu = {"CV:88", "CV:112", "CV:13.18"}
     assert _cau_dan_da_phu(goi, "CV:87", phu, set())
     assert _cau_dan_da_phu(goi, "CV:111", phu, {"CV:111"})  # tiêu đề ngắn LLM xếp không phải yêu cầu
     assert not _cau_dan_da_phu(goi, "CV:111", phu, set())
     assert not _cau_dan_da_phu(goi, "WF:59.1", phu, set())  # ý con chưa trích: vẫn phải xem (IB2600622118)
+    assert not _cau_dan_da_phu(goi, "CV:13.17", phu, set())  # câu dẫn có "phải" là nghĩa vụ (golden 594240)
