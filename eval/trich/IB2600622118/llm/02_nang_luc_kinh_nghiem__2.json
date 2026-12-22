@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622118",
  "lo": "02_nang_luc_kinh_nghiem__2",
- "phien_ban_prompt": "trich-yeu-cau/v7",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:57.1",
   "WF:57.2",
@@ -74,593 +74,1678 @@
   {
    "block_id": "WF:57.1",
    "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu đáp ứng yêu cầu theo một trong hai cách sau đây:",
-   "noi_dung": "(Nhà sản xuất) Chứng minh năng lực sản xuất theo công suất thiết kế hoặc sản lượng cao nhất (Mẫu số 05B, Bảng X)",
+   "noi_dung": "Nhà sản xuất: tài liệu chứng minh năng lực sản xuất theo một trong hai cách (Mẫu số 05B)",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": null,
-   "do_tin_cay": 0.8,
+   "do_tin_cay": 0.9,
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:57.2",
+   "quote": "+ Công suất thiết kế của nhà máy, dây chuyền sản xuất tối thiểu của 01 tháng hoặc tối thiểu của 01 năm theo quy định tại Bảng X.",
+   "noi_dung": "Công suất thiết kế nhà máy/dây chuyền tối thiểu 01 tháng hoặc 01 năm theo Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)"
+  },
+  {
+   "block_id": "WF:57.4",
+   "quote": "+ Sản lượng sản xuất cao nhất của 01 tháng trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu hoặc sản lượng sản xuất cao nhất của 01 năm trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu đạt tối thiểu theo quy định tại Bảng X.",
+   "noi_dung": "Hoặc sản lượng sản xuất cao nhất 01 tháng/01 năm trong 05 năm gần nhất đạt tối thiểu theo Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)"
+  },
+  {
+   "block_id": "WF:59.1",
+   "quote": "Trường hợp Hệ thống chưa trích xuất tự động thông tin về nghĩa vụ nộp thuế của nhà thầu thì nhà thầu nộp các tài liệu như sau:",
+   "noi_dung": "Nhà sản xuất, Hệ thống chưa trích xuất nghĩa vụ thuế: nộp tờ khai thuế và giấy nộp tiền có xác nhận hoặc xác nhận của cơ quan thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "doi_chieu",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:58.9",
+   "quote": "Nghĩa vụ kê khai thuế và nộp thuế phải được thực hiện trước thời điểm đóng thầu.",
+   "noi_dung": "Nhà sản xuất: tài liệu chứng minh kê khai, nộp thuế TNDN năm gần nhất để đối chiếu; thực hiện trước đóng thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "doi_chieu",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:61.9",
+   "quote": "nhà thầu phải chứng minh công suất thiết kế hoặc sản lượng sản xuất đáp ứng yêu cầu.",
+   "noi_dung": "Hàng sản xuất trong nước: phải chứng minh công suất thiết kế hoặc sản lượng sản xuất",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)"
+  },
+  {
+   "block_id": "WF:61.10",
+   "quote": "nhà thầu còn phải kê khai về kinh nghiệm thực hiện hợp đồng tương tự theo nội dung quy định tại Mục 4 Bảng số 01 Chương này",
+   "noi_dung": "Vừa sản xuất vừa cung cấp: kê khai thêm hợp đồng tương tự theo Mục 4 Bảng số 01",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)"
+  },
+  {
+   "block_id": "WF:62.2",
+   "quote": "Nhà thầu có thể sử dụng các tài liệu như hóa đơn bán hàng, số lượng hàng tồn kho… để chứng minh sản lượng đã sản xuất trong 01 tháng hoặc 01 năm; sử dụng tài liệu chứng minh công suất thiết kế của nhà máy, dây chuyền sản xuất để chứng minh năng lực sản xuất.",
+   "noi_dung": "Tài liệu chứng minh năng lực sản xuất: hóa đơn bán hàng, số lượng tồn kho, tài liệu công suất thiết kế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tai_lieu_yeu_cau": [
+    "Hóa đơn bán hàng",
+    "Số lượng hàng tồn kho",
+    "Tài liệu công suất thiết kế"
+   ]
+  },
+  {
+   "block_id": "WF:60.4",
+   "quote": "nhưng nhà thầu phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế.",
+   "noi_dung": "Hộ kinh doanh: tài liệu chứng minh doanh thu tương ứng nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "1 PP2600520129 Phần 1 5.235.000.00 0 7.852.500.00 0 Thiết bị y tế 2.617.500.00 0 185 cái/tháng hoặc 2250 cái/năm",
-   "noi_dung": "Phần 1: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "7.852.500.00 0 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 1: >= 7.852.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520129",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 1",
+     "toan_tu": ">=",
+     "gia_tri": "7.852.500.000",
+     "don_vi": "VND",
+     "quote": "7.852.500.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520129"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "1 PP2600520129 Phần 1 5.235.000.00 0 7.852.500.00 0 Thiết bị y tế 2.617.500.00 0 185 cái/tháng hoặc 2250 cái/năm",
-   "noi_dung": "Phần 1: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "7.852.500.00 0 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 1: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520129",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 1",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "7.852.500.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520129"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "1 PP2600520129 Phần 1 5.235.000.00 0 7.852.500.00 0 Thiết bị y tế 2.617.500.00 0 185 cái/tháng hoặc 2250 cái/năm",
-   "noi_dung": "Phần 1: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "Thiết bị y tế 2.617.500.00 0",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 1: >= 2.617.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520129",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 1",
+     "toan_tu": ">=",
+     "gia_tri": "2.617.500.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 2.617.500.00 0",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520129"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "2 PP2600520130 Phần 2 5.015.000.00 0 7.522.500.00 0 Thiết bị y tế 2.507.500.00 0 210 cái/tháng hoặc 2550 cái/năm",
-   "noi_dung": "Phần 2: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "185 cái/tháng hoặc 2250 cái/năm",
+   "noi_dung": "Năng lực sản xuất Phần 1 (nhà sản xuất): >= 185 cái/tháng hoặc 2250 cái/năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520130",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 1 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "185 cái/tháng hoặc 2250 cái/năm",
+     "don_vi": null,
+     "quote": "185 cái/tháng hoặc 2250 cái/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520129"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "2 PP2600520130 Phần 2 5.015.000.00 0 7.522.500.00 0 Thiết bị y tế 2.507.500.00 0 210 cái/tháng hoặc 2550 cái/năm",
-   "noi_dung": "Phần 2: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "7.522.500.00 0 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 2: >= 7.522.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520130",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 2",
+     "toan_tu": ">=",
+     "gia_tri": "7.522.500.000",
+     "don_vi": "VND",
+     "quote": "7.522.500.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520130"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "2 PP2600520130 Phần 2 5.015.000.00 0 7.522.500.00 0 Thiết bị y tế 2.507.500.00 0 210 cái/tháng hoặc 2550 cái/năm",
-   "noi_dung": "Phần 2: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "7.522.500.00 0 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 2: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520130",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 2",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "7.522.500.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520130"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "3 PP2600520131 Phần 3 6.250.000.00 0 9.375.000.00 0 Thiết bị y tế 3.125.000.00 0 309 cái/tháng hoặc 3750 cái/năm",
-   "noi_dung": "Phần 3: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "Thiết bị y tế 2.507.500.00 0",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 2: >= 2.507.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520131",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 2",
+     "toan_tu": ">=",
+     "gia_tri": "2.507.500.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 2.507.500.00 0",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520130"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "3 PP2600520131 Phần 3 6.250.000.00 0 9.375.000.00 0 Thiết bị y tế 3.125.000.00 0 309 cái/tháng hoặc 3750 cái/năm",
-   "noi_dung": "Phần 3: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "210 cái/tháng hoặc 2550 cái/năm",
+   "noi_dung": "Năng lực sản xuất Phần 2 (nhà sản xuất): >= 210 cái/tháng hoặc 2550 cái/năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520131",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 2 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "210 cái/tháng hoặc 2550 cái/năm",
+     "don_vi": null,
+     "quote": "210 cái/tháng hoặc 2550 cái/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520130"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "3 PP2600520131 Phần 3 6.250.000.00 0 9.375.000.00 0 Thiết bị y tế 3.125.000.00 0 309 cái/tháng hoặc 3750 cái/năm",
-   "noi_dung": "Phần 3: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "9.375.000.00 0 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 3: >= 9.375.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520131",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 3",
+     "toan_tu": ">=",
+     "gia_tri": "9.375.000.000",
+     "don_vi": "VND",
+     "quote": "9.375.000.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520131"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "4 PP2600520132 Phần 4 4.788.000.00 0 7.182.000.00 0 Thiết bị y tế 2.394.000.00 0 346 cái/tháng hoặc 4200 cái/năm",
-   "noi_dung": "Phần 4: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "9.375.000.00 0 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 3: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520132",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 3",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "9.375.000.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520131"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "4 PP2600520132 Phần 4 4.788.000.00 0 7.182.000.00 0 Thiết bị y tế 2.394.000.00 0 346 cái/tháng hoặc 4200 cái/năm",
-   "noi_dung": "Phần 4: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "Thiết bị y tế 3.125.000.00 0",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 3: >= 3.125.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520132",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 3",
+     "toan_tu": ">=",
+     "gia_tri": "3.125.000.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 3.125.000.00 0",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520131"
   },
   {
    "block_id": "WF:63.3",
-   "quote": "4 PP2600520132 Phần 4 4.788.000.00 0 7.182.000.00 0 Thiết bị y tế 2.394.000.00 0 346 cái/tháng hoặc 4200 cái/năm",
-   "noi_dung": "Phần 4: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "309 cái/tháng hoặc 3750 cái/năm",
+   "noi_dung": "Năng lực sản xuất Phần 3 (nhà sản xuất): >= 309 cái/tháng hoặc 3750 cái/năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520132",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 3 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "309 cái/tháng hoặc 3750 cái/năm",
+     "don_vi": null,
+     "quote": "309 cái/tháng hoặc 3750 cái/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520131"
+  },
+  {
+   "block_id": "WF:63.3",
+   "quote": "7.182.000.00 0 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 4: >= 7.182.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 4",
+     "toan_tu": ">=",
+     "gia_tri": "7.182.000.000",
+     "don_vi": "VND",
+     "quote": "7.182.000.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520132"
+  },
+  {
+   "block_id": "WF:63.3",
+   "quote": "7.182.000.00 0 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 4: co Thiết bị y tế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 4",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "7.182.000.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520132"
+  },
+  {
+   "block_id": "WF:63.3",
+   "quote": "Thiết bị y tế 2.394.000.00 0",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 4: >= 2.394.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 4",
+     "toan_tu": ">=",
+     "gia_tri": "2.394.000.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 2.394.000.00 0",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520132"
+  },
+  {
+   "block_id": "WF:63.3",
+   "quote": "346 cái/tháng hoặc 4200 cái/năm",
+   "noi_dung": "Năng lực sản xuất Phần 4 (nhà sản xuất): >= 346 cái/tháng hoặc 4200 cái/năm",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 4 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "346 cái/tháng hoặc 4200 cái/năm",
+     "don_vi": null,
+     "quote": "346 cái/tháng hoặc 4200 cái/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520132"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "5 PP2600520133 Phần 5 4.182.000.00 0 6.273.000.00 0 Thiết bị y tế 2.091.000.00 0 185 cái/tháng hoặc 2250 cái/năm",
-   "noi_dung": "Phần 5: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "6.273.000.00 0 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 5: >= 6.273.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520133",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 5",
+     "toan_tu": ">=",
+     "gia_tri": "6.273.000.000",
+     "don_vi": "VND",
+     "quote": "6.273.000.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520133"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "5 PP2600520133 Phần 5 4.182.000.00 0 6.273.000.00 0 Thiết bị y tế 2.091.000.00 0 185 cái/tháng hoặc 2250 cái/năm",
-   "noi_dung": "Phần 5: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "6.273.000.00 0 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 5: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520133",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 5",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "6.273.000.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520133"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "5 PP2600520133 Phần 5 4.182.000.00 0 6.273.000.00 0 Thiết bị y tế 2.091.000.00 0 185 cái/tháng hoặc 2250 cái/năm",
-   "noi_dung": "Phần 5: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "Thiết bị y tế 2.091.000.00 0",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 5: >= 2.091.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520133",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 5",
+     "toan_tu": ">=",
+     "gia_tri": "2.091.000.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 2.091.000.00 0",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520133"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "6 PP2600520134 Phần 6 675.000.000 964.287.000 Thiết bị y tế 337.500.000 370 hộp/ tháng hoặc 4500 hộp/ năm",
-   "noi_dung": "Phần 6: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "185 cái/tháng hoặc 2250 cái/năm",
+   "noi_dung": "Năng lực sản xuất Phần 5 (nhà sản xuất): >= 185 cái/tháng hoặc 2250 cái/năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520134",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 5 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "185 cái/tháng hoặc 2250 cái/năm",
+     "don_vi": null,
+     "quote": "185 cái/tháng hoặc 2250 cái/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520133"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "6 PP2600520134 Phần 6 675.000.000 964.287.000 Thiết bị y tế 337.500.000 370 hộp/ tháng hoặc 4500 hộp/ năm",
-   "noi_dung": "Phần 6: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "964.287.000 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 6: >= 964.287.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520134",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 6",
+     "toan_tu": ">=",
+     "gia_tri": "964.287.000",
+     "don_vi": "VND",
+     "quote": "964.287.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520134"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "6 PP2600520134 Phần 6 675.000.000 964.287.000 Thiết bị y tế 337.500.000 370 hộp/ tháng hoặc 4500 hộp/ năm",
-   "noi_dung": "Phần 6: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "964.287.000 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 6: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520134",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 6",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "964.287.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520134"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "7 PP2600520135 Phần 7 975.000.000 1.392.858.00 0 Thiết bị y tế 487.500.000 370 hộp/ tháng hoặc 4500 hộp/ năm",
-   "noi_dung": "Phần 7: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "Thiết bị y tế 337.500.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 6: >= 337.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520135",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 6",
+     "toan_tu": ">=",
+     "gia_tri": "337.500.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 337.500.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520134"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "7 PP2600520135 Phần 7 975.000.000 1.392.858.00 0 Thiết bị y tế 487.500.000 370 hộp/ tháng hoặc 4500 hộp/ năm",
-   "noi_dung": "Phần 7: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "370 hộp/ tháng hoặc 4500 hộp/ năm",
+   "noi_dung": "Năng lực sản xuất Phần 6 (nhà sản xuất): >= 370 hộp/ tháng hoặc 4500 hộp/ năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520135",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 6 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "370 hộp/ tháng hoặc 4500 hộp/ năm",
+     "don_vi": null,
+     "quote": "370 hộp/ tháng hoặc 4500 hộp/ năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520134"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "7 PP2600520135 Phần 7 975.000.000 1.392.858.00 0 Thiết bị y tế 487.500.000 370 hộp/ tháng hoặc 4500 hộp/ năm",
-   "noi_dung": "Phần 7: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "1.392.858.00 0 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 7: >= 1.392.858.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520135",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 7",
+     "toan_tu": ">=",
+     "gia_tri": "1.392.858.000",
+     "don_vi": "VND",
+     "quote": "1.392.858.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520135"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "8 PP2600520136 Phần 8 441.000.000 630.000.000 Thiết bị y tế 220.500.000 74 hộp/tháng hoặc 900 hộp/năm",
-   "noi_dung": "Phần 8: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "1.392.858.00 0 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 7: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520136",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 7",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "1.392.858.00 0 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520135"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "8 PP2600520136 Phần 8 441.000.000 630.000.000 Thiết bị y tế 220.500.000 74 hộp/tháng hoặc 900 hộp/năm",
-   "noi_dung": "Phần 8: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "Thiết bị y tế 487.500.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 7: >= 487.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520136",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 7",
+     "toan_tu": ">=",
+     "gia_tri": "487.500.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 487.500.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520135"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "8 PP2600520136 Phần 8 441.000.000 630.000.000 Thiết bị y tế 220.500.000 74 hộp/tháng hoặc 900 hộp/năm",
-   "noi_dung": "Phần 8: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "370 hộp/ tháng hoặc 4500 hộp/ năm",
+   "noi_dung": "Năng lực sản xuất Phần 7 (nhà sản xuất): >= 370 hộp/ tháng hoặc 4500 hộp/ năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520136",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 7 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "370 hộp/ tháng hoặc 4500 hộp/ năm",
+     "don_vi": null,
+     "quote": "370 hộp/ tháng hoặc 4500 hộp/ năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520135"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "9 PP2600520137 Phần 9 284.753.700 406.791.000 Thiết bị y tế 142.376.850 87 bịch/tháng hoặc 1050 bịch/năm",
-   "noi_dung": "Phần 9: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "630.000.000 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 8: >= 630.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520137",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 8",
+     "toan_tu": ">=",
+     "gia_tri": "630.000.000",
+     "don_vi": "VND",
+     "quote": "630.000.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520136"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "9 PP2600520137 Phần 9 284.753.700 406.791.000 Thiết bị y tế 142.376.850 87 bịch/tháng hoặc 1050 bịch/năm",
-   "noi_dung": "Phần 9: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "630.000.000 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 8: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520137",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 8",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "630.000.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520136"
   },
   {
    "block_id": "WF:64.1",
-   "quote": "9 PP2600520137 Phần 9 284.753.700 406.791.000 Thiết bị y tế 142.376.850 87 bịch/tháng hoặc 1050 bịch/năm",
-   "noi_dung": "Phần 9: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "Thiết bị y tế 220.500.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 8: >= 220.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520137",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 8",
+     "toan_tu": ">=",
+     "gia_tri": "220.500.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 220.500.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520136"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "74 hộp/tháng hoặc 900 hộp/năm",
+   "noi_dung": "Năng lực sản xuất Phần 8 (nhà sản xuất): >= 74 hộp/tháng hoặc 900 hộp/năm",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 8 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "74 hộp/tháng hoặc 900 hộp/năm",
+     "don_vi": null,
+     "quote": "74 hộp/tháng hoặc 900 hộp/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520136"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "406.791.000 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 9: >= 406.791.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 9",
+     "toan_tu": ">=",
+     "gia_tri": "406.791.000",
+     "don_vi": "VND",
+     "quote": "406.791.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520137"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "406.791.000 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 9: co Thiết bị y tế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 9",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "406.791.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520137"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "Thiết bị y tế 142.376.850",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 9: >= 142.376.850 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 9",
+     "toan_tu": ">=",
+     "gia_tri": "142.376.850",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 142.376.850",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520137"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "87 bịch/tháng hoặc 1050 bịch/năm",
+   "noi_dung": "Năng lực sản xuất Phần 9 (nhà sản xuất): >= 87 bịch/tháng hoặc 1050 bịch/năm",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 9 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "87 bịch/tháng hoặc 1050 bịch/năm",
+     "don_vi": null,
+     "quote": "87 bịch/tháng hoặc 1050 bịch/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520137"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "10 PP2600520138 Phần 10 45.000.000 64.287.000 Thiết bị y tế 22.500.000 740 miếng/ tháng hoặc 9000 miếng/ năm",
-   "noi_dung": "Phần 10: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "64.287.000 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 10: >= 64.287.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520138",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 10",
+     "toan_tu": ">=",
+     "gia_tri": "64.287.000",
+     "don_vi": "VND",
+     "quote": "64.287.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520138"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "10 PP2600520138 Phần 10 45.000.000 64.287.000 Thiết bị y tế 22.500.000 740 miếng/ tháng hoặc 9000 miếng/ năm",
-   "noi_dung": "Phần 10: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "64.287.000 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 10: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520138",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 10",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "64.287.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520138"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "10 PP2600520138 Phần 10 45.000.000 64.287.000 Thiết bị y tế 22.500.000 740 miếng/ tháng hoặc 9000 miếng/ năm",
-   "noi_dung": "Phần 10: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "Thiết bị y tế 22.500.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 10: >= 22.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520138",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 10",
+     "toan_tu": ">=",
+     "gia_tri": "22.500.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 22.500.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520138"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "11 PP2600520139 Phần 11 432.000.000 617.141.700 Thiết bị y tế 216.000.000 222 cái/tháng hoặc 2700 cái/năm",
-   "noi_dung": "Phần 11: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "740 miếng/ tháng hoặc 9000 miếng/ năm",
+   "noi_dung": "Năng lực sản xuất Phần 10 (nhà sản xuất): >= 740 miếng/ tháng hoặc 9000 miếng/ năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520139",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 10 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "740 miếng/ tháng hoặc 9000 miếng/ năm",
+     "don_vi": null,
+     "quote": "740 miếng/ tháng hoặc 9000 miếng/ năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520138"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "11 PP2600520139 Phần 11 432.000.000 617.141.700 Thiết bị y tế 216.000.000 222 cái/tháng hoặc 2700 cái/năm",
-   "noi_dung": "Phần 11: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "617.141.700 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 11: >= 617.141.700 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520139",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 11",
+     "toan_tu": ">=",
+     "gia_tri": "617.141.700",
+     "don_vi": "VND",
+     "quote": "617.141.700 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520139"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "11 PP2600520139 Phần 11 432.000.000 617.141.700 Thiết bị y tế 216.000.000 222 cái/tháng hoặc 2700 cái/năm",
-   "noi_dung": "Phần 11: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "617.141.700 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 11: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520139",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 11",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "617.141.700 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520139"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "12 PP2600520140 Phần 12 280.000.000 399.999.000 Thiết bị y tế 140.000.000 247 cái/tháng hoặc 3000 cái/năm",
-   "noi_dung": "Phần 12: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "Thiết bị y tế 216.000.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 11: >= 216.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520140",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 11",
+     "toan_tu": ">=",
+     "gia_tri": "216.000.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 216.000.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520139"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "12 PP2600520140 Phần 12 280.000.000 399.999.000 Thiết bị y tế 140.000.000 247 cái/tháng hoặc 3000 cái/năm",
-   "noi_dung": "Phần 12: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "222 cái/tháng hoặc 2700 cái/năm",
+   "noi_dung": "Năng lực sản xuất Phần 11 (nhà sản xuất): >= 222 cái/tháng hoặc 2700 cái/năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520140",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 11 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "222 cái/tháng hoặc 2700 cái/năm",
+     "don_vi": null,
+     "quote": "222 cái/tháng hoặc 2700 cái/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520139"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "12 PP2600520140 Phần 12 280.000.000 399.999.000 Thiết bị y tế 140.000.000 247 cái/tháng hoặc 3000 cái/năm",
-   "noi_dung": "Phần 12: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "399.999.000 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 12: >= 399.999.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520140",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 12",
+     "toan_tu": ">=",
+     "gia_tri": "399.999.000",
+     "don_vi": "VND",
+     "quote": "399.999.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520140"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "13 PP2600520141 Phần 13 427.500.000 593.750.025 Thiết bị y tế 213.750.000 19 cái/tháng hoặc 225 cái/ năm",
-   "noi_dung": "Phần 13: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "399.999.000 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 12: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520141",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 12",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "399.999.000 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520140"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "13 PP2600520141 Phần 13 427.500.000 593.750.025 Thiết bị y tế 213.750.000 19 cái/tháng hoặc 225 cái/ năm",
-   "noi_dung": "Phần 13: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "Thiết bị y tế 140.000.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 12: >= 140.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520141",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 12",
+     "toan_tu": ">=",
+     "gia_tri": "140.000.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 140.000.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520140"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "13 PP2600520141 Phần 13 427.500.000 593.750.025 Thiết bị y tế 213.750.000 19 cái/tháng hoặc 225 cái/ năm",
-   "noi_dung": "Phần 13: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "247 cái/tháng hoặc 3000 cái/năm",
+   "noi_dung": "Năng lực sản xuất Phần 12 (nhà sản xuất): >= 247 cái/tháng hoặc 3000 cái/năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520141",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 12 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "247 cái/tháng hoặc 3000 cái/năm",
+     "don_vi": null,
+     "quote": "247 cái/tháng hoặc 3000 cái/năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520140"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "14 PP2600520142 Phần 14 207.779.715 288.582.938 Thiết bị y tế 103.889.858 9 cái/tháng hoặc 98 cái/ năm",
-   "noi_dung": "Phần 14: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "593.750.025 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 13: >= 593.750.025 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520142",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 13",
+     "toan_tu": ">=",
+     "gia_tri": "593.750.025",
+     "don_vi": "VND",
+     "quote": "593.750.025 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520141"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "14 PP2600520142 Phần 14 207.779.715 288.582.938 Thiết bị y tế 103.889.858 9 cái/tháng hoặc 98 cái/ năm",
-   "noi_dung": "Phần 14: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "593.750.025 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 13: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520142",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 13",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "593.750.025 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520141"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "14 PP2600520142 Phần 14 207.779.715 288.582.938 Thiết bị y tế 103.889.858 9 cái/tháng hoặc 98 cái/ năm",
-   "noi_dung": "Phần 14: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "Thiết bị y tế 213.750.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 13: >= 213.750.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520142",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 13",
+     "toan_tu": ">=",
+     "gia_tri": "213.750.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 213.750.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520141"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "15 PP2600520143 Phần 15 415.559.430 577.165.875 Thiết bị y 207.779.715 17 cái/tháng",
-   "noi_dung": "Phần 15: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "19 cái/tháng hoặc 225 cái/ năm",
+   "noi_dung": "Năng lực sản xuất Phần 13 (nhà sản xuất): >= 19 cái/tháng hoặc 225 cái/ năm",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520143",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 13 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "19 cái/tháng hoặc 225 cái/ năm",
+     "don_vi": null,
+     "quote": "19 cái/tháng hoặc 225 cái/ năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520141"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "15 PP2600520143 Phần 15 415.559.430 577.165.875 Thiết bị y 207.779.715 17 cái/tháng",
-   "noi_dung": "Phần 15: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "288.582.938 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 14: >= 288.582.938 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520143",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 14",
+     "toan_tu": ">=",
+     "gia_tri": "288.582.938",
+     "don_vi": "VND",
+     "quote": "288.582.938 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520142"
   },
   {
    "block_id": "WF:65.1",
-   "quote": "15 PP2600520143 Phần 15 415.559.430 577.165.875 Thiết bị y 207.779.715 17 cái/tháng",
-   "noi_dung": "Phần 15: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "288.582.938 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 14: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520143",
-   "do_tin_cay": 0.8,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 14",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "288.582.938 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520142"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "Thiết bị y tế 103.889.858",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 14: >= 103.889.858 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 14",
+     "toan_tu": ">=",
+     "gia_tri": "103.889.858",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 103.889.858",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520142"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "9 cái/tháng hoặc 98 cái/ năm",
+   "noi_dung": "Năng lực sản xuất Phần 14 (nhà sản xuất): >= 9 cái/tháng hoặc 98 cái/ năm",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 14 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "9 cái/tháng hoặc 98 cái/ năm",
+     "don_vi": null,
+     "quote": "9 cái/tháng hoặc 98 cái/ năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520142"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "577.165.875 Thiết bị y",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 15: >= 577.165.875 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 15",
+     "toan_tu": ">=",
+     "gia_tri": "577.165.875",
+     "don_vi": "VND",
+     "quote": "577.165.875 Thiết bị y",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520143"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "577.165.875 Thiết bị y",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 15: co Thiết bị y tế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 15",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "577.165.875 Thiết bị y",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520143"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "Thiết bị y 207.779.715",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 15: >= 207.779.715 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 15",
+     "toan_tu": ">=",
+     "gia_tri": "207.779.715",
+     "don_vi": "VND",
+     "quote": "Thiết bị y 207.779.715",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520143"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "207.779.715 17 cái/tháng",
+   "noi_dung": "Năng lực sản xuất Phần 15 (nhà sản xuất): >= 17 cái/tháng hoặc 195 cái/năm",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 15 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "17 cái/tháng hoặc 195 cái/năm",
+     "don_vi": null,
+     "quote": "207.779.715 17 cái/tháng",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520143"
   },
   {
    "block_id": "WF:66.1",
-   "quote": "16 PP2600520144 Phần 16 30.550.000 42.430.557 Thiết bị y tế 15.275.000 2 cái/tháng hoặc 20 cái/ năm",
-   "noi_dung": "Phần 16: doanh thu bình quân hằng năm (không gồm VAT) tối thiểu theo Bảng X",
+   "quote": "42.430.557 Thiết bị y tế",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 16: >= 42.430.557 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520144",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 16",
+     "toan_tu": ">=",
+     "gia_tri": "42.430.557",
+     "don_vi": "VND",
+     "quote": "42.430.557 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520144"
   },
   {
    "block_id": "WF:66.1",
-   "quote": "16 PP2600520144 Phần 16 30.550.000 42.430.557 Thiết bị y tế 15.275.000 2 cái/tháng hoặc 20 cái/ năm",
-   "noi_dung": "Phần 16: hợp đồng tương tự lĩnh vực thiết bị y tế, quy mô tối thiểu theo Bảng X (nhà thầu thương mại)",
+   "quote": "42.430.557 Thiết bị y tế",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 16: co Thiết bị y tế",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520144",
-   "do_tin_cay": 0.85,
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 16",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "42.430.557 Thiết bị y tế",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520144"
   },
   {
    "block_id": "WF:66.1",
-   "quote": "16 PP2600520144 Phần 16 30.550.000 42.430.557 Thiết bị y tế 15.275.000 2 cái/tháng hoặc 20 cái/ năm",
-   "noi_dung": "Phần 16: năng lực sản xuất tối thiểu theo Bảng X (nhà sản xuất)",
+   "quote": "Thiết bị y tế 15.275.000",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 16: >= 15.275.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520144",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 16",
+     "toan_tu": ">=",
+     "gia_tri": "15.275.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 15.275.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520144"
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "2 cái/tháng hoặc 20 cái/ năm",
+   "noi_dung": "Năng lực sản xuất Phần 16 (nhà sản xuất): >= 2 cái/tháng hoặc 20 cái/ năm",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 16 (nhà sản xuất)",
+     "toan_tu": ">=",
+     "gia_tri": "2 cái/tháng hoặc 20 cái/ năm",
+     "don_vi": null,
+     "quote": "2 cái/tháng hoặc 20 cái/ năm",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600520144"
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "Đối với các nội dung lịch sử không hoàn thành hợp đồng do lỗi của nhà thầu, thực hiện nghĩa vụ kê khai thuế, nộp thuế, kết quả hoạt động tài chính",
+   "noi_dung": "Tiêu chí lịch sử hợp đồng, thuế, tài chính, bảo hành áp dụng theo Bảng số 01, Bảng số 02",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
    "do_tin_cay": 0.8,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang"
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)"
   },
   {
    "block_id": "WF:66.4",
    "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với các phần mà nhà thầu tham dự.",
-   "noi_dung": "Tham dự nhiều phần: doanh thu đánh giá theo tổng yêu cầu doanh thu các phần tham dự",
+   "noi_dung": "Tham dự nhiều phần: doanh thu đánh giá theo tổng doanh thu yêu cầu các phần tham dự",
    "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)"
   },
   {
    "block_id": "WF:66.5",
    "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về hợp đồng tương tự tương ứng với từng phần mà nhà thầu tham dự",
-   "noi_dung": "Tham dự nhiều phần: hợp đồng tương tự đánh giá riêng từng phần, không cộng tổng quy mô",
+   "noi_dung": "Tham dự nhiều phần: hợp đồng tương tự đánh giá theo từng phần, không cộng tổng quy mô",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)"
   }
  ],
  "co_phap_ly": [],
  "khong_phai_yeu_cau": [
-  "WF:57.2",
-  "WF:57.4",
   "WF:57.5",
-  "WF:57.6",
-  "WF:58.3",
-  "WF:58.7",
-  "WF:58.9",
   "WF:59.4",
-  "WF:59.5",
   "WF:59.6",
   "WF:59.10",
-  "WF:59.11",
+  "WF:60.1",
   "WF:60.2",
   "WF:60.3",
-  "WF:60.4",
   "WF:60.5",
-  "WF:60.6",
-  "WF:60.7",
-  "WF:60.8",
-  "WF:60.9",
-  "WF:60.11",
-  "WF:61.1",
-  "WF:61.2",
   "WF:61.4",
   "WF:61.5",
   "WF:61.6",
-  "WF:61.8",
-  "WF:61.9",
-  "WF:61.10",
   "WF:62.3",
-  "WF:62.4"
+  "WF:62.4",
+  "WF:67.1",
+  "WF:68.1"
  ]
 }
