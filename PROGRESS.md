@@ -85,6 +85,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 - 09/12/2026: tải 7 gói TBYT cũ đã có KQLCNT (IB2600596534, IB2600584970, IB2600594240, IB2600602040, IB2600607612, IB2600583944, IB2600579327) cho 1.13. Parser: bảng Chương V 3 cột "Hạng mục | Tên hàng hóa | Thông số" có cả danh sách thông số trong một ô (ngắt dòng mềm) nay tách thành từng dòng TSKT, block_id không đổi (IB2600579327 trước chỉ ra 1 dòng/lô); 4 gói cũ cho kết quả TSKT y hệt. Sửa `bid --help` lỗi vì dấu % trong help.
 - 09/12/2026: chấm lại 3 gói golden trên main a2a14e9 (kết quả không đổi), thêm `eval/cong.py` (bảng cổng đo, 1.13).
 - 09/12/2026: chạy thử 1.10 trên IB2600622133 với bảng kê tạm từ số liệu công khai của một nhà thầu niêm yết (file ở thư mục dự án, không commit). Sửa: bảng kê thiếu năm doanh thu so với HSMT → `thieu_du_lieu` (trước đây tính bình quân trên số năm có, chỉ đúng với nhà thầu mới thành lập); Mẫu 05A trống → `thieu_du_lieu` thay vì `khong_dat`.
+- 22/12/2026: golden IB2600617857 thêm 2 cờ đúng người dùng chốt (WF:76.3 số hiệu lưỡi dao/kim lệch giữa Biểu phạm vi và Chương V; WF:57.3 công thức công suất 30/45 và 365/365 lệch mốc thời gian); "Kẹp bờ mi Stephens" là tên kiểu dụng cụ, cờ nhãn hiệu là cờ thừa.
 - 22/12/2026: xong 1.16 (3 HSMT duyệt thật); prompt v8 + sửa hàng đợi/cờ gộp, chờ chấm lại golden.
 - 18/12/2026: xong 1.19 (5 model chuẩn hãng đã khóa).
 - 18/12/2026: xong 1.18 (người dùng chốt đạt; khóa bằng `bid cau-hinh-khoa`).
