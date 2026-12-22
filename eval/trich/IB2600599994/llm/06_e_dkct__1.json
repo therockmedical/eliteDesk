@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600599994",
  "lo": "06_e_dkct__1",
- "phien_ban_prompt": "trich-yeu-cau/v7",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:129.1",
   "WF:129.2",
@@ -79,75 +79,144 @@
   {
    "block_id": "WF:130.14",
    "quote": "Giá trị bảo đảm thực hiện hợp đồng: 3 % giá hợp đồng",
-   "noi_dung": "Bảo đảm thực hiện hợp đồng 3% giá hợp đồng",
-   "nhom": "hop_dong",
+   "noi_dung": "Giá trị bảo đảm thực hiện hợp đồng: = 3 % giá hợp đồng",
+   "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "doi_chieu",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "thoi_diem_ap_dung": "trước khi hợp đồng có hiệu lực",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm thực hiện hợp đồng",
+     "toan_tu": "=",
+     "gia_tri": "3",
+     "don_vi": "% giá hợp đồng",
+     "quote": "Giá trị bảo đảm thực hiện hợp đồng: 3 % giá hợp đồng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:131.1",
-   "quote": "Bảo đảm thực hiện hợp đồng có hiệu lực kể từ ngày hợp đồng có hiệu lực cho đến: khi toàn bộ hàng hóa được bàn giao",
-   "noi_dung": "Bảo đảm thực hiện hợp đồng hiệu lực đến khi bàn giao, nghiệm thu và chuyển sang bảo hành",
+   "quote": "Hiệu lực của bảo đảm thực hiện hợp đồng: Bảo đảm thực hiện hợp đồng có hiệu lực kể từ ngày hợp đồng có hiệu lực cho đến: khi toàn bộ hàng hóa được bàn giao, hai bên ký biên bản nghiệm thu và Nhà thầu chuyển sang nghĩa vụ bảo hành theo quy định",
+   "noi_dung": "Hiệu lực BĐTHHĐ: từ khi hợp đồng có hiệu lực đến khi bàn giao, ký nghiệm thu và chuyển sang nghĩa vụ bảo hành",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "doi_chieu",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:131.3",
+   "quote": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng: Trong vòng 20 ngày kể từ ngày hai bên ký biên bản thanh lý hợp đồng",
+   "noi_dung": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng: <= 20 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng",
+     "toan_tu": "<=",
+     "gia_tri": "20",
+     "don_vi": "ngày",
+     "quote": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng: Trong vòng 20 ngày kể từ ngày hai bên ký biên bản thanh lý hợp đồng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT",
+     "dieu_kien_do": "kể từ ngày hai bên ký biên bản thanh lý hợp đồng"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:131.7",
+   "quote": "Thời gian để tiến hành hòa giải: 20 ngày, kể từ ngày phát sinh tranh chấp",
+   "noi_dung": "Hòa giải 20 ngày; không hòa giải được thì giải quyết tại Tòa án nhân dân thành phố Hải Phòng",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian tiến hành hòa giải",
+     "toan_tu": "<=",
+     "gia_tri": "20",
+     "don_vi": "ngày",
+     "quote": "Thời gian để tiến hành hòa giải: 20 ngày, kể từ ngày phát sinh tranh chấp",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:131.7",
+   "quote": "hai bên thống nhất lựa chọn Tòa án nhân dân thành phố Hải Phòng là cơ quan giải quyết tranh chấp",
+   "noi_dung": "Tranh chấp không hòa giải được giải quyết tại Tòa án nhân dân thành phố Hải Phòng",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:131.9",
    "quote": "Nhà thầu phải cung cấp các hóa đơn và chứng từ sau đây: - Hóa đơn giá trị gia tăng",
-   "noi_dung": "Cung cấp hóa đơn giá trị gia tăng",
+   "noi_dung": "Chứng từ: hóa đơn GTGT, tài liệu chứng minh nguồn gốc xuất xứ; chủ đầu tư nhận trước khi hàng đến",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "doi_chieu",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "thoi_diem_ap_dung": "trước khi hàng hóa đến địa điểm quy định",
-   "tai_lieu_yeu_cau": [
-    "Hóa đơn GTGT"
-   ],
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:131.10",
    "quote": "- Tài liệu chứng minh nguồn gốc xuất xứ của hàng hóa",
-   "noi_dung": "Cung cấp tài liệu chứng minh nguồn gốc xuất xứ hàng hóa trước khi hàng đến địa điểm",
+   "noi_dung": "Tài liệu chứng minh nguồn gốc xuất xứ hàng hóa; chủ đầu tư phải nhận trước khi hàng đến, nếu không nhà thầu chịu chi phí phát sinh",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "doi_chieu",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "thoi_diem_ap_dung": "trước khi hàng hóa đến địa điểm quy định",
-   "tai_lieu_yeu_cau": [
-    "Tài liệu chứng minh nguồn gốc xuất xứ"
-   ],
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:131.12",
    "quote": "Loại hợp đồng: Trọn gói",
-   "noi_dung": "Loại hợp đồng trọn gói",
+   "noi_dung": "Loại hợp đồng trọn gói; giá hợp đồng cố định",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
-   "block_id": "WF:132.2",
-   "quote": "Giá hợp đồng: Cố định",
-   "noi_dung": "Giá hợp đồng cố định",
+   "block_id": "WF:132.4",
+   "quote": "Điều chỉnh thuế: Được phép",
+   "noi_dung": "Điều chỉnh thuế được phép khi chính sách thuế thay đổi",
    "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:132.6",
+   "quote": "Tạm ứng: Theo thoả thuận",
+   "noi_dung": "Tạm ứng theo thỏa thuận",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:132.8",
+   "quote": "Phương thức thanh toán: Theo thỏa thuận hợp đồng",
+   "noi_dung": "Phương thức thanh toán theo thỏa thuận hợp đồng",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:132.12",
@@ -155,68 +224,109 @@
    "noi_dung": "Đóng gói, ghi chú hàng hóa theo tiêu chuẩn nhà sản xuất và yêu cầu E-HSMT",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:133.1",
-   "quote": "Bên B có trách nhiệm mua bảo hiểm hàng hóa và vận chuyển nội địa để giao hàng đến kho Bên A",
+   "quote": "Nội dung bảo hiểm: Bên B có trách nhiệm mua bảo hiểm hàng hóa và vận chuyển nội địa để giao hàng đến kho Bên A theo quy định hiện hành",
    "noi_dung": "Nhà thầu mua bảo hiểm hàng hóa và vận chuyển nội địa đến kho chủ đầu tư",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:133.3",
-   "quote": "Nhà thầu phải vận chuyển hàng hóa đến địa điểm dự án.",
-   "noi_dung": "Nhà thầu vận chuyển hàng hóa đến địa điểm dự án; chi phí vận chuyển, bảo hiểm, lưu kho tính trong giá hợp đồng",
+   "quote": "Theo hợp đồng, Nhà thầu phải vận chuyển hàng hóa đến địa điểm dự án.",
+   "noi_dung": "Nhà thầu vận chuyển hàng đến địa điểm dự án; chi phí bảo hiểm, lưu kho tính trong giá hợp đồng",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:133.8",
    "quote": "Trong trường hợp hàng hóa thử nghiệm không đạt, Bên B có trách nhiệm đổi toàn bộ hàng hóa cho đến khi đáp ứng yêu cầu.",
-   "noi_dung": "Hàng hóa thử nghiệm không đạt thì nhà thầu đổi toàn bộ, chịu mọi chi phí; kiểm tra tại Trung tâm y tế Vĩnh Bảo",
+   "noi_dung": "Hàng thử nghiệm không đạt: nhà thầu đổi toàn bộ đến khi đáp ứng, chịu mọi chi phí",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:133.10",
+   "quote": "Việc kiểm tra, thử nghiệm hàng hóa được thực hiện tại: Trung tâm y tế Vĩnh Bảo",
+   "noi_dung": "Kiểm tra, thử nghiệm tại Trung tâm y tế Vĩnh Bảo",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:134.2",
-   "quote": "1%/ tuần cho đến khi nội dung công việc đó được thực hiện. Chủ đầu tư sẽ khấu trừ đến 8%.",
+   "quote": "1%/ tuần cho đến khi nội dung công việc đó được thực hiện",
    "noi_dung": "Phạt chậm giao hàng 1%/tuần, tối đa 8%",
-   "nhom": "hop_dong",
+   "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "thong_so": [
+    {
+     "tham_so": "Mức phạt chậm giao hàng",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "%/tuần",
+     "quote": "1%/ tuần cho đến khi nội dung công việc đó được thực hiện",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:134.2",
+   "quote": "Chủ đầu tư sẽ khấu trừ đến 8%.",
+   "noi_dung": "Mức phạt tối đa: <= 8 %",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Mức phạt tối đa",
+     "toan_tu": "<=",
+     "gia_tri": "8",
+     "don_vi": "%",
+     "quote": "Chủ đầu tư sẽ khấu trừ đến 8%.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:134.3",
-   "quote": "Bồi thường thiệt hại trên cơ sở toàn bộ thiệt hại thực tế",
+   "quote": "2. Bồi thường thiệt hại: Áp dụng Bồi thường thiệt hại trên cơ sở toàn bộ thiệt hại thực tế",
    "noi_dung": "Bồi thường thiệt hại trên cơ sở toàn bộ thiệt hại thực tế",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:134.5",
    "quote": "Thời hạn bảo hành là: Tối thiểu 12 tháng hoặc theo tiêu chuẩn bảo hành của hãng sản xuất theo điều kiện nào dài hơn",
-   "noi_dung": "Bảo hành tối thiểu 12 tháng hoặc theo tiêu chuẩn hãng, lấy thời hạn dài hơn; địa điểm bảo hành Trung tâm y tế Vĩnh Bảo",
+   "noi_dung": "Bảo hành tối thiểu 12 tháng hoặc theo tiêu chuẩn hãng, lấy thời hạn dài hơn",
    "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
@@ -224,21 +334,31 @@
      "toan_tu": ">=",
      "gia_tri": "12",
      "don_vi": "tháng",
-     "dieu_kien_do": "hoặc theo tiêu chuẩn bảo hành của hãng, theo điều kiện nào dài hơn",
      "quote": "Thời hạn bảo hành là: Tối thiểu 12 tháng hoặc theo tiêu chuẩn bảo hành của hãng sản xuất theo điều kiện nào dài hơn",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": "E-ĐKCT"
     }
    ],
-   "phan_lo": null
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:134.6",
+   "quote": "Trung tâm y tế Vĩnh Bảo",
+   "noi_dung": "Địa điểm bảo hành: Trung tâm y tế Vĩnh Bảo",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:134.8",
    "quote": "Thời hạn sửa chữa, thay thế là: 05 ngày",
-   "noi_dung": "Thời hạn sửa chữa, thay thế trong bảo hành 05 ngày",
+   "noi_dung": "Thời hạn sửa chữa, thay thế: <= 05 ngày",
    "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
@@ -248,15 +368,78 @@
      "don_vi": "ngày",
      "quote": "Thời hạn sửa chữa, thay thế là: 05 ngày",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": "E-ĐKCT"
     }
    ],
-   "phan_lo": null
+   "tang_checklist": "B_doi_chieu_ky_hd"
   }
  ],
- "co_phap_ly": [],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:130.8",
+   "loai_co": "khac",
+   "quote": "E-ĐKC 2.2 (i) Các tài liệu sau đây cũng là một phần của hợp đồng:",
+   "giai_thich": "E-ĐKC 2.2 (i) — danh mục tài liệu là một phần của hợp đồng — để trống.",
+   "de_xuat_lam_ro": "Đề nghị chủ đầu tư bổ sung danh mục tài liệu hợp đồng và thứ tự ưu tiên."
+  },
+  {
+   "block_id": "WF:132.8",
+   "loai_co": "khac",
+   "quote": "Phương thức thanh toán: Theo thỏa thuận hợp đồng",
+   "giai_thich": "Phương thức thanh toán, tạm ứng ghi 'theo thỏa thuận', chưa nêu số lần, thời hạn thanh toán.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ phương thức, thời hạn thanh toán và tạm ứng."
+  }
+ ],
  "khong_phai_yeu_cau": [
+  "WF:129.1",
+  "WF:129.2",
+  "WF:129.3",
+  "WF:129.4",
+  "WF:129.5",
+  "WF:129.6",
+  "WF:129.7",
+  "WF:129.8",
+  "WF:130.1",
+  "WF:130.2",
+  "WF:130.3",
+  "WF:130.4",
+  "WF:130.5",
+  "WF:130.6",
+  "WF:130.7",
+  "WF:130.8",
+  "WF:130.9",
+  "WF:130.10",
+  "WF:130.11",
+  "WF:130.12",
+  "WF:130.13",
+  "WF:131.2",
+  "WF:131.4",
+  "WF:131.5",
+  "WF:131.6",
+  "WF:131.8",
+  "WF:131.11",
+  "WF:132.1",
+  "WF:132.2",
+  "WF:132.3",
+  "WF:132.5",
+  "WF:132.7",
+  "WF:132.9",
+  "WF:132.10",
+  "WF:132.11",
+  "WF:132.13",
+  "WF:133.2",
+  "WF:133.4",
+  "WF:133.5",
+  "WF:133.6",
+  "WF:133.7",
+  "WF:133.9",
+  "WF:133.11",
   "WF:133.12",
+  "WF:133.13",
+  "WF:133.14",
+  "WF:134.1",
+  "WF:134.4",
+  "WF:134.7",
   "WF:134.9"
  ]
 }

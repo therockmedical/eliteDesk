@@ -1,646 +1,7 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "CV:1.6",
-   "quote": "Địa điểm thực hiện: Bệnh viện Phùng Chí Kiên",
-   "noi_dung": "Địa điểm thực hiện: Bệnh viện Phùng Chí Kiên, Tổ 8, Phường Bắc Kạn, Tỉnh Thái Nguyên",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "thong_so": [
-    {
-     "tham_so": "Địa điểm thực hiện",
-     "toan_tu": "=",
-     "gia_tri": "Bệnh viện Phùng Chí Kiên, Tổ 8, Phường Bắc Kạn, Tỉnh Thái Nguyên",
-     "don_vi": null,
-     "quote": "Địa điểm thực hiện: Bệnh viện Phùng Chí Kiên",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:1.9",
-   "quote": "Loại hợp đồng: Đơn giá cố định.",
-   "noi_dung": "Loại hợp đồng đơn giá cố định",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:1.9",
-   "quote": "Thời gian thực hiện gói thầu: 12 tháng kể từ ngày hợp đồng có hiệu lực (Giao hàng nhiều lần trong thời gian thực hiện hợp đồng)",
-   "noi_dung": "Thời gian thực hiện gói thầu 12 tháng kể từ ngày hợp đồng có hiệu lực, giao hàng nhiều lần",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "thong_so": [
-    {
-     "tham_so": "Thời gian thực hiện gói thầu",
-     "toan_tu": "<=",
-     "gia_tri": "12",
-     "don_vi": "tháng",
-     "quote": "Thời gian thực hiện gói thầu: 12 tháng kể từ ngày hợp đồng có hiệu lực (Giao hàng nhiều lần trong thời gian thực hiện hợp đồng)",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:1.11",
-   "quote": "Yêu cầu nhà thầu mô tả thông số kỹ thuật của hàng hóa và các dịch vụ liên quan chứng minh hàng hóa do nhà thầu chào tuân thủ các thông số kỹ thuật",
-   "noi_dung": "Nhà thầu mô tả thông số kỹ thuật chứng minh hàng hóa chào tuân thủ thông số, tiêu chuẩn hoặc có cấu hình tương đương",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:1.12",
-   "quote": "Các tiêu chuẩn chất lượng của CE hoặc FDA hoặc tương đương phải được cấp bởi Cơ quan có thẩm quyền theo đúng quy định tương ứng với Phân loại (Class) của thiết bị.",
-   "noi_dung": "Chứng nhận CE/FDA hoặc tương đương phải do cơ quan có thẩm quyền cấp đúng phân loại (Class) của thiết bị",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.1",
-   "quote": "Nội hàm tương đương được quy định trong yêu cầu kỹ thuật được hiểu là:",
-   "noi_dung": "Hàng chào tương đương phải chứng minh theo nội hàm tương đương (chứng nhận tương đương tiêu chuẩn, chất lượng, tính chất vật liệu, tính năng...)",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.3",
-   "quote": "Bảng đáp ứng tính pháp lý hàng hóa (file word/excel + bản ký đóng dấu, scan đính kèm E-HSDT)",
-   "noi_dung": "Nộp Bảng đáp ứng tính pháp lý hàng hóa (file word/excel và bản ký đóng dấu scan) đính kèm E-HSDT",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tang_checklist": "A_truoc_dong_thau",
-   "tai_lieu_yeu_cau": [
-    "Bảng đáp ứng tính pháp lý hàng hóa"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.8",
-   "quote": "Số lưu hành của TBYT (nếu có)",
-   "noi_dung": "Kê khai số lưu hành TBYT (số công bố loại A,B hoặc số đăng ký lưu hành loại C,D hoặc bảng phân loại) trong bảng pháp lý",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.8",
-   "quote": "Tiêu chuẩn chất lượng ISO, CE,... (Ghi rõ ngày hết hạn)",
-   "noi_dung": "Kê khai tiêu chuẩn chất lượng ISO, CE... ghi rõ ngày hết hạn",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.11",
-   "quote": "Ghi rõ đầy đủ toàn bộ quá trình: Tên cụ thể Chủ sở hữu TBYT -> Nhà phân phối (nếu có) -> Nhà thầu",
-   "noi_dung": "Ghi rõ chuỗi cung ứng: chủ sở hữu TBYT -> nhà phân phối -> nhà thầu",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.11",
-   "quote": "Đầy đủ 2 thông tin: Giá và Thời gian hết hiệu lực",
-   "noi_dung": "Thông tin kê khai/niêm yết giá ghi đủ giá và thời gian hết hiệu lực",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.75,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.12",
-   "quote": "Catalog, Brochure, Hướng dẫn sử dụng, … của nhà sản xuất.",
-   "noi_dung": "Nộp tài liệu sản phẩm: catalog, brochure, HDSD của nhà sản xuất; tài liệu chứng minh của bên thứ ba",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Catalog",
-    "Brochure",
-    "Hướng dẫn sử dụng"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:2.12",
-   "quote": "Nhà thầu cam kết những nội dung kê khai nêu trên là chính xác và hoàn toàn chịu trách nhiệm về thông tin kê khai.",
-   "noi_dung": "Nhà thầu cam kết nội dung kê khai chính xác; kê khai không trung thực bị xử lý",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:3.1",
-   "quote": "nhà thầu phải cung cấp mã vật tư phục vụ thanh toán bảo hiểm y tế (nếu có) theo Thông tư số 04/2017/TT-BYT",
-   "noi_dung": "Tại bước hoàn thiện, ký hợp đồng: cung cấp mã vật tư thanh toán BHYT (nếu có) theo TT 04/2017/TT-BYT",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "doi_chieu",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:3.2",
-   "quote": "STT Tên hàng hoá Yêu cầu kỹ thuật của Hồ sơ mời thầu Đáp ứng kỹ thuật của Hồ sơ dự thầu Tài liệu kỹ thuật tham chiếu trong E-HSDT",
-   "noi_dung": "Lập bảng đáp ứng kỹ thuật: yêu cầu HSMT, đáp ứng HSDT, dẫn chiếu tài liệu kỹ thuật tiếng Anh và tiếng Việt",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Bảng đáp ứng kỹ thuật"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:3.10",
-   "quote": "Dẫn chiếu từng chi tiết mô tả hàng hoá (trích dẫn cụ thể tới Trang... của Catalog/Tài liệu kỹ thuật",
-   "noi_dung": "Dẫn chiếu từng chi tiết tới trang catalog/tài liệu kỹ thuật và đánh dấu (highlight) thông số đáp ứng",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:4.8",
-   "quote": "Hoặc tài liệu chứng minh một số tính năng kỹ thuật của E-HSMT đưa ra là tiêu chí không cơ bản",
-   "noi_dung": "Đáp ứng tương đương/tốt hơn phải kèm tài liệu chứng minh theo nội hàm tương đương, hoặc chứng minh tiêu chí không cơ bản có dẫn chứng pháp lý, khoa học",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:4.18",
-   "quote": "Chổi đánh bóng nha khoa hay còn gọi là chổi cước được sử dụng trong việc đánh bóng lại bề mặt răng.",
-   "noi_dung": "Chổi đánh bóng nha khoa dùng đánh bóng bề mặt răng",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
-   "hang_muc": "Chổi đánh bóng dùng trong nha khoa",
-   "thong_so": [
-    {
-     "tham_so": "Công dụng",
-     "toan_tu": "co",
-     "gia_tri": "đánh bóng lại bề mặt răng",
-     "don_vi": null,
-     "quote": "Chổi đánh bóng nha khoa hay còn gọi là chổi cước được sử dụng trong việc đánh bóng lại bề mặt răng.",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:9.1",
-   "quote": "chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
-   "noi_dung": "Đốc kim có màu theo tiêu chuẩn quốc tế, gắn chặt thân kim, không rò rỉ",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.7,
-   "hang_muc": "Bơm tiêm 5ml",
-   "thong_so": [
-    {
-     "tham_so": "Đốc kim gắn chặt với thân kim, không rò rỉ",
-     "toan_tu": "co",
-     "gia_tri": "gắn chặt với thân kim không gây rò rỉ",
-     "don_vi": null,
-     "quote": "chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:9.10",
-   "quote": "min 550%",
-   "noi_dung": "Độ giãn đứt sau lão hóa tối thiểu 550%",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
-   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
-   "thong_so": [
-    {
-     "tham_so": "Độ giãn đứt sau lão hóa",
-     "toan_tu": ">=",
-     "gia_tri": "550",
-     "don_vi": "%",
-     "quote": "min 550%",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:10.5",
-   "quote": "0,30mmx50mm; 0,30mmx25mm; 0,30mmx40mm;",
-   "noi_dung": "Kích thước kim châm cứu gồm 0,18x25; 0,18x40; 0,30x50; 0,30x25; 0,30x40; 0,25x25; 0,25x40; 0,30x75 mm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
-   "hang_muc": "Kim châm cứu các cỡ",
-   "thong_so": [
-    {
-     "tham_so": "Kích thước kim (số lượng cỡ)",
-     "toan_tu": "bao_phu",
-     "gia_tri": "0,30mmx50mm; 0,30mmx25mm; 0,30mmx40mm",
-     "don_vi": "mm",
-     "quote": "0,30mmx50mm; 0,30mmx25mm; 0,30mmx40mm;",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:10.6",
-   "quote": "0,25mmx25mm;; 0,25mmx40mm; 0,30mmx75mm",
-   "noi_dung": "Kích thước kim châm cứu 0,25x25; 0,25x40; 0,30x75 mm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
-   "hang_muc": "Kim châm cứu các cỡ",
-   "thong_so": [
-    {
-     "tham_so": "Kích thước kim",
-     "toan_tu": "bao_phu",
-     "gia_tri": "0,25mmx25mm; 0,25mmx40mm; 0,30mmx75mm",
-     "don_vi": "mm",
-     "quote": "0,25mmx25mm;; 0,25mmx40mm; 0,30mmx75mm",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:10.12",
-   "quote": "gelatine: 1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%",
-   "noi_dung": "Thành phần phim: gelatine 1-10%, phụ gia 0,1-15%, bạc halogenua 0,05-1%",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
-   "hang_muc": "Phim Xquang số hóa 8x10 inch",
-   "thong_so": [
-    {
-     "tham_so": "Gelatine",
-     "toan_tu": "trong_khoang",
-     "gia_tri": "1-10",
-     "don_vi": "%",
-     "quote": "gelatine: 1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%",
-     "nhom_yc": "ky_thuat"
-    },
-    {
-     "tham_so": "Phụ gia",
-     "toan_tu": "trong_khoang",
-     "gia_tri": "0.1-15",
-     "don_vi": "%",
-     "quote": "gelatine: 1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%",
-     "nhom_yc": "ky_thuat"
-    },
-    {
-     "tham_so": "Bạc halogenua",
-     "toan_tu": "trong_khoang",
-     "gia_tri": "0.05-1",
-     "don_vi": "%",
-     "quote": "gelatine: 1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:10.23",
-   "quote": "610 mm) - Độ bền",
-   "noi_dung": "Ống khí vòng bít dài khoảng 610 mm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.7,
-   "hang_muc": "Huyết áp điện tử",
-   "thong_so": [
-    {
-     "tham_so": "Chiều dài ống khí",
-     "toan_tu": "=",
-     "gia_tri": "610",
-     "don_vi": "mm",
-     "quote": "610 mm) - Độ bền",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:11.1",
-   "quote": "ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác",
-   "noi_dung": "Đầu côn vàng ôm khít đầu pipet, thành trong không dính nước, dung tích chính xác",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
-   "hang_muc": "Đầu côn vàng",
-   "thong_so": [
-    {
-     "tham_so": "Ôm khít đầu pipet, thành trong không dính nước",
-     "toan_tu": "co",
-     "gia_tri": "ôm khít đầu cây pipet, thành trong không dính nước",
-     "don_vi": null,
-     "quote": "ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:12.18",
-   "quote": "metric Size 2; Needle 26mm; Length: 75 cm",
-   "noi_dung": "Chỉ catgut: metric size 2, kim 26 mm, dài 75 cm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
-   "hang_muc": "Chỉ khâu phẫu thuật tự tiêu",
-   "thong_so": [
-    {
-     "tham_so": "Metric size",
-     "toan_tu": "=",
-     "gia_tri": "2",
-     "don_vi": null,
-     "quote": "metric Size 2; Needle 26mm; Length: 75 cm",
-     "nhom_yc": "ky_thuat"
-    },
-    {
-     "tham_so": "Chiều dài kim",
-     "toan_tu": "=",
-     "gia_tri": "26",
-     "don_vi": "mm",
-     "quote": "metric Size 2; Needle 26mm; Length: 75 cm",
-     "nhom_yc": "ky_thuat"
-    },
-    {
-     "tham_so": "Chiều dài chỉ",
-     "toan_tu": "=",
-     "gia_tri": "75",
-     "don_vi": "cm",
-     "quote": "metric Size 2; Needle 26mm; Length: 75 cm",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:13.9",
-   "quote": "7cm x 4cm",
-   "noi_dung": "Dụng cụ vành mi có cỡ 7cm x 4cm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.65,
-   "hang_muc": "Dụng cụ vành mi",
-   "thong_so": [
-    {
-     "tham_so": "Kích thước",
-     "toan_tu": "bao_phu",
-     "gia_tri": "7cm x 4cm",
-     "don_vi": null,
-     "quote": "7cm x 4cm",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:14.9",
-   "quote": "Độ dày tối thiểu 1 lớp áp dụng cho các cỡ: 0,08mm",
-   "noi_dung": "Độ dày một lớp tối thiểu 0,08 mm cho các cỡ",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
-   "hang_muc": "Găng tay cao su y tế không bột",
-   "thong_so": [
-    {
-     "tham_so": "Độ dày tối thiểu 1 lớp",
-     "toan_tu": ">=",
-     "gia_tri": "0,08",
-     "don_vi": "mm",
-     "quote": "Độ dày tối thiểu 1 lớp áp dụng cho các cỡ: 0,08mm",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:16.1",
-   "quote": "bong gân cẳng tay, cổ tay và bàn tay",
-   "noi_dung": "Nẹp dùng cố định bong gân cẳng tay, cổ tay và bàn tay",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.7,
-   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
-   "thong_so": [
-    {
-     "tham_so": "Công dụng cố định bong gân cẳng tay, cổ tay, bàn tay",
-     "toan_tu": "co",
-     "gia_tri": "bong gân cẳng tay, cổ tay và bàn tay",
-     "don_vi": null,
-     "quote": "bong gân cẳng tay, cổ tay và bàn tay",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.2",
-   "quote": "trong vòng 48 giờ.",
-   "noi_dung": "Giao hàng gấp, đột xuất trong vòng 48 giờ",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "do_tin_cay": 0.75,
-   "hang_muc": null,
-   "thong_so": [
-    {
-     "tham_so": "Thời gian giao hàng gấp, đột xuất",
-     "toan_tu": "<=",
-     "gia_tri": "48",
-     "don_vi": "giờ",
-     "quote": "trong vòng 48 giờ.",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.3",
-   "quote": "Các file dữ liệu của hàng hóa đính kèm E-HSDT phải được phân chia riêng biệt theo hướng dẫn như sau:",
-   "noi_dung": "File đính kèm E-HSDT phân chia theo thư mục: tính hợp lệ, năng lực kinh nghiệm, kỹ thuật (tách từng mặt hàng)",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.4",
-   "quote": "(File 1) Bảo đảm dự thầu + tài liệu chứng minh tư cách hợp lệ của người ký thư bảo lãnh.",
-   "noi_dung": "Đính kèm bảo đảm dự thầu và tài liệu chứng minh tư cách người ký thư bảo lãnh; giấy chứng nhận đăng ký doanh nghiệp",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Bảo đảm dự thầu",
-    "Giấy chứng nhận đăng ký doanh nghiệp"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:19.1",
-   "quote": "tách riêng từng mặt hàng và đánh theo STT mặt hàng tại E-HSMT",
-   "noi_dung": "Thư mục hàng hóa tách riêng từng mặt hàng theo STT E-HSMT; cùng hãng, cùng pháp lý được ghép chung",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:19.10",
-   "quote": "Đề nghị nhà thầu tách riêng từng file tài liệu kỹ thuật (catalogue, datasheet…), không gộp chung tất cả tài liệu kỹ thuật vào 1 file.",
-   "noi_dung": "Tách riêng từng file tài liệu kỹ thuật, không gộp chung",
-   "nhom": "ho_so_nop",
-   "loai": "khong_bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:19.11",
-   "quote": "Việc kiểm tra, thử nghiệm các hàng hóa được yêu cầu sẽ được tổ chức tại Bệnh viện Phùng Chí Kiên",
-   "noi_dung": "Kiểm tra, thử nghiệm hàng hóa tại Bệnh viện Phùng Chí Kiên trước nghiệm thu; hàng không đạt không được nghiệm thu",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "CV:18.4",
-   "loai_co": "ho_so_ngoai_webform",
-   "quote": "2. (Folder 2) Năng lực kinh nghiệm:",
-   "giai_thich": "Chương V hướng dẫn đính kèm thư mục năng lực kinh nghiệm (xác nhận thuế, báo cáo tài chính, hợp đồng tương tự kèm nghiệm thu, thanh lý, hóa đơn) dạng file scan ngoài webform",
-   "de_xuat_lam_ro": "Đề nghị xác nhận năng lực tài chính và hợp đồng tương tự được đánh giá theo webform, tài liệu scan chỉ dùng để đối chiếu?"
-  }
- ],
- "khong_phai_yeu_cau": [
-  "CV:1.1",
-  "CV:1.2",
-  "CV:1.3",
-  "CV:1.4",
-  "CV:1.5",
-  "CV:1.7",
-  "CV:1.8",
-  "CV:1.10",
-  "CV:2.4",
-  "CV:2.5",
-  "CV:2.6",
-  "CV:2.7",
-  "CV:2.9",
-  "CV:2.10",
-  "CV:3.3",
-  "CV:3.4",
-  "CV:3.5",
-  "CV:3.6",
-  "CV:3.7",
-  "CV:3.8",
-  "CV:3.9",
-  "CV:4.1",
-  "CV:4.2",
-  "CV:4.3",
-  "CV:4.4",
-  "CV:4.5",
-  "CV:4.6",
-  "CV:4.7",
-  "CV:4.9",
-  "CV:4.10",
-  "CV:12.3",
-  "CV:13.31",
-  "CV:14.29",
-  "CV:16.10",
-  "CV:16.21",
-  "CV:17.6",
-  "CV:17.7",
-  "CV:18.5",
-  "CV:18.10",
-  "CV:18.17",
-  "CV:18.18",
-  "CV:19.2",
-  "CV:19.9",
-  "CV:14.10"
- ],
  "ma_tbmt": "IB2600617857",
+ "lo": "04_chuong_v_yeu_cau_chung__1",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
  "model": "phien-claude-code",
  "khoi_da_doc": [
   "CV:1.1",
@@ -720,6 +81,520 @@
   "CV:19.10",
   "CV:19.11"
  ],
- "lo": "04_chuong_v_yeu_cau_chung__1",
- "phien_ban_prompt": "trich-yeu-cau/v7"
+ "yeu_cau": [
+  {
+   "block_id": "CV:4.18",
+   "quote": "100 cái/hộp",
+   "noi_dung": "100 cái/hộp: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Kim nha khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "100 cái/hộp",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "100 cái/hộp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:4.18",
+   "quote": "Chổi đánh bóng nha khoa hay còn gọi là chổi cước được sử dụng trong việc đánh bóng lại bề mặt răng. Ưu điểm vượt trội",
+   "noi_dung": "Chổi đánh bóng nha khoa hay còn gọi là chổi cước được sử dụng trong việc đánh bóng lại bề mặt răng. Ưu điểm vượt trội: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Chổi đánh bóng dùng trong nha khoa",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chổi đánh bóng nha khoa hay còn gọi là chổi cước được sử dụng trong việc đánh bóng lại bề mặt răng. Ưu điểm vượt trội",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "Chổi đánh bóng nha khoa hay còn gọi là chổi cước được sử dụng trong việc đánh bóng lại bề mặt răng. Ưu điểm vượt trội",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.1",
+   "quote": "chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
+   "noi_dung": "chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Bơm tiêm 5ml",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "chuẩn quốc tế và được gắn chặt với thân kim không gây rò rỉ, an toàn khi sử dụng",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:9.10",
+   "quote": "min 550%",
+   "noi_dung": "min 550%: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Găng tay phẫu thuật tiệt trùng các số",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "min 550%",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "min 550%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.5",
+   "quote": "0,30mmx50mm; 0,30mmx25mm; 0,30mmx40mm",
+   "noi_dung": "0,30mmx50mm; 0,30mmx25mm; 0,30mmx40mm: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Kim châm cứu các cỡ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "0,30mmx50mm; 0,30mmx25mm; 0,30mmx40mm",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "0,30mmx50mm; 0,30mmx25mm; 0,30mmx40mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.6",
+   "quote": "0,25mmx25mm;; 0,25mmx40mm; 0,30mmx75mm",
+   "noi_dung": "0,25mmx25mm;; 0,25mmx40mm; 0,30mmx75mm: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Kim châm cứu các cỡ",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "0,25mmx25mm;; 0,25mmx40mm; 0,30mmx75mm",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "0,25mmx25mm;; 0,25mmx40mm; 0,30mmx75mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:10.12",
+   "quote": "1-10%, gelatine: 1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%. hộp 125 tờ",
+   "noi_dung": "1-10%, gelatine: co 1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%. hộp 125 tờ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Phim Xquang số hóa 8x10 inch",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "1-10%, gelatine",
+     "toan_tu": "co",
+     "gia_tri": "1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%. hộp 125 tờ",
+     "don_vi": null,
+     "quote": "1-10%, gelatine: 1-10%, phụ gia: 0.1-15%, bạc halogenua: 0.05-1%. hộp 125 tờ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:11.1",
+   "quote": "trường, ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác",
+   "noi_dung": "trường, ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Đầu côn vàng",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "trường, ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "trường, ôm khít đầu cây pipet, thành trong không dính nước, đảm bảo dung tích chính xác",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:12.18",
+   "quote": "metric Size 2; Needle 26mm; Length: 75 cm",
+   "noi_dung": "metric Size 2; Needle 26mm; Length: = 75 cm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Chỉ khâu phẫu thuật tự tiêu",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "metric Size 2; Needle 26mm; Length",
+     "toan_tu": "=",
+     "gia_tri": "75 cm",
+     "don_vi": null,
+     "quote": "metric Size 2; Needle 26mm; Length: 75 cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.9",
+   "quote": "7cm x 4cm",
+   "noi_dung": "7cm x 4cm: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Dụng cụ vành mi",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "7cm x 4cm",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "7cm x 4cm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:13.31",
+   "quote": "1000 mét/kiện",
+   "noi_dung": "1000 mét/kiện: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Gạc mét",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "1000 mét/kiện",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "1000 mét/kiện",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.9",
+   "quote": "Độ dày tối thiểu 1 lớp áp dụng cho các cỡ:",
+   "noi_dung": "Độ dày 1 lớp: >= 0,08 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Găng tay cao su y tế không bột",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ dày 1 lớp",
+     "toan_tu": ">=",
+     "gia_tri": "0,08",
+     "don_vi": "mm",
+     "quote": "Độ dày tối thiểu 1 lớp áp dụng cho các cỡ:",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:14.29",
+   "quote": "50 cái/gói/hộp",
+   "noi_dung": "50 cái/gói/hộp: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Khẩu trang y tế",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "50 cái/gói/hộp",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "50 cái/gói/hộp",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:16.1",
+   "quote": "bong gân cẳng tay, cổ tay và bàn tay",
+   "noi_dung": "bong gân cẳng tay, cổ tay và bàn tay: co Có",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hang_muc": "Nẹp cố định gẫy xương cẳng tay phải, cẳng tay trái",
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "bong gân cẳng tay, cổ tay và bàn tay",
+     "toan_tu": "co",
+     "gia_tri": "Có",
+     "don_vi": null,
+     "quote": "bong gân cẳng tay, cổ tay và bàn tay",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:1.9",
+   "quote": "Thời gian thực hiện gói thầu: 12 tháng kể từ ngày hợp đồng có hiệu lực",
+   "noi_dung": "Thời gian thực hiện gói thầu 12 tháng kể từ hợp đồng có hiệu lực, giao hàng nhiều lần",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.11",
+   "quote": "Bất kỳ thương hiệu, nhãn hiệu nào nếu có trong bảng yêu cầu kỹ thuật đều mang tính chất minh họa",
+   "noi_dung": "Chào hàng tương đương hoặc tốt hơn được, phải có tài liệu chứng minh; nhãn hiệu trong yêu cầu chỉ minh họa",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:1.12",
+   "quote": "Các tiêu chuẩn chất lượng của CE hoặc FDA hoặc tương đương phải được cấp bởi Cơ quan có thẩm quyền",
+   "noi_dung": "CE/FDA hoặc tương đương phải do cơ quan có thẩm quyền cấp đúng phân loại (Class) thiết bị",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.1",
+   "quote": "Nội hàm tương đương được quy định trong yêu cầu kỹ thuật được hiểu là:",
+   "noi_dung": "Nội hàm tương đương: 8 nhóm (chứng nhận, chất lượng hình ảnh, cơ lý, tính năng, công suất, giá trị đo, hàm lượng, khác)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:2.3",
+   "quote": "Bảng đáp ứng tính pháp lý hàng hóa (file word/excel + bản ký đóng dấu, scan đính kèm E-HSDT):",
+   "noi_dung": "Bảng đáp ứng tính pháp lý hàng hóa (file word/excel + bản ký đóng dấu)",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:2.12",
+   "quote": "Trường hợp Nhà thầu cố tình kê khai thông tin không trung thực",
+   "noi_dung": "Kê khai không trung thực để vượt đánh giá kỹ thuật là gian lận (khoản 4 Điều 16 Luật Đấu thầu)",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.1",
+   "quote": "nhà thầu phải cung cấp mã vật tư phục vụ thanh toán bảo hiểm y tế",
+   "noi_dung": "Ký hợp đồng: cung cấp mã vật tư thanh toán BHYT theo TT 04/2017/TT-BYT (nếu có)",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "CV:3.1",
+   "quote": "Nhà thầu phải có bảng đáp ứng về kỹ thuật của hàng hóa chào thầu so sánh với yêu cầu kỹ thuật",
+   "noi_dung": "Bảng đáp ứng kỹ thuật so sánh với yêu cầu E-HSMT (file word/excel + bản ký đóng dấu)",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "CV:3.2",
+   "quote": "Nhà thầu phải đảm bảo tính chính xác giữa nội dung tiếng Anh và tiếng Việt.",
+   "noi_dung": "Tài liệu tham chiếu tiếng Anh và tiếng Việt phải chính xác; dịch sai cố ý có thể coi là gian lận",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:3.10",
+   "quote": "nhà thầu cần đánh dấu (Highlight) trên tài liệu kỹ thuật",
+   "noi_dung": "Dẫn chiếu từng chi tiết tới trang catalogue/tài liệu và highlight thông số",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:4.7",
+   "quote": "Tài liệu chứng minh theo hướng dẫn bên trên về “Nội hàm tương đương”",
+   "noi_dung": "Chào tương đương/tốt hơn: tài liệu chứng minh theo nội hàm tương đương",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:4.8",
+   "quote": "Hoặc tài liệu chứng minh một số tính năng kỹ thuật của E-HSMT đưa ra là tiêu chí không cơ bản",
+   "noi_dung": "Tiêu chí không cơ bản: chứng minh bằng dẫn chứng pháp lý, khoa học để được 'chấp nhận được'; tiêu chí chỉ 01 nhà sản xuất đáp ứng không xét",
+   "nhom": "ky_thuat",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:18.2",
+   "quote": "trong vòng 48 giờ. * Hướng dẫn trình bày",
+   "noi_dung": "Thời gian giao hàng gấp, đột xuất: <= 48 giờ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": null,
+   "hinh_thuc_nop": "cam_ket",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian giao hàng gấp, đột xuất",
+     "toan_tu": "<=",
+     "gia_tri": "48",
+     "don_vi": "giờ",
+     "quote": "trong vòng 48 giờ. * Hướng dẫn trình bày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": null
+    }
+   ]
+  },
+  {
+   "block_id": "CV:18.3",
+   "quote": "Các file dữ liệu của hàng hóa đính kèm E-HSDT phải được phân chia riêng biệt",
+   "noi_dung": "Phân chia file E-HSDT theo hướng dẫn folder",
+   "nhom": "ho_so_nop",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:19.1",
+   "quote": "Các thư mục về hàng hóa (tách riêng từng mặt hàng",
+   "noi_dung": "Thư mục hàng hóa tách theo STT mặt hàng; cùng hãng, cùng pháp lý ghép chung",
+   "nhom": "ho_so_nop",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:19.10",
+   "quote": "Đề nghị nhà thầu tách riêng từng file tài liệu kỹ thuật",
+   "noi_dung": "Tách riêng từng file tài liệu kỹ thuật; không có bản vẽ",
+   "nhom": "ho_so_nop",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:19.11",
+   "quote": "Bất cứ hàng hóa nào không đảm bảo chất lượng theo yêu cầu của E-HSMT và E-HSDT sẽ không được nghiệm thu.",
+   "noi_dung": "Kiểm tra, thử nghiệm tại Bệnh viện Phùng Chí Kiên; hàng không đạt không được nghiệm thu",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "CV:1.1",
+  "CV:1.2",
+  "CV:1.3",
+  "CV:1.4",
+  "CV:1.5",
+  "CV:1.6",
+  "CV:1.7",
+  "CV:1.8",
+  "CV:1.10",
+  "CV:2.2",
+  "CV:2.4",
+  "CV:2.5",
+  "CV:2.6",
+  "CV:2.7",
+  "CV:2.8",
+  "CV:2.9",
+  "CV:2.10",
+  "CV:2.11",
+  "CV:3.3",
+  "CV:3.4",
+  "CV:3.5",
+  "CV:3.6",
+  "CV:3.7",
+  "CV:3.8",
+  "CV:3.9",
+  "CV:4.1",
+  "CV:4.2",
+  "CV:4.3",
+  "CV:4.4",
+  "CV:4.5",
+  "CV:4.6",
+  "CV:4.9",
+  "CV:4.10",
+  "CV:10.23",
+  "CV:12.3",
+  "CV:14.10",
+  "CV:16.10",
+  "CV:16.21",
+  "CV:17.6",
+  "CV:17.7",
+  "CV:18.4",
+  "CV:18.5",
+  "CV:18.10",
+  "CV:18.17",
+  "CV:18.18",
+  "CV:19.2",
+  "CV:19.9"
+ ]
 }

@@ -1,343 +1,8 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "WF:79.3",
-   "quote": "Máy gây mê kèm thở Thiết bị y tế Máy 2",
-   "noi_dung": "Cung cấp 2 máy Máy gây mê kèm thở",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443852",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Số lượng",
-     "toan_tu": "=",
-     "gia_tri": "2",
-     "don_vi": "máy",
-     "quote": "Máy gây mê kèm thở Thiết bị y tế Máy 2",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:79.7",
-   "quote": "Máy siêu âm chuyên Thiết bị y tế Máy 1",
-   "noi_dung": "Cung cấp 1 máy Máy siêu âm chuyên tim mạch",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443853",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Số lượng",
-     "toan_tu": "=",
-     "gia_tri": "1",
-     "don_vi": "máy",
-     "quote": "Máy siêu âm chuyên Thiết bị y tế Máy 1",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:80.6",
-   "quote": "(Bộ dụng cụ phẫu thuật mở bụng tổng quát) Thiết bị y tế Bộ 2",
-   "noi_dung": "Cung cấp 2 bộ Bộ dụng cụ mổ mở tổng quát",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443854",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Số lượng",
-     "toan_tu": "=",
-     "gia_tri": "2",
-     "don_vi": "bộ",
-     "quote": "(Bộ dụng cụ phẫu thuật mở bụng tổng quát) Thiết bị y tế Bộ 2",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:80.8",
-   "quote": "Bộ dụng cụ phẫu thuật Chấn thương chỉnh hình (Bộ Thiết bị y tế Bộ 1",
-   "noi_dung": "Cung cấp 1 bộ Bộ dụng cụ kết hợp xương chi trên",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443855",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Số lượng",
-     "toan_tu": "=",
-     "gia_tri": "1",
-     "don_vi": "bộ",
-     "quote": "Bộ dụng cụ phẫu thuật Chấn thương chỉnh hình (Bộ Thiết bị y tế Bộ 1",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:81.1",
-   "quote": "(Bộ dụng cụ kết hợp xương chi dưới) Thiết bị y tế Bộ 1",
-   "noi_dung": "Cung cấp 1 bộ Bộ dụng cụ kết hợp xương chi dưới",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443856",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Số lượng",
-     "toan_tu": "=",
-     "gia_tri": "1",
-     "don_vi": "bộ",
-     "quote": "(Bộ dụng cụ kết hợp xương chi dưới) Thiết bị y tế Bộ 1",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:79.5",
-   "quote": "Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
-   "noi_dung": "Máy gây mê: xuất xứ G7 hoặc EU hoặc OECD",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443852",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Xuất xứ",
-     "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "G7; EU; OECD",
-     "don_vi": null,
-     "quote": "Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:79.7",
-   "quote": "Theo quy định tại Thuộc nhóm nước G7",
-   "noi_dung": "Máy siêu âm tim: xuất xứ G7 hoặc OECD hoặc ASEAN",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.8,
-   "phan_lo": "PP2600443853",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Xuất xứ",
-     "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "G7; OECD; ASEAN",
-     "don_vi": null,
-     "quote": "Theo quy định tại Thuộc nhóm nước G7",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:80.8",
-   "quote": "Một trong các nước thuộc nhóm G7",
-   "noi_dung": "Bộ dụng cụ mổ mở tổng quát: xuất xứ một trong các nước G7",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443854",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Xuất xứ",
-     "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "G7",
-     "don_vi": null,
-     "quote": "Một trong các nước thuộc nhóm G7",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:80.10",
-   "quote": "Một trong các nước thuộc nhóm G7",
-   "noi_dung": "Bộ dụng cụ kết hợp xương chi trên: xuất xứ một trong các nước G7",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443855",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Xuất xứ",
-     "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "G7",
-     "don_vi": null,
-     "quote": "Một trong các nước thuộc nhóm G7",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:81.3",
-   "quote": "Một trong các nước thuộc nhóm G7",
-   "noi_dung": "Bộ dụng cụ kết hợp xương chi dưới: xuất xứ một trong các nước G7",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": "PP2600443856",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Xuất xứ",
-     "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "G7",
-     "don_vi": null,
-     "quote": "Một trong các nước thuộc nhóm G7",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:82.1",
-   "quote": "Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại.",
-   "noi_dung": "Chào hàng không đúng xuất xứ yêu cầu (hoặc không phải xuất xứ Việt Nam) thì bị loại",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:79.7",
-   "quote": "132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60 2",
-   "noi_dung": "Giao hàng tại 132 Tôn Thất Tùng, Pleiku; tiến độ 60 ngày",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8,
-   "phan_lo": "PP2600443852",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Tiến độ cung cấp",
-     "toan_tu": "<=",
-     "gia_tri": "60",
-     "don_vi": "ngày",
-     "quote": "132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60 2",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:80.8",
-   "quote": "132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60 4",
-   "noi_dung": "Giao hàng tại 132 Tôn Thất Tùng, Pleiku; tiến độ 60 ngày",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8,
-   "phan_lo": "PP2600443854",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Tiến độ cung cấp",
-     "toan_tu": "<=",
-     "gia_tri": "60",
-     "don_vi": "ngày",
-     "quote": "132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60 4",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:81.3",
-   "quote": "132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60",
-   "noi_dung": "Giao hàng tại 132 Tôn Thất Tùng, Pleiku; tiến độ 60 ngày",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8,
-   "phan_lo": "PP2600443856",
-   "hinh_thuc_nop": "webform",
-   "thong_so": [
-    {
-     "tham_so": "Tiến độ cung cấp",
-     "toan_tu": "<=",
-     "gia_tri": "60",
-     "don_vi": "ngày",
-     "quote": "132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:83.1",
-   "quote": "Mẫu số 01D – Các dịch vụ liên quan(1) Yêu cầu dịch vụ liên quan: Không",
-   "noi_dung": "Không yêu cầu dịch vụ liên quan (Mẫu 01D)",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "khong_nop"
-  },
-  {
-   "block_id": "WF:84.1",
-   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
-   "noi_dung": "Không yêu cầu cụ thể vật tư, phụ tùng thay thế (Mẫu 01E)",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "khong_nop"
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "WF:80.6",
-   "loai_co": "khac",
-   "quote": "Phường Pleiku, Tỉnh Gia Lai 3 PP2600443 854",
-   "giai_thich": "Bảng phạm vi cung cấp không hiển thị tiến độ của phần 2 và phần 4 (các phần khác ghi 60).",
-   "de_xuat_lam_ro": "Đối chiếu bản gốc Mẫu 01A trên Hệ thống."
-  }
- ],
- "khong_phai_yeu_cau": [
-  "WF:79.1",
-  "WF:79.2",
-  "WF:79.4",
-  "WF:79.6",
-  "WF:80.1",
-  "WF:80.2",
-  "WF:80.3",
-  "WF:80.4",
-  "WF:80.5",
-  "WF:80.7",
-  "WF:80.9",
-  "WF:81.2",
-  "WF:81.4",
-  "WF:81.5",
-  "WF:81.6",
-  "WF:81.7",
-  "WF:81.8",
-  "WF:82.2",
-  "WF:82.3",
-  "WF:82.4",
-  "WF:82.5",
-  "WF:82.6"
- ],
  "ma_tbmt": "IB2600584970",
- "model": "claude-opus-5-5",
+ "lo": "03_pham_vi_va_tieu_chuan__1",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:79.1",
   "WF:79.2",
@@ -373,6 +38,331 @@
   "WF:83.1",
   "WF:84.1"
  ],
- "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v2"
+ "yeu_cau": [
+  {
+   "block_id": "WF:79.3",
+   "quote": "Thiết bị y tế Máy 2",
+   "noi_dung": "Khối lượng Phần 1: = 2 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy gây mê kèm thở",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng Phần 1",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": "Máy",
+     "quote": "Thiết bị y tế Máy 2",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443852"
+  },
+  {
+   "block_id": "WF:79.5",
+   "quote": "Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+   "noi_dung": "Yêu cầu xuất xứ Phần 1: thuoc_danh_sach G7 hoặc EU hoặc OECD (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy gây mê kèm thở",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ Phần 1",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc EU hoặc OECD (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443852"
+  },
+  {
+   "block_id": "WF:79.7",
+   "quote": "Tỉnh Gia Lai 60 2 PP2600443",
+   "noi_dung": "Tiến độ cung cấp Phần 1: <= 60 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy gây mê kèm thở",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp Phần 1",
+     "toan_tu": "<=",
+     "gia_tri": "60",
+     "don_vi": "ngày",
+     "quote": "Tỉnh Gia Lai 60 2 PP2600443",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443852"
+  },
+  {
+   "block_id": "WF:79.7",
+   "quote": "Thiết bị y tế Máy 1",
+   "noi_dung": "Khối lượng Phần 2: = 1 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng Phần 2",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Máy",
+     "quote": "Thiết bị y tế Máy 1",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443853"
+  },
+  {
+   "block_id": "WF:79.7",
+   "quote": "Theo quy định tại Thuộc nhóm nước G7",
+   "noi_dung": "Yêu cầu xuất xứ Phần 2: thuoc_danh_sach G7 hoặc OECD hoặc ASEAN (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ Phần 2",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc OECD hoặc ASEAN (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "Theo quy định tại Thuộc nhóm nước G7",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443853"
+  },
+  {
+   "block_id": "WF:80.6",
+   "quote": "Thiết bị y tế Bộ 2",
+   "noi_dung": "Khối lượng Phần 3: = 2 Bộ",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng Phần 3",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": "Bộ",
+     "quote": "Thiết bị y tế Bộ 2",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443854"
+  },
+  {
+   "block_id": "WF:80.8",
+   "quote": "Một trong các nước thuộc nhóm G7 132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60 4",
+   "noi_dung": "Yêu cầu xuất xứ Phần 3: thuoc_danh_sach G7 (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Bộ dụng cụ mổ mở tổng quát",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ Phần 3",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "Một trong các nước thuộc nhóm G7 132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai 60 4",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443854"
+  },
+  {
+   "block_id": "WF:80.8",
+   "quote": "Tỉnh Gia Lai 60 4 PP2600443",
+   "noi_dung": "Tiến độ cung cấp Phần 3: <= 60 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp Phần 3",
+     "toan_tu": "<=",
+     "gia_tri": "60",
+     "don_vi": "ngày",
+     "quote": "Tỉnh Gia Lai 60 4 PP2600443",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443854"
+  },
+  {
+   "block_id": "WF:80.8",
+   "quote": "Thiết bị y tế Bộ 1",
+   "noi_dung": "Khối lượng Phần 4: = 1 Bộ",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng Phần 4",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Bộ",
+     "quote": "Thiết bị y tế Bộ 1",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443855"
+  },
+  {
+   "block_id": "WF:80.10",
+   "quote": "Một trong các nước thuộc nhóm G7",
+   "noi_dung": "Yêu cầu xuất xứ Phần 4: thuoc_danh_sach G7 (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi trên",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ Phần 4",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "Một trong các nước thuộc nhóm G7",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443855"
+  },
+  {
+   "block_id": "WF:81.1",
+   "quote": "Thiết bị y tế Bộ 1",
+   "noi_dung": "Khối lượng Phần 5: = 1 Bộ",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng Phần 5",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Bộ",
+     "quote": "Thiết bị y tế Bộ 1",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443856"
+  },
+  {
+   "block_id": "WF:81.3",
+   "quote": "Một trong các nước thuộc nhóm G7 132",
+   "noi_dung": "Yêu cầu xuất xứ Phần 5: thuoc_danh_sach G7 (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Bộ dụng cụ kết hợp xương chi dưới",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ Phần 5",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "Một trong các nước thuộc nhóm G7 132",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443856"
+  },
+  {
+   "block_id": "WF:81.3",
+   "quote": "Tỉnh Gia Lai 60",
+   "noi_dung": "Tiến độ cung cấp Phần 5: <= 60 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp Phần 5",
+     "toan_tu": "<=",
+     "gia_tri": "60",
+     "don_vi": "ngày",
+     "quote": "Tỉnh Gia Lai 60",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ],
+   "phan_lo": "PP2600443856"
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:79.5",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Thuộc nhóm nước G7 hoặc Liên minh châu Âu (EU) hoặc",
+   "giai_thich": "Mẫu 01A yêu cầu xuất xứ theo nhóm nước: phần 1 Máy gây mê kèm thở G7/EU/OECD; phần 2 Máy siêu âm chuyên tim mạch G7/OECD/ASEAN; phần 3–5 bộ dụng cụ phẫu thuật chỉ G7.",
+   "de_xuat_lam_ro": "Chào hàng đúng nhóm nước hoặc xuất xứ Việt Nam (khoản 2 Điều 44 Luật Đấu thầu), chuẩn bị CO; với phần 3–5 (chỉ G7) cân nhắc đề nghị làm rõ nếu hạn chế cạnh tranh."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:79.1",
+  "WF:79.2",
+  "WF:79.4",
+  "WF:79.6",
+  "WF:80.1",
+  "WF:80.2",
+  "WF:80.3",
+  "WF:80.4",
+  "WF:80.5",
+  "WF:80.7",
+  "WF:80.9",
+  "WF:81.2",
+  "WF:81.4",
+  "WF:81.5",
+  "WF:81.6",
+  "WF:81.7",
+  "WF:81.8",
+  "WF:82.1",
+  "WF:82.2",
+  "WF:82.3",
+  "WF:82.4",
+  "WF:82.5",
+  "WF:82.6",
+  "WF:83.1",
+  "WF:84.1"
+ ]
 }

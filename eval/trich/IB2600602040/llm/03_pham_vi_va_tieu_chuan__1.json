@@ -1,472 +1,7 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "WF:72.3",
-   "quote": "1 Máy chạy thận nhân tạo Máy 5",
-   "noi_dung": "Máy chạy thận nhân tạo: 5 máy",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy chạy thận nhân tạo",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.5",
-   "quote": "nhóm các nền kinh tế lớn G7 Bệnh viện đa khoa Thanh Liêm ≤ 70 ngày 2",
-   "noi_dung": "Máy chạy thận nhân tạo: xuất xứ máy chính nhóm các nền kinh tế lớn G7",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Máy chạy thận nhân tạo",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
-  },
-  {
-   "block_id": "WF:72.5",
-   "quote": "2 Hệ thống HDF online Hệ thống 1",
-   "noi_dung": "Hệ thống HDF online: 1 hệ thống",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Hệ thống HDF online",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.7",
-   "quote": "nhóm các nền kinh tế lớn G7 Bệnh viện đa khoa Thanh Liêm ≤ 70 ngày 3",
-   "noi_dung": "Hệ thống HDF online: xuất xứ máy chính nhóm G7",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Hệ thống HDF online",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
-  },
-  {
-   "block_id": "WF:72.7",
-   "quote": "3 Máy điện tim (6 cần) Máy 2",
-   "noi_dung": "Máy điện tim (6 cần): 2 máy",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy điện tim (6 cần)",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.8",
-   "quote": "4 Monitor theo dõi bệnh nhân 5 Máy 5",
-   "noi_dung": "Monitor theo dõi bệnh nhân 5 thông số: 5 máy",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
-   "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
-  },
-  {
-   "block_id": "WF:73.1",
-   "quote": "kinh tế lớn G7 hoặc Liên minh châu Âu (EU) Liêm",
-   "noi_dung": "Monitor theo dõi bệnh nhân: xuất xứ máy chính nhóm G7 hoặc EU",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.75,
-   "phan_lo": null
-  },
-  {
-   "block_id": "WF:73.1",
-   "quote": "5 Máy siêu âm chuyên tim mạch Máy 1",
-   "noi_dung": "Máy siêu âm chuyên tim mạch: 1 máy",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy siêu âm chuyên tim mạch",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.2",
-   "quote": "Xuất xứ máy chính: Tổ chức Hợp tác và Phát triển Kinh tế",
-   "noi_dung": "Máy siêu âm chuyên tim mạch: xuất xứ máy chính OECD",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Máy siêu âm chuyên tim mạch",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.4",
-   "quote": "6 Hệ thống kéo dãn cột sống cổ, ngực, lưng Hệ thống 1",
-   "noi_dung": "Hệ thống kéo dãn cột sống cổ, ngực, lưng: 1 hệ thống",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Hệ thống kéo dãn cột sống cổ, ngực, lưng",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.5",
-   "quote": "7 Máy đo SPO2 cầm tay Máy 1",
-   "noi_dung": "Máy đo SPO2 cầm tay: 1 máy",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy đo SPO2 cầm tay",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.6",
-   "quote": "8 Bình ô xy 40 lít Bình 6",
-   "noi_dung": "Bình ô xy 40 lít: 6 bình",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Bình ô xy 40 lít",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:73.7",
-   "quote": "9 Hệ thống lọc nước RO 2.000 L/h + Máy RO Hệ thống 1",
-   "noi_dung": "Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lít/h: 1 hệ thống",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lit/h",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:74.1",
-   "quote": "10 Máy phát điện Máy 1",
-   "noi_dung": "Máy phát điện: 1 máy",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy phát điện",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:74.2",
-   "quote": "11 Giường bệnh nhân 02 tay quay",
-   "noi_dung": "Giường bệnh nhân 02 tay quay + tủ đầu giường: 6 bộ",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Giường bệnh nhân 02 tay quay +Tủ đầu giường",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:74.4",
-   "quote": "12 Tủ bảo quản quả lọc Tủ 1",
-   "noi_dung": "Tủ bảo quản quả lọc: 1 tủ",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Tủ bảo quản quả lọc",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:74.5",
-   "quote": "13 Máy phá rung tim Máy 1",
-   "noi_dung": "Máy phá rung tim: 1 máy",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy phá rung tim",
-   "hinh_thuc_nop": "webform",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:74.7",
-   "quote": "Nhóm các nền kinh tế lớn G7 hoặc Liên minh châu Âu (EU)",
-   "noi_dung": "Máy phá rung tim: xuất xứ máy chính nhóm G7 hoặc EU",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hang_muc": "Máy phá rung tim",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:72.5",
-   "quote": "Bệnh viện đa khoa Thanh Liêm ≤ 70 ngày",
-   "noi_dung": "Tiến độ cung cấp hàng hóa ≤ 70 ngày, giao tại Bệnh viện đa khoa Thanh Liêm",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
-  },
-  {
-   "block_id": "WF:75.1",
-   "quote": "Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại.",
-   "noi_dung": "Chào hàng không đúng xuất xứ yêu cầu (hoặc không phải xuất xứ Việt Nam) bị loại",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
-  },
-  {
-   "block_id": "WF:76.2",
-   "quote": "1 Vận chuyển hàng đến địa điểm lắp đặt 1 gói",
-   "noi_dung": "Dịch vụ liên quan: vận chuyển hàng đến địa điểm lắp đặt, hoàn thành ≤ 70 ngày",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:76.2",
-   "quote": "Lắp đặt toàn bộ hàng hóa ghi tại Phạm vi cung cấp, vận hành chạy thử không tải, có tải.",
-   "noi_dung": "Dịch vụ liên quan: lắp đặt toàn bộ hàng hóa, vận hành chạy thử không tải, có tải",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:76.3",
-   "quote": "Chuyển giao công nghệ, hướng dẫn sử dụng, nghiệm thu đưa vào sử dụng",
-   "noi_dung": "Dịch vụ liên quan: chuyển giao công nghệ, hướng dẫn sử dụng, nghiệm thu đưa vào sử dụng",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:16",
-   "quote": "Đúng chủng loại, số lượng, xuất xứ (theo quy định tại khoản 2 Điều 44 của Luật Đấu thầu",
-   "noi_dung": "TCĐG 1.1: đúng chủng loại, số lượng, xuất xứ theo phạm vi cung cấp",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:20",
-   "quote": "Tất cả hàng hóa chào thầu (bao gồm hệ thống máy chính, máy phụ và các thiết bị mua trong nước…) khi chào thầu phải có tên máy, model hãng sản xuất, nước sản xuất",
-   "noi_dung": "TCĐG 1.2: mọi hàng hóa (kể cả máy phụ, thiết bị mua trong nước) phải có tên máy, model, hãng sản xuất, nước sản xuất",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:24",
-   "quote": "Có Phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán Trang thiết bị Y tế",
-   "noi_dung": "TCĐG 1.3: có phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán TTBYT theo Điều 41 NĐ 98/2021, sửa đổi tại NĐ 96/2023, NĐ 07/2023",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "tai_lieu_yeu_cau": [
-    "Phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán TTBYT"
-   ],
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:31",
-   "quote": "Tất cả hàng hóa có đặc tính, cấu hình, thông số kỹ thuật đáp ứng yêu cầu tại Mục 1.2 Chương V E-HSMT",
-   "noi_dung": "TCĐG 2.1: tất cả hàng hóa đáp ứng đặc tính, cấu hình, thông số Mục 1.2 Chương V (xét theo bảng chào đáp ứng và catalogue)",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:35",
-   "quote": "Đáp ứng đầy đủ các nội dung chi tiết như yêu cầu tại Mục 1.3 Chương V. Yêu cầu về kỹ thuật",
-   "noi_dung": "TCĐG 2.2: tài liệu chứng minh tính hợp lệ của hàng hóa đáp ứng đủ Mục 1.3 Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:39",
-   "quote": "Có các giải pháp kỹ thuật, biện pháp tổ chức cung cấp, lắp đặt hàng hóa hợp lý, chi tiết và hiệu quả kinh tế",
-   "noi_dung": "TCĐG III: có giải pháp kỹ thuật, biện pháp tổ chức cung cấp, lắp đặt hợp lý, chi tiết, hiệu quả",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:45",
-   "quote": "- Nhà thầu phải trình bày được kế hoạch cung cấp dịch vụ bảo hành, bảo trì phù hợp.",
-   "noi_dung": "TCĐG IV: trình bày kế hoạch cung cấp dịch vụ bảo hành, bảo trì phù hợp",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:49",
-   "quote": "Có cam kết hàng hóa được cung cấp hoàn toàn thích ứng về địa lý, môi trường",
-   "noi_dung": "TCĐG V: cam kết hàng hóa thích ứng địa lý, môi trường",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:53",
-   "quote": "Có cam kết thiết bị được cung cấp không có ảnh hưởng tác động nhiều đến môi trường",
-   "noi_dung": "TCĐG VI: cam kết thiết bị không tác động nhiều đến môi trường hoặc có biện pháp giải quyết",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:59",
-   "quote": "Có cam kết thu hồi",
-   "noi_dung": "TCĐG 7.1: cam kết thu hồi hàng hóa không đảm bảo chất lượng hoặc bị cơ quan có thẩm quyền thông báo thu hồi",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:62",
-   "quote": "Kế hoạch đào tạo, chuyển giao công nghệ và cung cấp các dịch vụ sau bán hàng",
-   "noi_dung": "TCĐG 7.2: có đề xuất cụ thể, hợp lý kế hoạch đào tạo, chuyển giao công nghệ, dịch vụ sau bán hàng",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:67",
-   "quote": "Nhà thầu có cam kết cung cấp và dịch sang tiếng Việt các tài liệu hướng dẫn sử dụng",
-   "noi_dung": "TCĐG 7.3: cam kết cung cấp và dịch sang tiếng Việt HDSD, quy trình vận hành, hướng dẫn bảo trì, sửa chữa",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:71",
-   "quote": "≤ 70 ngày",
-   "noi_dung": "TCĐG VIII: tiến độ cung cấp hàng hóa ≤ 70 ngày (> 70 ngày không đạt)",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:76",
-   "quote": "Có cam kết không có gói thầu nào không hoàn thành do lỗi của nhà thầu",
-   "noi_dung": "TCĐG IX: cam kết không có gói thầu nào không hoàn thành do lỗi nhà thầu (Điều 20 NĐ 214/2025)",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "WF:72.5",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "nhóm các nền kinh tế lớn G7 Bệnh viện đa khoa Thanh Liêm ≤ 70 ngày 2",
-   "giai_thich": "Máy chạy thận nhân tạo yêu cầu xuất xứ máy chính G7",
-   "de_xuat_lam_ro": "Đề nghị nêu căn cứ yêu cầu xuất xứ G7 cho máy chạy thận nhân tạo."
-  },
-  {
-   "block_id": "WF:72.7",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "nhóm các nền kinh tế lớn G7 Bệnh viện đa khoa Thanh Liêm ≤ 70 ngày 3",
-   "giai_thich": "Hệ thống HDF online yêu cầu xuất xứ máy chính G7",
-   "de_xuat_lam_ro": "Đề nghị nêu căn cứ yêu cầu xuất xứ G7 cho hệ thống HDF online."
-  },
-  {
-   "block_id": "WF:73.1",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "kinh tế lớn G7 hoặc Liên minh châu Âu (EU) Liêm",
-   "giai_thich": "Monitor theo dõi bệnh nhân yêu cầu xuất xứ máy chính G7 hoặc EU",
-   "de_xuat_lam_ro": "Đề nghị nêu căn cứ yêu cầu xuất xứ G7/EU cho monitor theo dõi bệnh nhân."
-  },
-  {
-   "block_id": "WF:73.2",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "Xuất xứ máy chính: Tổ chức Hợp tác và Phát triển Kinh tế",
-   "giai_thich": "Máy siêu âm chuyên tim mạch yêu cầu xuất xứ máy chính OECD",
-   "de_xuat_lam_ro": "Đề nghị nêu căn cứ yêu cầu xuất xứ OECD cho máy siêu âm tim."
-  },
-  {
-   "block_id": "WF:74.7",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "Nhóm các nền kinh tế lớn G7 hoặc Liên minh châu Âu (EU)",
-   "giai_thich": "Máy phá rung tim yêu cầu xuất xứ máy chính G7 hoặc EU",
-   "de_xuat_lam_ro": "Đề nghị nêu căn cứ yêu cầu xuất xứ G7/EU cho máy phá rung tim."
-  }
- ],
- "khong_phai_yeu_cau": [
-  "WF:72.2",
-  "WF:75.3",
-  "WF:75.6",
-  "WF:76.5",
-  "WF:76.6",
-  "M3:2",
-  "M3:17",
-  "M3:32",
-  "M3:36",
-  "M3:40",
-  "M3:42",
-  "M3:46",
-  "M3:72",
-  "M3:77"
- ],
  "ma_tbmt": "IB2600602040",
+ "lo": "03_pham_vi_va_tieu_chuan__1",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
  "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:72.1",
@@ -593,6 +128,1018 @@
   "M3:81",
   "M3:82"
  ],
- "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v7"
+ "yeu_cau": [
+  {
+   "block_id": "WF:72.3",
+   "quote": "Máy 5 Theo quy định",
+   "noi_dung": "Khối lượng — Máy chạy thận nhân tạo: = 5 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy chạy thận nhân tạo",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Máy chạy thận nhân tạo",
+     "toan_tu": "=",
+     "gia_tri": "5",
+     "don_vi": "Máy",
+     "quote": "Máy 5 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.5",
+   "quote": "nhóm các nền kinh tế lớn G7",
+   "noi_dung": "Yêu cầu xuất xứ máy chính — Máy chạy thận nhân tạo: thuoc_danh_sach G7 (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy chạy thận nhân tạo",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ máy chính — Máy chạy thận nhân tạo",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "nhóm các nền kinh tế lớn G7",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.5",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Máy chạy thận nhân tạo: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy chạy thận nhân tạo",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Máy chạy thận nhân tạo",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.5",
+   "quote": "Hệ thống 1 Theo quy định",
+   "noi_dung": "Khối lượng — Hệ thống HDF online: = 1 Hệ thống",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Hệ thống HDF online",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Hệ thống HDF online",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Hệ thống",
+     "quote": "Hệ thống 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.7",
+   "quote": "nhóm các nền kinh tế lớn G7",
+   "noi_dung": "Yêu cầu xuất xứ máy chính — Hệ thống HDF online: thuoc_danh_sach G7 (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Hệ thống HDF online",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ máy chính — Hệ thống HDF online",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "nhóm các nền kinh tế lớn G7",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.7",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Hệ thống HDF online: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Hệ thống HDF online",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Hệ thống HDF online",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.7",
+   "quote": "Máy 2 Theo quy định",
+   "noi_dung": "Khối lượng — Máy điện tim (6 cần): = 2 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy điện tim (6 cần)",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Máy điện tim (6 cần)",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": "Máy",
+     "quote": "Máy 2 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.8",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Máy điện tim (6 cần): <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy điện tim (6 cần)",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Máy điện tim (6 cần)",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.8",
+   "quote": "Máy 5 Theo quy định",
+   "noi_dung": "Khối lượng — Monitor theo dõi bệnh nhân 5 thông số: = 5 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Monitor theo dõi bệnh nhân 5 thông số",
+     "toan_tu": "=",
+     "gia_tri": "5",
+     "don_vi": "Máy",
+     "quote": "Máy 5 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.1",
+   "quote": "kinh tế lớn G7 hoặc Liên minh châu Âu (EU)",
+   "noi_dung": "Yêu cầu xuất xứ máy chính — Monitor theo dõi bệnh nhân 5 thông số: thuoc_danh_sach G7 hoặc EU (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ máy chính — Monitor theo dõi bệnh nhân 5 thông số",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc EU (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "kinh tế lớn G7 hoặc Liên minh châu Âu (EU)",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:72.9",
+   "quote": "Thanh ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Monitor theo dõi bệnh nhân 5 thông số: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Monitor theo dõi bệnh nhân 5 thông số",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Thanh ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.1",
+   "quote": "Máy 1 Theo quy định",
+   "noi_dung": "Khối lượng — Máy siêu âm chuyên tim mạch: = 1 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Máy siêu âm chuyên tim mạch",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Máy",
+     "quote": "Máy 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.2",
+   "quote": "Xuất xứ máy chính: Tổ chức Hợp tác và Phát triển Kinh tế",
+   "noi_dung": "Yêu cầu xuất xứ máy chính — Máy siêu âm chuyên tim mạch: thuoc_danh_sach OECD (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ máy chính — Máy siêu âm chuyên tim mạch",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "OECD (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "Xuất xứ máy chính: Tổ chức Hợp tác và Phát triển Kinh tế",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.4",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Máy siêu âm chuyên tim mạch: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy siêu âm chuyên tim mạch",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Máy siêu âm chuyên tim mạch",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.4",
+   "quote": "Hệ thống 1 Theo quy định",
+   "noi_dung": "Khối lượng — Hệ thống kéo dãn cột sống cổ, ngực, lưng: = 1 Hệ thống",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Hệ thống kéo dãn cột sống cổ, ngực, lưng",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Hệ thống kéo dãn cột sống cổ, ngực, lưng",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Hệ thống",
+     "quote": "Hệ thống 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.5",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Hệ thống kéo dãn cột sống cổ, ngực, lưng: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Hệ thống kéo dãn cột sống cổ, ngực, lưng",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Hệ thống kéo dãn cột sống cổ, ngực, lưng",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.5",
+   "quote": "Máy 1 Theo quy định",
+   "noi_dung": "Khối lượng — Máy đo SPO2 cầm tay: = 1 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy đo SPO2 cầm tay",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Máy đo SPO2 cầm tay",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Máy",
+     "quote": "Máy 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.6",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Máy đo SPO2 cầm tay: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy đo SPO2 cầm tay",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Máy đo SPO2 cầm tay",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.6",
+   "quote": "Bình 6 Theo quy định",
+   "noi_dung": "Khối lượng — Bình ô xy 40 lít: = 6 Bình",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Bình ô xy 40 lít",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Bình ô xy 40 lít",
+     "toan_tu": "=",
+     "gia_tri": "6",
+     "don_vi": "Bình",
+     "quote": "Bình 6 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.7",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Bình ô xy 40 lít: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Bình ô xy 40 lít",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Bình ô xy 40 lít",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.7",
+   "quote": "Hệ thống 1 Theo quy định",
+   "noi_dung": "Khối lượng — Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lít/h: = 1 Hệ thống",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lít/h",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lít/h",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Hệ thống",
+     "quote": "Hệ thống 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:73.8",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lít/h: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lít/h",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Hệ thống lọc nước RO 2.000 L/h + Máy RO HDF Online 250 lít/h",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "Máy 1 Theo quy định",
+   "noi_dung": "Khối lượng — Máy phát điện: = 1 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Máy phát điện",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Máy",
+     "quote": "Máy 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.2",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Máy phát điện: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy phát điện",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Máy phát điện",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.3",
+   "quote": "Bộ 6 Theo quy định",
+   "noi_dung": "Khối lượng — Giường bệnh nhân 02 tay quay + tủ đầu giường: = 6 Bộ",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Giường bệnh nhân 02 tay quay + tủ đầu giường",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Giường bệnh nhân 02 tay quay + tủ đầu giường",
+     "toan_tu": "=",
+     "gia_tri": "6",
+     "don_vi": "Bộ",
+     "quote": "Bộ 6 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.4",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Giường bệnh nhân 02 tay quay + tủ đầu giường: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Giường bệnh nhân 02 tay quay + tủ đầu giường",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Giường bệnh nhân 02 tay quay + tủ đầu giường",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.4",
+   "quote": "Tủ 1 Theo quy định",
+   "noi_dung": "Khối lượng — Tủ bảo quản quả lọc: = 1 Tủ",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Tủ bảo quản quả lọc",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Tủ",
+     "quote": "Tủ 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.5",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Tủ bảo quản quả lọc: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Tủ bảo quản quả lọc",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Tủ bảo quản quả lọc",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.5",
+   "quote": "Máy 1 Theo quy định",
+   "noi_dung": "Khối lượng — Máy phá rung tim: = 1 Máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Khối lượng — Máy phá rung tim",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "Máy",
+     "quote": "Máy 1 Theo quy định",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.7",
+   "quote": "Nhóm các nền kinh tế lớn G7 hoặc Liên minh châu Âu (EU)",
+   "noi_dung": "Yêu cầu xuất xứ máy chính — Máy phá rung tim: thuoc_danh_sach G7 hoặc EU (hoặc xuất xứ Việt Nam)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Yêu cầu xuất xứ máy chính — Máy phá rung tim",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "G7 hoặc EU (hoặc xuất xứ Việt Nam)",
+     "don_vi": null,
+     "quote": "Nhóm các nền kinh tế lớn G7 hoặc Liên minh châu Âu (EU)",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:74.7",
+   "quote": "Liêm ≤ 70 ngày",
+   "noi_dung": "Tiến độ cung cấp — Máy phá rung tim: <= 70 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy phá rung tim",
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp — Máy phá rung tim",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Liêm ≤ 70 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:75.1",
+   "quote": "Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại.",
+   "noi_dung": "Chào đúng nhóm nước xuất xứ hoặc xuất xứ Việt Nam, nếu không bị loại",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:76.2",
+   "quote": "1 Vận chuyển hàng đến địa điểm lắp đặt 1 gói",
+   "noi_dung": "Dịch vụ vận chuyển hàng đến địa điểm lắp đặt — hoàn thành: <= 70 ngày",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "Mẫu 01D",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dịch vụ vận chuyển hàng đến địa điểm lắp đặt — hoàn thành",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "1 Vận chuyển hàng đến địa điểm lắp đặt 1 gói",
+     "bo_phan": "Mẫu 01D"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:76.2",
+   "quote": "Lắp đặt toàn bộ hàng hóa ghi tại Phạm vi cung cấp, vận hành chạy thử không tải, có tải.",
+   "noi_dung": "Dịch vụ lắp đặt, vận hành chạy thử không tải, có tải — hoàn thành: <= 70 ngày",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "Mẫu 01D",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dịch vụ lắp đặt, vận hành chạy thử không tải, có tải — hoàn thành",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Lắp đặt toàn bộ hàng hóa ghi tại Phạm vi cung cấp, vận hành chạy thử không tải, có tải.",
+     "bo_phan": "Mẫu 01D"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:76.3",
+   "quote": "Chuyển giao công nghệ, hướng dẫn sử dụng, nghiệm thu đưa vào sử dụng",
+   "noi_dung": "Dịch vụ chuyển giao công nghệ, HDSD, nghiệm thu đưa vào sử dụng — hoàn thành: <= 70 ngày",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "Mẫu 01D",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Dịch vụ chuyển giao công nghệ, HDSD, nghiệm thu đưa vào sử dụng — hoàn thành",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Chuyển giao công nghệ, hướng dẫn sử dụng, nghiệm thu đưa vào sử dụng",
+     "bo_phan": "Mẫu 01D"
+    }
+   ]
+  },
+  {
+   "block_id": "WF:77.1",
+   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
+   "noi_dung": "Không có yêu cầu cụ thể về vật tư, phụ tùng thay thế (Mẫu 01E)",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.7
+  },
+  {
+   "block_id": "M3:16",
+   "quote": "Đúng chủng loại, số lượng, xuất xứ (theo quy định tại khoản 2 Điều 44 của Luật Đấu thầu, đã sửa đổi, bổ sung tại khoản 26 Điều 1 Luật 90/2025/QH15) yêu cầu tại phạm vi cung cấp hàng hóa E-HSMT.",
+   "noi_dung": "1.1 Đúng chủng loại, số lượng, xuất xứ (khoản 2 Điều 44 Luật Đấu thầu)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "I Phạm vi cung cấp",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:20",
+   "quote": "Tất cả hàng hóa chào thầu (bao gồm hệ thống máy chính, máy phụ và các thiết bị mua trong nước…) khi chào thầu phải có tên máy, model hãng sản xuất, nước sản xuất và các thông tin khác có liên quan (nếu có).",
+   "noi_dung": "1.2 Mọi hàng hóa (máy chính, máy phụ, thiết bị mua trong nước) nêu tên máy, model, hãng, nước sản xuất",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "I Phạm vi cung cấp",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:24",
+   "quote": "Có Phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán Trang thiết bị Y tế",
+   "noi_dung": "1.3 Phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán TTBYT (Điều 41 NĐ 98/2021)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "I Phạm vi cung cấp",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:31",
+   "quote": "Tất cả hàng hóa có đặc tính, cấu hình, thông số kỹ thuật đáp ứng yêu cầu tại Mục 1.2 Chương V E-HSMT",
+   "noi_dung": "2.1 Tất cả hàng hóa đáp ứng đặc tính, cấu hình, thông số Mục 1.2 Chương V (xét trên bảng chào và catalogue)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "II Đặc tính, thông số kỹ thuật",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:35",
+   "quote": "Đáp ứng đầy đủ các nội dung chi tiết như yêu cầu tại Mục 1.3 Chương V. Yêu cầu về kỹ thuật",
+   "noi_dung": "2.2 Đáp ứng đầy đủ tài liệu tính hợp lệ hàng hóa (Mục 1.3 Chương V)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "II Đặc tính, thông số kỹ thuật",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:39",
+   "quote": "Có các giải pháp kỹ thuật, biện pháp tổ chức cung cấp, lắp đặt hàng hóa hợp lý, chi tiết và hiệu quả kinh tế, phù hợp với yêu cầu nêu tại Chương V.",
+   "noi_dung": "III Giải pháp kỹ thuật, biện pháp tổ chức cung cấp, lắp đặt hợp lý, chi tiết, hiệu quả",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "III Giải pháp kỹ thuật, biện pháp tổ chức cung cấp",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:45",
+   "quote": "Nhà thầu phải trình bày được kế hoạch cung cấp dịch vụ bảo hành, bảo trì phù hợp.",
+   "noi_dung": "IV Kế hoạch bảo hành, bảo trì phù hợp",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "IV Bảo hành, bảo trì",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:49",
+   "quote": "Có cam kết hàng hóa được cung cấp hoàn toàn thích ứng về địa lý, môi trường",
+   "noi_dung": "V Cam kết thích ứng địa lý, môi trường",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "V Khả năng thích ứng địa lý, môi trường",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:53",
+   "quote": "Có cam kết thiết bị được cung cấp không có ảnh hưởng tác động nhiều đến môi trường hoặc có đề xuất biện pháp giải quyết nếu có.",
+   "noi_dung": "VI Cam kết không tác động nhiều đến môi trường hoặc có biện pháp giải quyết",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "VI Tác động môi trường",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:59",
+   "quote": "Có cam kết thu hồi",
+   "noi_dung": "7.1 Cam kết thu hồi hàng không đảm bảo chất lượng hoặc có thông báo thu hồi",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "VII Điều kiện thương mại, đào tạo, dịch vụ sau bán hàng",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:63",
+   "quote": "Có đề xuất cụ thể và hợp lý.",
+   "noi_dung": "7.2 Kế hoạch đào tạo, chuyển giao công nghệ, dịch vụ sau bán hàng cụ thể, hợp lý",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "VII Điều kiện thương mại, đào tạo, dịch vụ sau bán hàng",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:67",
+   "quote": "Nhà thầu có cam kết cung cấp và dịch sang tiếng Việt",
+   "noi_dung": "7.3 Cam kết cung cấp và dịch tiếng Việt HDSD, quy trình vận hành, hướng dẫn bảo trì",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "VII Điều kiện thương mại, đào tạo, dịch vụ sau bán hàng",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:70",
+   "quote": "Tiến độ cung cấp hàng hóa",
+   "noi_dung": "Tiến độ cung cấp hàng hóa (tiêu chí VIII): <= 70 ngày",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": null,
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa (tiêu chí VIII)",
+     "toan_tu": "<=",
+     "gia_tri": "70",
+     "don_vi": "ngày",
+     "quote": "Tiến độ cung cấp hàng hóa",
+     "bo_phan": null,
+     "dieu_kien_do": "> 70 ngày: không đạt"
+    }
+   ],
+   "tieu_chi_tong_quat": "VIII Tiến độ cung cấp",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:76",
+   "quote": "Có cam kết không có gói thầu nào không hoàn thành do lỗi của nhà thầu",
+   "noi_dung": "IX Cam kết không có gói thầu không hoàn thành do lỗi nhà thầu (Điều 20 NĐ 214/2025)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "IX Uy tín của nhà thầu",
+   "loai_tieu_chi": "khong_ro"
+  },
+  {
+   "block_id": "M3:80",
+   "quote": "(Khi tất cả các yêu cầu chi tiết được đánh giá là “Ðạt”)",
+   "noi_dung": "Đạt kỹ thuật khi tất cả tiêu chí chi tiết đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:72.5",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "nhóm các nền kinh tế lớn G7",
+   "giai_thich": "Mẫu 01A yêu cầu xuất xứ máy chính theo nhóm nước: G7 (máy chạy thận nhân tạo, hệ thống HDF online); G7 hoặc EU (monitor 5 thông số, máy phá rung tim); OECD (máy siêu âm chuyên tim mạch); các mặt hàng khác không yêu cầu.",
+   "de_xuat_lam_ro": "Chào đúng nhóm nước hoặc xuất xứ Việt Nam; đối chiếu CO khi giao hàng."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "WF:72.1",
+  "WF:72.2",
+  "WF:72.4",
+  "WF:72.6",
+  "WF:73.3",
+  "WF:74.6",
+  "WF:74.8",
+  "WF:74.9",
+  "WF:74.10",
+  "WF:74.11",
+  "WF:75.2",
+  "WF:75.3",
+  "WF:75.4",
+  "WF:75.5",
+  "WF:75.6",
+  "WF:76.1",
+  "WF:76.4",
+  "WF:76.5",
+  "WF:76.6",
+  "M3:1",
+  "M3:2",
+  "M3:3",
+  "M3:4",
+  "M3:5",
+  "M3:6",
+  "M3:7",
+  "M3:8",
+  "M3:9",
+  "M3:10",
+  "M3:11",
+  "M3:12",
+  "M3:13",
+  "M3:14",
+  "M3:15",
+  "M3:17",
+  "M3:18",
+  "M3:19",
+  "M3:21",
+  "M3:22",
+  "M3:23",
+  "M3:25",
+  "M3:26",
+  "M3:27",
+  "M3:28",
+  "M3:29",
+  "M3:30",
+  "M3:32",
+  "M3:33",
+  "M3:34",
+  "M3:36",
+  "M3:37",
+  "M3:38",
+  "M3:40",
+  "M3:41",
+  "M3:42",
+  "M3:43",
+  "M3:44",
+  "M3:46",
+  "M3:47",
+  "M3:48",
+  "M3:50",
+  "M3:51",
+  "M3:52",
+  "M3:54",
+  "M3:55",
+  "M3:56",
+  "M3:57",
+  "M3:58",
+  "M3:60",
+  "M3:61",
+  "M3:62",
+  "M3:64",
+  "M3:65",
+  "M3:66",
+  "M3:68",
+  "M3:69",
+  "M3:71",
+  "M3:72",
+  "M3:73",
+  "M3:74",
+  "M3:75",
+  "M3:77",
+  "M3:78",
+  "M3:79",
+  "M3:81",
+  "M3:82"
+ ]
 }

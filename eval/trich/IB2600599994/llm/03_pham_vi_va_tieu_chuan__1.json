@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600599994",
  "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v7",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:71.1",
   "WF:71.2",
@@ -90,114 +90,77 @@
  "yeu_cau": [
   {
    "block_id": "WF:71.3",
-   "quote": "1 Hệ thống phẫu thuật nội soi Hệ thống 1 Theo quy định tại",
-   "noi_dung": "Cung cấp 01 Hệ thống phẫu thuật nội soi theo Chương V, tại Trung tâm y tế Vĩnh Bảo",
+   "quote": "1 Hệ thống phẫu thuật nội soi Hệ thống 1",
+   "noi_dung": "Hệ thống phẫu thuật nội soi: 01 hệ thống, mô tả theo Chương V, giao tại TTYT Vĩnh Bảo trong 60 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Hệ thống phẫu thuật nội soi",
-   "hinh_thuc_nop": "webform",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hang_muc": "Hệ thống phẫu thuật nội soi"
   },
   {
    "block_id": "WF:71.4",
-   "quote": "Chương V Trung tâm y tế Vĩnh Bảo 60 ngày 2 Máy gây mê Máy 1 Theo quy định tại",
-   "noi_dung": "Tiến độ cung cấp Hệ thống phẫu thuật nội soi 60 ngày",
+   "quote": "2 Máy gây mê Máy 1",
+   "noi_dung": "Máy gây mê: 01 máy, mô tả theo Chương V, giao tại TTYT Vĩnh Bảo trong 60 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Hệ thống phẫu thuật nội soi",
-   "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy gây mê"
   },
   {
    "block_id": "WF:71.4",
-   "quote": "2 Máy gây mê Máy 1 Theo quy định tại",
-   "noi_dung": "Cung cấp 01 Máy gây mê theo Chương V, tại Trung tâm y tế Vĩnh Bảo",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy gây mê",
-   "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.9,
-   "phan_lo": null
-  },
-  {
-   "block_id": "WF:71.5",
    "quote": "Chương V Trung tâm y tế Vĩnh Bảo 60 ngày",
-   "noi_dung": "Tiến độ cung cấp Máy gây mê 60 ngày",
-   "nhom": "pham_vi_cung_cap",
+   "noi_dung": "Tiến độ cung cấp hàng hóa: <= 60 ngày",
+   "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
-   "hang_muc": "Máy gây mê",
-   "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "hang_muc": null,
+   "nhom_phu": "Mẫu 01A",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Tiến độ cung cấp hàng hóa",
+     "toan_tu": "<=",
+     "gia_tri": "60",
+     "don_vi": "ngày",
+     "quote": "Chương V Trung tâm y tế Vĩnh Bảo 60 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Mẫu 01A"
+    }
+   ]
   },
   {
    "block_id": "M3:14",
-   "quote": "Đáp ứng về chủng loại, số lượng theo yêu cầu E-HSMT tại Bảng 1A Chương IV.",
-   "noi_dung": "Hàng hóa đáp ứng chủng loại, số lượng theo Bảng 1A Chương IV",
+   "quote": "Đáp ứng về chủng loại, số lượng theo yêu cầu E-HSMT tại Bảng 1A Chương IV. Hàng hóa do nhà thầu chào phải nêu rõ ký mã hiệu, nhãn mác sản phẩm (nếu có), tên nhà sản xuất, nguồn gốc xuất xứ.",
+   "noi_dung": "Đáp ứng chủng loại, số lượng theo Bảng 1A; nêu rõ ký mã hiệu, nhãn mác, nhà sản xuất, xuất xứ",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Tính hợp lệ của hàng hóa",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
    "do_tin_cay": 0.9,
-   "phan_lo": null
-  },
-  {
-   "block_id": "M3:14",
-   "quote": "Hàng hóa do nhà thầu chào phải nêu rõ ký mã hiệu, nhãn mác sản phẩm (nếu có), tên nhà sản xuất, nguồn gốc xuất xứ.",
-   "noi_dung": "Hàng hóa chào phải nêu rõ ký mã hiệu, nhãn mác, tên nhà sản xuất, nguồn gốc xuất xứ",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Tính hợp lệ của hàng hóa",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9,
-   "phan_lo": null
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "1. Tính hợp lệ của hàng hóa",
+   "tang_checklist": "C_loai_thang"
   },
   {
    "block_id": "M3:21",
-   "quote": "Đáp ứng yêu cầu về kỹ thuật quy định tại Chương V của E-HSMT (phải đảm bảo thông số kỹ thuật là tương đương hoặc tốt hơn",
-   "noi_dung": "Thông số kỹ thuật tương đương hoặc tốt hơn yêu cầu Chương V",
+   "quote": "Đáp ứng yêu cầu về kỹ thuật quy định tại Chương V của E-HSMT (phải đảm bảo thông số kỹ thuật là tương đương hoặc tốt hơn, phải có tài liệu chứng minh kèm theo và Bảng tuyên bố đáp ứng kỹ thuật).",
+   "noi_dung": "Đáp ứng yêu cầu kỹ thuật Chương V (tương đương hoặc tốt hơn), có tài liệu chứng minh và Bảng tuyên bố đáp ứng kỹ thuật",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "khong_co_ban",
-   "tieu_chi_tong_quat": "Đặc tính kỹ thuật của hàng hóa",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
-  },
-  {
-   "block_id": "M3:21",
-   "quote": "phải có tài liệu chứng minh kèm theo và Bảng tuyên bố đáp ứng kỹ thuật",
-   "noi_dung": "Nộp tài liệu chứng minh thông số kỹ thuật và Bảng tuyên bố đáp ứng kỹ thuật",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "tieu_chi_tong_quat": "Đặc tính kỹ thuật của hàng hóa",
+   "do_tin_cay": 0.9,
    "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "tai_lieu_yeu_cau": [
-    "Tài liệu chứng minh kỹ thuật",
-    "Bảng tuyên bố đáp ứng kỹ thuật"
-   ],
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "2. Đặc tính kỹ thuật của hàng hóa",
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "M3:23",
-   "quote": "các chỉ tiêu về kích thước, khối lượng, dung tích có sai số ±5% so với yêu cầu",
-   "noi_dung": "Chấp nhận được: chỉ tiêu kích thước, khối lượng, dung tích sai số ±5% (chỉ tiêu không quy định ≥/≤) hoặc chứng minh là phụ trợ",
+   "quote": "Đáp ứng yêu cầu về kỹ thuật; các chỉ tiêu về kích thước, khối lượng, dung tích có sai số ±5% so với yêu cầu (đối với các chỉ tiêu không quy định ≥ hoặc ≤), hoặc chứng minh được yêu cầu kỹ thuật đó mang tính phụ trợ, không ảnh hưởng đến chức năng, chất lượng và mục đích sử dụng của hàng hóa",
+   "noi_dung": "Chấp nhận được: kích thước, khối lượng, dung tích sai số ±5% (chỉ tiêu không quy định ≥/≤) hoặc yêu cầu mang tính phụ trợ",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.85,
    "loai_tieu_chi": "khong_co_ban",
-   "tieu_chi_tong_quat": "Đặc tính kỹ thuật của hàng hóa",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
+   "tieu_chi_tong_quat": "2. Đặc tính kỹ thuật của hàng hóa"
   },
   {
    "block_id": "M3:30",
@@ -205,123 +168,116 @@
    "noi_dung": "Bảng tiến độ thực hiện đáp ứng yêu cầu E-HSMT",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Biện pháp tổ chức thực hiện gói thầu",
+   "do_tin_cay": 0.9,
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "3. Biện pháp tổ chức thực hiện gói thầu"
   },
   {
    "block_id": "M3:36",
-   "quote": "Thu hồi hàng hóa trong trường hợp hàng đã giao nhưng không đảm bảo chất lượng",
-   "noi_dung": "Cam kết thu hồi hàng hóa không đảm bảo chất lượng, hỏng vỡ, không đủ thời hạn sử dụng hoặc có thông báo thu hồi",
+   "quote": "Thu hồi hàng hóa trong trường hợp hàng đã giao nhưng không đảm bảo chất lượng, không còn nguyên vẹn, hỏng, vỡ …, không đủ thời hạn sử dụng hàng hóa như yêu cầu của Chủ đầu tư, có thông báo thu hồi sản phẩm của cơ quan có thẩm quyền.",
+   "noi_dung": "Cam kết thu hồi hàng không đảm bảo chất lượng, hỏng, vỡ, không đủ hạn dùng, có thông báo thu hồi",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Bảo hành",
+   "do_tin_cay": 0.9,
    "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "4. Bảo hành"
   },
   {
    "block_id": "M3:41",
-   "quote": "Nhà thầu phải có đại lý hoặc đại diện có khả năng sẵn sàng thực hiện các nghĩa vụ bảo hành, khắc phục sự cố của nhà thầu",
-   "noi_dung": "Nhà thầu có đại lý hoặc đại diện sẵn sàng bảo hành, khắc phục sự cố (cam kết của nhà thầu hoặc đại diện nhà sản xuất)",
-   "nhom": "dich_vu_bao_hanh",
+   "quote": "Nhà thầu phải có đại lý hoặc đại diện có khả năng sẵn sàng thực hiện các nghĩa vụ bảo hành, khắc phục sự cố của nhà thầu theo yêu cầu sau:",
+   "noi_dung": "Có đại lý/đại diện sẵn sàng bảo hành, khắc phục sự cố (cam kết của nhà thầu hoặc đại diện nhà sản xuất)",
+   "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Bảo hành",
+   "do_tin_cay": 0.9,
    "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "4. Bảo hành"
   },
   {
    "block_id": "M3:42",
    "quote": "-Thời gian có mặt để khắc phục sự cố < 48h",
-   "noi_dung": "Thời gian có mặt khắc phục sự cố < 48h",
+   "noi_dung": "Thời gian có mặt khắc phục sự cố: < 48 giờ",
    "nhom": "dich_vu_bao_hanh",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Bảo hành",
+   "hang_muc": null,
+   "nhom_phu": "Bảo hành",
    "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian có mặt để khắc phục sự cố",
+     "tham_so": "Thời gian có mặt khắc phục sự cố",
      "toan_tu": "<",
      "gia_tri": "48",
-     "don_vi": "h",
-     "nhom_yc": "dich_vu_bao_hanh",
+     "don_vi": "giờ",
      "quote": "-Thời gian có mặt để khắc phục sự cố < 48h",
-     "bo_phan": null
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Bảo hành"
     }
    ],
-   "phan_lo": null
+   "tieu_chi_tong_quat": "4. Bảo hành",
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:43",
    "quote": "-Thời gian phản hồi sau khi nhận được yêu cầu <4h",
-   "noi_dung": "Thời gian phản hồi sau khi nhận yêu cầu < 4h",
+   "noi_dung": "Thời gian phản hồi sau khi nhận yêu cầu: < 4 giờ",
    "nhom": "dich_vu_bao_hanh",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Bảo hành",
+   "hang_muc": null,
+   "nhom_phu": "Bảo hành",
    "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian phản hồi sau khi nhận được yêu cầu",
+     "tham_so": "Thời gian phản hồi sau khi nhận yêu cầu",
      "toan_tu": "<",
      "gia_tri": "4",
-     "don_vi": "h",
-     "nhom_yc": "dich_vu_bao_hanh",
+     "don_vi": "giờ",
      "quote": "-Thời gian phản hồi sau khi nhận được yêu cầu <4h",
-     "bo_phan": null
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Bảo hành"
     }
    ],
-   "phan_lo": null
+   "tieu_chi_tong_quat": "4. Bảo hành",
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:44",
    "quote": "- Thời điểm nhận yêu cầu: 24h/7 ngày",
-   "noi_dung": "Nhận yêu cầu bảo hành 24h/7 ngày",
+   "noi_dung": "Thời điểm nhận yêu cầu: = 24h/7 ngày",
    "nhom": "dich_vu_bao_hanh",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Bảo hành",
+   "hang_muc": null,
+   "nhom_phu": "Bảo hành",
    "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
      "tham_so": "Thời điểm nhận yêu cầu",
      "toan_tu": "=",
      "gia_tri": "24h/7 ngày",
-     "nhom_yc": "dich_vu_bao_hanh",
+     "don_vi": null,
      "quote": "- Thời điểm nhận yêu cầu: 24h/7 ngày",
-     "bo_phan": null,
-     "don_vi": null
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "Bảo hành"
     }
    ],
-   "phan_lo": null
+   "tieu_chi_tong_quat": "4. Bảo hành",
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:51",
-   "quote": "- Cam kết cung cấp Giấy chứng nhận CO, CQ bản gốc hoặc bản công chứng được dịch ra tiếng Việt",
-   "noi_dung": "Cam kết cung cấp CO, CQ bản gốc hoặc công chứng dịch tiếng Việt (nhập khẩu) hoặc phiếu xuất xưởng (trong nước) khi giao hàng",
+   "quote": "- Cam kết cung cấp Giấy chứng nhận CO, CQ bản gốc hoặc bản công chứng được dịch ra tiếng Việt (đối với hàng hóa nhập khẩu) hoặc Phiếu xuất xưởng (đối với hàng hóa xuất xứ trong nước) khi giao hàng.",
+   "noi_dung": "Cam kết cung cấp CO, CQ bản gốc/công chứng dịch tiếng Việt (nhập khẩu) hoặc phiếu xuất xưởng (trong nước) khi giao hàng",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Giấy tờ hàng hóa",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "thoi_diem_ap_dung": "khi giao hàng",
-   "tai_lieu_yeu_cau": [
-    "CO",
-    "CQ",
-    "Phiếu xuất xưởng"
-   ],
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hinh_thuc_nop": "cam_ket",
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "5. Giấy tờ hàng hóa",
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "M3:52",
@@ -329,16 +285,11 @@
    "noi_dung": "Cam kết cung cấp giấy phép nhập khẩu hoặc tờ khai hải quan khi giao hàng (hàng nhập khẩu)",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Giấy tờ hàng hóa",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "thoi_diem_ap_dung": "khi giao hàng",
-   "tai_lieu_yeu_cau": [
-    "Giấy phép nhập khẩu",
-    "Tờ khai hải quan"
-   ],
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hinh_thuc_nop": "cam_ket",
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "5. Giấy tờ hàng hóa",
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "M3:60",
@@ -346,31 +297,95 @@
    "noi_dung": "Cam kết cấp hàng mới 100%, chưa qua sử dụng",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "tieu_chi_tong_quat": "Các cam kết và tài liệu liên quan",
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hinh_thuc_nop": "cam_ket",
+   "loai_tieu_chi": "co_ban",
+   "tieu_chi_tong_quat": "6. Các cam kết và tài liệu liên quan"
+  },
+  {
+   "block_id": "M3:5",
+   "quote": "E-HSDT được đánh giá là đáp ứng yêu cầu về kỹ thuật khi có tất cả các tiêu chí tổng quát đều được đánh giá là đạt.",
+   "noi_dung": "Đạt kỹ thuật khi tất cả tiêu chí tổng quát đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "M3:3",
+   "quote": "được áp dụng thêm tiêu chí chấp nhận được nhưng không được vượt quá 30% tổng số các tiêu chí chi tiết trong tiêu chí tổng quát đó",
+   "noi_dung": "Tiêu chí chi tiết không cơ bản được áp dụng 'chấp nhận được' nhưng không quá 30% số tiêu chí chi tiết",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8
   }
  ],
  "co_phap_ly": [],
  "khong_phai_yeu_cau": [
+  "WF:71.1",
   "WF:71.2",
+  "WF:71.5",
+  "WF:71.6",
+  "WF:71.7",
+  "WF:71.8",
+  "WF:71.9",
   "WF:71.10",
   "WF:72.1",
+  "WF:72.2",
   "WF:72.3",
+  "WF:72.4",
+  "WF:72.5",
   "WF:72.6",
   "WF:73.1",
   "WF:74.1",
-  "M3:3",
+  "M3:1",
+  "M3:2",
   "M3:4",
-  "M3:5",
+  "M3:6",
+  "M3:7",
+  "M3:8",
+  "M3:9",
+  "M3:10",
+  "M3:11",
+  "M3:12",
+  "M3:13",
+  "M3:15",
   "M3:16",
+  "M3:17",
+  "M3:18",
+  "M3:19",
+  "M3:20",
+  "M3:22",
+  "M3:24",
   "M3:25",
+  "M3:26",
+  "M3:27",
+  "M3:28",
+  "M3:29",
+  "M3:31",
   "M3:32",
+  "M3:33",
+  "M3:34",
+  "M3:35",
+  "M3:37",
+  "M3:38",
+  "M3:39",
+  "M3:40",
+  "M3:45",
+  "M3:46",
   "M3:47",
+  "M3:48",
+  "M3:49",
+  "M3:50",
+  "M3:53",
   "M3:54",
   "M3:55",
-  "M3:62"
+  "M3:56",
+  "M3:57",
+  "M3:58",
+  "M3:59",
+  "M3:61",
+  "M3:62",
+  "M3:63",
+  "M3:64"
  ]
 }

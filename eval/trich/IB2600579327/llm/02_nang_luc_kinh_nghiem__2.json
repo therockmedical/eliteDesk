@@ -1,245 +1,8 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "WF:64.1",
-   "quote": "13 PP2600439083 Máy đo pH cầm tay 42.100.000 60.142.858",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 60.142.858 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439083",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "60.142.858",
-     "don_vi": "VND",
-     "quote": "13 PP2600439083 Máy đo pH cầm tay 42.100.000 60.142.858",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:64.1",
-   "quote": "14 PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 280.000.000 400.000.000",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 400.000.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439084",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "400.000.000",
-     "don_vi": "VND",
-     "quote": "14 PP2600439084 Bộ phá mẫu để phân tích nito, Kjeldahl 280.000.000 400.000.000",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:65.1",
-   "quote": "15 PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 3.397.320.00 0 4.853.314.28 6",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 4.853.314.286 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439085",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "4.853.314.286",
-     "don_vi": "VND",
-     "quote": "15 PP2600439085 Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS) 3.397.320.00 0 4.853.314.28 6",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:65.3",
-   "quote": "700.812.000 1.001.160.00 0",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 1.001.160.000 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439086",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "1.001.160.000",
-     "don_vi": "VND",
-     "quote": "700.812.000 1.001.160.00 0",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:66.1",
-   "quote": "17 PP2600439087 Máy quang phổ hấp thụ hồng ngoại 988.200.000 1.411.714.28 6",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 1.411.714.286 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439087",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "1.411.714.286",
-     "don_vi": "VND",
-     "quote": "17 PP2600439087 Máy quang phổ hấp thụ hồng ngoại 988.200.000 1.411.714.28 6",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:66.1",
-   "quote": "18 PP2600439088 Tủ an toàn sinh học cấp 2 340.000.000 485.714.286",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 485.714.286 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439088",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "485.714.286",
-     "don_vi": "VND",
-     "quote": "18 PP2600439088 Tủ an toàn sinh học cấp 2 340.000.000 485.714.286",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:67.1",
-   "quote": "19 PP2600439089 Máy đo ánh sáng 36.200.000 51.714.286",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 51.714.286 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439089",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "51.714.286",
-     "don_vi": "VND",
-     "quote": "19 PP2600439089 Máy đo ánh sáng 36.200.000 51.714.286",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:67.1",
-   "quote": "20 PP2600439090 Hệ thống sắc ký lỏng hiệu năng 2.950.000.00 0 4.214.285.71 5",
-   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) tối thiểu 4.214.285.715 VND",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": "PP2600439090",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08",
-    "Báo cáo tài chính"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Doanh thu bình quân hằng năm tối thiểu",
-     "toan_tu": ">=",
-     "gia_tri": "4.214.285.715",
-     "don_vi": "VND",
-     "quote": "20 PP2600439090 Hệ thống sắc ký lỏng hiệu năng 2.950.000.00 0 4.214.285.71 5",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "WF:68.4",
-   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với các phần mà nhà thầu tham dự.",
-   "noi_dung": "Dự nhiều phần: doanh thu yêu cầu bằng tổng doanh thu các phần tham dự",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "WF:69.1",
-   "quote": "Yêu cầu nhân sự chủ chốt: Không",
-   "noi_dung": "Không yêu cầu nhân sự chủ chốt",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "khong_nop"
-  }
- ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "WF:68.1",
-  "WF:68.2",
-  "WF:68.3",
-  "WF:65.2"
- ],
  "ma_tbmt": "IB2600579327",
- "model": "claude-opus-5-5",
+ "lo": "02_nang_luc_kinh_nghiem__2",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:64.1",
   "WF:65.1",
@@ -253,6 +16,425 @@
   "WF:68.4",
   "WF:69.1"
  ],
- "lo": "02_nang_luc_kinh_nghiem__2",
- "phien_ban_prompt": "trich-yeu-cau/v2"
+ "yeu_cau": [
+  {
+   "block_id": "WF:68.4",
+   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu",
+   "noi_dung": "Tham dự nhiều phần: doanh thu đánh giá theo tổng doanh thu yêu cầu các phần tham dự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng X"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "PP2600439083 Máy",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 13: >= 60.142.858 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy đo pH cầm tay",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 13",
+     "toan_tu": ">=",
+     "gia_tri": "60.142.858",
+     "don_vi": "VND",
+     "quote": "PP2600439083 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439083"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "PP2600439083 Máy",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 13: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy đo pH cầm tay",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 13",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439083 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439083"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "PP2600439084 Bộ",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 14: >= 400.000.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Bộ phá mẫu để phân tích nito, Kjeldahl",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 14",
+     "toan_tu": ">=",
+     "gia_tri": "400.000.000",
+     "don_vi": "VND",
+     "quote": "PP2600439084 Bộ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439084"
+  },
+  {
+   "block_id": "WF:64.1",
+   "quote": "PP2600439084 Bộ",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 14: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Bộ phá mẫu để phân tích nito, Kjeldahl",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 14",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439084 Bộ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439084"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "PP2600439085 Hệ",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 15: >= 4.853.314.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS)",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 15",
+     "toan_tu": ">=",
+     "gia_tri": "4.853.314.286",
+     "don_vi": "VND",
+     "quote": "PP2600439085 Hệ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439085"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "PP2600439085 Hệ",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 15: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Hệ thống máy xét nghiệm quang phổ hấp thụ nguyên tử (AAS)",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 15",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439085 Hệ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439085"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "PP2600439086 Máy",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 16: >= 1.001.160.000 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy quang phổ UV/VIS",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 16",
+     "toan_tu": ">=",
+     "gia_tri": "1.001.160.000",
+     "don_vi": "VND",
+     "quote": "PP2600439086 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439086"
+  },
+  {
+   "block_id": "WF:65.1",
+   "quote": "PP2600439086 Máy",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 16: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy quang phổ UV/VIS",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 16",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439086 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439086"
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "PP2600439087 Máy",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 17: >= 1.411.714.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy quang phổ hấp thụ hồng ngoại",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 17",
+     "toan_tu": ">=",
+     "gia_tri": "1.411.714.286",
+     "don_vi": "VND",
+     "quote": "PP2600439087 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439087"
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "PP2600439087 Máy",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 17: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy quang phổ hấp thụ hồng ngoại",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 17",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439087 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439087"
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "PP2600439088 Tủ",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 18: >= 485.714.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Tủ an toàn sinh học cấp 2",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 18",
+     "toan_tu": ">=",
+     "gia_tri": "485.714.286",
+     "don_vi": "VND",
+     "quote": "PP2600439088 Tủ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439088"
+  },
+  {
+   "block_id": "WF:66.1",
+   "quote": "PP2600439088 Tủ",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 18: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Tủ an toàn sinh học cấp 2",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 18",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439088 Tủ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439088"
+  },
+  {
+   "block_id": "WF:67.1",
+   "quote": "PP2600439089 Máy",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 19: >= 51.714.286 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy đo ánh sáng",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 19",
+     "toan_tu": ">=",
+     "gia_tri": "51.714.286",
+     "don_vi": "VND",
+     "quote": "PP2600439089 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439089"
+  },
+  {
+   "block_id": "WF:67.1",
+   "quote": "PP2600439089 Máy",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 19: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy đo ánh sáng",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 19",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439089 Máy",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439089"
+  },
+  {
+   "block_id": "WF:67.1",
+   "quote": "PP2600439090 Hệ",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 20: >= 4.214.285.715 VND",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Hệ thống sắc ký lỏng hiệu năng",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 20",
+     "toan_tu": ">=",
+     "gia_tri": "4.214.285.715",
+     "don_vi": "VND",
+     "quote": "PP2600439090 Hệ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439090"
+  },
+  {
+   "block_id": "WF:67.1",
+   "quote": "PP2600439090 Hệ",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 20: co Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Hệ thống sắc ký lỏng hiệu năng",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 20",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị phục vụ công tác kiểm nghiệm/ phòng bệnh/ khám chữa bệnh",
+     "don_vi": null,
+     "quote": "PP2600439090 Hệ",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600439090"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "Đối với các nội dung lịch sử không hoàn thành hợp đồng do lỗi của nhà thầu",
+   "noi_dung": "Tiêu chí lịch sử hợp đồng, thuế, tài chính, bảo hành áp dụng theo Bảng số 01, Bảng số 02",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.8,
+   "tieu_chi_tong_quat": "Bảng X"
+  },
+  {
+   "block_id": "WF:68.4",
+   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với các phần mà nhà thầu tham dự.",
+   "noi_dung": "Tham dự nhiều phần: doanh thu đánh giá theo tổng doanh thu yêu cầu các phần tham dự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng X"
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "WF:65.2",
+  "WF:65.3",
+  "WF:68.2",
+  "WF:68.3",
+  "WF:69.1"
+ ]
 }

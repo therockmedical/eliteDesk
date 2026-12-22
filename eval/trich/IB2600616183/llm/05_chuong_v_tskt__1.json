@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600616183",
  "lo": "05_chuong_v_tskt__1",
- "phien_ban_prompt": "trich-yeu-cau/v7",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "CV2:4",
   "CV2:5",
@@ -390,10 +390,9 @@
   {
    "block_id": "CV2:9",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "noi_dung": "Năm sản xuất: >= 2026",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -413,18 +412,17 @@
   {
    "block_id": "CV2:9",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Tình trạng hàng hóa: có mới 100%",
+   "noi_dung": "Tình trạng: = mới 100%",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tình trạng hàng hóa",
-     "toan_tu": "co",
+     "tham_so": "Tình trạng",
+     "toan_tu": "=",
      "gia_tri": "mới 100%",
      "don_vi": null,
      "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
@@ -436,18 +434,17 @@
   {
    "block_id": "CV2:11",
    "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
-   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: = ISO 13485",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: co ISO 13485",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "dieu_kien_loai_tru",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
-     "toan_tu": "=",
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "co",
      "gia_tri": "ISO 13485",
      "don_vi": null,
      "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
@@ -459,64 +456,61 @@
   {
    "block_id": "CV2:13",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (điện áp): = 220 V",
+   "noi_dung": "Điện áp nguồn: = 220 V",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (điện áp)",
+     "tham_so": "Điện áp nguồn",
      "toan_tu": "=",
      "gia_tri": "220",
      "don_vi": "V",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện",
-     "dieu_kien_do": "sai số ±≤10%"
+     "bo_phan": null,
+     "dieu_kien_do": "sai số ±10%"
     }
    ]
   },
   {
    "block_id": "CV2:13",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (tần số): = 50/60 Hz",
+   "noi_dung": "Tần số nguồn: thuoc_danh_sach 50 hoặc 60 Hz",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (tần số)",
-     "toan_tu": "=",
-     "gia_tri": "50/60",
+     "tham_so": "Tần số nguồn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "50 hoặc 60",
      "don_vi": "Hz",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:16",
    "quote": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
-   "noi_dung": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
+   "noi_dung": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa: >= 30 độ",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nhiệt độ hoạt động tối đa",
+     "tham_so": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa",
      "toan_tu": ">=",
      "gia_tri": "30",
      "don_vi": "độ",
@@ -529,17 +523,16 @@
   {
    "block_id": "CV2:17",
    "quote": "Độ ẩm tối đa: ≥ 70%",
-   "noi_dung": "Độ ẩm tối đa: ≥ 70 %",
+   "noi_dung": "Môi trường hoạt động — Độ ẩm tối đa: >= 70 %",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Độ ẩm tối đa",
+     "tham_so": "Môi trường hoạt động — Độ ẩm tối đa",
      "toan_tu": ">=",
      "gia_tri": "70",
      "don_vi": "%",
@@ -552,33 +545,31 @@
   {
    "block_id": "CV2:19",
    "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc khối EU hoặc G7",
-   "noi_dung": "Xuất xứ máy chính: thuộc Một trong các quốc gia thuộc khối EU hoặc G7",
+   "noi_dung": "Xuất xứ: thuoc_danh_sach Một trong các quốc gia thuộc khối EU hoặc G7",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "dieu_kien_loai_tru",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
-   "nhom_phu": null,
+   "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Xuất xứ máy chính",
+     "tham_so": "Xuất xứ",
      "toan_tu": "thuoc_danh_sach",
      "gia_tri": "Một trong các quốc gia thuộc khối EU hoặc G7",
      "don_vi": null,
      "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc khối EU hoặc G7",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": null
+     "bo_phan": "Môi trường hoạt động"
     }
    ]
   },
   {
    "block_id": "CV2:24",
    "quote": "Máy chính ≥ 4 kênh điều trị: 01 chiếc",
-   "noi_dung": "Máy chính (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Máy chính (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -591,40 +582,17 @@
      "don_vi": "chiếc",
      "quote": "Máy chính ≥ 4 kênh điều trị: 01 chiếc",
      "nhom_yc": "cau_hinh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:24",
-   "quote": "Máy chính ≥ 4 kênh điều trị: 01 chiếc",
-   "noi_dung": "Máy chính — số kênh điều trị: ≥ 4 kênh",
-   "nhom": "cau_hinh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy điều trị bằng từ trường toàn thân",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Máy chính — số kênh điều trị",
-     "toan_tu": ">=",
-     "gia_tri": "4",
-     "don_vi": "kênh",
-     "quote": "Máy chính ≥ 4 kênh điều trị: 01 chiếc",
-     "nhom_yc": "cau_hinh",
-     "bo_phan": null
+     "bo_phan": null,
+     "dieu_kien_do": "≥ 4 kênh điều trị"
     }
    ]
   },
   {
    "block_id": "CV2:26",
    "quote": "Giường từ trường cùng lồng điều trị vùng thân đồng bộ và chính hãng: 01 chiếc",
-   "noi_dung": "Giường từ trường cùng lồng điều trị vùng thân đồng bộ và chính hãng (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Giường từ trường cùng lồng điều trị vùng thân đồng bộ và chính hãng (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -644,10 +612,9 @@
   {
    "block_id": "CV2:28",
    "quote": "Từ cực lồng nhỏ điều trị tay, chân: 01 chiếc",
-   "noi_dung": "Từ cực lồng nhỏ điều trị tay, chân (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Từ cực lồng nhỏ điều trị tay, chân (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -667,10 +634,9 @@
   {
    "block_id": "CV2:30",
    "quote": "Từ cực phẳng điều trị vùng cột sống: 01 chiếc",
-   "noi_dung": "Từ cực phẳng điều trị vùng cột sống (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Từ cực phẳng điều trị vùng cột sống (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -690,10 +656,9 @@
   {
    "block_id": "CV2:32",
    "quote": "Từ cực đơn điều trị vùng nhỏ: 01 chiếc",
-   "noi_dung": "Từ cực đơn điều trị vùng nhỏ (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Từ cực đơn điều trị vùng nhỏ (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -713,10 +678,9 @@
   {
    "block_id": "CV2:34",
    "quote": "Xe đẩy máy chính hãng: 01 chiếc",
-   "noi_dung": "Xe đẩy máy chính hãng (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Xe đẩy máy chính hãng (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -736,10 +700,9 @@
   {
    "block_id": "CV2:36",
    "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
-   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -759,17 +722,16 @@
   {
    "block_id": "CV2:38",
    "quote": "Tài liệu hướng dẫn bảo trì, bảo dưỡng, sửa chữa bằng Tiếng Việt và Tiếng Anh: 01 bộ",
-   "noi_dung": "Tài liệu hướng dẫn bảo trì, bảo dưỡng, sửa chữa tiếng Việt và tiếng Anh (số lượng): ≥ 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn bảo trì, bảo dưỡng, sửa chữa bằng Tiếng Việt và Tiếng Anh (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tài liệu hướng dẫn bảo trì, bảo dưỡng, sửa chữa tiếng Việt và tiếng Anh (số lượng)",
+     "tham_so": "Tài liệu hướng dẫn bảo trì, bảo dưỡng, sửa chữa bằng Tiếng Việt và Tiếng Anh (số lượng)",
      "toan_tu": ">=",
      "gia_tri": "01",
      "don_vi": "bộ",
@@ -782,17 +744,16 @@
   {
    "block_id": "CV2:41",
    "quote": "Màn hình hiển thị và điều khiển bằng cảm ứng: ≥ 5.5 inch",
-   "noi_dung": "Màn hình hiển thị và điều khiển bằng cảm ứng — kích thước: ≥ 5.5 inch",
+   "noi_dung": "Màn hình hiển thị và điều khiển bằng cảm ứng: >= 5.5 inch",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Màn hình hiển thị và điều khiển bằng cảm ứng — kích thước",
+     "tham_so": "Màn hình hiển thị và điều khiển bằng cảm ứng",
      "toan_tu": ">=",
      "gia_tri": "5.5",
      "don_vi": "inch",
@@ -805,19 +766,18 @@
   {
    "block_id": "CV2:42",
    "quote": "Có tích hợp chương trình điều trị",
-   "noi_dung": "Tích hợp chương trình điều trị: có Có tích hợp chương trình điều trị",
+   "noi_dung": "Có tích hợp chương trình điều trị: co Có",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tích hợp chương trình điều trị",
+     "tham_so": "Có tích hợp chương trình điều trị",
      "toan_tu": "co",
-     "gia_tri": "Có tích hợp chương trình điều trị",
+     "gia_tri": "Có",
      "don_vi": null,
      "quote": "Có tích hợp chương trình điều trị",
      "nhom_yc": "ky_thuat",
@@ -828,17 +788,16 @@
   {
    "block_id": "CV2:43",
    "quote": "Số kênh điều trị độc lập hoặc đồng thời lựa chọn được trên máy: ≥4 kênh",
-   "noi_dung": "Số kênh điều trị độc lập hoặc đồng thời: ≥ 4 kênh",
+   "noi_dung": "Số kênh điều trị độc lập hoặc đồng thời lựa chọn được trên máy: >= 4 kênh",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Số kênh điều trị độc lập hoặc đồng thời",
+     "tham_so": "Số kênh điều trị độc lập hoặc đồng thời lựa chọn được trên máy",
      "toan_tu": ">=",
      "gia_tri": "4",
      "don_vi": "kênh",
@@ -851,10 +810,9 @@
   {
    "block_id": "CV2:44",
    "quote": "Thời gian điều trị tối đa: ≥ 60 phút",
-   "noi_dung": "Thời gian điều trị tối đa: ≥ 60 phút",
+   "noi_dung": "Thời gian điều trị tối đa: >= 60 phút",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -874,17 +832,16 @@
   {
    "block_id": "CV2:45",
    "quote": "Công suất phát từ trường tối đa ≥20mT",
-   "noi_dung": "Công suất phát từ trường tối đa: ≥ 20 mT",
+   "noi_dung": "Công suất phát từ trường: >= 20 mT",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Công suất phát từ trường tối đa",
+     "tham_so": "Công suất phát từ trường",
      "toan_tu": ">=",
      "gia_tri": "20",
      "don_vi": "mT",
@@ -897,10 +854,9 @@
   {
    "block_id": "CV2:46",
    "quote": "Dải tần số xung: từ ≤ 1 đến ≥ 100 Hz.",
-   "noi_dung": "Dải tần số xung: bao phủ ≤ 1 đến ≥ 100 Hz",
+   "noi_dung": "Dải tần số xung: bao_phu ≤ 1 đến ≥ 100 Hz",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -909,8 +865,8 @@
     {
      "tham_so": "Dải tần số xung",
      "toan_tu": "bao_phu",
-     "gia_tri": "≤ 1 đến ≥ 100",
-     "don_vi": "Hz",
+     "gia_tri": "≤ 1 đến ≥ 100 Hz",
+     "don_vi": null,
      "quote": "Dải tần số xung: từ ≤ 1 đến ≥ 100 Hz.",
      "nhom_yc": "ky_thuat",
      "bo_phan": null
@@ -920,17 +876,16 @@
   {
    "block_id": "CV2:47",
    "quote": "Điều chế phát từ trường tối thiểu: Hình sin, hình chữ nhật và hình tam giác",
-   "noi_dung": "Điều chế phát từ trường: có Hình sin, hình chữ nhật và hình tam giác",
+   "noi_dung": "Điều chế phát từ trường tối thiểu: co Hình sin, hình chữ nhật và hình tam giác",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Điều chế phát từ trường",
+     "tham_so": "Điều chế phát từ trường tối thiểu",
      "toan_tu": "co",
      "gia_tri": "Hình sin, hình chữ nhật và hình tam giác",
      "don_vi": null,
@@ -943,10 +898,9 @@
   {
    "block_id": "CV2:51",
    "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Thời gian giao hàng: ≤ 90 ngày",
+   "noi_dung": "Thời gian giao hàng: <= 90 ngày",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -959,40 +913,17 @@
      "don_vi": "ngày",
      "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:51",
-   "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Địa điểm giao hàng: = tại nơi sử dụng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy điều trị bằng từ trường toàn thân",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Địa điểm giao hàng",
-     "toan_tu": "=",
-     "gia_tri": "tại nơi sử dụng",
-     "don_vi": null,
-     "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": null,
+     "dieu_kien_do": "tại nơi sử dụng"
     }
    ]
   },
   {
    "block_id": "CV2:53",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "noi_dung": "Thời gian bảo hành: >= 12 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -1006,47 +937,23 @@
      "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
      "nhom_yc": "dich_vu_bao_hanh",
      "bo_phan": null,
-     "dieu_kien_do": "kể từ khi ký kết biên bản bàn giao, nghiệm thu"
+     "dieu_kien_do": "kể từ khi ký biên bản bàn giao, nghiệm thu; bảo trì/hiệu chuẩn theo quy định nhà sản xuất"
     }
    ]
   },
   {
    "block_id": "CV2:53",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Bảo trì/hiệu chuẩn trong bảo hành: có theo quy định của nhà sản xuất",
+   "noi_dung": "Chu kỳ bảo trì trong thời gian bảo hành: <= 06 tháng/lần",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Bảo trì/hiệu chuẩn trong bảo hành",
-     "toan_tu": "co",
-     "gia_tri": "theo quy định của nhà sản xuất",
-     "don_vi": null,
-     "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:53",
-   "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Định kỳ bảo trì trong thời gian bảo hành: ≤ 06 tháng/lần",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy điều trị bằng từ trường toàn thân",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Định kỳ bảo trì trong thời gian bảo hành",
+     "tham_so": "Chu kỳ bảo trì trong thời gian bảo hành",
      "toan_tu": "<=",
      "gia_tri": "06",
      "don_vi": "tháng/lần",
@@ -1059,10 +966,9 @@
   {
    "block_id": "CV2:55",
    "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
-   "noi_dung": "Đào tạo chuyển giao công nghệ: = Tại nơi sử dụng",
+   "noi_dung": "Đào tạo chuyển giao công nghệ: co Tại nơi sử dụng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -1070,7 +976,7 @@
    "thong_so": [
     {
      "tham_so": "Đào tạo chuyển giao công nghệ",
-     "toan_tu": "=",
+     "toan_tu": "co",
      "gia_tri": "Tại nơi sử dụng",
      "don_vi": null,
      "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
@@ -1082,10 +988,9 @@
   {
    "block_id": "CV2:57",
    "quote": "Bảo trì miễn phí nhân công sau bảo hành ≥ 06 tháng.",
-   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: ≥ 06 tháng",
+   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: >= 06 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -1105,17 +1010,16 @@
   {
    "block_id": "CV2:59",
    "quote": "Thời gian có mặt để giải quyết sự cố kỹ thuật ≤ 24 giờ kể từ khi nhận được thông báo.",
-   "noi_dung": "Thời gian có mặt để giải quyết sự cố kỹ thuật: ≤ 24 giờ",
+   "noi_dung": "Thời gian có mặt giải quyết sự cố kỹ thuật: <= 24 giờ",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian có mặt để giải quyết sự cố kỹ thuật",
+     "tham_so": "Thời gian có mặt giải quyết sự cố kỹ thuật",
      "toan_tu": "<=",
      "gia_tri": "24",
      "don_vi": "giờ",
@@ -1129,10 +1033,9 @@
   {
    "block_id": "CV2:61",
    "quote": "Có cam kết cung cấp phụ tùng và linh kiện thay thế theo model thiết bị đã dự thầu, trong vòng tối thiểu ≥ 8 năm.",
-   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: ≥ 8 năm",
+   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: >= 8 năm",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -1152,11 +1055,10 @@
   {
    "block_id": "CV2:68",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "noi_dung": "Năm sản xuất: >= 2026",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1175,18 +1077,17 @@
   {
    "block_id": "CV2:68",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Tình trạng hàng hóa: có mới 100%",
+   "noi_dung": "Tình trạng: = mới 100%",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tình trạng hàng hóa",
-     "toan_tu": "co",
+     "tham_so": "Tình trạng",
+     "toan_tu": "=",
      "gia_tri": "mới 100%",
      "don_vi": null,
      "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
@@ -1198,18 +1099,17 @@
   {
    "block_id": "CV2:70",
    "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
-   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: = ISO 13485",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: co ISO 13485",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
-     "toan_tu": "=",
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "co",
      "gia_tri": "ISO 13485",
      "don_vi": null,
      "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
@@ -1221,64 +1121,61 @@
   {
    "block_id": "CV2:72",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (điện áp): = 220 V",
+   "noi_dung": "Điện áp nguồn: = 220 V",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": "Nguồn điện",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (điện áp)",
+     "tham_so": "Điện áp nguồn",
      "toan_tu": "=",
      "gia_tri": "220",
      "don_vi": "V",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện",
-     "dieu_kien_do": "sai số ±≤10%"
+     "bo_phan": null,
+     "dieu_kien_do": "sai số ±10%"
     }
    ]
   },
   {
    "block_id": "CV2:72",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (tần số): = 50/60 Hz",
+   "noi_dung": "Tần số nguồn: thuoc_danh_sach 50 hoặc 60 Hz",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": "Nguồn điện",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (tần số)",
-     "toan_tu": "=",
-     "gia_tri": "50/60",
+     "tham_so": "Tần số nguồn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "50 hoặc 60",
      "don_vi": "Hz",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:75",
    "quote": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
-   "noi_dung": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
+   "noi_dung": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa: >= 30 độ",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nhiệt độ hoạt động tối đa",
+     "tham_so": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa",
      "toan_tu": ">=",
      "gia_tri": "30",
      "don_vi": "độ",
@@ -1291,17 +1188,16 @@
   {
    "block_id": "CV2:76",
    "quote": "Độ ẩm tối đa: ≥ 70%",
-   "noi_dung": "Độ ẩm tối đa: ≥ 70 %",
+   "noi_dung": "Môi trường hoạt động — Độ ẩm tối đa: >= 70 %",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Độ ẩm tối đa",
+     "tham_so": "Môi trường hoạt động — Độ ẩm tối đa",
      "toan_tu": ">=",
      "gia_tri": "70",
      "don_vi": "%",
@@ -1314,34 +1210,32 @@
   {
    "block_id": "CV2:78",
    "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc G7",
-   "noi_dung": "Xuất xứ máy chính: thuộc Một trong các quốc gia thuộc G7",
+   "noi_dung": "Xuất xứ: thuoc_danh_sach Một trong các quốc gia thuộc G7",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": null,
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy Laser nội mạch",
+   "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Xuất xứ máy chính",
+     "tham_so": "Xuất xứ",
      "toan_tu": "thuoc_danh_sach",
      "gia_tri": "Một trong các quốc gia thuộc G7",
      "don_vi": null,
      "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc G7",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": null
+     "bo_phan": "Môi trường hoạt động"
     }
    ]
   },
   {
    "block_id": "CV2:83",
    "quote": "Máy chính: 01 chiếc",
-   "noi_dung": "Máy chính (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Máy chính (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1360,11 +1254,10 @@
   {
    "block_id": "CV2:85",
    "quote": "Đầu điều khiển: 01 chiếc",
-   "noi_dung": "Đầu điều khiển (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Đầu điều khiển (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1383,11 +1276,10 @@
   {
    "block_id": "CV2:87",
    "quote": "Kính bảo vệ mắt: 02 chiếc",
-   "noi_dung": "Kính bảo vệ mắt (số lượng): ≥ 02 chiếc",
+   "noi_dung": "Kính bảo vệ mắt (số lượng): >= 02 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1406,11 +1298,10 @@
   {
    "block_id": "CV2:89",
    "quote": "Đầu điều trị cổ tay: 01 chiếc",
-   "noi_dung": "Đầu điều trị cổ tay (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Đầu điều trị cổ tay (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1429,11 +1320,10 @@
   {
    "block_id": "CV2:91",
    "quote": "Bộ nguồn: 01 bộ",
-   "noi_dung": "Bộ nguồn (số lượng): ≥ 01 bộ",
+   "noi_dung": "Bộ nguồn (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1452,11 +1342,10 @@
   {
    "block_id": "CV2:93",
    "quote": "Cáp kết nối: 01 chiếc",
-   "noi_dung": "Cáp kết nối (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Cáp kết nối (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1475,11 +1364,10 @@
   {
    "block_id": "CV2:95",
    "quote": "Xe đẩy máy: 01 chiếc",
-   "noi_dung": "Xe đẩy máy (số lượng): ≥ 01 chiếc",
+   "noi_dung": "Xe đẩy máy (số lượng): >= 01 chiếc",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1498,11 +1386,10 @@
   {
    "block_id": "CV2:97",
    "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
-   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1521,18 +1408,17 @@
   {
    "block_id": "CV2:100",
    "quote": "Chủng loại: Máy laser nội mạch không xâm lấn",
-   "noi_dung": "Chủng loại: = Máy laser nội mạch không xâm lấn",
+   "noi_dung": "Chủng loại: co Máy laser nội mạch không xâm lấn",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
      "tham_so": "Chủng loại",
-     "toan_tu": "=",
+     "toan_tu": "co",
      "gia_tri": "Máy laser nội mạch không xâm lấn",
      "don_vi": null,
      "quote": "Chủng loại: Máy laser nội mạch không xâm lấn",
@@ -1544,11 +1430,10 @@
   {
    "block_id": "CV2:101",
    "quote": "Số đầu ra: ≥ 6 kênh ánh sáng",
-   "noi_dung": "Số đầu ra: ≥ 6 kênh ánh sáng",
+   "noi_dung": "Số đầu ra: >= 6 kênh ánh sáng",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1567,17 +1452,16 @@
   {
    "block_id": "CV2:102",
    "quote": "Độ dài bước sóng: Ánh sáng đỏ: ≥ 650nm",
-   "noi_dung": "Độ dài bước sóng ánh sáng đỏ: ≥ 650 nm",
+   "noi_dung": "Độ dài bước sóng — ánh sáng đỏ: >= 650 nm",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Độ dài bước sóng ánh sáng đỏ",
+     "tham_so": "Độ dài bước sóng — ánh sáng đỏ",
      "toan_tu": ">=",
      "gia_tri": "650",
      "don_vi": "nm",
@@ -1590,11 +1474,10 @@
   {
    "block_id": "CV2:103",
    "quote": "Công suất lớn nhất mỗi kênh: ≥ 40mW/kênh",
-   "noi_dung": "Công suất lớn nhất mỗi kênh: ≥ 40 mW/kênh",
+   "noi_dung": "Công suất lớn nhất mỗi kênh: >= 40 mW/kênh",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1613,11 +1496,10 @@
   {
    "block_id": "CV2:104",
    "quote": "Tổng công suất lớn nhất: ≥ 300mW",
-   "noi_dung": "Tổng công suất lớn nhất: ≥ 300 mW",
+   "noi_dung": "Tổng công suất lớn nhất: >= 300 mW",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1636,11 +1518,10 @@
   {
    "block_id": "CV2:105",
    "quote": "Kiểu phát laser: Chùm tia liên tục hoặc tương đương",
-   "noi_dung": "Kiểu phát laser: thuộc Chùm tia liên tục hoặc tương đương",
+   "noi_dung": "Kiểu phát laser: thuoc_danh_sach Chùm tia liên tục hoặc tương đương",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1659,81 +1540,77 @@
   {
    "block_id": "CV2:107",
    "quote": "Có nút dừng khẩn cấp",
-   "noi_dung": "Nút dừng khẩn cấp: có Có nút dừng khẩn cấp",
+   "noi_dung": "Có nút dừng khẩn cấp: co Có",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": "Đầu điều khiển",
+   "hang_muc": "Máy Laser nội mạch",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nút dừng khẩn cấp",
+     "tham_so": "Có nút dừng khẩn cấp",
      "toan_tu": "co",
-     "gia_tri": "Có nút dừng khẩn cấp",
+     "gia_tri": "Có",
      "don_vi": null,
      "quote": "Có nút dừng khẩn cấp",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Đầu điều khiển"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:108",
    "quote": "Có sẵn các tần số sinh học để trị liệu",
-   "noi_dung": "Tần số sinh học để trị liệu: có Có sẵn các tần số sinh học để trị liệu",
+   "noi_dung": "Có sẵn các tần số sinh học để trị liệu: co Có",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": "Đầu điều khiển",
+   "hang_muc": "Máy Laser nội mạch",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tần số sinh học để trị liệu",
+     "tham_so": "Có sẵn các tần số sinh học để trị liệu",
      "toan_tu": "co",
-     "gia_tri": "Có sẵn các tần số sinh học để trị liệu",
+     "gia_tri": "Có",
      "don_vi": null,
      "quote": "Có sẵn các tần số sinh học để trị liệu",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Đầu điều khiển"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:109",
    "quote": "Màn hình cảm ứng hoặc tương đương",
-   "noi_dung": "Màn hình cảm ứng: thuộc Màn hình cảm ứng hoặc tương đương",
+   "noi_dung": "Màn hình cảm ứng hoặc tương đương: thuoc_danh_sach Màn hình cảm ứng hoặc tương đương",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": "Đầu điều khiển",
+   "hang_muc": "Máy Laser nội mạch",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Màn hình cảm ứng",
+     "tham_so": "Màn hình cảm ứng hoặc tương đương",
      "toan_tu": "thuoc_danh_sach",
      "gia_tri": "Màn hình cảm ứng hoặc tương đương",
      "don_vi": null,
      "quote": "Màn hình cảm ứng hoặc tương đương",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Đầu điều khiển"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:110",
    "quote": "Số đầu hoặc kênh điều trị kết hợp: ≥ 2",
-   "noi_dung": "Số đầu hoặc kênh điều trị kết hợp: ≥ 2",
+   "noi_dung": "Số đầu hoặc kênh điều trị kết hợp: >= 2",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": "Đầu điều khiển",
+   "hang_muc": "Máy Laser nội mạch",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -1744,18 +1621,17 @@
      "don_vi": null,
      "quote": "Số đầu hoặc kênh điều trị kết hợp: ≥ 2",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Đầu điều khiển"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:112",
    "quote": "Dải tần số điều chế: ≤ 0,1 Hz – ≥ 10000 Hz",
-   "noi_dung": "Dải tần số điều chế: bao phủ ≤ 0,1 Hz – ≥ 10000 Hz Hz",
+   "noi_dung": "Dải tần số điều chế: bao_phu ≤ 0,1 Hz – ≥ 10000 Hz",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": "Tần số",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1764,7 +1640,7 @@
      "tham_so": "Dải tần số điều chế",
      "toan_tu": "bao_phu",
      "gia_tri": "≤ 0,1 Hz – ≥ 10000 Hz",
-     "don_vi": "Hz",
+     "don_vi": null,
      "quote": "Dải tần số điều chế: ≤ 0,1 Hz – ≥ 10000 Hz",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Tần số"
@@ -1774,17 +1650,16 @@
   {
    "block_id": "CV2:113",
    "quote": "Các tần số sinh học điều trị được cài đặt tối thiểu phải có: Bahr, Nogier, Reininger",
-   "noi_dung": "Các tần số sinh học điều trị cài đặt: có Bahr, Nogier, Reininger",
+   "noi_dung": "Các tần số sinh học điều trị được cài đặt tối thiểu phải có: co Bahr, Nogier, Reininger",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": "Tần số",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Các tần số sinh học điều trị cài đặt",
+     "tham_so": "Các tần số sinh học điều trị được cài đặt tối thiểu phải có",
      "toan_tu": "co",
      "gia_tri": "Bahr, Nogier, Reininger",
      "don_vi": null,
@@ -1797,11 +1672,10 @@
   {
    "block_id": "CV2:117",
    "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Thời gian giao hàng: ≤ 90 ngày",
+   "noi_dung": "Thời gian giao hàng: <= 90 ngày",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1813,41 +1687,18 @@
      "don_vi": "ngày",
      "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:117",
-   "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Địa điểm giao hàng: = tại nơi sử dụng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Địa điểm giao hàng",
-     "toan_tu": "=",
-     "gia_tri": "tại nơi sử dụng",
-     "don_vi": null,
-     "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": null,
+     "dieu_kien_do": "tại nơi sử dụng"
     }
    ]
   },
   {
    "block_id": "CV2:119",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "noi_dung": "Thời gian bảo hành: >= 12 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1860,47 +1711,23 @@
      "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
      "nhom_yc": "dich_vu_bao_hanh",
      "bo_phan": null,
-     "dieu_kien_do": "kể từ khi ký kết biên bản bàn giao, nghiệm thu"
+     "dieu_kien_do": "kể từ khi ký biên bản bàn giao, nghiệm thu; bảo trì/hiệu chuẩn theo quy định nhà sản xuất"
     }
    ]
   },
   {
    "block_id": "CV2:119",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Bảo trì/hiệu chuẩn trong bảo hành: có theo quy định của nhà sản xuất",
+   "noi_dung": "Chu kỳ bảo trì trong thời gian bảo hành: <= 06 tháng/lần",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Bảo trì/hiệu chuẩn trong bảo hành",
-     "toan_tu": "co",
-     "gia_tri": "theo quy định của nhà sản xuất",
-     "don_vi": null,
-     "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:119",
-   "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Định kỳ bảo trì trong thời gian bảo hành: ≤ 06 tháng/lần",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Định kỳ bảo trì trong thời gian bảo hành",
+     "tham_so": "Chu kỳ bảo trì trong thời gian bảo hành",
      "toan_tu": "<=",
      "gia_tri": "06",
      "don_vi": "tháng/lần",
@@ -1913,18 +1740,17 @@
   {
    "block_id": "CV2:121",
    "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
-   "noi_dung": "Đào tạo chuyển giao công nghệ: = Tại nơi sử dụng",
+   "noi_dung": "Đào tạo chuyển giao công nghệ: co Tại nơi sử dụng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
      "tham_so": "Đào tạo chuyển giao công nghệ",
-     "toan_tu": "=",
+     "toan_tu": "co",
      "gia_tri": "Tại nơi sử dụng",
      "don_vi": null,
      "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
@@ -1936,11 +1762,10 @@
   {
    "block_id": "CV2:123",
    "quote": "Bảo trì miễn phí nhân công sau bảo hành ≥ 06 tháng.",
-   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: ≥ 06 tháng",
+   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: >= 06 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -1959,17 +1784,16 @@
   {
    "block_id": "CV2:125",
    "quote": "Thời gian có mặt để giải quyết sự cố kỹ thuật ≤ 24 giờ kể từ khi nhận được thông báo.",
-   "noi_dung": "Thời gian có mặt để giải quyết sự cố kỹ thuật: ≤ 24 giờ",
+   "noi_dung": "Thời gian có mặt giải quyết sự cố kỹ thuật: <= 24 giờ",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian có mặt để giải quyết sự cố kỹ thuật",
+     "tham_so": "Thời gian có mặt giải quyết sự cố kỹ thuật",
      "toan_tu": "<=",
      "gia_tri": "24",
      "don_vi": "giờ",
@@ -1983,11 +1807,10 @@
   {
    "block_id": "CV2:127",
    "quote": "Có cam kết cung cấp phụ tùng và linh kiện thay thế theo model thiết bị đã dự thầu, trong vòng tối thiểu ≥ 8 năm.",
-   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: ≥ 8 năm",
+   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: >= 8 năm",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "bat_buoc",
+   "hang_muc": "Máy Laser nội mạch",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
@@ -2006,10 +1829,9 @@
   {
    "block_id": "CV2:134",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "noi_dung": "Năm sản xuất: >= 2026",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -2029,18 +1851,17 @@
   {
    "block_id": "CV2:134",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Tình trạng hàng hóa: có mới 100%",
+   "noi_dung": "Tình trạng: = mới 100%",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tình trạng hàng hóa",
-     "toan_tu": "co",
+     "tham_so": "Tình trạng",
+     "toan_tu": "=",
      "gia_tri": "mới 100%",
      "don_vi": null,
      "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
@@ -2052,18 +1873,17 @@
   {
    "block_id": "CV2:136",
    "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
-   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: = ISO 13485",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: co ISO 13485",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "dieu_kien_loai_tru",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
-     "toan_tu": "=",
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "co",
      "gia_tri": "ISO 13485",
      "don_vi": null,
      "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
@@ -2075,64 +1895,61 @@
   {
    "block_id": "CV2:138",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (điện áp): = 220 V",
+   "noi_dung": "Điện áp nguồn: = 220 V",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (điện áp)",
+     "tham_so": "Điện áp nguồn",
      "toan_tu": "=",
      "gia_tri": "220",
      "don_vi": "V",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện",
-     "dieu_kien_do": "sai số ±≤10%"
+     "bo_phan": null,
+     "dieu_kien_do": "sai số ±10%"
     }
    ]
   },
   {
    "block_id": "CV2:138",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (tần số): = 50/60 Hz",
+   "noi_dung": "Tần số nguồn: thuoc_danh_sach 50 hoặc 60 Hz",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (tần số)",
-     "toan_tu": "=",
-     "gia_tri": "50/60",
+     "tham_so": "Tần số nguồn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "50 hoặc 60",
      "don_vi": "Hz",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:141",
    "quote": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
-   "noi_dung": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
+   "noi_dung": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa: >= 30 độ",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nhiệt độ hoạt động tối đa",
+     "tham_so": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa",
      "toan_tu": ">=",
      "gia_tri": "30",
      "don_vi": "độ",
@@ -2145,17 +1962,16 @@
   {
    "block_id": "CV2:142",
    "quote": "Độ ẩm tối đa: ≥ 70%",
-   "noi_dung": "Độ ẩm tối đa: ≥ 70 %",
+   "noi_dung": "Môi trường hoạt động — Độ ẩm tối đa: >= 70 %",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Độ ẩm tối đa",
+     "tham_so": "Môi trường hoạt động — Độ ẩm tối đa",
      "toan_tu": ">=",
      "gia_tri": "70",
      "don_vi": "%",
@@ -2168,33 +1984,31 @@
   {
    "block_id": "CV2:144",
    "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc nhóm nước OECD",
-   "noi_dung": "Xuất xứ máy chính: thuộc Một trong các quốc gia thuộc nhóm nước OECD",
+   "noi_dung": "Xuất xứ: thuoc_danh_sach Một trong các quốc gia thuộc nhóm nước OECD",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "dieu_kien_loai_tru",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": null,
+   "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Xuất xứ máy chính",
+     "tham_so": "Xuất xứ",
      "toan_tu": "thuoc_danh_sach",
      "gia_tri": "Một trong các quốc gia thuộc nhóm nước OECD",
      "don_vi": null,
      "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc nhóm nước OECD",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": null
+     "bo_phan": "Môi trường hoạt động"
     }
    ]
   },
   {
    "block_id": "CV2:149",
    "quote": "Máy chính: 01 máy",
-   "noi_dung": "Máy chính (số lượng): ≥ 01 máy",
+   "noi_dung": "Máy chính (số lượng): >= 01 máy",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -2214,12 +2028,11 @@
   {
    "block_id": "CV2:152",
    "quote": "Phantom hiệu chuẩn máy: 01 cái",
-   "noi_dung": "Phantom hiệu chuẩn máy (số lượng): ≥ 01 cái",
+   "noi_dung": "Phantom hiệu chuẩn máy (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": null,
+   "nhom_phu": "Các phụ kiện đi kèm tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2230,19 +2043,18 @@
      "don_vi": "cái",
      "quote": "Phantom hiệu chuẩn máy: 01 cái",
      "nhom_yc": "cau_hinh",
-     "bo_phan": null
+     "bo_phan": "Các phụ kiện đi kèm tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:154",
    "quote": "Bộ dụng cụ hỗ trợ định vị bệnh nhân: 01 bộ",
-   "noi_dung": "Bộ dụng cụ hỗ trợ định vị bệnh nhân (số lượng): ≥ 01 bộ",
+   "noi_dung": "Bộ dụng cụ hỗ trợ định vị bệnh nhân (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": null,
+   "nhom_phu": "Các phụ kiện đi kèm tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2253,19 +2065,18 @@
      "don_vi": "bộ",
      "quote": "Bộ dụng cụ hỗ trợ định vị bệnh nhân: 01 bộ",
      "nhom_yc": "cau_hinh",
-     "bo_phan": null
+     "bo_phan": "Các phụ kiện đi kèm tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:156",
    "quote": "Phần mềm phân tích và chẩn đoán: 01 bộ",
-   "noi_dung": "Phần mềm phân tích và chẩn đoán (số lượng): ≥ 01 bộ",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": null,
+   "nhom_phu": "Các phụ kiện đi kèm tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2276,19 +2087,18 @@
      "don_vi": "bộ",
      "quote": "Phần mềm phân tích và chẩn đoán: 01 bộ",
      "nhom_yc": "cau_hinh",
-     "bo_phan": null
+     "bo_phan": "Các phụ kiện đi kèm tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:159",
    "quote": "Máy tính để bàn: 01 cái",
-   "noi_dung": "Máy tính để bàn (số lượng): ≥ 01 cái",
+   "noi_dung": "Máy tính để bàn (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Trạm làm việc",
+   "nhom_phu": "Trạm làm việc tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2299,19 +2109,18 @@
      "don_vi": "cái",
      "quote": "Máy tính để bàn: 01 cái",
      "nhom_yc": "cau_hinh",
-     "bo_phan": "Trạm làm việc"
+     "bo_phan": "Trạm làm việc tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:161",
    "quote": "Màn hình máy tính: 01 cái",
-   "noi_dung": "Màn hình máy tính (số lượng): ≥ 01 cái",
+   "noi_dung": "Màn hình máy tính (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Trạm làm việc",
+   "nhom_phu": "Trạm làm việc tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2322,19 +2131,18 @@
      "don_vi": "cái",
      "quote": "Màn hình máy tính: 01 cái",
      "nhom_yc": "cau_hinh",
-     "bo_phan": "Trạm làm việc"
+     "bo_phan": "Trạm làm việc tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:163",
    "quote": "Máy in màu: 01 cái",
-   "noi_dung": "Máy in màu (số lượng): ≥ 01 cái",
+   "noi_dung": "Máy in màu (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Trạm làm việc",
+   "nhom_phu": "Trạm làm việc tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2345,19 +2153,18 @@
      "don_vi": "cái",
      "quote": "Máy in màu: 01 cái",
      "nhom_yc": "cau_hinh",
-     "bo_phan": "Trạm làm việc"
+     "bo_phan": "Trạm làm việc tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:165",
    "quote": "Bàn để máy tính: 01 cái",
-   "noi_dung": "Bàn để máy tính (số lượng): ≥ 01 cái",
+   "noi_dung": "Bàn để máy tính (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Trạm làm việc",
+   "nhom_phu": "Trạm làm việc tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2368,19 +2175,18 @@
      "don_vi": "cái",
      "quote": "Bàn để máy tính: 01 cái",
      "nhom_yc": "cau_hinh",
-     "bo_phan": "Trạm làm việc"
+     "bo_phan": "Trạm làm việc tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:167",
    "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
-   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": null,
+   "nhom_phu": "Trạm làm việc tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
@@ -2391,235 +2197,225 @@
      "don_vi": "bộ",
      "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
      "nhom_yc": "cau_hinh",
-     "bo_phan": null
+     "bo_phan": "Trạm làm việc tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:171",
    "quote": "Sử dụng công nghệ DXA hoặc tương đương",
-   "noi_dung": "Công nghệ: thuộc DXA hoặc tương đương",
+   "noi_dung": "Sử dụng công nghệ DXA hoặc tương đương: thuoc_danh_sach Sử dụng công nghệ DXA hoặc tương đương",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Hệ thống",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Công nghệ",
+     "tham_so": "Sử dụng công nghệ DXA hoặc tương đương",
      "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "DXA hoặc tương đương",
+     "gia_tri": "Sử dụng công nghệ DXA hoặc tương đương",
      "don_vi": null,
      "quote": "Sử dụng công nghệ DXA hoặc tương đương",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Hệ thống"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:172",
    "quote": "Chùm tia rẻ quạt hoặc tương đương",
-   "noi_dung": "Chùm tia: thuộc rẻ quạt hoặc tương đương",
+   "noi_dung": "Chùm tia rẻ quạt hoặc tương đương: thuoc_danh_sach Chùm tia rẻ quạt hoặc tương đương",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Hệ thống",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Chùm tia",
+     "tham_so": "Chùm tia rẻ quạt hoặc tương đương",
      "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "rẻ quạt hoặc tương đương",
+     "gia_tri": "Chùm tia rẻ quạt hoặc tương đương",
      "don_vi": null,
      "quote": "Chùm tia rẻ quạt hoặc tương đương",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Hệ thống"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:174",
-   "quote": "+ Toàn thân",
-   "noi_dung": "Vị trí quét: Toàn thân: có Toàn thân",
+   "quote": "Toàn thân",
+   "noi_dung": "Vị trí quét tối thiểu có: co Toàn thân",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Vị trí quét",
+   "nhom_phu": "Vị trí quét tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Vị trí quét: Toàn thân",
+     "tham_so": "Vị trí quét tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Toàn thân",
      "don_vi": null,
-     "quote": "+ Toàn thân",
+     "quote": "Toàn thân",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Vị trí quét"
+     "bo_phan": "Vị trí quét tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:175",
-   "quote": "+ Xương cột sống",
-   "noi_dung": "Vị trí quét: Xương cột sống: có Xương cột sống",
+   "quote": "Xương cột sống",
+   "noi_dung": "Vị trí quét tối thiểu có: co Xương cột sống",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Vị trí quét",
+   "nhom_phu": "Vị trí quét tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Vị trí quét: Xương cột sống",
+     "tham_so": "Vị trí quét tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Xương cột sống",
      "don_vi": null,
-     "quote": "+ Xương cột sống",
+     "quote": "Xương cột sống",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Vị trí quét"
+     "bo_phan": "Vị trí quét tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:176",
-   "quote": "+ Xương đùi",
-   "noi_dung": "Vị trí quét: Xương đùi: có Xương đùi",
+   "quote": "Xương đùi",
+   "noi_dung": "Vị trí quét tối thiểu có: co Xương đùi",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Vị trí quét",
+   "nhom_phu": "Vị trí quét tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Vị trí quét: Xương đùi",
+     "tham_so": "Vị trí quét tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Xương đùi",
      "don_vi": null,
-     "quote": "+ Xương đùi",
+     "quote": "Xương đùi",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Vị trí quét"
+     "bo_phan": "Vị trí quét tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:177",
-   "quote": "+ Xương cẳng tay",
-   "noi_dung": "Vị trí quét: Xương cẳng tay: có Xương cẳng tay",
+   "quote": "Xương cẳng tay",
+   "noi_dung": "Vị trí quét tối thiểu có: co Xương cẳng tay",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Vị trí quét",
+   "nhom_phu": "Vị trí quét tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Vị trí quét: Xương cẳng tay",
+     "tham_so": "Vị trí quét tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Xương cẳng tay",
      "don_vi": null,
-     "quote": "+ Xương cẳng tay",
+     "quote": "Xương cẳng tay",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Vị trí quét"
+     "bo_phan": "Vị trí quét tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:178",
-   "quote": "+ Xương cột sống bên hoặc nằm nghiêng",
-   "noi_dung": "Vị trí quét: Xương cột sống bên hoặc nằm nghiêng: có Xương cột sống bên hoặc nằm nghiêng",
+   "quote": "Xương cột sống bên hoặc nằm nghiêng",
+   "noi_dung": "Vị trí quét tối thiểu có — Xương cột sống bên hoặc nằm nghiêng: thuoc_danh_sach Xương cột sống bên hoặc nằm nghiêng",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Vị trí quét",
+   "nhom_phu": "Vị trí quét tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Vị trí quét: Xương cột sống bên hoặc nằm nghiêng",
-     "toan_tu": "co",
+     "tham_so": "Vị trí quét tối thiểu có — Xương cột sống bên hoặc nằm nghiêng",
+     "toan_tu": "thuoc_danh_sach",
      "gia_tri": "Xương cột sống bên hoặc nằm nghiêng",
      "don_vi": null,
-     "quote": "+ Xương cột sống bên hoặc nằm nghiêng",
+     "quote": "Xương cột sống bên hoặc nằm nghiêng",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Vị trí quét"
+     "bo_phan": "Vị trí quét tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:179",
-   "quote": "+ Trẻ sơ sinh",
-   "noi_dung": "Vị trí quét: Trẻ sơ sinh: có Trẻ sơ sinh",
+   "quote": "Trẻ sơ sinh",
+   "noi_dung": "Vị trí quét tối thiểu có: co Trẻ sơ sinh",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Vị trí quét",
+   "nhom_phu": "Vị trí quét tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Vị trí quét: Trẻ sơ sinh",
+     "tham_so": "Vị trí quét tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Trẻ sơ sinh",
      "don_vi": null,
-     "quote": "+ Trẻ sơ sinh",
+     "quote": "Trẻ sơ sinh",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Vị trí quét"
+     "bo_phan": "Vị trí quét tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:180",
-   "quote": "+ Chỉnh hình khớp háng giả",
-   "noi_dung": "Vị trí quét: Chỉnh hình khớp háng giả: có Chỉnh hình khớp háng giả",
+   "quote": "Chỉnh hình khớp háng giả",
+   "noi_dung": "Vị trí quét tối thiểu có: co Chỉnh hình khớp háng giả",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Vị trí quét",
+   "nhom_phu": "Vị trí quét tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Vị trí quét: Chỉnh hình khớp háng giả",
+     "tham_so": "Vị trí quét tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Chỉnh hình khớp háng giả",
      "don_vi": null,
-     "quote": "+ Chỉnh hình khớp háng giả",
+     "quote": "Chỉnh hình khớp háng giả",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Vị trí quét"
+     "bo_phan": "Vị trí quét tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:182",
-   "quote": "+ Xương cột sống: ≤ 26 giây",
-   "noi_dung": "Thời gian quét xương cột sống: ≤ 26 giây",
+   "quote": "Xương cột sống: ≤ 26 giây",
+   "noi_dung": "Thời gian quét — Xương cột sống: <= 26 giây",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Thời gian quét",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian quét xương cột sống",
+     "tham_so": "Thời gian quét — Xương cột sống",
      "toan_tu": "<=",
      "gia_tri": "26",
      "don_vi": "giây",
-     "quote": "+ Xương cột sống: ≤ 26 giây",
+     "quote": "Xương cột sống: ≤ 26 giây",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Thời gian quét"
     }
@@ -2627,22 +2423,21 @@
   },
   {
    "block_id": "CV2:183",
-   "quote": "+ Xương đùi: ≤ 18 giây",
-   "noi_dung": "Thời gian quét xương đùi: ≤ 18 giây",
+   "quote": "Xương đùi: ≤ 18 giây",
+   "noi_dung": "Thời gian quét — Xương đùi: <= 18 giây",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Thời gian quét",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian quét xương đùi",
+     "tham_so": "Thời gian quét — Xương đùi",
      "toan_tu": "<=",
      "gia_tri": "18",
      "don_vi": "giây",
-     "quote": "+ Xương đùi: ≤ 18 giây",
+     "quote": "Xương đùi: ≤ 18 giây",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Thời gian quét"
     }
@@ -2650,22 +2445,21 @@
   },
   {
    "block_id": "CV2:184",
-   "quote": "+ Toàn thân: ≤ 11 phút",
-   "noi_dung": "Thời gian quét toàn thân: ≤ 11 phút",
+   "quote": "Toàn thân: ≤ 11 phút",
+   "noi_dung": "Thời gian quét — Toàn thân: <= 11 phút",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Thời gian quét",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian quét toàn thân",
+     "tham_so": "Thời gian quét — Toàn thân",
      "toan_tu": "<=",
      "gia_tri": "11",
      "don_vi": "phút",
-     "quote": "+ Toàn thân: ≤ 11 phút",
+     "quote": "Toàn thân: ≤ 11 phút",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Thời gian quét"
     }
@@ -2674,90 +2468,86 @@
   {
    "block_id": "CV2:185",
    "quote": "Diện tích vùng quét: ≥ 1955 x ≥ 620 (mm)",
-   "noi_dung": "Diện tích vùng quét: ≥ ≥ 1955 x ≥ 620 mm",
+   "noi_dung": "Diện tích vùng quét: >= 1955 x 620 mm",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Hệ thống",
+   "nhom_phu": "Thời gian quét",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
      "tham_so": "Diện tích vùng quét",
      "toan_tu": ">=",
-     "gia_tri": "≥ 1955 x ≥ 620",
+     "gia_tri": "1955 x 620",
      "don_vi": "mm",
      "quote": "Diện tích vùng quét: ≥ 1955 x ≥ 620 (mm)",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Hệ thống"
+     "bo_phan": "Thời gian quét"
     }
    ]
   },
   {
    "block_id": "CV2:187",
-   "quote": "+ Thành phần cơ thể tối thiểu có: mỡ, nạc,…",
-   "noi_dung": "Thành phần cơ thể: có mỡ, nạc,…",
+   "quote": "Thành phần cơ thể tối thiểu có: mỡ, nạc,…",
+   "noi_dung": "Thông tin đo lường tối thiểu có — Thành phần cơ thể tối thiểu có: co mỡ, nạc,…",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Thông tin đo lường",
+   "nhom_phu": "Thông tin đo lường tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thành phần cơ thể",
+     "tham_so": "Thông tin đo lường tối thiểu có — Thành phần cơ thể tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "mỡ, nạc,…",
      "don_vi": null,
-     "quote": "+ Thành phần cơ thể tối thiểu có: mỡ, nạc,…",
+     "quote": "Thành phần cơ thể tối thiểu có: mỡ, nạc,…",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Thông tin đo lường"
+     "bo_phan": "Thông tin đo lường tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:188",
-   "quote": "+ Nhi khoa: xương cột sống, xương đùi, toàn thân,…",
-   "noi_dung": "Nhi khoa: có xương cột sống, xương đùi, toàn thân,…",
+   "quote": "Nhi khoa: xương cột sống, xương đùi, toàn thân,…",
+   "noi_dung": "Thông tin đo lường tối thiểu có — Nhi khoa: co xương cột sống, xương đùi, toàn thân,…",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Thông tin đo lường",
+   "nhom_phu": "Thông tin đo lường tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nhi khoa",
+     "tham_so": "Thông tin đo lường tối thiểu có — Nhi khoa",
      "toan_tu": "co",
      "gia_tri": "xương cột sống, xương đùi, toàn thân,…",
      "don_vi": null,
-     "quote": "+ Nhi khoa: xương cột sống, xương đùi, toàn thân,…",
+     "quote": "Nhi khoa: xương cột sống, xương đùi, toàn thân,…",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Thông tin đo lường"
+     "bo_phan": "Thông tin đo lường tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:190",
-   "quote": "- Điện áp bóng tối đa: ≥ 80 kV",
-   "noi_dung": "Điện áp bóng tối đa: ≥ 80 kV",
+   "quote": "Điện áp bóng tối đa: ≥ 80 kV",
+   "noi_dung": "Bộ phát tia X — Điện áp bóng tối đa: >= 80 kV",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Bộ phát tia X",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Điện áp bóng tối đa",
+     "tham_so": "Bộ phát tia X — Điện áp bóng tối đa",
      "toan_tu": ">=",
      "gia_tri": "80",
      "don_vi": "kV",
-     "quote": "- Điện áp bóng tối đa: ≥ 80 kV",
+     "quote": "Điện áp bóng tối đa: ≥ 80 kV",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Bộ phát tia X"
     }
@@ -2765,22 +2555,21 @@
   },
   {
    "block_id": "CV2:191",
-   "quote": "- Dòng điện bóng tối đa: ≥ 3.0 mA",
-   "noi_dung": "Dòng điện bóng tối đa: ≥ 3.0 mA",
+   "quote": "Dòng điện bóng tối đa: ≥ 3.0 mA",
+   "noi_dung": "Bộ phát tia X — Dòng điện bóng tối đa: >= 3.0 mA",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Bộ phát tia X",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Dòng điện bóng tối đa",
+     "tham_so": "Bộ phát tia X — Dòng điện bóng tối đa",
      "toan_tu": ">=",
      "gia_tri": "3.0",
      "don_vi": "mA",
-     "quote": "- Dòng điện bóng tối đa: ≥ 3.0 mA",
+     "quote": "Dòng điện bóng tối đa: ≥ 3.0 mA",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Bộ phát tia X"
     }
@@ -2788,22 +2577,21 @@
   },
   {
    "block_id": "CV2:193",
-   "quote": "+ Loại: CdTe hoặc GADOX hoặc tương đương hoặc tốt hơn",
-   "noi_dung": "Loại detector: thuộc CdTe hoặc GADOX hoặc tương đương hoặc tốt hơn",
+   "quote": "Loại: CdTe hoặc GADOX hoặc tương đương hoặc tốt hơn",
+   "noi_dung": "Detector — Loại: thuoc_danh_sach CdTe hoặc GADOX hoặc tương đương hoặc tốt hơn",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Detector",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Loại detector",
+     "tham_so": "Detector — Loại",
      "toan_tu": "thuoc_danh_sach",
      "gia_tri": "CdTe hoặc GADOX hoặc tương đương hoặc tốt hơn",
      "don_vi": null,
-     "quote": "+ Loại: CdTe hoặc GADOX hoặc tương đương hoặc tốt hơn",
+     "quote": "Loại: CdTe hoặc GADOX hoặc tương đương hoặc tốt hơn",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Detector"
     }
@@ -2811,22 +2599,21 @@
   },
   {
    "block_id": "CV2:195",
-   "quote": "+ Hệ thống định vị bằng Laser",
-   "noi_dung": "Hệ thống định vị bằng Laser: có Hệ thống định vị bằng Laser",
+   "quote": "Hệ thống định vị bằng Laser",
+   "noi_dung": "Bàn quét: co Hệ thống định vị bằng Laser",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "Bàn quét",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Hệ thống định vị bằng Laser",
+     "tham_so": "Bàn quét",
      "toan_tu": "co",
      "gia_tri": "Hệ thống định vị bằng Laser",
      "don_vi": null,
-     "quote": "+ Hệ thống định vị bằng Laser",
+     "quote": "Hệ thống định vị bằng Laser",
      "nhom_yc": "ky_thuat",
      "bo_phan": "Bàn quét"
     }
@@ -2834,22 +2621,21 @@
   },
   {
    "block_id": "CV2:197",
-   "quote": "+ Xương cột sống: ≤ 40 uGy",
-   "noi_dung": "Liều bức xạ xương cột sống: ≤ 40 uGy",
+   "quote": "Xương cột sống: ≤ 40 uGy",
+   "noi_dung": "An toàn bức xạ — Xương cột sống: <= 40 uGy",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "An toàn bức xạ",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Liều bức xạ xương cột sống",
+     "tham_so": "An toàn bức xạ — Xương cột sống",
      "toan_tu": "<=",
      "gia_tri": "40",
      "don_vi": "uGy",
-     "quote": "+ Xương cột sống: ≤ 40 uGy",
+     "quote": "Xương cột sống: ≤ 40 uGy",
      "nhom_yc": "ky_thuat",
      "bo_phan": "An toàn bức xạ"
     }
@@ -2857,22 +2643,21 @@
   },
   {
    "block_id": "CV2:198",
-   "quote": "+ Xương đùi: ≤ 40 uGy",
-   "noi_dung": "Liều bức xạ xương đùi: ≤ 40 uGy",
+   "quote": "Xương đùi: ≤ 40 uGy",
+   "noi_dung": "An toàn bức xạ — Xương đùi: <= 40 uGy",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "An toàn bức xạ",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Liều bức xạ xương đùi",
+     "tham_so": "An toàn bức xạ — Xương đùi",
      "toan_tu": "<=",
      "gia_tri": "40",
      "don_vi": "uGy",
-     "quote": "+ Xương đùi: ≤ 40 uGy",
+     "quote": "Xương đùi: ≤ 40 uGy",
      "nhom_yc": "ky_thuat",
      "bo_phan": "An toàn bức xạ"
     }
@@ -2880,22 +2665,21 @@
   },
   {
    "block_id": "CV2:199",
-   "quote": "+ Xương cẳng tay: ≤ 35 uGy",
-   "noi_dung": "Liều bức xạ xương cẳng tay: ≤ 35 uGy",
+   "quote": "Xương cẳng tay: ≤ 35 uGy",
+   "noi_dung": "An toàn bức xạ — Xương cẳng tay: <= 35 uGy",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "An toàn bức xạ",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Liều bức xạ xương cẳng tay",
+     "tham_so": "An toàn bức xạ — Xương cẳng tay",
      "toan_tu": "<=",
      "gia_tri": "35",
      "don_vi": "uGy",
-     "quote": "+ Xương cẳng tay: ≤ 35 uGy",
+     "quote": "Xương cẳng tay: ≤ 35 uGy",
      "nhom_yc": "ky_thuat",
      "bo_phan": "An toàn bức xạ"
     }
@@ -2903,22 +2687,21 @@
   },
   {
    "block_id": "CV2:200",
-   "quote": "+ Toàn thân: ≤ 15 uGy",
-   "noi_dung": "Liều bức xạ toàn thân: ≤ 15 uGy",
+   "quote": "Toàn thân: ≤ 15 uGy",
+   "noi_dung": "An toàn bức xạ — Toàn thân: <= 15 uGy",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": "An toàn bức xạ",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Liều bức xạ toàn thân",
+     "tham_so": "An toàn bức xạ — Toàn thân",
      "toan_tu": "<=",
      "gia_tri": "15",
      "don_vi": "uGy",
-     "quote": "+ Toàn thân: ≤ 15 uGy",
+     "quote": "Toàn thân: ≤ 15 uGy",
      "nhom_yc": "ky_thuat",
      "bo_phan": "An toàn bức xạ"
     }
@@ -2926,379 +2709,362 @@
   },
   {
    "block_id": "CV2:202",
-   "quote": "- Đo và phân tích xương cột sống",
-   "noi_dung": "Phần mềm: Đo và phân tích xương cột sống: có Đo và phân tích xương cột sống",
+   "quote": "Đo và phân tích xương cột sống",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đo và phân tích xương cột sống",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích xương cột sống",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đo và phân tích xương cột sống",
      "don_vi": null,
-     "quote": "- Đo và phân tích xương cột sống",
+     "quote": "Đo và phân tích xương cột sống",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:203",
-   "quote": "- Đo và phân tích xương đùi",
-   "noi_dung": "Phần mềm: Đo và phân tích xương đùi: có Đo và phân tích xương đùi",
+   "quote": "Đo và phân tích xương đùi",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đo và phân tích xương đùi",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích xương đùi",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đo và phân tích xương đùi",
      "don_vi": null,
-     "quote": "- Đo và phân tích xương đùi",
+     "quote": "Đo và phân tích xương đùi",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:204",
-   "quote": "- Đo và phân tích chỉnh hình (khớp háng giả)",
-   "noi_dung": "Phần mềm: Đo và phân tích chỉnh hình (khớp háng giả): có Đo và phân tích chỉnh hình (khớp háng giả)",
+   "quote": "Đo và phân tích chỉnh hình (khớp háng giả)",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đo và phân tích chỉnh hình (khớp háng giả)",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích chỉnh hình (khớp háng giả)",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đo và phân tích chỉnh hình (khớp háng giả)",
      "don_vi": null,
-     "quote": "- Đo và phân tích chỉnh hình (khớp háng giả)",
+     "quote": "Đo và phân tích chỉnh hình (khớp háng giả)",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:205",
-   "quote": "- Đo và phân tích toàn thân",
-   "noi_dung": "Phần mềm: Đo và phân tích toàn thân: có Đo và phân tích toàn thân",
+   "quote": "Đo và phân tích toàn thân",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đo và phân tích toàn thân",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích toàn thân",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đo và phân tích toàn thân",
      "don_vi": null,
-     "quote": "- Đo và phân tích toàn thân",
+     "quote": "Đo và phân tích toàn thân",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:206",
-   "quote": "- Đo và phân tích xương cẳng tay",
-   "noi_dung": "Phần mềm: Đo và phân tích xương cẳng tay: có Đo và phân tích xương cẳng tay",
+   "quote": "Đo và phân tích xương cẳng tay",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đo và phân tích xương cẳng tay",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích xương cẳng tay",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đo và phân tích xương cẳng tay",
      "don_vi": null,
-     "quote": "- Đo và phân tích xương cẳng tay",
+     "quote": "Đo và phân tích xương cẳng tay",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:207",
-   "quote": "- Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
-   "noi_dung": "Phần mềm: Đo và phân tích xương cột sống bên hoặc nằm nghiêng: có Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
+   "quote": "Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
+   "noi_dung": "Đo và phân tích xương cột sống bên hoặc nằm nghiêng: thuoc_danh_sach Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
-     "toan_tu": "co",
+     "tham_so": "Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
+     "toan_tu": "thuoc_danh_sach",
      "gia_tri": "Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
      "don_vi": null,
-     "quote": "- Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
+     "quote": "Đo và phân tích xương cột sống bên hoặc nằm nghiêng",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:208",
-   "quote": "- Đánh giá mỡ nội tạng",
-   "noi_dung": "Phần mềm: Đánh giá mỡ nội tạng: có Đánh giá mỡ nội tạng",
+   "quote": "Đánh giá mỡ nội tạng",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đánh giá mỡ nội tạng",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đánh giá mỡ nội tạng",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đánh giá mỡ nội tạng",
      "don_vi": null,
-     "quote": "- Đánh giá mỡ nội tạng",
+     "quote": "Đánh giá mỡ nội tạng",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:209",
-   "quote": "- Đo và phân tích trẻ sơ sinh",
-   "noi_dung": "Phần mềm: Đo và phân tích trẻ sơ sinh: có Đo và phân tích trẻ sơ sinh",
+   "quote": "Đo và phân tích trẻ sơ sinh",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đo và phân tích trẻ sơ sinh",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích trẻ sơ sinh",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đo và phân tích trẻ sơ sinh",
      "don_vi": null,
-     "quote": "- Đo và phân tích trẻ sơ sinh",
+     "quote": "Đo và phân tích trẻ sơ sinh",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:210",
-   "quote": "- Phân tích khớp háng",
-   "noi_dung": "Phần mềm: Phân tích khớp háng: có Phân tích khớp háng",
+   "quote": "Phân tích khớp háng",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Phân tích khớp háng",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Phân tích khớp háng",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Phân tích khớp háng",
      "don_vi": null,
-     "quote": "- Phân tích khớp háng",
+     "quote": "Phân tích khớp háng",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:211",
    "quote": "- FRAX - Vùng quan tâm",
-   "noi_dung": "Phần mềm: FRAX: có FRAX",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co FRAX",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
+   "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: FRAX",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "FRAX",
      "don_vi": null,
      "quote": "- FRAX - Vùng quan tâm",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:212",
-   "quote": "- Vùng quan tâm - Quét lại",
-   "noi_dung": "Phần mềm: Vùng quan tâm: có Vùng quan tâm",
+   "quote": "Vùng quan tâm",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Vùng quan tâm",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
+   "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Vùng quan tâm",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Vùng quan tâm",
      "don_vi": null,
-     "quote": "- Vùng quan tâm - Quét lại",
+     "quote": "Vùng quan tâm",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:213",
-   "quote": "- Quét lại - Chức năng phát hiện",
-   "noi_dung": "Phần mềm: Quét lại: có Quét lại",
+   "quote": "Quét lại",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Quét lại",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
+   "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Quét lại",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Quét lại",
      "don_vi": null,
-     "quote": "- Quét lại - Chức năng phát hiện",
+     "quote": "Quét lại",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:214",
-   "quote": "- Chức năng phát hiện đối với bệnh gãy xương đùi không điển hình (AFF)",
-   "noi_dung": "Phần mềm: Chức năng phát hiện bệnh gãy xương đùi không điển hình (AFF): có Chức năng phát hiện bệnh gãy xương đùi không điển hình (AFF)",
+   "quote": "Chức năng phát hiện đối với bệnh gãy xương đùi không điển hình (AFF)",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Chức năng phát hiện đối với bệnh gãy xương đùi không điển hình (AFF)",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Chức năng phát hiện bệnh gãy xương đùi không điển hình (AFF)",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
-     "gia_tri": "Chức năng phát hiện bệnh gãy xương đùi không điển hình (AFF)",
+     "gia_tri": "Chức năng phát hiện đối với bệnh gãy xương đùi không điển hình (AFF)",
      "don_vi": null,
-     "quote": "- Chức năng phát hiện đối với bệnh gãy xương đùi không điển hình (AFF)",
+     "quote": "Chức năng phát hiện đối với bệnh gãy xương đùi không điển hình (AFF)",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:215",
-   "quote": "- So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
-   "noi_dung": "Phần mềm: So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân: có So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
+   "quote": "So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
      "don_vi": null,
-     "quote": "- So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
+     "quote": "So sánh theo xu hướng/biểu đồ quá trình thay đổi của bệnh nhân",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:216",
-   "quote": "- Đo và phân tích toàn thân đối với động vật nhỏ",
-   "noi_dung": "Phần mềm: Đo và phân tích toàn thân đối với động vật nhỏ: có Đo và phân tích toàn thân đối với động vật nhỏ",
+   "quote": "Đo và phân tích toàn thân đối với động vật nhỏ",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co Đo và phân tích toàn thân đối với động vật nhỏ",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: Đo và phân tích toàn thân đối với động vật nhỏ",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "Đo và phân tích toàn thân đối với động vật nhỏ",
      "don_vi": null,
-     "quote": "- Đo và phân tích toàn thân đối với động vật nhỏ",
+     "quote": "Đo và phân tích toàn thân đối với động vật nhỏ",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:217",
-   "quote": "- So sánh các kết quả kiểm tra",
-   "noi_dung": "Phần mềm: So sánh các kết quả kiểm tra: có So sánh các kết quả kiểm tra",
+   "quote": "So sánh các kết quả kiểm tra",
+   "noi_dung": "Phần mềm phân tích và chẩn đoán tối thiểu có: co So sánh các kết quả kiểm tra",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": "Phần mềm phân tích và chẩn đoán",
+   "nhom_phu": "Phần mềm phân tích và chẩn đoán tối thiểu có",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Phần mềm: So sánh các kết quả kiểm tra",
+     "tham_so": "Phần mềm phân tích và chẩn đoán tối thiểu có",
      "toan_tu": "co",
      "gia_tri": "So sánh các kết quả kiểm tra",
      "don_vi": null,
-     "quote": "- So sánh các kết quả kiểm tra",
+     "quote": "So sánh các kết quả kiểm tra",
      "nhom_yc": "ky_thuat",
-     "bo_phan": "Phần mềm phân tích và chẩn đoán"
+     "bo_phan": "Phần mềm phân tích và chẩn đoán tối thiểu có"
     }
    ]
   },
   {
    "block_id": "CV2:221",
    "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Thời gian giao hàng: ≤ 90 ngày",
+   "noi_dung": "Thời gian giao hàng: <= 90 ngày",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3311,40 +3077,17 @@
      "don_vi": "ngày",
      "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:221",
-   "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Địa điểm giao hàng: = tại nơi sử dụng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Địa điểm giao hàng",
-     "toan_tu": "=",
-     "gia_tri": "tại nơi sử dụng",
-     "don_vi": null,
-     "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": null,
+     "dieu_kien_do": "tại nơi sử dụng"
     }
    ]
   },
   {
    "block_id": "CV2:223",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "noi_dung": "Thời gian bảo hành: >= 12 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3358,47 +3101,23 @@
      "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
      "nhom_yc": "dich_vu_bao_hanh",
      "bo_phan": null,
-     "dieu_kien_do": "kể từ khi ký kết biên bản bàn giao, nghiệm thu"
+     "dieu_kien_do": "kể từ khi ký biên bản bàn giao, nghiệm thu; bảo trì/hiệu chuẩn theo quy định nhà sản xuất"
     }
    ]
   },
   {
    "block_id": "CV2:223",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Bảo trì/hiệu chuẩn trong bảo hành: có theo quy định của nhà sản xuất",
+   "noi_dung": "Chu kỳ bảo trì trong thời gian bảo hành: <= 06 tháng/lần",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Bảo trì/hiệu chuẩn trong bảo hành",
-     "toan_tu": "co",
-     "gia_tri": "theo quy định của nhà sản xuất",
-     "don_vi": null,
-     "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:223",
-   "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Định kỳ bảo trì trong thời gian bảo hành: ≤ 06 tháng/lần",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Định kỳ bảo trì trong thời gian bảo hành",
+     "tham_so": "Chu kỳ bảo trì trong thời gian bảo hành",
      "toan_tu": "<=",
      "gia_tri": "06",
      "don_vi": "tháng/lần",
@@ -3411,10 +3130,9 @@
   {
    "block_id": "CV2:225",
    "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
-   "noi_dung": "Đào tạo chuyển giao công nghệ: = Tại nơi sử dụng",
+   "noi_dung": "Đào tạo chuyển giao công nghệ: co Tại nơi sử dụng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3422,7 +3140,7 @@
    "thong_so": [
     {
      "tham_so": "Đào tạo chuyển giao công nghệ",
-     "toan_tu": "=",
+     "toan_tu": "co",
      "gia_tri": "Tại nơi sử dụng",
      "don_vi": null,
      "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
@@ -3434,10 +3152,9 @@
   {
    "block_id": "CV2:227",
    "quote": "Bảo trì miễn phí nhân công sau bảo hành ≥ 06 tháng.",
-   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: ≥ 06 tháng",
+   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: >= 06 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3457,17 +3174,16 @@
   {
    "block_id": "CV2:229",
    "quote": "Thời gian có mặt để giải quyết sự cố kỹ thuật ≤ 24 giờ kể từ khi nhận được thông báo.",
-   "noi_dung": "Thời gian có mặt để giải quyết sự cố kỹ thuật: ≤ 24 giờ",
+   "noi_dung": "Thời gian có mặt giải quyết sự cố kỹ thuật: <= 24 giờ",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian có mặt để giải quyết sự cố kỹ thuật",
+     "tham_so": "Thời gian có mặt giải quyết sự cố kỹ thuật",
      "toan_tu": "<=",
      "gia_tri": "24",
      "don_vi": "giờ",
@@ -3481,10 +3197,9 @@
   {
    "block_id": "CV2:231",
    "quote": "Có cam kết cung cấp phụ tùng và linh kiện thay thế theo model thiết bị đã dự thầu, trong vòng tối thiểu ≥ 8 năm.",
-   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: ≥ 8 năm",
+   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: >= 8 năm",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3504,10 +3219,9 @@
   {
    "block_id": "CV2:238",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "noi_dung": "Năm sản xuất: >= 2026",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3527,18 +3241,17 @@
   {
    "block_id": "CV2:238",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Tình trạng hàng hóa: có mới 100%",
+   "noi_dung": "Tình trạng: = mới 100%",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tình trạng hàng hóa",
-     "toan_tu": "co",
+     "tham_so": "Tình trạng",
+     "toan_tu": "=",
      "gia_tri": "mới 100%",
      "don_vi": null,
      "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
@@ -3550,18 +3263,17 @@
   {
    "block_id": "CV2:240",
    "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
-   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: = ISO 13485",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: co ISO 13485",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "dieu_kien_loai_tru",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
-     "toan_tu": "=",
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "co",
      "gia_tri": "ISO 13485",
      "don_vi": null,
      "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 13485",
@@ -3573,64 +3285,61 @@
   {
    "block_id": "CV2:242",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (điện áp): = 220 V",
+   "noi_dung": "Điện áp nguồn: = 220 V",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (điện áp)",
+     "tham_so": "Điện áp nguồn",
      "toan_tu": "=",
      "gia_tri": "220",
      "don_vi": "V",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện",
-     "dieu_kien_do": "sai số ±≤10%"
+     "bo_phan": null,
+     "dieu_kien_do": "sai số ±10%"
     }
    ]
   },
   {
    "block_id": "CV2:242",
    "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (tần số): = 50/60 Hz",
+   "noi_dung": "Tần số nguồn: thuoc_danh_sach 50 hoặc 60 Hz",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (tần số)",
-     "toan_tu": "=",
-     "gia_tri": "50/60",
+     "tham_so": "Tần số nguồn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "50 hoặc 60",
      "don_vi": "Hz",
      "quote": "Nguồn điện cung cấp: 220V ±≤10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:245",
    "quote": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
-   "noi_dung": "Nhiệt độ hoạt động tối đa: ≥ 30 độ",
+   "noi_dung": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa: >= 30 độ",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nhiệt độ hoạt động tối đa",
+     "tham_so": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa",
      "toan_tu": ">=",
      "gia_tri": "30",
      "don_vi": "độ",
@@ -3643,17 +3352,16 @@
   {
    "block_id": "CV2:246",
    "quote": "Độ ẩm tối đa: ≥ 70%",
-   "noi_dung": "Độ ẩm tối đa: ≥ 70 %",
+   "noi_dung": "Môi trường hoạt động — Độ ẩm tối đa: >= 70 %",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Độ ẩm tối đa",
+     "tham_so": "Môi trường hoạt động — Độ ẩm tối đa",
      "toan_tu": ">=",
      "gia_tri": "70",
      "don_vi": "%",
@@ -3666,10 +3374,9 @@
   {
    "block_id": "CV2:251",
    "quote": "Máy chính: 01 bộ",
-   "noi_dung": "Máy chính (số lượng): ≥ 01 bộ",
+   "noi_dung": "Máy chính (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3689,10 +3396,9 @@
   {
    "block_id": "CV2:253",
    "quote": "Dây dẫn khí: 01 cái",
-   "noi_dung": "Dây dẫn khí (số lượng): ≥ 01 cái",
+   "noi_dung": "Dây dẫn khí (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3712,10 +3418,9 @@
   {
    "block_id": "CV2:255",
    "quote": "Bao quấn đầu gối: 01 cái",
-   "noi_dung": "Bao quấn đầu gối (số lượng): ≥ 01 cái",
+   "noi_dung": "Bao quấn đầu gối (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3735,10 +3440,9 @@
   {
    "block_id": "CV2:257",
    "quote": "Bao quấn lưng: 01 cái",
-   "noi_dung": "Bao quấn lưng (số lượng): ≥ 01 cái",
+   "noi_dung": "Bao quấn lưng (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3758,10 +3462,9 @@
   {
    "block_id": "CV2:259",
    "quote": "Bao quấn khuỷu tay: 01 cái",
-   "noi_dung": "Bao quấn khuỷu tay (số lượng): ≥ 01 cái",
+   "noi_dung": "Bao quấn khuỷu tay (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3781,10 +3484,9 @@
   {
    "block_id": "CV2:261",
    "quote": "Bao quấn vai: 01 cái",
-   "noi_dung": "Bao quấn vai (số lượng): ≥ 01 cái",
+   "noi_dung": "Bao quấn vai (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3804,10 +3506,9 @@
   {
    "block_id": "CV2:263",
    "quote": "Bao quấn gót chân: 01 cái",
-   "noi_dung": "Bao quấn gót chân (số lượng): ≥ 01 cái",
+   "noi_dung": "Bao quấn gót chân (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3827,10 +3528,9 @@
   {
    "block_id": "CV2:265",
    "quote": "Túi đựng chuyên dụng: 01 cái",
-   "noi_dung": "Túi đựng chuyên dụng (số lượng): ≥ 01 cái",
+   "noi_dung": "Túi đựng chuyên dụng (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3850,10 +3550,9 @@
   {
    "block_id": "CV2:267",
    "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
-   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3873,10 +3572,9 @@
   {
    "block_id": "CV2:270",
    "quote": "Dải nhiệt độ: từ ≤ 6℃ đến ≥ 40℃",
-   "noi_dung": "Dải nhiệt độ: bao phủ ≤ 6℃ đến ≥ 40℃ ℃",
+   "noi_dung": "Dải nhiệt độ: bao_phu ≤ 6℃ đến ≥ 40℃",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3886,7 +3584,7 @@
      "tham_so": "Dải nhiệt độ",
      "toan_tu": "bao_phu",
      "gia_tri": "≤ 6℃ đến ≥ 40℃",
-     "don_vi": "℃",
+     "don_vi": null,
      "quote": "Dải nhiệt độ: từ ≤ 6℃ đến ≥ 40℃",
      "nhom_yc": "ky_thuat",
      "bo_phan": null
@@ -3896,17 +3594,16 @@
   {
    "block_id": "CV2:271",
    "quote": "Áp lực nén: tối đa ≥ 75 mmHg",
-   "noi_dung": "Áp lực nén tối đa: ≥ 75 mmHg",
+   "noi_dung": "Áp lực nén: >= 75 mmHg",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Áp lực nén tối đa",
+     "tham_so": "Áp lực nén",
      "toan_tu": ">=",
      "gia_tri": "75",
      "don_vi": "mmHg",
@@ -3919,19 +3616,18 @@
   {
    "block_id": "CV2:272",
    "quote": "Có thể cài đặt thời gian điều trị",
-   "noi_dung": "Cài đặt thời gian điều trị: có Có thể cài đặt thời gian điều trị",
+   "noi_dung": "Có thể cài đặt thời gian điều trị: co Có",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Cài đặt thời gian điều trị",
+     "tham_so": "Có thể cài đặt thời gian điều trị",
      "toan_tu": "co",
-     "gia_tri": "Có thể cài đặt thời gian điều trị",
+     "gia_tri": "Có",
      "don_vi": null,
      "quote": "Có thể cài đặt thời gian điều trị",
      "nhom_yc": "ky_thuat",
@@ -3942,10 +3638,9 @@
   {
    "block_id": "CV2:273",
    "quote": "Giao thức điều trị: ≥ 2 giao thức",
-   "noi_dung": "Giao thức điều trị: ≥ 2 giao thức",
+   "noi_dung": "Giao thức điều trị: >= 2 giao thức",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3965,10 +3660,9 @@
   {
    "block_id": "CV2:274",
    "quote": "Chế độ điều trị: ≥ 2 chế độ",
-   "noi_dung": "Chế độ điều trị: ≥ 2 chế độ",
+   "noi_dung": "Chế độ điều trị: >= 2 chế độ",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -3988,10 +3682,9 @@
   {
    "block_id": "CV2:278",
    "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Thời gian giao hàng: ≤ 90 ngày",
+   "noi_dung": "Thời gian giao hàng: <= 90 ngày",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4004,40 +3697,17 @@
      "don_vi": "ngày",
      "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:278",
-   "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Địa điểm giao hàng: = tại nơi sử dụng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Địa điểm giao hàng",
-     "toan_tu": "=",
-     "gia_tri": "tại nơi sử dụng",
-     "don_vi": null,
-     "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": null,
+     "dieu_kien_do": "tại nơi sử dụng"
     }
    ]
   },
   {
    "block_id": "CV2:280",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "noi_dung": "Thời gian bảo hành: >= 12 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4051,47 +3721,23 @@
      "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
      "nhom_yc": "dich_vu_bao_hanh",
      "bo_phan": null,
-     "dieu_kien_do": "kể từ khi ký kết biên bản bàn giao, nghiệm thu"
+     "dieu_kien_do": "kể từ khi ký biên bản bàn giao, nghiệm thu; bảo trì/hiệu chuẩn theo quy định nhà sản xuất"
     }
    ]
   },
   {
    "block_id": "CV2:280",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Bảo trì/hiệu chuẩn trong bảo hành: có theo quy định của nhà sản xuất",
+   "noi_dung": "Chu kỳ bảo trì trong thời gian bảo hành: <= 06 tháng/lần",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Bảo trì/hiệu chuẩn trong bảo hành",
-     "toan_tu": "co",
-     "gia_tri": "theo quy định của nhà sản xuất",
-     "don_vi": null,
-     "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:280",
-   "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Định kỳ bảo trì trong thời gian bảo hành: ≤ 06 tháng/lần",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Định kỳ bảo trì trong thời gian bảo hành",
+     "tham_so": "Chu kỳ bảo trì trong thời gian bảo hành",
      "toan_tu": "<=",
      "gia_tri": "06",
      "don_vi": "tháng/lần",
@@ -4104,10 +3750,9 @@
   {
    "block_id": "CV2:282",
    "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
-   "noi_dung": "Đào tạo chuyển giao công nghệ: = Tại nơi sử dụng",
+   "noi_dung": "Đào tạo chuyển giao công nghệ: co Tại nơi sử dụng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4115,7 +3760,7 @@
    "thong_so": [
     {
      "tham_so": "Đào tạo chuyển giao công nghệ",
-     "toan_tu": "=",
+     "toan_tu": "co",
      "gia_tri": "Tại nơi sử dụng",
      "don_vi": null,
      "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
@@ -4127,10 +3772,9 @@
   {
    "block_id": "CV2:284",
    "quote": "Bảo trì miễn phí nhân công sau bảo hành ≥ 06 tháng.",
-   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: ≥ 06 tháng",
+   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: >= 06 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4150,17 +3794,16 @@
   {
    "block_id": "CV2:286",
    "quote": "Thời gian có mặt để giải quyết sự cố kỹ thuật ≤ 24 giờ kể từ khi nhận được thông báo.",
-   "noi_dung": "Thời gian có mặt để giải quyết sự cố kỹ thuật: ≤ 24 giờ",
+   "noi_dung": "Thời gian có mặt giải quyết sự cố kỹ thuật: <= 24 giờ",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian có mặt để giải quyết sự cố kỹ thuật",
+     "tham_so": "Thời gian có mặt giải quyết sự cố kỹ thuật",
      "toan_tu": "<=",
      "gia_tri": "24",
      "don_vi": "giờ",
@@ -4174,10 +3817,9 @@
   {
    "block_id": "CV2:288",
    "quote": "Có cam kết cung cấp phụ tùng và linh kiện thay thế theo model thiết bị đã dự thầu, trong vòng tối thiểu ≥ 8 năm.",
-   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: ≥ 8 năm",
+   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: >= 8 năm",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4197,10 +3839,9 @@
   {
    "block_id": "CV2:295",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "noi_dung": "Năm sản xuất: >= 2026",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4220,18 +3861,17 @@
   {
    "block_id": "CV2:295",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Tình trạng hàng hóa: có mới 100%",
+   "noi_dung": "Tình trạng: = mới 100%",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tình trạng hàng hóa",
-     "toan_tu": "co",
+     "tham_so": "Tình trạng",
+     "toan_tu": "=",
      "gia_tri": "mới 100%",
      "don_vi": null,
      "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
@@ -4243,10 +3883,9 @@
   {
    "block_id": "CV2:300",
    "quote": "Thiết bị chính: 01 cái",
-   "noi_dung": "Thiết bị chính (số lượng): ≥ 01 cái",
+   "noi_dung": "Thiết bị chính (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4266,10 +3905,9 @@
   {
    "block_id": "CV2:302",
    "quote": "Tay cầm: 02 cái",
-   "noi_dung": "Tay cầm (số lượng): ≥ 02 cái",
+   "noi_dung": "Tay cầm (số lượng): >= 02 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4289,10 +3927,9 @@
   {
    "block_id": "CV2:304",
    "quote": "Bộ điều chỉnh kháng lực: 01 cái",
-   "noi_dung": "Bộ điều chỉnh kháng lực (số lượng): ≥ 01 cái",
+   "noi_dung": "Bộ điều chỉnh kháng lực (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4312,10 +3949,9 @@
   {
    "block_id": "CV2:306",
    "quote": "Đồng hồ điện tử: 01 cái",
-   "noi_dung": "Đồng hồ điện tử (số lượng): ≥ 01 cái",
+   "noi_dung": "Đồng hồ điện tử (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4335,10 +3971,9 @@
   {
    "block_id": "CV2:308",
    "quote": "Yên xe: 01 cái",
-   "noi_dung": "Yên xe (số lượng): ≥ 01 cái",
+   "noi_dung": "Yên xe (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4358,10 +3993,9 @@
   {
    "block_id": "CV2:310",
    "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
-   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4381,10 +4015,9 @@
   {
    "block_id": "CV2:313",
    "quote": "Yêu cầu chức năng: Dùng để cải thiện tầm vận động và khả năng phối hợp của chi dưới",
-   "noi_dung": "Yêu cầu chức năng: có Dùng để cải thiện tầm vận động và khả năng phối hợp của chi dưới",
+   "noi_dung": "Yêu cầu chức năng: co Dùng để cải thiện tầm vận động và khả năng phối hợp của chi dưới",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4404,10 +4037,9 @@
   {
    "block_id": "CV2:314",
    "quote": "Hệ thống kháng lực: Tùy chỉnh lực cản theo cường độ tập luyện",
-   "noi_dung": "Hệ thống kháng lực: có Tùy chỉnh lực cản theo cường độ tập luyện",
+   "noi_dung": "Hệ thống kháng lực: co Tùy chỉnh lực cản theo cường độ tập luyện",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4427,19 +4059,18 @@
   {
    "block_id": "CV2:315",
    "quote": "Màn hình/Đồng hồ điện tử hiển thị đa năng: Hiển thị các thông số tập luyện cơ bản gồm: Tốc độ, Quãng đường, Lượng calo tiêu thụ, Nhịp tim và các thông số kỹ thuật liên quan.",
-   "noi_dung": "Màn hình/Đồng hồ điện tử hiển thị thông số tập luyện: có Tốc độ, Quãng đường, Lượng calo tiêu thụ, Nhịp tim",
+   "noi_dung": "Màn hình/Đồng hồ điện tử hiển thị đa năng: co Hiển thị các thông số tập luyện cơ bản gồm: Tốc độ, Quãng đường, Lượng calo tiêu thụ, Nhịp tim và các thông số kỹ thuật liên quan",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Màn hình/Đồng hồ điện tử hiển thị thông số tập luyện",
+     "tham_so": "Màn hình/Đồng hồ điện tử hiển thị đa năng",
      "toan_tu": "co",
-     "gia_tri": "Tốc độ, Quãng đường, Lượng calo tiêu thụ, Nhịp tim",
+     "gia_tri": "Hiển thị các thông số tập luyện cơ bản gồm: Tốc độ, Quãng đường, Lượng calo tiêu thụ, Nhịp tim và các thông số kỹ thuật liên quan",
      "don_vi": null,
      "quote": "Màn hình/Đồng hồ điện tử hiển thị đa năng: Hiển thị các thông số tập luyện cơ bản gồm: Tốc độ, Quãng đường, Lượng calo tiêu thụ, Nhịp tim và các thông số kỹ thuật liên quan.",
      "nhom_yc": "ky_thuat",
@@ -4450,10 +4081,9 @@
   {
    "block_id": "CV2:319",
    "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Thời gian giao hàng: ≤ 90 ngày",
+   "noi_dung": "Thời gian giao hàng: <= 90 ngày",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4466,40 +4096,17 @@
      "don_vi": "ngày",
      "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:319",
-   "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Địa điểm giao hàng: = tại nơi sử dụng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Xe đạp tập",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Địa điểm giao hàng",
-     "toan_tu": "=",
-     "gia_tri": "tại nơi sử dụng",
-     "don_vi": null,
-     "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": null,
+     "dieu_kien_do": "tại nơi sử dụng"
     }
    ]
   },
   {
    "block_id": "CV2:321",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "noi_dung": "Thời gian bảo hành: >= 12 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4513,47 +4120,23 @@
      "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
      "nhom_yc": "dich_vu_bao_hanh",
      "bo_phan": null,
-     "dieu_kien_do": "kể từ khi ký kết biên bản bàn giao, nghiệm thu"
+     "dieu_kien_do": "kể từ khi ký biên bản bàn giao, nghiệm thu; bảo trì/hiệu chuẩn theo quy định nhà sản xuất"
     }
    ]
   },
   {
    "block_id": "CV2:321",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Bảo trì/hiệu chuẩn trong bảo hành: có theo quy định của nhà sản xuất",
+   "noi_dung": "Chu kỳ bảo trì trong thời gian bảo hành: <= 06 tháng/lần",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Bảo trì/hiệu chuẩn trong bảo hành",
-     "toan_tu": "co",
-     "gia_tri": "theo quy định của nhà sản xuất",
-     "don_vi": null,
-     "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:321",
-   "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Định kỳ bảo trì trong thời gian bảo hành: ≤ 06 tháng/lần",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Xe đạp tập",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Định kỳ bảo trì trong thời gian bảo hành",
+     "tham_so": "Chu kỳ bảo trì trong thời gian bảo hành",
      "toan_tu": "<=",
      "gia_tri": "06",
      "don_vi": "tháng/lần",
@@ -4566,10 +4149,9 @@
   {
    "block_id": "CV2:323",
    "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
-   "noi_dung": "Đào tạo chuyển giao công nghệ: = Tại nơi sử dụng",
+   "noi_dung": "Đào tạo chuyển giao công nghệ: co Tại nơi sử dụng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4577,7 +4159,7 @@
    "thong_so": [
     {
      "tham_so": "Đào tạo chuyển giao công nghệ",
-     "toan_tu": "=",
+     "toan_tu": "co",
      "gia_tri": "Tại nơi sử dụng",
      "don_vi": null,
      "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
@@ -4589,10 +4171,9 @@
   {
    "block_id": "CV2:325",
    "quote": "Bảo trì miễn phí nhân công sau bảo hành ≥ 06 tháng.",
-   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: ≥ 06 tháng",
+   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: >= 06 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4612,17 +4193,16 @@
   {
    "block_id": "CV2:327",
    "quote": "Thời gian có mặt để giải quyết sự cố kỹ thuật ≤ 24 giờ kể từ khi nhận được thông báo.",
-   "noi_dung": "Thời gian có mặt để giải quyết sự cố kỹ thuật: ≤ 24 giờ",
+   "noi_dung": "Thời gian có mặt giải quyết sự cố kỹ thuật: <= 24 giờ",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian có mặt để giải quyết sự cố kỹ thuật",
+     "tham_so": "Thời gian có mặt giải quyết sự cố kỹ thuật",
      "toan_tu": "<=",
      "gia_tri": "24",
      "don_vi": "giờ",
@@ -4636,10 +4216,9 @@
   {
    "block_id": "CV2:329",
    "quote": "Có cam kết cung cấp phụ tùng và linh kiện thay thế theo model thiết bị đã dự thầu, trong vòng tối thiểu ≥ 8 năm.",
-   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: ≥ 8 năm",
+   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: >= 8 năm",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Xe đạp tập",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4659,10 +4238,9 @@
   {
    "block_id": "CV2:336",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Năm sản xuất: ≥ 2026",
+   "noi_dung": "Năm sản xuất: >= 2026",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4682,18 +4260,17 @@
   {
    "block_id": "CV2:336",
    "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
-   "noi_dung": "Tình trạng hàng hóa: có mới 100%",
+   "noi_dung": "Tình trạng: = mới 100%",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tình trạng hàng hóa",
-     "toan_tu": "co",
+     "tham_so": "Tình trạng",
+     "toan_tu": "=",
      "gia_tri": "mới 100%",
      "don_vi": null,
      "quote": "Năm sản xuất 2026 trở về sau, mới 100%",
@@ -4705,18 +4282,17 @@
   {
    "block_id": "CV2:338",
    "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 9001 hoặc tương đương",
-   "noi_dung": "Tiêu chuẩn chất lượng nhà sản xuất: = ISO 9001 hoặc tương đương",
+   "noi_dung": "Tiêu chuẩn quản lý chất lượng nhà sản xuất: co ISO 9001 hoặc tương đương",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "dieu_kien_loai_tru",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tiêu chuẩn chất lượng nhà sản xuất",
-     "toan_tu": "=",
+     "tham_so": "Tiêu chuẩn quản lý chất lượng nhà sản xuất",
+     "toan_tu": "co",
      "gia_tri": "ISO 9001 hoặc tương đương",
      "don_vi": null,
      "quote": "Nhà sản xuất đạt tiêu chuẩn ISO 9001 hoặc tương đương",
@@ -4728,23 +4304,22 @@
   {
    "block_id": "CV2:340",
    "quote": "Nguồn điện cung cấp: 220V ±10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (điện áp): = 220 V",
+   "noi_dung": "Điện áp nguồn: = 220 V",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (điện áp)",
+     "tham_so": "Điện áp nguồn",
      "toan_tu": "=",
      "gia_tri": "220",
      "don_vi": "V",
      "quote": "Nguồn điện cung cấp: 220V ±10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện",
+     "bo_phan": null,
      "dieu_kien_do": "sai số ±10%"
     }
    ]
@@ -4752,40 +4327,38 @@
   {
    "block_id": "CV2:340",
    "quote": "Nguồn điện cung cấp: 220V ±10%, 50/60 Hz",
-   "noi_dung": "Nguồn điện cung cấp (tần số): = 50/60 Hz",
+   "noi_dung": "Tần số nguồn: thuoc_danh_sach 50 hoặc 60 Hz",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
-   "nhom_phu": "Nguồn điện",
+   "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nguồn điện cung cấp (tần số)",
-     "toan_tu": "=",
-     "gia_tri": "50/60",
+     "tham_so": "Tần số nguồn",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "50 hoặc 60",
      "don_vi": "Hz",
      "quote": "Nguồn điện cung cấp: 220V ±10%, 50/60 Hz",
      "nhom_yc": "yeu_cau_chung",
-     "bo_phan": "Nguồn điện"
+     "bo_phan": null
     }
    ]
   },
   {
    "block_id": "CV2:343",
    "quote": "Nhiệt độ hoạt động tối đa: ≥ 30°C",
-   "noi_dung": "Nhiệt độ hoạt động tối đa: ≥ 30 °C",
+   "noi_dung": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa: >= 30 °C",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Nhiệt độ hoạt động tối đa",
+     "tham_so": "Môi trường hoạt động — Nhiệt độ hoạt động tối đa",
      "toan_tu": ">=",
      "gia_tri": "30",
      "don_vi": "°C",
@@ -4798,17 +4371,16 @@
   {
    "block_id": "CV2:344",
    "quote": "Độ ẩm tối đa: ≥ 70%",
-   "noi_dung": "Độ ẩm tối đa: ≥ 70 %",
+   "noi_dung": "Môi trường hoạt động — Độ ẩm tối đa: >= 70 %",
    "nhom": "yeu_cau_chung",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": "Môi trường hoạt động",
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Độ ẩm tối đa",
+     "tham_so": "Môi trường hoạt động — Độ ẩm tối đa",
      "toan_tu": ">=",
      "gia_tri": "70",
      "don_vi": "%",
@@ -4821,10 +4393,9 @@
   {
    "block_id": "CV2:349",
    "quote": "Máy chính: 01 cái",
-   "noi_dung": "Máy chính (số lượng): ≥ 01 cái",
+   "noi_dung": "Máy chính (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4844,10 +4415,9 @@
   {
    "block_id": "CV2:351",
    "quote": "Dây nguồn: 01 bộ",
-   "noi_dung": "Dây nguồn (số lượng): ≥ 01 bộ",
+   "noi_dung": "Dây nguồn (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4867,10 +4437,9 @@
   {
    "block_id": "CV2:353",
    "quote": "Nắp đậy bình thủy tinh: 03 cái",
-   "noi_dung": "Nắp đậy bình thủy tinh (số lượng): ≥ 03 cái",
+   "noi_dung": "Nắp đậy bình thủy tinh (số lượng): >= 03 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4890,10 +4459,9 @@
   {
    "block_id": "CV2:355",
    "quote": "Bình thủy tinh (bên trong có giỏ chụp thuốc): 03 cái",
-   "noi_dung": "Bình thủy tinh (bên trong có giỏ chụp thuốc) (số lượng): ≥ 03 cái",
+   "noi_dung": "Bình thủy tinh (bên trong có giỏ chụp thuốc) (số lượng): >= 03 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4913,10 +4481,9 @@
   {
    "block_id": "CV2:357",
    "quote": "Bảng điều khiển sắc thuốc: 03 cái",
-   "noi_dung": "Bảng điều khiển sắc thuốc (số lượng): ≥ 03 cái",
+   "noi_dung": "Bảng điều khiển sắc thuốc (số lượng): >= 03 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4936,10 +4503,9 @@
   {
    "block_id": "CV2:359",
    "quote": "Bảng điều khiển đóng gói: 01 cái",
-   "noi_dung": "Bảng điều khiển đóng gói (số lượng): ≥ 01 cái",
+   "noi_dung": "Bảng điều khiển đóng gói (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4959,10 +4525,9 @@
   {
    "block_id": "CV2:361",
    "quote": "Ngăn lưu trữ: 01 cái",
-   "noi_dung": "Ngăn lưu trữ (số lượng): ≥ 01 cái",
+   "noi_dung": "Ngăn lưu trữ (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -4982,10 +4547,9 @@
   {
    "block_id": "CV2:363",
    "quote": "Khay trượt túi thuốc sau khi đóng gói: 01 cái",
-   "noi_dung": "Khay trượt túi thuốc sau khi đóng gói (số lượng): ≥ 01 cái",
+   "noi_dung": "Khay trượt túi thuốc sau khi đóng gói (số lượng): >= 01 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5005,10 +4569,9 @@
   {
    "block_id": "CV2:365",
    "quote": "Bánh xe có khoá bánh: 04 cái",
-   "noi_dung": "Bánh xe có khoá bánh (số lượng): ≥ 04 cái",
+   "noi_dung": "Bánh xe có khoá bánh (số lượng): >= 04 cái",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5028,10 +4591,9 @@
   {
    "block_id": "CV2:367",
    "quote": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt: 01 bộ",
-   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): ≥ 01 bộ",
+   "noi_dung": "Tài liệu hướng dẫn sử dụng tiếng Anh và tiếng Việt (số lượng): >= 01 bộ",
    "nhom": "cau_hinh",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5051,18 +4613,17 @@
   {
    "block_id": "CV2:370",
    "quote": "Trang bị hệ thống sắc/chiết xuất dược liệu 03 nồi, tổng dung tích tối thiểu ≥ 60 lít",
-   "noi_dung": "Hệ thống sắc/chiết xuất dược liệu (số nồi): ≥ 03 nồi",
+   "noi_dung": "Hệ thống sắc/chiết xuất dược liệu — số nồi: = 03 nồi",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
+   "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Hệ thống sắc/chiết xuất dược liệu (số nồi)",
-     "toan_tu": ">=",
+     "tham_so": "Hệ thống sắc/chiết xuất dược liệu — số nồi",
+     "toan_tu": "=",
      "gia_tri": "03",
      "don_vi": "nồi",
      "quote": "Trang bị hệ thống sắc/chiết xuất dược liệu 03 nồi, tổng dung tích tối thiểu ≥ 60 lít",
@@ -5074,17 +4635,16 @@
   {
    "block_id": "CV2:370",
    "quote": "Trang bị hệ thống sắc/chiết xuất dược liệu 03 nồi, tổng dung tích tối thiểu ≥ 60 lít",
-   "noi_dung": "Tổng dung tích hệ thống sắc: ≥ 60 lít",
+   "noi_dung": "Hệ thống sắc/chiết xuất dược liệu — tổng dung tích: >= 60 lít",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tổng dung tích hệ thống sắc",
+     "tham_so": "Hệ thống sắc/chiết xuất dược liệu — tổng dung tích",
      "toan_tu": ">=",
      "gia_tri": "60",
      "don_vi": "lít",
@@ -5097,10 +4657,9 @@
   {
    "block_id": "CV2:371",
    "quote": "Công suất tiêu thụ: ≤ 8.2 kW",
-   "noi_dung": "Công suất tiêu thụ: ≤ 8.2 kW",
+   "noi_dung": "Công suất tiêu thụ: <= 8.2 kW",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5120,17 +4679,16 @@
   {
    "block_id": "CV2:372",
    "quote": "Tốc độ đóng gói thành phẩm đạt năng suất ≥ 8 túi/phút",
-   "noi_dung": "Tốc độ đóng gói thành phẩm: ≥ 8 túi/phút",
+   "noi_dung": "Tốc độ đóng gói thành phẩm đạt năng suất: >= 8 túi/phút",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Tốc độ đóng gói thành phẩm",
+     "tham_so": "Tốc độ đóng gói thành phẩm đạt năng suất",
      "toan_tu": ">=",
      "gia_tri": "8",
      "don_vi": "túi/phút",
@@ -5143,10 +4701,9 @@
   {
    "block_id": "CV2:373",
    "quote": "Dải cài đặt thể tích đóng gói ≤ 50 ml - ≥ 250 ml",
-   "noi_dung": "Dải cài đặt thể tích đóng gói: bao phủ ≤ 50 ml - ≥ 250 ml ml",
+   "noi_dung": "Dải cài đặt thể tích đóng gói: bao_phu ≤ 50 ml - ≥ 250 ml",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5156,7 +4713,7 @@
      "tham_so": "Dải cài đặt thể tích đóng gói",
      "toan_tu": "bao_phu",
      "gia_tri": "≤ 50 ml - ≥ 250 ml",
-     "don_vi": "ml",
+     "don_vi": null,
      "quote": "Dải cài đặt thể tích đóng gói ≤ 50 ml - ≥ 250 ml",
      "nhom_yc": "ky_thuat",
      "bo_phan": null
@@ -5166,19 +4723,18 @@
   {
    "block_id": "CV2:374",
    "quote": "Dải nhiệt độ cài đặt: 0 - ≥ 130℃ hoặc Tự động chuyển chế độ Đun sang chế độ om khi đạt ≥100°C",
-   "noi_dung": "Dải nhiệt độ cài đặt: thuộc 0 - ≥ 130℃ hoặc Tự động chuyển chế độ Đun sang chế độ om khi đạt ≥100°C",
+   "noi_dung": "Dải nhiệt độ cài đặt: thuoc_danh_sach 0 - ≥ 130℃ hoặc tự động chuyển chế độ đun sang om khi đạt ≥100°C",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.75,
+   "do_tin_cay": 0.9,
    "thong_so": [
     {
      "tham_so": "Dải nhiệt độ cài đặt",
      "toan_tu": "thuoc_danh_sach",
-     "gia_tri": "0 - ≥ 130℃ hoặc Tự động chuyển chế độ Đun sang chế độ om khi đạt ≥100°C",
+     "gia_tri": "0 - ≥ 130℃ hoặc tự động chuyển chế độ đun sang om khi đạt ≥100°C",
      "don_vi": null,
      "quote": "Dải nhiệt độ cài đặt: 0 - ≥ 130℃ hoặc Tự động chuyển chế độ Đun sang chế độ om khi đạt ≥100°C",
      "nhom_yc": "ky_thuat",
@@ -5189,10 +4745,9 @@
   {
    "block_id": "CV2:375",
    "quote": "Hệ thống điều khiển kỹ thuật số",
-   "noi_dung": "Hệ thống điều khiển kỹ thuật số: có Hệ thống điều khiển kỹ thuật số",
+   "noi_dung": "Hệ thống điều khiển kỹ thuật số: co Có",
    "nhom": "ky_thuat",
    "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5201,7 +4756,7 @@
     {
      "tham_so": "Hệ thống điều khiển kỹ thuật số",
      "toan_tu": "co",
-     "gia_tri": "Hệ thống điều khiển kỹ thuật số",
+     "gia_tri": "Có",
      "don_vi": null,
      "quote": "Hệ thống điều khiển kỹ thuật số",
      "nhom_yc": "ky_thuat",
@@ -5212,10 +4767,9 @@
   {
    "block_id": "CV2:379",
    "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Thời gian giao hàng: ≤ 90 ngày",
+   "noi_dung": "Thời gian giao hàng: <= 90 ngày",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5228,40 +4782,17 @@
      "don_vi": "ngày",
      "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
      "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:379",
-   "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-   "noi_dung": "Địa điểm giao hàng: = tại nơi sử dụng",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy sắc thuốc đóng gói",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Địa điểm giao hàng",
-     "toan_tu": "=",
-     "gia_tri": "tại nơi sử dụng",
-     "don_vi": null,
-     "quote": "Thời gian giao hàng: ≤ 90 ngày. Địa điểm giao hàng: tại nơi sử dụng",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
+     "bo_phan": null,
+     "dieu_kien_do": "tại nơi sử dụng"
     }
    ]
   },
   {
    "block_id": "CV2:381",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Thời gian bảo hành: ≥ 12 tháng",
+   "noi_dung": "Thời gian bảo hành: >= 12 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5275,47 +4806,23 @@
      "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
      "nhom_yc": "dich_vu_bao_hanh",
      "bo_phan": null,
-     "dieu_kien_do": "kể từ khi ký kết biên bản bàn giao, nghiệm thu"
+     "dieu_kien_do": "kể từ khi ký biên bản bàn giao, nghiệm thu; bảo trì/hiệu chuẩn theo quy định nhà sản xuất"
     }
    ]
   },
   {
    "block_id": "CV2:381",
    "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Bảo trì/hiệu chuẩn trong bảo hành: có theo quy định của nhà sản xuất",
+   "noi_dung": "Chu kỳ bảo trì trong thời gian bảo hành: <= 06 tháng/lần",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Bảo trì/hiệu chuẩn trong bảo hành",
-     "toan_tu": "co",
-     "gia_tri": "theo quy định của nhà sản xuất",
-     "don_vi": null,
-     "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-     "nhom_yc": "dich_vu_bao_hanh",
-     "bo_phan": null
-    }
-   ]
-  },
-  {
-   "block_id": "CV2:381",
-   "quote": "Thời gian bảo hành: ≥ 12 tháng kể từ khi ký kết biên bản bàn giao, nghiệm thu với bên mua, bên bán phải thực hiện bảo trì/hiệu chuẩn theo quy định của nhà sản xuất. Định kỳ thực hiện bảo trì trong thời gian bảo hành ≤ 06 tháng/lần.",
-   "noi_dung": "Định kỳ bảo trì trong thời gian bảo hành: ≤ 06 tháng/lần",
-   "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
-   "hang_muc": "Máy sắc thuốc đóng gói",
-   "nhom_phu": null,
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.9,
-   "thong_so": [
-    {
-     "tham_so": "Định kỳ bảo trì trong thời gian bảo hành",
+     "tham_so": "Chu kỳ bảo trì trong thời gian bảo hành",
      "toan_tu": "<=",
      "gia_tri": "06",
      "don_vi": "tháng/lần",
@@ -5328,10 +4835,9 @@
   {
    "block_id": "CV2:383",
    "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
-   "noi_dung": "Đào tạo chuyển giao công nghệ: = Tại nơi sử dụng",
+   "noi_dung": "Đào tạo chuyển giao công nghệ: co Tại nơi sử dụng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5339,7 +4845,7 @@
    "thong_so": [
     {
      "tham_so": "Đào tạo chuyển giao công nghệ",
-     "toan_tu": "=",
+     "toan_tu": "co",
      "gia_tri": "Tại nơi sử dụng",
      "don_vi": null,
      "quote": "Đào tạo chuyển giao công nghệ: Tại nơi sử dụng.",
@@ -5351,10 +4857,9 @@
   {
    "block_id": "CV2:385",
    "quote": "Bảo trì miễn phí nhân công sau bảo hành ≥ 06 tháng.",
-   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: ≥ 06 tháng",
+   "noi_dung": "Bảo trì miễn phí nhân công sau bảo hành: >= 06 tháng",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5374,17 +4879,16 @@
   {
    "block_id": "CV2:387",
    "quote": "Thời gian có mặt để giải quyết sự cố kỹ thuật ≤ 24 giờ kể từ khi nhận được thông báo.",
-   "noi_dung": "Thời gian có mặt để giải quyết sự cố kỹ thuật: ≤ 24 giờ",
+   "noi_dung": "Thời gian có mặt giải quyết sự cố kỹ thuật: <= 24 giờ",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
    "do_tin_cay": 0.9,
    "thong_so": [
     {
-     "tham_so": "Thời gian có mặt để giải quyết sự cố kỹ thuật",
+     "tham_so": "Thời gian có mặt giải quyết sự cố kỹ thuật",
      "toan_tu": "<=",
      "gia_tri": "24",
      "don_vi": "giờ",
@@ -5398,10 +4902,9 @@
   {
    "block_id": "CV2:389",
    "quote": "Có cam kết cung cấp phụ tùng và linh kiện thay thế theo model thiết bị đã dự thầu, trong vòng tối thiểu ≥ 8 năm.",
-   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: ≥ 8 năm",
+   "noi_dung": "Cam kết cung cấp phụ tùng, linh kiện thay thế: >= 8 năm",
    "nhom": "dich_vu_bao_hanh",
-   "loai": "ky_thuat_cot_loi",
-   "phan_lo": null,
+   "loai": "bat_buoc",
    "hang_muc": "Máy sắc thuốc đóng gói",
    "nhom_phu": null,
    "hinh_thuc_nop": "khong_nop",
@@ -5419,42 +4922,201 @@
    ]
   }
  ],
- "co_phap_ly": [
-  {
-   "block_id": "CV2:19",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc khối EU hoặc G7",
-   "giai_thich": "Máy điều trị bằng từ trường toàn thân yêu cầu xuất xứ máy chính EU hoặc G7 (cũng ghi ở Mẫu 01A)",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ căn cứ yêu cầu xuất xứ EU hoặc G7 (khoản 2 Điều 44 Luật Đấu thầu)."
-  },
-  {
-   "block_id": "CV2:78",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc G7",
-   "giai_thich": "Máy laser nội mạch yêu cầu xuất xứ máy chính G7 (cũng ghi ở Mẫu 01A)",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ căn cứ yêu cầu xuất xứ G7."
-  },
-  {
-   "block_id": "CV2:144",
-   "loai_co": "xuat_xu_cu_the",
-   "quote": "Xuất xứ máy chính: Một trong các quốc gia thuộc nhóm nước OECD",
-   "giai_thich": "Máy đo mật độ xương toàn thân yêu cầu xuất xứ máy chính OECD (cũng ghi ở Mẫu 01A)",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ căn cứ yêu cầu xuất xứ OECD."
-  },
-  {
-   "block_id": "CV2:216",
-   "loai_co": "khac",
-   "quote": "- Đo và phân tích toàn thân đối với động vật nhỏ",
-   "giai_thich": "Phần mềm máy đo mật độ xương của bệnh viện phục hồi chức năng yêu cầu đo, phân tích toàn thân động vật nhỏ: bất thường với công dụng thiết bị, có thể thu hẹp hãng đáp ứng",
-   "de_xuat_lam_ro": "Đề nghị chủ đầu tư làm rõ nhu cầu chức năng đo, phân tích động vật nhỏ hoặc bỏ yêu cầu này."
-  }
- ],
+ "co_phap_ly": [],
  "khong_phai_yeu_cau": [
+  "CV2:4",
   "CV2:5",
+  "CV2:6",
+  "CV2:7",
+  "CV2:8",
+  "CV2:10",
+  "CV2:12",
+  "CV2:14",
+  "CV2:15",
+  "CV2:18",
+  "CV2:20",
+  "CV2:21",
+  "CV2:22",
+  "CV2:23",
+  "CV2:25",
+  "CV2:27",
+  "CV2:29",
+  "CV2:31",
+  "CV2:33",
+  "CV2:35",
+  "CV2:37",
+  "CV2:39",
+  "CV2:40",
+  "CV2:48",
+  "CV2:49",
+  "CV2:50",
+  "CV2:52",
+  "CV2:54",
+  "CV2:56",
+  "CV2:58",
+  "CV2:60",
+  "CV2:63",
   "CV2:64",
+  "CV2:65",
+  "CV2:66",
+  "CV2:67",
+  "CV2:69",
+  "CV2:71",
+  "CV2:73",
+  "CV2:74",
+  "CV2:77",
+  "CV2:79",
+  "CV2:80",
+  "CV2:81",
+  "CV2:82",
+  "CV2:84",
+  "CV2:86",
+  "CV2:88",
+  "CV2:90",
+  "CV2:92",
+  "CV2:94",
+  "CV2:96",
+  "CV2:98",
+  "CV2:99",
+  "CV2:106",
+  "CV2:111",
+  "CV2:114",
+  "CV2:115",
+  "CV2:116",
+  "CV2:118",
+  "CV2:120",
+  "CV2:122",
+  "CV2:124",
+  "CV2:126",
+  "CV2:129",
   "CV2:130",
+  "CV2:131",
+  "CV2:132",
+  "CV2:133",
+  "CV2:135",
+  "CV2:137",
+  "CV2:139",
+  "CV2:140",
+  "CV2:143",
+  "CV2:145",
+  "CV2:146",
+  "CV2:147",
+  "CV2:148",
+  "CV2:150",
+  "CV2:151",
+  "CV2:153",
+  "CV2:155",
+  "CV2:157",
+  "CV2:158",
+  "CV2:160",
+  "CV2:162",
+  "CV2:164",
+  "CV2:166",
+  "CV2:168",
+  "CV2:169",
+  "CV2:170",
+  "CV2:173",
+  "CV2:181",
+  "CV2:186",
+  "CV2:189",
+  "CV2:192",
+  "CV2:194",
+  "CV2:196",
+  "CV2:201",
+  "CV2:218",
+  "CV2:219",
+  "CV2:220",
+  "CV2:222",
+  "CV2:224",
+  "CV2:226",
+  "CV2:228",
+  "CV2:230",
+  "CV2:233",
   "CV2:234",
+  "CV2:235",
+  "CV2:236",
+  "CV2:237",
+  "CV2:239",
+  "CV2:241",
+  "CV2:243",
+  "CV2:244",
+  "CV2:247",
+  "CV2:248",
+  "CV2:249",
+  "CV2:250",
+  "CV2:252",
+  "CV2:254",
+  "CV2:256",
+  "CV2:258",
+  "CV2:260",
+  "CV2:262",
+  "CV2:264",
+  "CV2:266",
+  "CV2:268",
+  "CV2:269",
+  "CV2:275",
+  "CV2:276",
+  "CV2:277",
+  "CV2:279",
+  "CV2:281",
+  "CV2:283",
+  "CV2:285",
+  "CV2:287",
+  "CV2:290",
   "CV2:291",
-  "CV2:332"
+  "CV2:292",
+  "CV2:293",
+  "CV2:294",
+  "CV2:296",
+  "CV2:297",
+  "CV2:298",
+  "CV2:299",
+  "CV2:301",
+  "CV2:303",
+  "CV2:305",
+  "CV2:307",
+  "CV2:309",
+  "CV2:311",
+  "CV2:312",
+  "CV2:316",
+  "CV2:317",
+  "CV2:318",
+  "CV2:320",
+  "CV2:322",
+  "CV2:324",
+  "CV2:326",
+  "CV2:328",
+  "CV2:331",
+  "CV2:332",
+  "CV2:333",
+  "CV2:334",
+  "CV2:335",
+  "CV2:337",
+  "CV2:339",
+  "CV2:341",
+  "CV2:342",
+  "CV2:345",
+  "CV2:346",
+  "CV2:347",
+  "CV2:348",
+  "CV2:350",
+  "CV2:352",
+  "CV2:354",
+  "CV2:356",
+  "CV2:358",
+  "CV2:360",
+  "CV2:362",
+  "CV2:364",
+  "CV2:366",
+  "CV2:368",
+  "CV2:369",
+  "CV2:376",
+  "CV2:377",
+  "CV2:378",
+  "CV2:380",
+  "CV2:382",
+  "CV2:384",
+  "CV2:386",
+  "CV2:388"
  ]
 }
