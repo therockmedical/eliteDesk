@@ -63,7 +63,7 @@ _TUONG_DUONG = re.compile(r"hoặc\s+tương\s+đương", re.IGNORECASE)
 # (người dùng chốt 16/12/2026)
 _TUONG_THICH = re.compile(r"(dùng|sử dụng)(\s+\S+){0,8}?\s+(máy|thiết bị|hệ thống)\b|tương thích", re.IGNORECASE)
 _XUAT_XU = re.compile(r"xuất\s+xứ", re.IGNORECASE)
-_NHOM_NUOC = re.compile(r"\b(G7|G20|EU|OECD|châu Âu|Châu Âu|Bắc Mỹ|Tây Âu|Nhật Bản|Hoa Kỳ|Mỹ|Đức|Anh|Pháp|Ý)\b")
+_NHOM_NUOC = re.compile(r"\b(G7|G20|EU|OECD|châu Âu|Châu Âu|Bắc Mỹ|Tây Âu|Nhật Bản|Hoa Kỳ|Mỹ|Đức|Anh|Pháp|Ý|UK)\b")
 _HUONG_DAN_KE_KHAI = re.compile(r"không ghi chung chung|kê khai|ghi rõ", re.IGNORECASE)
 _GPBH = re.compile(r"giấy phép bán hàng|ủy quyền bán hàng|uỷ quyền bán hàng|giấy ủy quyền của (nhà|hãng) sản xuất|"
                    r"chứng nhận quan hệ đối tác|cam kết hỗ trợ kỹ thuật[^.]{0,60}(nhà|hãng) sản xuất", re.IGNORECASE)
@@ -138,6 +138,10 @@ def _co(loai_co: str, muc: str, goi: GoiDaParse, bid: str, quote: str, giai_thic
     }
 
 
+_XX_GHI_CHU = ("Được nêu theo nhóm nước, nhưng nếu không gồm Việt Nam thì hàng xuất xứ Việt Nam vẫn được xem xét, "
+               "đánh giá.")
+
+
 def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
     out: list[dict] = []
     ky_thuat = [b for c in CHUNK_KY_THUAT for b in goi.chunks.get(c, [])]
@@ -153,12 +157,13 @@ def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
                                f"Đề nghị chủ đầu tư làm rõ yêu cầu \"{ten}\" có chấp nhận sản phẩm tương đương "
                                "không và nội hàm tương đương là gì.", "nhan_hieu"))
         if _XUAT_XU.search(t) and _NHOM_NUOC.search(t) and not _HUONG_DAN_KE_KHAI.search(t):
-            nhom = _NHOM_NUOC.search(t).group(1)
-            out.append(_co("xuat_xu_cu_the", CAN_XEM, goi, bid, t,
-                           f"Yêu cầu xuất xứ theo nhóm nước/quốc gia ({nhom}). Được nêu theo nhóm nước, nhưng nếu "
-                           "không gồm Việt Nam thì hàng xuất xứ Việt Nam vẫn được xem xét, đánh giá.",
-                           "Đề nghị làm rõ yêu cầu xuất xứ áp dụng cho máy chính hay cả phụ kiện, và xác nhận hàng "
-                           "hóa xuất xứ Việt Nam vẫn được đánh giá.", "xuat_xu"))
+            nhom = list(dict.fromkeys(m.group(1) for m in _NHOM_NUOC.finditer(t)))
+            c = _co("xuat_xu_cu_the", CAN_XEM, goi, bid, t,
+                    f"Yêu cầu xuất xứ theo nhóm nước/quốc gia ({'/'.join(nhom)}). {_XX_GHI_CHU}",
+                    "Đề nghị làm rõ yêu cầu xuất xứ áp dụng cho máy chính hay cả phụ kiện, và xác nhận hàng "
+                    "hóa xuất xứ Việt Nam vẫn được đánh giá.", "xuat_xu")
+            c["nhom_nuoc"] = nhom
+            out.append(c)
     for c in ("01_e_bdl", "02_nang_luc_kinh_nghiem", *sorted(CHUNK_KY_THUAT)):
         for bid in goi.chunks.get(c, []):
             t = goi.khoi[bid].van_ban
@@ -318,6 +323,17 @@ def _gop_cung_loai(ds: list[dict], order: dict[str, int]) -> list[dict]:
             x["cac_khoi"].append(c["block_id"])
         if c.get("de_xuat_lam_ro") and not x.get("de_xuat_lam_ro"):
             x["de_xuat_lam_ro"] = c["de_xuat_lam_ro"]
+        if "nhom_nuoc" in c:  # xuất xứ: giữ nhóm nước của từng khối (IB2600622118: G7, EU/UK, OECD theo phần)
+            x.setdefault("_theo_khoi", [(x["block_id"], x.get("nhom_nuoc", []))]).append((c["block_id"], c["nhom_nuoc"]))
+    for c in out:
+        c.pop("nhom_nuoc", None)
+        theo = c.pop("_theo_khoi", None)
+        if theo and len({tuple(n) for _, n in theo}) > 1:
+            nhom: dict[str, list[str]] = {}
+            for b, n in theo:
+                nhom.setdefault("/".join(n), []).append(b)
+            c["giai_thich"] = ("Yêu cầu xuất xứ theo nhóm nước khác nhau giữa các khối: "
+                               + "; ".join(f"{k} ({', '.join(v)})" for k, v in nhom.items()) + ". " + _XX_GHI_CHU)
     return out
 
 

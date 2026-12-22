@@ -419,6 +419,19 @@ def test_gop_co_cung_loai():
     assert out[0]["cac_khoi"] == ["CV:2", "CV:9"]
 
 
+def test_gop_co_xuat_xu_giu_moi_nhom_nuoc():
+    """IB2600622118 (phản hồi 22/12/2026): G7 ở Phần 1–2, EU/UK ở Phần 3–5, OECD ở phần khác: cờ gộp phải nêu đủ."""
+    from bid_core.extract.co import _gop_cung_loai
+
+    ds = [{"block_id": b, "loai_co": "xuat_xu_cu_the", "muc": "can_xem", "de_xuat_lam_ro": "", "giai_thich": "x",
+           "nhom_nuoc": n} for b, n in [("CV:2", ["G7"]), ("CV:5", ["EU", "UK"]), ("CV:8", ["OECD"]),
+                                         ("CV:9", ["OECD"])]]
+    out = _gop_cung_loai(ds, {f"CV:{i}": i for i in range(10)})
+    assert len(out) == 1 and out[0]["cac_khoi"] == ["CV:2", "CV:5", "CV:8", "CV:9"]
+    g = out[0]["giai_thich"]
+    assert "G7 (CV:2)" in g and "EU/UK (CV:5)" in g and "OECD (CV:8, CV:9)" in g and "nhom_nuoc" not in out[0]
+
+
 def test_danh_sach_roi_khong_phai_dai():
     """LLM ghi bao_phu cho "27G, 30G" (danh sách) thì code sửa thành co; dải "0,1 – 25" giữ nguyên."""
     from bid_core.extract.kiem import _la_danh_sach_roi
