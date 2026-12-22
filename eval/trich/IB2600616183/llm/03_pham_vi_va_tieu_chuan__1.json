@@ -1,8 +1,6 @@
 {
  "ma_tbmt": "IB2600616183",
- "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v7",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-6",
  "khoi_da_doc": [
   "WF:72.1",
   "WF:72.2",
@@ -110,311 +108,490 @@
  "yeu_cau": [
   {
    "block_id": "WF:72.3",
-   "quote": "1 Máy điều trị bằng từ trường toàn thân Máy 1 Theo quy định tại",
-   "noi_dung": "Cung cấp 01 Máy điều trị bằng từ trường toàn thân",
+   "quote": "1 Máy điều trị bằng từ trường toàn thân Máy 1",
+   "noi_dung": "Cung cấp Máy điều trị bằng từ trường toàn thân: 1 máy",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Máy điều trị bằng từ trường toàn thân",
    "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hang_muc": "Máy điều trị bằng từ trường toàn thân"
   },
   {
    "block_id": "WF:72.4",
-   "quote": "Chương V Xuất xứ (máy chính): EU hoặc G7 Bệnh viện Phục hồi chức năng 90 ngày",
-   "noi_dung": "Máy điều trị bằng từ trường toàn thân: xuất xứ máy chính EU hoặc G7; tiến độ 90 ngày",
+   "quote": "Xuất xứ (máy chính): EU hoặc G7",
+   "noi_dung": "Máy điều trị bằng từ trường toàn thân: xuất xứ máy chính EU hoặc G7",
    "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy điều trị bằng từ trường toàn thân",
+   "loai": "dieu_kien_loai_tru",
    "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy điều trị bằng từ trường toàn thân"
   },
   {
    "block_id": "WF:72.4",
-   "quote": "2 Máy laser nội mạch Máy 1 Theo quy định tại",
-   "noi_dung": "Cung cấp 01 Máy laser nội mạch",
+   "quote": "Bệnh viện Phục hồi chức năng 90 ngày",
+   "noi_dung": "Máy điều trị bằng từ trường toàn thân: giao tại Bệnh viện Phục hồi chức năng trong 90 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Máy laser nội mạch",
    "hinh_thuc_nop": "webform",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hang_muc": "Máy điều trị bằng từ trường toàn thân"
+  },
+  {
+   "block_id": "WF:72.4",
+   "quote": "2 Máy laser nội mạch Máy 1",
+   "noi_dung": "Cung cấp Máy laser nội mạch: 1 máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy laser nội mạch"
   },
   {
    "block_id": "WF:72.5",
-   "quote": "Chương V Xuất xứ (máy chính): G7 Bệnh viện Phục hồi chức năng 90 ngày",
-   "noi_dung": "Máy laser nội mạch: xuất xứ máy chính G7; tiến độ 90 ngày",
+   "quote": "Xuất xứ (máy chính): G7",
+   "noi_dung": "Máy laser nội mạch: xuất xứ máy chính G7",
    "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy laser nội mạch",
+   "loai": "dieu_kien_loai_tru",
    "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy laser nội mạch"
   },
   {
    "block_id": "WF:72.5",
-   "quote": "3 Máy đo mật độ xương toàn thân (Máy đo độ loãng xương) Máy 1 Theo quy định tại",
-   "noi_dung": "Cung cấp 01 Máy đo mật độ xương toàn thân",
+   "quote": "Bệnh viện Phục hồi chức năng 90 ngày",
+   "noi_dung": "Máy laser nội mạch: giao tại Bệnh viện Phục hồi chức năng trong 90 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
    "hinh_thuc_nop": "webform",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hang_muc": "Máy laser nội mạch"
+  },
+  {
+   "block_id": "WF:72.5",
+   "quote": "3 Máy đo mật độ xương toàn thân (Máy đo độ loãng xương) Máy 1",
+   "noi_dung": "Cung cấp Máy đo mật độ xương toàn thân: 1 máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)"
   },
   {
    "block_id": "WF:72.6",
-   "quote": "Chương V Xuất xứ (máy chính): OECD",
-   "noi_dung": "Máy đo mật độ xương toàn thân: xuất xứ máy chính OECD; tiến độ 90 ngày",
+   "quote": "Xuất xứ (máy chính): OECD",
+   "noi_dung": "Máy đo mật độ xương toàn thân: xuất xứ máy chính OECD",
    "nhom": "pham_vi_cung_cap",
-   "loai": "bat_buoc",
-   "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)",
+   "loai": "dieu_kien_loai_tru",
    "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)"
   },
   {
    "block_id": "WF:72.8",
-   "quote": "4 Máy nén khí nóng lạnh (Máy áp lạnh) Máy 1 Theo quy định tại",
-   "noi_dung": "Cung cấp 01 Máy nén khí nóng lạnh (Máy áp lạnh)",
+   "quote": "Bệnh viện Phục hồi chức năng 90 ngày",
+   "noi_dung": "Máy đo mật độ xương toàn thân: giao tại Bệnh viện Phục hồi chức năng trong 90 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "hinh_thuc_nop": "webform",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hang_muc": "Máy đo mật độ xương toàn thân (Máy đo độ loãng xương)"
+  },
+  {
+   "block_id": "WF:72.8",
+   "quote": "4 Máy nén khí nóng lạnh (Máy áp lạnh) Máy 1",
+   "noi_dung": "Cung cấp Máy nén khí nóng lạnh (Máy áp lạnh): 1 máy",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)"
   },
   {
    "block_id": "WF:72.9",
-   "quote": "Chương V Bệnh viện Phục hồi chức năng 90 ngày",
-   "noi_dung": "Máy nén khí nóng lạnh: tiến độ 90 ngày",
+   "quote": "Bệnh viện Phục hồi chức năng 90 ngày",
+   "noi_dung": "Máy nén khí nóng lạnh: giao tại Bệnh viện Phục hồi chức năng trong 90 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)",
    "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy nén khí nóng lạnh (Máy áp lạnh)"
   },
   {
    "block_id": "WF:73.1",
-   "quote": "5 Xe đạp tập Cái 2 Theo quy định tại",
-   "noi_dung": "Cung cấp 02 Xe đạp tập",
+   "quote": "5 Xe đạp tập Cái 2",
+   "noi_dung": "Cung cấp Xe đạp tập: 2 cái",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Xe đạp tập",
    "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hang_muc": "Xe đạp tập"
   },
   {
    "block_id": "WF:73.2",
-   "quote": "Chương V Bệnh viện Phục hồi chức năng 90 ngày 6 Máy sắc thuốc đóng gói Máy 1 Theo quy định tại",
-   "noi_dung": "Xe đạp tập: tiến độ 90 ngày",
+   "quote": "Bệnh viện Phục hồi chức năng 90 ngày",
+   "noi_dung": "Xe đạp tập: giao tại Bệnh viện Phục hồi chức năng trong 90 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Xe đạp tập",
    "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Xe đạp tập"
   },
   {
    "block_id": "WF:73.2",
-   "quote": "6 Máy sắc thuốc đóng gói Máy 1 Theo quy định tại",
-   "noi_dung": "Cung cấp 01 Máy sắc thuốc đóng gói",
+   "quote": "6 Máy sắc thuốc đóng gói Máy 1",
+   "noi_dung": "Cung cấp Máy sắc thuốc đóng gói: 1 máy",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Máy sắc thuốc đóng gói",
    "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
    "do_tin_cay": 0.9,
-   "phan_lo": null
+   "hang_muc": "Máy sắc thuốc đóng gói"
   },
   {
    "block_id": "WF:73.3",
-   "quote": "Chương V Bệnh viện Phục hồi chức năng 90 ngày",
-   "noi_dung": "Máy sắc thuốc đóng gói: tiến độ 90 ngày",
+   "quote": "Bệnh viện Phục hồi chức năng 90 ngày",
+   "noi_dung": "Máy sắc thuốc đóng gói: giao tại Bệnh viện Phục hồi chức năng trong 90 ngày",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "hang_muc": "Máy sắc thuốc đóng gói",
    "hinh_thuc_nop": "webform",
-   "do_tin_cay": 0.8,
-   "phan_lo": null
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy sắc thuốc đóng gói"
+  },
+  {
+   "block_id": "WF:73.8",
+   "quote": "nhà thầu phải chào hàng hóa theo đúng yêu cầu về xuất xứ hoặc xuất xứ Việt Nam, kể cả trong trường hợp xuất xứ theo nhóm nước, vùng lãnh thổ mà Chủ đầu tư yêu cầu không có Việt Nam. Nhà thầu chào hàng hóa không có xuất xứ theo yêu cầu của E-HSMT hoặc không phải xuất xứ Việt Nam thì sẽ bị loại",
+   "noi_dung": "Hàng hóa không có xuất xứ theo yêu cầu E-HSMT hoặc không phải xuất xứ Việt Nam sẽ bị loại",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:74.1",
+   "quote": "Yêu cầu dịch vụ liên quan: Không",
+   "noi_dung": "Mẫu 01D: không yêu cầu dịch vụ liên quan",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.7
+  },
+  {
+   "block_id": "WF:75.1",
+   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
+   "noi_dung": "Mẫu 01E: không yêu cầu cụ thể về vật tư, phụ tùng thay thế",
+   "nhom": "pham_vi_cung_cap",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.7
+  },
+  {
+   "block_id": "M3:2",
+   "quote": "Việc đánh giá về kỹ thuật căn cứ theo các tiêu chí đạt/không đạt quy định tại Bảng dưới đây.",
+   "noi_dung": "Đánh giá kỹ thuật theo tiêu chí đạt/không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:3",
+   "quote": "Nhà thầu được kết luận là ĐẠT khi tất cả nội dung dưới đây được đánh giá là “đạt”, nhà thầu được kết luận là KHÔNG ĐẠT khi có từ một nội dung trở lên được đánh giá là “không đạt”",
+   "noi_dung": "Kết luận ĐẠT khi tất cả nội dung đạt; KHÔNG ĐẠT khi có từ một nội dung không đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:3",
+   "quote": "Nhà thầu được kết luận là ĐẠT khi tất cả các nội dung về đặc tính, cấu hình, thông số kỹ thuật được yêu cầu tại Mục 1.2 Chương V được đánh giá là “đạt”",
+   "noi_dung": "Tiêu chí Mục 1.2 Chương V: đạt khi tất cả nội dung đặc tính, cấu hình, thông số kỹ thuật đều đạt",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:8",
    "quote": "- Tất cả hàng hóa có đề xuất đủ: model/ký mã hiệu, nhãn hiệu sản phẩm theo quy định của nhà sản xuất, tên nhà sản xuất, xuất xứ.",
-   "noi_dung": "Mọi hàng hóa nêu đủ model/ký mã hiệu, nhãn hiệu, tên nhà sản xuất, xuất xứ",
+   "noi_dung": "1.1 Tất cả hàng hóa phải đề xuất đủ model/ký mã hiệu, nhãn hiệu, tên nhà sản xuất, xuất xứ",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Tính hợp lệ của hàng hóa dự thầu",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng danh mục hàng hóa dự thầu"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:13",
    "quote": "- Có đầy đủ tài liệu chứng minh tính hợp lệ của hàng hóa và nội dung tài liệu đáp ứng theo yêu cầu tại Mục 1.3.2 Chương V.",
-   "noi_dung": "Đủ tài liệu chứng minh tính hợp lệ của hàng hóa theo Mục 1.3.2 Chương V",
+   "noi_dung": "1.2 Có đầy đủ tài liệu chứng minh tính hợp lệ của hàng hóa đáp ứng Mục 1.3.2 Chương V",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Tính hợp lệ của hàng hóa dự thầu",
    "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh tính hợp lệ của hàng hóa"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:18",
    "quote": "Nhà thầu có cam kết đáp ứng theo yêu cầu tại Mục 1.3.3 Chương V.",
-   "noi_dung": "Có cam kết đáp ứng theo Mục 1.3.3 Chương V",
+   "noi_dung": "1.3 Có cam kết đáp ứng Mục 1.3.3 Chương V",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Tính hợp lệ của hàng hóa dự thầu",
    "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:23",
-   "quote": "Nhà thầu có số công bố và Phiếu tiếp nhận (hoặc Phiếu thông tin) Hồ sơ công bố đủ điều kiện mua bán thiết bị y tế",
-   "noi_dung": "Có số công bố và phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán thiết bị y tế (NĐ 98/2021)",
+   "quote": "Nhà thầu có số công bố và Phiếu tiếp nhận (hoặc Phiếu thông tin) Hồ sơ công bố đủ điều kiện mua bán thiết bị y tế theo quy định tại Nghị định số 98/2021/NĐ-CP và các quy định pháp luật hiện hành.",
+   "noi_dung": "1.4 Có số công bố và Phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán thiết bị y tế theo NĐ 98/2021",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Tính hợp lệ của hàng hóa dự thầu",
    "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
+   "tang_checklist": "A_truoc_dong_thau",
    "tai_lieu_yeu_cau": [
-    "Phiếu tiếp nhận hồ sơ công bố đủ điều kiện mua bán TTBYT"
+    "Phiếu tiếp nhận công bố đủ điều kiện mua bán TBYT"
    ],
-   "phan_lo": null
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:29",
+   "quote": "(Đặc tính, thông số kỹ thuật của hàng hóa được xét trên nội dung kê khai tại Bảng chào đáp ứng kỹ thuật theo mẫu tại Mục 1.3.1 Chương V và catalogue, tài liệu kỹ thuật do nhà thầu cung cấp).",
+   "noi_dung": "2. Đặc tính, thông số được xét trên Bảng chào đáp ứng kỹ thuật và catalogue, tài liệu kỹ thuật",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng chào đáp ứng kỹ thuật",
+    "Catalogue",
+    "Tài liệu kỹ thuật"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:30",
    "quote": "- Tất cả hàng hóa có đặc tính, cấu hình, thông số kỹ thuật hoàn toàn đáp ứng yêu cầu tại Mục 1.2 Chương V.",
-   "noi_dung": "Mọi hàng hóa có đặc tính, cấu hình, thông số đáp ứng hoàn toàn Mục 1.2 Chương V (xét trên bảng chào đáp ứng và catalogue)",
+   "noi_dung": "2. Tất cả hàng hóa có đặc tính, cấu hình, thông số kỹ thuật hoàn toàn đáp ứng Mục 1.2 Chương V",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Đặc tính kỹ thuật của hàng hóa",
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng chào đáp ứng kỹ thuật",
+    "Catalogue"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:36",
    "quote": "Tiến độ cung cấp hàng hóa đáp ứng đầy đủ nội dung theo yêu cầu của E-HSMT tại Mẫu số 01A. Phạm vi cung cấp.",
-   "noi_dung": "Tiến độ cung cấp đáp ứng Mẫu số 01A",
+   "noi_dung": "3.1 Tiến độ cung cấp đáp ứng đầy đủ Mẫu số 01A",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Kế hoạch tổ chức thực hiện, biện pháp tổ chức cung cấp, lắp đặt hàng hóa và tiến độ cung cấp",
    "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng tiến độ cung cấp"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:40",
+   "quote": "3.2. Kế hoạch thực hiện và biện pháp tổ chức cung cấp, lắp đặt hàng hóa gồm các nội dung chủ yếu sau: nội dung công việc; cách thức tiến hành.",
+   "noi_dung": "3.2 Kế hoạch thực hiện và biện pháp tổ chức cung cấp, lắp đặt gồm nội dung công việc, cách thức tiến hành",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Kế hoạch, biện pháp tổ chức cung cấp, lắp đặt"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:41",
    "quote": "Có đề xuất cụ thể, nội dung công việc, cách thức tiến hành phù hợp với tiến độ thực hiện.",
-   "noi_dung": "Có kế hoạch thực hiện, biện pháp tổ chức cung cấp, lắp đặt cụ thể, phù hợp tiến độ",
+   "noi_dung": "3.2 Có đề xuất cụ thể, phù hợp với tiến độ thực hiện",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Kế hoạch tổ chức thực hiện, biện pháp tổ chức cung cấp, lắp đặt hàng hóa và tiến độ cung cấp",
    "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Kế hoạch, biện pháp tổ chức cung cấp, lắp đặt"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:48",
    "quote": "Biện pháp an toàn lao động, phòng chống cháy nổ, đảm bảo vệ sinh môi trường (bao gồm: nội dung và cách thức thực hiện).",
-   "noi_dung": "Có biện pháp an toàn lao động, phòng chống cháy nổ, vệ sinh môi trường cụ thể, hợp lý",
+   "noi_dung": "4. Có biện pháp an toàn lao động, phòng chống cháy nổ, vệ sinh môi trường cụ thể và hợp lý",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Biện pháp an toàn lao động, phòng chống cháy nổ và vệ sinh môi trường",
    "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Biện pháp an toàn lao động, PCCC, vệ sinh môi trường"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:56",
    "quote": "Kế hoạch đào tạo, chuyển giao công nghệ và hướng dẫn sử dụng gồm các nội dung chủ yếu sau: nội dung công việc; cách thức tiến hành.",
-   "noi_dung": "Có kế hoạch đào tạo, chuyển giao công nghệ, hướng dẫn sử dụng cụ thể, hợp lý",
+   "noi_dung": "5. Có kế hoạch đào tạo, chuyển giao công nghệ và hướng dẫn sử dụng cụ thể và hợp lý",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Kế hoạch đào tạo, chuyển giao công nghệ và hướng dẫn sử dụng",
    "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Kế hoạch đào tạo, chuyển giao công nghệ"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:64",
    "quote": "6.1. Kế hoạch cung cấp dịch vụ Bảo hành, bảo trì",
-   "noi_dung": "Có kế hoạch cung cấp dịch vụ bảo hành, bảo trì cụ thể, hợp lý",
+   "noi_dung": "6.1 Có kế hoạch cung cấp dịch vụ bảo hành, bảo trì cụ thể và hợp lý",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Bảo hành, bảo trì, vật tư, phụ tùng thay thế",
    "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Kế hoạch bảo hành, bảo trì"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:72",
    "quote": "Có cam kết về khả năng cung cấp vật tư phụ tùng thay thế theo yêu cầu cụ thể của từng thiết bị tại Mục 1.2 Chương V.",
-   "noi_dung": "Cam kết khả năng cung cấp vật tư phụ tùng thay thế theo Mục 1.2 Chương V",
+   "noi_dung": "6.2 Có cam kết khả năng cung cấp vật tư phụ tùng thay thế theo yêu cầu từng thiết bị tại Mục 1.2 Chương V",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Bảo hành, bảo trì, vật tư, phụ tùng thay thế",
    "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết cung cấp vật tư phụ tùng"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "M3:76",
+   "quote": "Kết luận: Nhà thầu được đánh giá là đạt yêu cầu về kỹ thuật khi các tiêu chuẩn 1, 2, 3, 4, 5, 6 được đánh giá là Đạt. Trường hợp nhà thầu không đạt một trong các tiêu chuẩn 1, 2, 3, 4, 5, 6 thì được đánh giá là không đạt và không được xem xét, đánh giá bước tiếp theo.",
+   "noi_dung": "Kết luận: đạt kỹ thuật khi các tiêu chuẩn 1–6 đều đạt; không đạt một tiêu chuẩn thì không được đánh giá bước tiếp theo",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "dieu_kien_loai_tru",
    "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85,
-   "phan_lo": null
+   "do_tin_cay": 0.9
   },
   {
    "block_id": "M3:77",
-   "quote": "trường hợp nhà thầu đính kèm thiếu tài liệu thì được bổ sung trong quá trình đánh giá E-HSDT.",
-   "noi_dung": "Thiếu tài liệu được bổ sung; không bổ sung hoặc bổ sung không đáp ứng thì bị loại",
+   "quote": "Ghi chú: Đối với các tài liệu tại mục 1.2, 1.3, 1.4, 3.2, 4, 5, 6 nói trên: trường hợp nhà thầu đính kèm thiếu tài liệu thì được bổ sung trong quá trình đánh giá E-HSDT. Trường hợp nhà thầu không bổ sung tài liệu trong khoảng thời gian hợp lý theo yêu cầu của Chủ đầu tư hoặc có bổ sung nhưng nội dung tài liệu không đáp ứng yêu cầu thì E-HSDT của nhà thầu được coi là không đáp ứng các tiêu chí đánh giá về kỹ thuật và bị loại.",
+   "noi_dung": "Thiếu tài liệu mục 1.2, 1.3, 1.4, 3.2, 4, 5, 6 được bổ sung; không bổ sung hoặc không đáp ứng thì bị loại",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tieu_chi_tong_quat": "Kết luận",
    "hinh_thuc_nop": "scan",
    "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.75,
-   "phan_lo": null
+   "do_tin_cay": 0.9
   }
  ],
- "co_phap_ly": [],
+ "co_phap_ly": [
+  {
+   "block_id": "WF:72.4",
+   "loai_co": "xuat_xu_cu_the",
+   "quote": "Xuất xứ (máy chính): EU hoặc G7",
+   "giai_thich": "Yêu cầu xuất xứ máy chính theo nhóm nước: EU hoặc G7 (máy từ trường toàn thân), G7 (máy laser nội mạch), OECD (máy đo mật độ xương toàn thân)"
+  }
+ ],
  "khong_phai_yeu_cau": [
   "WF:72.2",
-  "WF:73.8",
+  "WF:73.5",
+  "WF:73.6",
+  "WF:73.7",
+  "WF:73.9",
   "WF:73.10",
+  "WF:73.11",
+  "WF:73.12",
   "WF:73.13",
-  "WF:74.1",
-  "WF:75.1",
-  "M3:3",
+  "M3:1",
+  "M3:4",
+  "M3:5",
+  "M3:6",
+  "M3:7",
   "M3:10",
+  "M3:12",
   "M3:15",
+  "M3:17",
   "M3:20",
+  "M3:22",
   "M3:25",
+  "M3:27",
+  "M3:28",
   "M3:32",
+  "M3:34",
+  "M3:35",
   "M3:38",
-  "M3:76"
- ]
+  "M3:43",
+  "M3:45",
+  "M3:47",
+  "M3:49",
+  "M3:51",
+  "M3:53",
+  "M3:55",
+  "M3:57",
+  "M3:59",
+  "M3:61",
+  "M3:63",
+  "M3:65",
+  "M3:67",
+  "M3:69",
+  "M3:71",
+  "M3:74",
+  "M3:78"
+ ],
+ "lo": "03_pham_vi_va_tieu_chuan__1",
+ "phien_ban_prompt": "trich-yeu-cau/v9"
 }

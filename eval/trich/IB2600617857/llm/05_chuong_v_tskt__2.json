@@ -1,428 +1,6 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "CV:16.27",
-   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành",
-   "noi_dung": "Chứng nhận CE hoặc FDA",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": "Băng cá nhân vải 2cm *6cm",
-   "thong_so": [
-    {
-     "tham_so": "Chứng nhận CE hoặc FDA",
-     "toan_tu": "co",
-     "gia_tri": "CE hoặc FDA",
-     "don_vi": null,
-     "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:16.27",
-   "quote": "Kích thước 110mm x 30mx16mm",
-   "noi_dung": "Giấy điện tim 6 kênh kích thước 110mm x 30m x 16mm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": "Giấy điện tim 6 kênh",
-   "thong_so": [
-    {
-     "tham_so": "Kích thước",
-     "toan_tu": "=",
-     "gia_tri": "110mm x 30mx16mm",
-     "don_vi": null,
-     "quote": "Kích thước 110mm x 30mx16mm",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:16.27",
-   "quote": "Dùng mở rộng, nạo thành ống tủy",
-   "noi_dung": "Kim K File dùng mở rộng, nạo thành ống tủy",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": "Kim khoan răng (K File)",
-   "thong_so": [
-    {
-     "tham_so": "Công dụng mở rộng, nạo thành ống tủy",
-     "toan_tu": "co",
-     "gia_tri": "mở rộng, nạo thành ống tủy",
-     "don_vi": null,
-     "quote": "Dùng mở rộng, nạo thành ống tủy",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.1",
-   "quote": "Vật liệu thép không gỉ, độ thuôn 2%",
-   "noi_dung": "Vật liệu thép không gỉ, độ thuôn 2%",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": "Kim khoan răng (K File)",
-   "thong_so": [
-    {
-     "tham_so": "Vật liệu",
-     "toan_tu": "=",
-     "gia_tri": "thép không gỉ",
-     "don_vi": null,
-     "quote": "Vật liệu thép không gỉ, độ thuôn 2%",
-     "nhom_yc": "ky_thuat"
-    },
-    {
-     "tham_so": "Độ thuôn",
-     "toan_tu": "=",
-     "gia_tri": "2",
-     "don_vi": "%",
-     "quote": "Vật liệu thép không gỉ, độ thuôn 2%",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.2",
-   "quote": "Chiều dài 21mm, 25mm",
-   "noi_dung": "Chiều dài 21mm, 25mm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.8,
-   "hang_muc": "Kim khoan răng (K File)",
-   "thong_so": [
-    {
-     "tham_so": "Chiều dài",
-     "toan_tu": "bao_phu",
-     "gia_tri": "21mm, 25mm",
-     "don_vi": null,
-     "quote": "Chiều dài 21mm, 25mm",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.3",
-   "quote": "Dùng mở rộng, nạo thành ống tủy",
-   "noi_dung": "Kim H File dùng mở rộng, nạo thành ống tủy",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": "Kim khoan răng (H File)",
-   "thong_so": [
-    {
-     "tham_so": "Công dụng mở rộng, nạo thành ống tủy",
-     "toan_tu": "co",
-     "gia_tri": "mở rộng, nạo thành ống tủy",
-     "don_vi": null,
-     "quote": "Dùng mở rộng, nạo thành ống tủy",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.4",
-   "quote": "Vật liệu thép không gỉ, độ thuôn 2%",
-   "noi_dung": "Vật liệu thép không gỉ, độ thuôn 2%",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": "Kim khoan răng (H File)",
-   "thong_so": [
-    {
-     "tham_so": "Vật liệu",
-     "toan_tu": "=",
-     "gia_tri": "thép không gỉ",
-     "don_vi": null,
-     "quote": "Vật liệu thép không gỉ, độ thuôn 2%",
-     "nhom_yc": "ky_thuat"
-    },
-    {
-     "tham_so": "Độ thuôn",
-     "toan_tu": "=",
-     "gia_tri": "2",
-     "don_vi": "%",
-     "quote": "Vật liệu thép không gỉ, độ thuôn 2%",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.5",
-   "quote": "Chiều dài 21mm, 25mm",
-   "noi_dung": "Chiều dài 21mm, 25mm",
-   "nhom": "ky_thuat",
-   "loai": "ky_thuat_cot_loi",
-   "hinh_thuc_nop": "khong_nop",
-   "do_tin_cay": 0.85,
-   "hang_muc": "Kim khoan răng (H File)",
-   "thong_so": [
-    {
-     "tham_so": "Chiều dài",
-     "toan_tu": "bao_phu",
-     "gia_tri": "21mm, 25mm",
-     "don_vi": null,
-     "quote": "Chiều dài 21mm, 25mm",
-     "nhom_yc": "ky_thuat"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.8",
-   "quote": "Có Catalog hoặc tài liệu kỹ thuật khác của Nhà sản xuất có đầy đủ nội dung chứng minh các đặc tính, thông số kỹ thuật đối với các hàng hóa chào thầu",
-   "noi_dung": "Nộp catalog/tài liệu kỹ thuật của nhà sản xuất chứng minh thông số; tiếng nước ngoài phải có bản dịch tiếng Việt",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tang_checklist": "A_truoc_dong_thau",
-   "tai_lieu_yeu_cau": [
-    "Catalog/tài liệu kỹ thuật của nhà sản xuất",
-    "Bản dịch tiếng Việt"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.8",
-   "quote": "nhà thầu cần đánh dấu (Highlight) thông số cụ thể của hàng hóa đáp ứng yêu cầu kỹ thuật tại E-HSMT trên cả tài liệu Tiếng Anh và Tiếng Việt",
-   "noi_dung": "Highlight thông số đáp ứng trên cả tài liệu tiếng Anh và tiếng Việt",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.8",
-   "quote": "Có giấy chứng nhận đạt tiêu chuẩn quản lý chất lượng ISO 13485 hoặc CE hoặc FDA hoặc tương đương của nhà sản xuất còn hiệu lực với các mặt hàng tham dự",
-   "noi_dung": "TBYT: nộp chứng nhận ISO 13485 hoặc CE hoặc FDA hoặc tương đương của nhà sản xuất còn hiệu lực",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tang_checklist": "A_truoc_dong_thau",
-   "tai_lieu_yeu_cau": [
-    "ISO 13485/CE/FDA của nhà sản xuất"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.8",
-   "quote": "Số lưu hành còn hiệu lực bao gồm Số công bố tiêu chuẩn áp dụng đối với Thiết bị y tế thuộc loại A, B",
-   "noi_dung": "TBYT: nộp số lưu hành còn hiệu lực (công bố loại A,B; đăng ký lưu hành loại C,D) và kết quả phân loại TBYT theo NĐ 98/2021, TT 05/2022",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tang_checklist": "A_truoc_dong_thau",
-   "tai_lieu_yeu_cau": [
-    "Số lưu hành TBYT",
-    "Kết quả phân loại TBYT"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.8",
-   "quote": "thì Nhà thầu không cần nộp Số lưu hành và Kết quả phân loại Thiết bị y tế cho hàng hóa đó",
-   "noi_dung": "Hàng chứng minh không phải TBYT thì không cần nộp số lưu hành và kết quả phân loại",
-   "nhom": "ho_so_nop",
-   "loai": "khong_bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.8",
-   "quote": "Hàng hóa dự thầu đã được kê khai giá",
-   "noi_dung": "Hàng hóa dự thầu đã được kê khai giá (theo TT 29/2024/TT-BYT) hoặc niêm yết giá TBYT",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:17.8",
-   "quote": "Nhà thầu có cam kết tại thời điểm đối chiếu tài liệu hoặc hoàn thiện hợp đồng: Nhà thầu phải nộp các tài liệu chứng minh khả năng cung ứng hàng hóa",
-   "noi_dung": "Cam kết khi đối chiếu tài liệu/hoàn thiện hợp đồng nộp tài liệu chứng minh khả năng cung ứng hàng hóa có nguồn gốc rõ ràng, hợp lệ; không cung cấp được thì không đủ điều kiện xét trúng thầu",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tang_checklist": "B_doi_chieu_ky_hd",
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.1",
-   "quote": "Cam kết tất cả hàng hóa cung cấp mới 100%, chưa qua sử dụng, sản xuất năm 2026 trở đi",
-   "noi_dung": "Cam kết hàng mới 100%, chưa qua sử dụng, sản xuất từ năm 2026, nguồn gốc rõ ràng, nguyên đai nguyên kiện",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "thong_so": [
-    {
-     "tham_so": "Năm sản xuất",
-     "toan_tu": ">=",
-     "gia_tri": "2026",
-     "don_vi": null,
-     "quote": "Cam kết tất cả hàng hóa cung cấp mới 100%, chưa qua sử dụng, sản xuất năm 2026 trở đi",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.1",
-   "quote": "Cam kết cung cấp hàng hóa trong thời gian 3 ngày làm việc kể từ lúc nhận được đơn hàng của Đơn vị",
-   "noi_dung": "Cam kết giao hàng trong 3 ngày làm việc kể từ khi nhận đơn hàng",
-   "nhom": "yeu_cau_chung",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "cam_ket",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "thong_so": [
-    {
-     "tham_so": "Thời gian giao hàng kể từ khi nhận đơn hàng",
-     "toan_tu": "<=",
-     "gia_tri": "3",
-     "don_vi": "ngày làm việc",
-     "quote": "Cam kết cung cấp hàng hóa trong thời gian 3 ngày làm việc kể từ lúc nhận được đơn hàng của Đơn vị",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.6",
-   "quote": "(File 1) Xác nhận thực hiện nghĩa vụ thuế",
-   "noi_dung": "Đính kèm xác nhận thực hiện nghĩa vụ thuế và báo cáo tài chính các năm (thư mục năng lực tài chính)",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.75,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Xác nhận nghĩa vụ thuế",
-    "Báo cáo tài chính"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.11",
-   "quote": "+ Hợp đồng;",
-   "noi_dung": "Hợp đồng tương tự đính kèm hợp đồng, biên bản nghiệm thu, thanh lý, hóa đơn GTGT, tờ khai hải quan (nếu chứng minh mã HS)",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.75,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Hợp đồng",
-    "Biên bản nghiệm thu",
-    "Biên bản thanh lý",
-    "Hóa đơn GTGT"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:18.19",
-   "quote": "Bảng danh mục hàng hóa dự thầu (file excel)",
-   "noi_dung": "Nộp bảng danh mục hàng hóa dự thầu dạng file excel",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.85,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Bảng danh mục hàng hóa dự thầu (excel)"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:19.3",
-   "quote": "(File 1) Giấy ủy quyền (bao gồm: ủy quyền từ hãng chủ sở hữu, ủy quyền từ nhà phân phối…)",
-   "noi_dung": "Thư mục từng mặt hàng gồm giấy ủy quyền của chủ sở hữu/nhà phân phối",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Giấy ủy quyền của hãng/nhà phân phối"
-   ],
-   "phan_lo": null
-  },
-  {
-   "block_id": "CV:19.4",
-   "quote": "(File 2) Bản kết quả phân loại thiết bị y tế",
-   "noi_dung": "Thư mục mặt hàng gồm kết quả phân loại, số lưu hành, chứng nhận chất lượng, catalogue, datasheet, IFU",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "hinh_thuc_nop": "scan",
-   "do_tin_cay": 0.8,
-   "hang_muc": null,
-   "tai_lieu_yeu_cau": [
-    "Kết quả phân loại TBYT",
-    "Số lưu hành",
-    "Chứng nhận chất lượng",
-    "Catalogue",
-    "Datasheet",
-    "IFU"
-   ],
-   "phan_lo": null
-  }
- ],
- "co_phap_ly": [
-  {
-   "block_id": "CV:19.3",
-   "loai_co": "giay_phep_ban_hang",
-   "quote": "(File 1) Giấy ủy quyền (bao gồm: ủy quyền từ hãng chủ sở hữu, ủy quyền từ nhà phân phối…)",
-   "giai_thich": "Hướng dẫn trình bày E-HSDT yêu cầu thư mục từng mặt hàng có giấy ủy quyền của hãng chủ sở hữu/nhà phân phối nộp ngay trong E-HSDT",
-   "de_xuat_lam_ro": "Đề nghị xác nhận giấy ủy quyền của hãng/nhà phân phối không phải điều kiện bắt buộc trong E-HSDT (chỉ xem xét khi đối chiếu, hoàn thiện hợp đồng)?"
-  }
- ],
- "khong_phai_yeu_cau": [
-  "CV:18.7",
-  "CV:18.8",
-  "CV:18.9",
-  "CV:18.12",
-  "CV:18.13",
-  "CV:18.14",
-  "CV:18.15",
-  "CV:18.16",
-  "CV:19.5",
-  "CV:19.6",
-  "CV:19.7",
-  "CV:19.8"
- ],
  "ma_tbmt": "IB2600617857",
- "model": "phien-claude-code",
+ "model": "claude-opus-5-6",
  "khoi_da_doc": [
   "CV:16.27",
   "CV:17.1",
@@ -450,6 +28,554 @@
   "CV:19.7",
   "CV:19.8"
  ],
+ "yeu_cau": [
+  {
+   "block_id": "CV:16.27",
+   "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế",
+   "noi_dung": "Chứng nhận sản phẩm: một trong CE hoặc FDA",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chứng nhận sản phẩm",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "CE hoặc FDA",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Sản phẩm có chứng nhận CE hoặc được Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ (FDA) cấp phép lưu hành đối với trang thiết bị y tế",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Băng cá nhân vải 2cm *6cm"
+  },
+  {
+   "block_id": "CV:16.27",
+   "quote": "Kích thước 110mm x 30mx16mm",
+   "noi_dung": "Chiều rộng: = 110 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chiều rộng",
+     "toan_tu": "=",
+     "gia_tri": "110",
+     "don_vi": "mm",
+     "dieu_kien_do": null,
+     "quote": "Kích thước 110mm x 30mx16mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Giấy điện tim 6 kênh"
+  },
+  {
+   "block_id": "CV:16.27",
+   "quote": "Kích thước 110mm x 30mx16mm",
+   "noi_dung": "Chiều dài: = 30 m",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chiều dài",
+     "toan_tu": "=",
+     "gia_tri": "30",
+     "don_vi": "m",
+     "dieu_kien_do": null,
+     "quote": "Kích thước 110mm x 30mx16mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Giấy điện tim 6 kênh"
+  },
+  {
+   "block_id": "CV:16.27",
+   "quote": "Kích thước 110mm x 30mx16mm",
+   "noi_dung": "Đường kính lõi: = 16 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Đường kính lõi",
+     "toan_tu": "=",
+     "gia_tri": "16",
+     "don_vi": "mm",
+     "dieu_kien_do": null,
+     "quote": "Kích thước 110mm x 30mx16mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Giấy điện tim 6 kênh"
+  },
+  {
+   "block_id": "CV:16.27",
+   "quote": "Dùng mở rộng, nạo thành ống tủy",
+   "noi_dung": "Công dụng: có Dùng mở rộng, nạo thành ống tủy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Công dụng",
+     "toan_tu": "co",
+     "gia_tri": "Dùng mở rộng, nạo thành ống tủy",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Dùng mở rộng, nạo thành ống tủy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (K File)"
+  },
+  {
+   "block_id": "CV:17.1",
+   "quote": "Vật liệu thép không gỉ",
+   "noi_dung": "Vật liệu: có Thép không gỉ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vật liệu",
+     "toan_tu": "co",
+     "gia_tri": "Thép không gỉ",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "Vật liệu thép không gỉ",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (K File)"
+  },
+  {
+   "block_id": "CV:17.1",
+   "quote": "độ thuôn 2%",
+   "noi_dung": "Độ thuôn: = 2 %",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ thuôn",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": "%",
+     "dieu_kien_do": null,
+     "quote": "độ thuôn 2%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (K File)"
+  },
+  {
+   "block_id": "CV:17.2",
+   "quote": "- Chiều dài 21mm, 25mm",
+   "noi_dung": "Chiều dài: có 21, 25 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chiều dài",
+     "toan_tu": "co",
+     "gia_tri": "21, 25",
+     "don_vi": "mm",
+     "dieu_kien_do": null,
+     "quote": "- Chiều dài 21mm, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (K File)"
+  },
+  {
+   "block_id": "CV:17.3",
+   "quote": "- Dùng mở rộng, nạo thành ống tủy",
+   "noi_dung": "Công dụng: có Dùng mở rộng, nạo thành ống tủy",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Công dụng",
+     "toan_tu": "co",
+     "gia_tri": "Dùng mở rộng, nạo thành ống tủy",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "- Dùng mở rộng, nạo thành ống tủy",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (H File)"
+  },
+  {
+   "block_id": "CV:17.4",
+   "quote": "- Vật liệu thép không gỉ, độ thuôn 2%",
+   "noi_dung": "Vật liệu: có Thép không gỉ",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Vật liệu",
+     "toan_tu": "co",
+     "gia_tri": "Thép không gỉ",
+     "don_vi": null,
+     "dieu_kien_do": null,
+     "quote": "- Vật liệu thép không gỉ, độ thuôn 2%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (H File)"
+  },
+  {
+   "block_id": "CV:17.4",
+   "quote": "độ thuôn 2%",
+   "noi_dung": "Độ thuôn: = 2 %",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Độ thuôn",
+     "toan_tu": "=",
+     "gia_tri": "2",
+     "don_vi": "%",
+     "dieu_kien_do": null,
+     "quote": "độ thuôn 2%",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (H File)"
+  },
+  {
+   "block_id": "CV:17.5",
+   "quote": "- Chiều dài 21mm, 25mm",
+   "noi_dung": "Chiều dài: có 21, 25 mm",
+   "nhom": "ky_thuat",
+   "loai": "ky_thuat_cot_loi",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Chiều dài",
+     "toan_tu": "co",
+     "gia_tri": "21, 25",
+     "don_vi": "mm",
+     "dieu_kien_do": null,
+     "quote": "- Chiều dài 21mm, 25mm",
+     "nhom_yc": "ky_thuat",
+     "bo_phan": null
+    }
+   ],
+   "hang_muc": "Kim khoan răng (H File)"
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "- Có Catalog hoặc tài liệu kỹ thuật khác của Nhà sản xuất có đầy đủ nội dung chứng minh các đặc tính, thông số kỹ thuật đối với các hàng hóa chào thầu (Nếu là ngôn ngữ nước ngoài phải có bản dịch sang tiếng Việt)",
+   "noi_dung": "Nộp catalogue hoặc tài liệu kỹ thuật của nhà sản xuất chứng minh đầy đủ thông số, kèm bản dịch tiếng Việt",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Catalogue",
+    "Tài liệu kỹ thuật",
+    "Bản dịch tiếng Việt"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "chịu trách nhiệm về nội dung và tính chính xác giữa bản gốc và bản dịch",
+   "noi_dung": "Chịu trách nhiệm về nội dung và tính chính xác giữa bản gốc và bản dịch",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bản dịch tiếng Việt"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "nhà thầu cần đánh dấu (Highlight) thông số cụ thể của hàng hóa đáp ứng yêu cầu kỹ thuật tại E-HSMT trên cả tài liệu Tiếng Anh và Tiếng Việt",
+   "noi_dung": "Đánh dấu (highlight) thông số đáp ứng trên cả tài liệu tiếng Anh và tiếng Việt",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu kỹ thuật có đánh dấu"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "- Có giấy chứng nhận đạt tiêu chuẩn quản lý chất lượng ISO 13485 hoặc CE hoặc FDA hoặc tương đương của nhà sản xuất còn hiệu lực với các mặt hàng tham dự",
+   "noi_dung": "TBYT: nộp giấy chứng nhận ISO 13485 hoặc CE hoặc FDA hoặc tương đương còn hiệu lực",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "ISO 13485",
+    "CE",
+    "FDA"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "Số công bố tiêu chuẩn áp dụng đối với Thiết bị y tế thuộc loại A, B do Sở Y tế cấp",
+   "noi_dung": "TBYT loại A, B: nộp số công bố tiêu chuẩn áp dụng còn hiệu lực",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Số công bố tiêu chuẩn áp dụng"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "Số giấy chứng nhận đăng ký lưu hành đối với Thiết bị y tế thuộc loại C, D do Bộ Y tế cấp",
+   "noi_dung": "TBYT loại C, D: nộp giấy chứng nhận đăng ký lưu hành còn hiệu lực",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Giấy chứng nhận đăng ký lưu hành"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "Kết quả phân loại Thiết bị y tế theo quy định tại Nghị định số 98/2021/NĐ-CP",
+   "noi_dung": "TBYT: nộp kết quả phân loại thiết bị y tế",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Kết quả phân loại TBYT"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "Trong trường hợp Nhà thầu chứng minh hàng hóa chào thầu không phải là Thiết bị y tế (Thiết bị phòng thí nghiệm hoặc thiết bị thí nghiệm dùng trong y tế hoặc thiết bị phụ trợ dùng cho y tế) thì Nhà thầu không cần nộp Số lưu hành và Kết quả phân loại Thiết bị y tế cho hàng hóa đó",
+   "noi_dung": "Hàng hóa chứng minh không phải TBYT thì không cần nộp số lưu hành và kết quả phân loại",
+   "nhom": "hop_le",
+   "loai": "khong_bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh không phải TBYT"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "- Hàng hóa dự thầu đã được kê khai giá (Đối với hàng hóa bắt buộc kê khai giá theo quy định tại Thông tư số 29/2024/TT-BYT ngày 03/11/2024 của Bộ Y tế) hoặc niêm yết giá Thiết bị y tế theo Khoản 9 & 10, Điều 1, Nghị định 07/2023/NĐ-CP ngày 03/03/2023. -",
+   "noi_dung": "Hàng hóa đã được kê khai giá hoặc niêm yết giá TBYT theo quy định",
+   "nhom": "hop_le",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Kê khai giá",
+    "Niêm yết giá"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:17.8",
+   "quote": "- Nhà thầu có cam kết tại thời điểm đối chiếu tài liệu hoặc hoàn thiện hợp đồng: Nhà thầu phải nộp các tài liệu chứng minh khả năng cung ứng hàng hóa",
+   "noi_dung": "Cam kết nộp tài liệu chứng minh khả năng cung ứng hàng hóa có nguồn gốc rõ ràng, hợp lệ khi đối chiếu tài liệu hoặc hoàn thiện hợp đồng",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh khả năng cung ứng hàng hóa"
+   ],
+   "thoi_diem_ap_dung": "khi đối chiếu tài liệu hoặc hoàn thiện hợp đồng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:18.1",
+   "quote": "Trường hợp Nhà thầu không thể cung cấp tài liệu chứng minh, Nhà thầu sẽ không đủ điều kiện xét trúng thầu",
+   "noi_dung": "Không cung cấp được tài liệu chứng minh khả năng cung ứng thì không đủ điều kiện xét trúng thầu",
+   "nhom": "yeu_cau_chung",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh khả năng cung ứng hàng hóa"
+   ],
+   "thoi_diem_ap_dung": "khi đối chiếu tài liệu",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:18.1",
+   "quote": "- Cam kết tất cả hàng hóa cung cấp mới 100%, chưa qua sử dụng",
+   "noi_dung": "Cam kết hàng hóa mới 100%, chưa qua sử dụng",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:18.1",
+   "quote": "sản xuất năm 2026 trở đi",
+   "noi_dung": "Cam kết hàng hóa sản xuất năm 2026 trở đi",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:18.1",
+   "quote": "có nguồn gốc xuất xứ rõ ràng, còn nguyên đai, nguyên kiện theo quy cách đóng gói của nhà sản xuất",
+   "noi_dung": "Cam kết hàng hóa có nguồn gốc xuất xứ rõ ràng, còn nguyên đai, nguyên kiện",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:18.1",
+   "quote": "- Cam kết cung cấp hàng hóa trong thời gian 3 ngày làm việc kể từ lúc nhận được đơn hàng của Đơn vị",
+   "noi_dung": "Cam kết giao hàng trong 3 ngày làm việc kể từ khi nhận đơn hàng",
+   "nhom": "yeu_cau_chung",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bản cam kết"
+   ],
+   "thoi_diem_ap_dung": "khi giao hàng",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "CV:18.6",
+   "quote": "- (File 1) Xác nhận thực hiện nghĩa vụ thuế",
+   "noi_dung": "File xác nhận thực hiện nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Xác nhận thực hiện nghĩa vụ thuế"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.7
+  },
+  {
+   "block_id": "CV:18.15",
+   "quote": "+ Tờ khai hải quan (trong trường hợp chứng minh mã HS)",
+   "noi_dung": "Hợp đồng tương tự kèm tờ khai hải quan trong trường hợp chứng minh mã HS",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai hải quan"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.7
+  },
+  {
+   "block_id": "CV:18.19",
+   "quote": "- Bảng danh mục hàng hóa dự thầu (file excel)",
+   "noi_dung": "Nộp Bảng danh mục hàng hóa dự thầu (file excel)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Bảng danh mục hàng hóa dự thầu (file excel)"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [
+  {
+   "block_id": "CV:19.3",
+   "loai_co": "giay_phep_ban_hang",
+   "quote": "- (File 1) Giấy ủy quyền (bao gồm: ủy quyền từ hãng chủ sở hữu, ủy quyền từ nhà phân phối…)",
+   "giai_thich": "Hướng dẫn trình bày file yêu cầu giấy ủy quyền từ hãng/nhà phân phối, mâu thuẫn với E-CDNT 16.2 ghi không yêu cầu giấy phép bán hàng, giấy ủy quyền",
+   "de_xuat_lam_ro": "Đề nghị xác nhận nhà thầu không phải nộp giấy ủy quyền theo E-CDNT 16.2."
+  }
+ ],
+ "khong_phai_yeu_cau": [
+  "CV:18.7",
+  "CV:18.8",
+  "CV:18.9",
+  "CV:18.11",
+  "CV:18.12",
+  "CV:18.13",
+  "CV:18.14",
+  "CV:18.16",
+  "CV:19.3",
+  "CV:19.4",
+  "CV:19.5",
+  "CV:19.6",
+  "CV:19.7",
+  "CV:19.8"
+ ],
  "lo": "05_chuong_v_tskt__2",
- "phien_ban_prompt": "trich-yeu-cau/v7"
+ "phien_ban_prompt": "trich-yeu-cau/v9"
 }

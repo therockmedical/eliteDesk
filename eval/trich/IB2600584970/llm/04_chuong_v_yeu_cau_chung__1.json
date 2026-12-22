@@ -1,330 +1,6 @@
 {
- "yeu_cau": [
-  {
-   "block_id": "F1:1.4",
-   "quote": "1. Có bảo đảm dự thầu1 không vi phạm một trong các trường hợp quy định tại",
-   "noi_dung": "Có bảo đảm dự thầu không vi phạm Mục 18.3 E-CDNT",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Thư bảo lãnh dự thầu"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:1.5",
-   "quote": "Thư bảo lãnh phải được đại diện hợp pháp của tổ chức tín dụng trong nước hoặc chi nhánh ngân hàng nước ngoài được thành lập theo pháp luật Việt Nam",
-   "noi_dung": "Thư bảo lãnh do đại diện hợp pháp tổ chức tín dụng/DN bảo hiểm phi nhân thọ ký, đóng dấu; đúng giá trị, hiệu lực, thụ hưởng",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:1.5",
-   "quote": "Thư bảo lãnh hoặc giấy chứng nhận bảo hiểm bảo lãnh không được ký trước khi Chủ đầu tư phát hành E-HSMT; không được kèm theo các điều kiện gây bất lợi cho Chủ đầu tư",
-   "noi_dung": "Bảo lãnh không ký trước ngày phát hành E-HSMT, không kèm điều kiện bất lợi (Mẫu 04A/04B)",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:1.5",
-   "quote": "Đối với nhà thầu liên danh, các thành viên liên danh phải sử dụng cùng thể thức bảo lãnh dự thầu: bảo lãnh dự thầu điện tử hoặc bằng giấy.",
-   "noi_dung": "Liên danh dùng cùng thể thức bảo lãnh (điện tử hoặc giấy)",
-   "nhom": "bao_dam_du_thau",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85,
-   "phan_lo": null,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:1.7",
-   "quote": "2. Trường hợp nhà thầu liên danh thì thỏa thuận liên danh phải nêu rõ nội dung công việc cụ thể và ước tính giá trị tương ứng mà từng thành viên trong liên danh sẽ thực hiện theo Mẫu số 03 Chương IV.",
-   "noi_dung": "Liên danh: thỏa thuận liên danh nêu rõ phần việc, giá trị từng thành viên (Mẫu 03)",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Thỏa thuận liên danh Mẫu 03"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:1.8",
-   "quote": "3. Nhà thầu bảo đảm tư cách hợp lệ theo quy định tại Mục 5 E-CDNT.",
-   "noi_dung": "Bảo đảm tư cách hợp lệ theo Mục 5 E-CDNT",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:1.9",
-   "quote": "Trong thời hạn 03 năm trước thời điểm đóng thầu, nhà thầu không có nhân sự (ký kết hợp đồng lao động với nhà thầu tại thời điểm nhân sự thực hiện hành vi vi phạm) bị Tòa án kết án có hành vi vi phạm quy định về đấu thầu",
-   "noi_dung": "Trong 03 năm trước đóng thầu không có nhân sự bị Tòa án kết án vi phạm đấu thầu",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:1.10",
-   "quote": "5. Không trong trạng thái bị tạm ngừng, chấm dứt tham gia Hệ thống.",
-   "noi_dung": "Không bị tạm ngừng, chấm dứt tham gia Hệ thống",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "khong_nop",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:3.3",
-   "quote": "Từ ngày 01 tháng 01 năm 2023 (2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu(3)",
-   "noi_dung": "Từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu (Mẫu 07)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 07"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:3.5",
-   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế(4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
-   "noi_dung": "Đã thực hiện nghĩa vụ kê khai, nộp thuế năm gần nhất (cam kết trong đơn)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:3.6",
-   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-   "noi_dung": "Giá trị tài sản ròng năm gần nhất phải dương (Mẫu 08)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Giá trị tài sản ròng năm gần nhất",
-     "toan_tu": ">",
-     "gia_tri": "0",
-     "don_vi": "VND",
-     "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "F1:3.8",
-   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 03(6) năm tài chính gần",
-   "noi_dung": "Doanh thu bình quân 03 năm gần nhất tối thiểu theo Bảng X (Mẫu 08)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 08"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:4.1",
-   "quote": "Nhà thầu đã hoàn thành tốithiểu 01 hợp đồng tương tựvới tư cách là nhà thầu chính (độc lập hoặc thành viên liên danh) hoặc nhà thầu phụ(8) trong khoảng thời gian kể từ ngày 01 tháng 01 năm 2023 (9) đến thời điểm đóng thầu.",
-   "noi_dung": "Hoàn thành tối thiểu 01 hợp đồng tương tự từ 01/01/2023 (Mẫu 05A), tính chất, quy mô theo Bảng X/Y",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "webform",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Mẫu số 05A"
-   ],
-   "loai_tieu_chi": "co_ban",
-   "thong_so": [
-    {
-     "tham_so": "Số hợp đồng tương tự từ 01/01/2023",
-     "toan_tu": ">=",
-     "gia_tri": "1",
-     "don_vi": "hợp đồng",
-     "quote": "hoàn thành tốithiểu 01 hợp đồng tương tự",
-     "nhom_yc": "yeu_cau_chung"
-    }
-   ]
-  },
-  {
-   "block_id": "F1:4.8",
-   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng bằng",
-   "noi_dung": "Chứng minh khả năng bảo hành, bảo trì, phụ tùng: cam kết tự thực hiện hoặc hợp đồng nguyên tắc (áp dụng cả gói)",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.9,
-   "phan_lo": null,
-   "hinh_thuc_nop": "cam_ket",
-   "tang_checklist": "C_loai_thang",
-   "tai_lieu_yeu_cau": [
-    "Cam kết hoặc hợp đồng nguyên tắc"
-   ],
-   "loai_tieu_chi": "co_ban"
-  },
-  {
-   "block_id": "F1:2.4",
-   "quote": "Năng lực và kinh nghiệm của nhà thầu phụ sẽ không được xem xét khi đánh giá E-HSDT của nhà thầu.",
-   "noi_dung": "Năng lực nhà thầu phụ không được xem xét",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8,
-   "phan_lo": null,
-   "hinh_thuc_nop": "khong_nop"
-  },
-  {
-   "block_id": "F1:6.10",
-   "quote": "- Tờ khai thuế (hoặc thông báo nộp tiền của cơ quan thuế đối với hộ kinh doanh) và Giấy nộp tiền có xác nhận của cơ quan thuế được in từ Hệ thống thuế điện tử hoặc",
-   "noi_dung": "Đối chiếu thuế: tờ khai thuế kèm giấy nộp tiền/xác nhận cơ quan thuế",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.8,
-   "phan_lo": null,
-   "hinh_thuc_nop": "doi_chieu",
-   "tang_checklist": "B_doi_chieu_ky_hd"
-  }
- ],
- "co_phap_ly": [],
- "khong_phai_yeu_cau": [
-  "F1:1.1",
-  "F1:1.2",
-  "F1:1.3",
-  "F1:1.6",
-  "F1:1.11",
-  "F1:1.12",
-  "F1:1.13",
-  "F1:1.14",
-  "F1:2.1",
-  "F1:2.2",
-  "F1:2.3",
-  "F1:2.5",
-  "F1:2.6",
-  "F1:2.7",
-  "F1:3.1",
-  "F1:3.2",
-  "F1:3.4",
-  "F1:3.7",
-  "F1:4.2",
-  "F1:4.3",
-  "F1:4.4",
-  "F1:4.5",
-  "F1:4.6",
-  "F1:4.7",
-  "F1:5.1",
-  "F1:5.2",
-  "F1:5.3",
-  "F1:5.4",
-  "F1:5.5",
-  "F1:6.1",
-  "F1:6.2",
-  "F1:6.3",
-  "F1:6.4",
-  "F1:6.5",
-  "F1:6.6",
-  "F1:6.7",
-  "F1:6.8",
-  "F1:6.9",
-  "F1:6.11",
-  "F1:6.12",
-  "F1:7.1",
-  "F1:7.2",
-  "F1:7.3",
-  "F1:7.4",
-  "F1:7.5",
-  "F1:7.6",
-  "F1:7.7",
-  "F1:7.8",
-  "F1:7.9",
-  "F1:7.10",
-  "F1:7.11",
-  "F1:7.12",
-  "F1:7.13",
-  "F1:7.14",
-  "F1:7.15",
-  "F1:7.16",
-  "F1:8.1",
-  "F1:8.2",
-  "F1:8.3",
-  "F1:8.4",
-  "F1:8.5",
-  "F1:8.6",
-  "F1:8.7",
-  "F1:8.8",
-  "F1:8.9",
-  "F1:8.10",
-  "F1:8.11",
-  "F1:8.12",
-  "F1:8.13",
-  "F1:8.14",
-  "F1:9.1",
-  "F1:9.2",
-  "F1:9.3",
-  "F1:9.4",
-  "F1:9.5",
-  "F1:9.6",
-  "F1:9.7",
-  "F1:9.8",
-  "F1:9.9",
-  "F1:9.10",
-  "F1:10.1",
-  "F1:10.2",
-  "F1:10.3",
-  "F1:10.4",
-  "F1:10.5",
-  "F1:10.6",
-  "F1:11.1",
-  "F1:11.2",
-  "F1:11.3"
- ],
  "ma_tbmt": "IB2600584970",
- "model": "claude-opus-5-5",
+ "model": "claude-opus-5-6",
  "khoi_da_doc": [
   "F1:1.1",
   "F1:1.2",
@@ -430,6 +106,456 @@
   "F1:11.2",
   "F1:11.3"
  ],
+ "yeu_cau": [
+  {
+   "block_id": "F1:1.4",
+   "quote": "Có bảo đảm dự thầu",
+   "noi_dung": "Có bảo đảm dự thầu không vi phạm các trường hợp tại Mục 18.3 E-CDNT",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo đảm dự thầu"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.5",
+   "quote": "Thư bảo lãnh phải được đại diện hợp pháp của tổ chức tín dụng trong nước hoặc chi nhánh ngân hàng nước ngoài được thành lập theo pháp luật Việt Nam hoặc giấy chứng nhận bảo hiểm bảo lãnh phải được đại diện hợp pháp của doanh nghiệp bảo hiểm phi nhân thọ trong nước, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài được thành lập theo pháp luật Việt Nam ký tên, đóng dấu (nếu có) với giá trị bảo lãnh, thời hạn có hiệu lực và đơn vị thụ hưởng theo yêu cầu của E-HSMT",
+   "noi_dung": "Thư bảo lãnh/giấy chứng nhận bảo hiểm bảo lãnh do đại diện hợp pháp của tổ chức phát hành ký, đóng dấu (nếu có), đúng giá trị, thời hạn, đơn vị thụ hưởng",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Thư bảo lãnh dự thầu hoặc giấy chứng nhận bảo hiểm bảo lãnh"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.5",
+   "quote": "đối với bảo lãnh dự thầu điện tử thì phải được ký số",
+   "noi_dung": "Bảo lãnh dự thầu điện tử phải được ký số",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Bảo lãnh dự thầu điện tử"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.5",
+   "quote": "Thư bảo lãnh hoặc giấy chứng nhận bảo hiểm bảo lãnh không được ký trước khi Chủ đầu tư phát hành E-HSMT",
+   "noi_dung": "Thư bảo lãnh không được ký trước khi Chủ đầu tư phát hành E-HSMT",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Thư bảo lãnh dự thầu"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.5",
+   "quote": "không được kèm theo các điều kiện gây bất lợi cho Chủ đầu tư",
+   "noi_dung": "Thư bảo lãnh không được kèm điều kiện gây bất lợi cho Chủ đầu tư (đủ cam kết theo Mẫu số 04A, 04B)",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 04A",
+    "Mẫu số 04B"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.5",
+   "quote": "Đối với nhà thầu liên danh, các thành viên liên danh phải sử dụng cùng thể thức bảo lãnh dự thầu: bảo lãnh dự thầu điện tử hoặc bằng giấy",
+   "noi_dung": "Các thành viên liên danh phải dùng cùng thể thức bảo lãnh dự thầu (điện tử hoặc giấy)",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "C_loai_thang",
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.6",
+   "quote": "Đối với gói thầu có giá trị bảo đảm dự thầu nhỏ hơn 50 triệu đồng, nhà thầu có cam kết trong đơn dự thầu theo quy định tại Mục 18.8 E-CDNT.",
+   "noi_dung": "Bảo đảm dự thầu nhỏ hơn 50 triệu đồng: nhà thầu có cam kết trong đơn dự thầu theo Mục 18.8 E-CDNT",
+   "nhom": "bao_dam_du_thau",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Đơn dự thầu"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.7",
+   "quote": "thỏa thuận liên danh phải nêu rõ nội dung công việc cụ thể và ước tính giá trị tương ứng mà từng thành viên trong liên danh sẽ thực hiện theo Mẫu số 03 Chương IV",
+   "noi_dung": "Thỏa thuận liên danh nêu rõ công việc cụ thể và ước tính giá trị của từng thành viên theo Mẫu số 03",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Thỏa thuận liên danh (Mẫu số 03)"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.7",
+   "quote": "Việc phân chia công việc trong liên danh phải căn cứ các hạng mục nêu trong bảng giá dự thầu",
+   "noi_dung": "Phân chia công việc trong liên danh theo hạng mục trong bảng giá dự thầu hoặc quá trình sản xuất hạng mục",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "tai_lieu_yeu_cau": [
+    "Thỏa thuận liên danh (Mẫu số 03)"
+   ],
+   "thoi_diem_ap_dung": "khi nộp E-HSDT",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.8",
+   "quote": "3. Nhà thầu bảo đảm tư cách hợp lệ theo quy định tại Mục 5 E-CDNT.",
+   "noi_dung": "Nhà thầu bảo đảm tư cách hợp lệ theo Mục 5 E-CDNT",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.9",
+   "quote": "4. Trong thời hạn 03 năm trước thời điểm đóng thầu, nhà thầu không có nhân sự (ký kết hợp đồng lao động với nhà thầu tại thời điểm nhân sự thực hiện hành vi vi phạm) bị Tòa án kết án có hành vi vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng theo quy định của pháp luật về hình sự nhằm mục đích cho nhà thầu đó trúng thầu.",
+   "noi_dung": "Trong 03 năm trước thời điểm đóng thầu không có nhân sự bị Tòa án kết án vi phạm quy định về đấu thầu gây hậu quả nghiêm trọng nhằm cho nhà thầu trúng thầu",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:1.10",
+   "quote": "5. Không trong trạng thái bị tạm ngừng, chấm dứt tham gia Hệ thống.",
+   "noi_dung": "Không trong trạng thái bị tạm ngừng, chấm dứt tham gia Hệ thống",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "C_loai_thang",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:2.4",
+   "quote": "Bản thân nhà thầu phải đáp ứng các tiêu chí đánh giá về năng lực và kinh nghiệm",
+   "noi_dung": "Bản thân nhà thầu phải đáp ứng tiêu chí năng lực, kinh nghiệm; không xét năng lực của nhà thầu phụ",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:2.6",
+   "quote": "khi lập E-HSDT, nhà thầu phải quy đổi về VNĐ để làm cơ sở đánh giá E-HSDT",
+   "noi_dung": "Tài liệu năng lực không phải VND phải quy đổi về VND theo tỷ giá ngân hàng TMCP tại ngày ký hợp đồng tương tự",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:2.7",
+   "quote": "nhà thầu phải kê khai cụ thể phần công việc dành cho các công ty con, công ty thành viên",
+   "noi_dung": "Công ty mẹ huy động công ty con phải kê khai phần công việc theo Mẫu số 09B",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 09B"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:3.3",
+   "quote": "Từ ngày 01 tháng 01 năm 2023 (2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
+   "noi_dung": "Bảng số 01: từ 01/01/2023 đến thời điểm đóng thầu không có từ 02 hợp đồng trở lên không hoàn thành do lỗi của nhà thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 07"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:3.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế(4) của năm tài chính gần nhất so với thời điểm đóng thầu",
+   "noi_dung": "Bảng số 01: đã kê khai thuế, nộp thuế của năm tài chính gần nhất",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết trong đơn dự thầu"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:3.6",
+   "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương",
+   "noi_dung": "Bảng số 01: giá trị tài sản ròng năm tài chính gần nhất phải dương",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:3.8",
+   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 03(6) năm tài chính gần",
+   "noi_dung": "Bảng số 01: doanh thu bình quân hằng năm (không VAT) của 03 năm tài chính gần nhất đạt mức tối thiểu tại Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 08"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:4.1",
+   "quote": "Nhà thầu đã hoàn thành tốithiểu 01 hợp đồng tương tựvới tư cách là nhà thầu chính (độc lập hoặc thành viên liên danh) hoặc nhà thầu phụ(8) trong khoảng thời gian kể từ ngày 01 tháng 01 năm 2023 (9) đến thời điểm đóng thầu",
+   "noi_dung": "Bảng số 01: hoàn thành tối thiểu 01 hợp đồng tương tự từ 01/01/2023 đến thời điểm đóng thầu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:4.3",
+   "quote": "- Có tính chất tương tự quy định tại Bảng X và ghi chú số (10). (10) ;",
+   "noi_dung": "Hợp đồng tương tự có tính chất tương tự theo Bảng X và ghi chú số (10)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:4.4",
+   "quote": "- Có quy mô (giá trị) tối thiểu quy định tại",
+   "noi_dung": "Hợp đồng tương tự có quy mô (giá trị) tối thiểu theo Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05A"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:4.8",
+   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng bằng",
+   "noi_dung": "Bảng số 01: chứng minh khả năng bảo hành, bảo trì, sửa chữa, cung cấp phụ tùng, dịch vụ sau bán hàng bằng cam kết hoặc hợp đồng nguyên tắc",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu",
+    "Hợp đồng nguyên tắc"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:5.2",
+   "quote": "- Nhà thầu cam kết có năng lực tự thực hiện các nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của E-HSMT.",
+   "noi_dung": "Cách 1: cam kết có năng lực tự thực hiện bảo hành, bảo trì, cung cấp phụ tùng, dịch vụ sau bán hàng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "cam_ket",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Cam kết của nhà thầu"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:5.3",
+   "quote": "- Nhà thầu ký hợp đồng nguyên tắc với đơn vị có đủ khả năng thực hiện nghĩa vụ bảo hành, bảo trì, duy tu, bảo dưỡng, sửa chữa, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng theo yêu cầu của",
+   "noi_dung": "Cách 2: ký hợp đồng nguyên tắc với đơn vị đủ khả năng bảo hành, bảo trì, cung cấp phụ tùng, dịch vụ sau bán hàng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Hợp đồng nguyên tắc"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:6.9",
+   "quote": "Nhà thầu cung cấp tài liệu chứng minh đã thực hiện nghĩa vụ kê khai thuế và nộp thuế thu nhập doanh nghiệp (thuế thu nhập cá nhân đối với nhà thầu là hộ kinh doanh) của năm tài chính gần nhất so với thời điểm đóng thầu (đối với trường hợp Hệ thống chưa cập nhật thông tin về nghĩa vụ nộp thuế) để đối chiếu khi được mời vào đối chiếu tài liệu",
+   "noi_dung": "Cung cấp tài liệu chứng minh đã kê khai và nộp thuế năm tài chính gần nhất để đối chiếu",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "doi_chieu",
+   "tang_checklist": "B_doi_chieu_ky_hd",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh kê khai, nộp thuế"
+   ],
+   "thoi_diem_ap_dung": "khi được mời đối chiếu tài liệu",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:6.9",
+   "quote": "Trường hợp Hệ thống chưa trích xuất tự động thông tin về nghĩa vụ nộp thuế của nhà thầu thì nhà thầu nộp các tài liệu như sau",
+   "noi_dung": "Bảng số 01: khi Hệ thống chưa trích xuất thông tin nghĩa vụ thuế, nộp tờ khai thuế kèm giấy nộp tiền có xác nhận hoặc xác nhận của cơ quan thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tờ khai thuế",
+    "Giấy nộp tiền có xác nhận của cơ quan thuế",
+    "Xác nhận thực hiện nghĩa vụ thuế"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:7.6",
+   "quote": "Đối với nhà thầu là hộ kinh doanh, không bắt buộc phải nộp báo cáo tài chính nhưng nhà thầu phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế.",
+   "noi_dung": "Hộ kinh doanh phải cung cấp tài liệu chứng minh doanh thu tương ứng với nghĩa vụ thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Tài liệu chứng minh doanh thu"
+   ],
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "F1:10.1",
+   "quote": "nhà thầu còn phải kê khai về năng lực sản xuất theo nội dung quy định tại Mục 4 Bảng số 02 Chương này",
+   "noi_dung": "Nhà thầu vừa sản xuất vừa cung cấp phải kê khai cả năng lực sản xuất",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "hinh_thuc_nop": "webform",
+   "tang_checklist": "A_truoc_dong_thau",
+   "tai_lieu_yeu_cau": [
+    "Mẫu số 05B"
+   ],
+   "do_tin_cay": 0.9
+  }
+ ],
+ "co_phap_ly": [],
+ "khong_phai_yeu_cau": [
+  "F1:1.3",
+  "F1:1.11",
+  "F1:1.13",
+  "F1:1.14",
+  "F1:2.1",
+  "F1:2.2",
+  "F1:2.3",
+  "F1:2.5",
+  "F1:3.4",
+  "F1:3.7",
+  "F1:4.2",
+  "F1:4.5",
+  "F1:4.6",
+  "F1:4.7",
+  "F1:5.1",
+  "F1:5.4",
+  "F1:6.2",
+  "F1:6.3",
+  "F1:6.4",
+  "F1:6.5",
+  "F1:6.6",
+  "F1:6.7",
+  "F1:6.8",
+  "F1:6.10",
+  "F1:6.11",
+  "F1:6.12",
+  "F1:7.1",
+  "F1:7.2",
+  "F1:7.3",
+  "F1:7.4",
+  "F1:7.5",
+  "F1:7.7",
+  "F1:7.8",
+  "F1:7.9",
+  "F1:7.10",
+  "F1:7.11",
+  "F1:7.12",
+  "F1:7.13",
+  "F1:7.14",
+  "F1:7.15",
+  "F1:7.16",
+  "F1:8.1",
+  "F1:8.2",
+  "F1:8.3",
+  "F1:8.4",
+  "F1:8.5",
+  "F1:8.6",
+  "F1:8.7",
+  "F1:8.8",
+  "F1:8.9",
+  "F1:8.10",
+  "F1:8.11",
+  "F1:8.12",
+  "F1:8.13",
+  "F1:8.14",
+  "F1:9.1",
+  "F1:9.2",
+  "F1:9.3",
+  "F1:9.4",
+  "F1:9.5",
+  "F1:9.6",
+  "F1:9.7",
+  "F1:9.8",
+  "F1:9.9",
+  "F1:9.10",
+  "F1:10.2",
+  "F1:10.3",
+  "F1:10.4",
+  "F1:10.5",
+  "F1:10.6",
+  "F1:11.1",
+  "F1:11.2",
+  "F1:11.3"
+ ],
  "lo": "04_chuong_v_yeu_cau_chung__1",
- "phien_ban_prompt": "trich-yeu-cau/v2"
+ "phien_ban_prompt": "trich-yeu-cau/v9"
 }
