@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622118",
  "lo": "01_e_bdl__1",
- "phien_ban_prompt": "trich-yeu-cau/v7",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:33.1",
   "WF:33.2",
@@ -110,340 +110,538 @@
   {
    "block_id": "WF:33.9",
    "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp trên 30% với:",
-   "noi_dung": "Nhà thầu không có cổ phần/vốn góp trên 30% với Chủ đầu tư (Bệnh viện Mắt Phú Yên)",
+   "noi_dung": "Nhà thầu không có cổ phần hoặc vốn góp trên 30% với chủ đầu tư Bệnh viện Mắt Phú Yên",
    "nhom": "hop_le",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "webform"
-  },
-  {
-   "block_id": "WF:34.1",
-   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp với các nhà thầu tư vấn",
-   "noi_dung": "Nhà thầu không có cổ phần/vốn góp với nhà thầu tư vấn; không cùng có cổ phần/vốn góp trên 20% của một tổ chức, cá nhân khác với từng bên",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "webform"
-  },
-  {
-   "block_id": "WF:34.2",
-   "quote": "Nhà thầu tham dự thầu không cùng thuộc một cơ quan hoặc tổ chức trực tiếp quản lý với nhà thầu tư vấn",
-   "noi_dung": "Nhà thầu không cùng thuộc một cơ quan/tổ chức trực tiếp quản lý với nhà thầu tư vấn",
-   "nhom": "hop_le",
-   "loai": "dieu_kien_loai_tru",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "webform"
-  },
-  {
-   "block_id": "WF:35.4",
-   "quote": "Chi phí nộp E-HSDT: 330.000 VND",
-   "noi_dung": "Chi phí nộp E-HSDT 330.000 VND",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "tang_checklist": "A_truoc_dong_thau",
-   "thoi_diem_ap_dung": "khi nộp E-HSDT"
-  },
-  {
-   "block_id": "WF:35.7",
-   "quote": "1. File thông tin nhà thầu gồm các thông tin:",
-   "noi_dung": "Nộp kèm E-HSDT file thông tin nhà thầu (tên, thông tin liên hệ, người liên hệ, điện thoại, email, địa chỉ gửi thông báo)",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "thoi_diem_ap_dung": "khi nộp E-HSDT"
-  },
-  {
-   "block_id": "WF:35.14",
-   "quote": "2. File Tài liệu chứng minh tính hợp lệ của nhà thầu.",
-   "noi_dung": "Nộp kèm E-HSDT file tài liệu chứng minh tính hợp lệ của nhà thầu",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "thoi_diem_ap_dung": "khi nộp E-HSDT"
-  },
-  {
-   "block_id": "WF:35.15",
-   "quote": "3. File Tài liệu chứng minh năng lực, kinh nghiệm của nhà thầu.",
-   "noi_dung": "Nộp kèm E-HSDT file tài liệu chứng minh năng lực, kinh nghiệm của nhà thầu",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "thoi_diem_ap_dung": "khi nộp E-HSDT"
-  },
-  {
-   "block_id": "WF:35.16",
-   "quote": "4. File Tài liệu chứng minh đáp ứng kỹ thuật của nhà thầu.",
-   "noi_dung": "Nộp kèm E-HSDT file tài liệu chứng minh đáp ứng kỹ thuật của nhà thầu",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "hinh_thuc_nop": "scan",
-   "tang_checklist": "A_truoc_dong_thau",
-   "thoi_diem_ap_dung": "khi nộp E-HSDT"
-  },
-  {
-   "block_id": "WF:35.18",
-   "quote": "Nhà thầu không được phép nộp đề xuất phương án kỹ thuật thay thế.",
-   "noi_dung": "Không được nộp đề xuất phương án kỹ thuật thay thế",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "tang_checklist": "A_truoc_dong_thau"
-  },
-  {
-   "block_id": "WF:35.20",
-   "quote": "Chào giá: Theo Mẫu số 12.1 (12.1A hoặc 12.1B hoặc 12.1C) Chương IV.",
-   "noi_dung": "Chào giá theo Mẫu số 12.1 (12.1A/12.1B/12.1C) Chương IV",
-   "nhom": "ho_so_nop",
-   "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
    "hinh_thuc_nop": "webform",
    "tang_checklist": "A_truoc_dong_thau"
   },
   {
-   "block_id": "WF:35.22",
-   "quote": "Thời hạn sử dụng dự kiến của hàng hóa (để yêu cầu vật tư, phụ tùng thay thế) : 12 tháng",
-   "noi_dung": "Thời hạn sử dụng dự kiến của hàng hóa để yêu cầu vật tư, phụ tùng thay thế: 12 tháng",
-   "nhom": "dich_vu_bao_hanh",
+   "block_id": "WF:34.1",
+   "quote": "Nhà thầu tham dự thầu không có cổ phần hoặc vốn góp với các nhà thầu tư vấn",
+   "noi_dung": "Không có cổ phần/vốn góp với nhà thầu tư vấn; không cùng có cổ phần/vốn góp trên 20% của tổ chức, cá nhân khác với từng bên",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform"
+  },
+  {
+   "block_id": "WF:34.2",
+   "quote": "Nhà thầu tham dự thầu không cùng thuộc một cơ quan hoặc tổ chức trực tiếp quản lý với nhà thầu tư vấn",
+   "noi_dung": "Đơn vị sự nghiệp: không cùng cơ quan trực tiếp quản lý với nhà thầu tư vấn",
+   "nhom": "hop_le",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.8
+  },
+  {
+   "block_id": "WF:35.6",
+   "quote": "Nhà thầu phải nộp cùng với E-HSDT các tài liệu sau đây:",
+   "noi_dung": "Nộp cùng E-HSDT: file thông tin nhà thầu (tên, liên hệ, người liên hệ, điện thoại, email, địa chỉ nhận thông báo)",
+   "nhom": "ho_so_nop",
    "loai": "bat_buoc",
-   "phan_lo": null,
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:35.14",
+   "quote": "2. File Tài liệu chứng minh tính hợp lệ của nhà thầu.",
+   "noi_dung": "File tài liệu chứng minh tính hợp lệ của nhà thầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:35.15",
+   "quote": "3. File Tài liệu chứng minh năng lực, kinh nghiệm của nhà thầu.",
+   "noi_dung": "File tài liệu chứng minh năng lực, kinh nghiệm của nhà thầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:35.16",
+   "quote": "4. File Tài liệu chứng minh đáp ứng kỹ thuật của nhà thầu.",
+   "noi_dung": "File tài liệu chứng minh đáp ứng kỹ thuật của nhà thầu",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:35.18",
+   "quote": "Nhà thầu không được phép nộp đề xuất phương án kỹ thuật thay thế.",
+   "noi_dung": "Không được nộp phương án kỹ thuật thay thế",
+   "nhom": "ho_so_nop",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:35.20",
+   "quote": "Chào giá: Theo Mẫu số 12.1 (12.1A hoặc 12.1B hoặc 12.1C) Chương IV.",
+   "noi_dung": "Chào giá theo Mẫu số 12.1 (12.1A/12.1B/12.1C)",
+   "nhom": "ho_so_nop",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform"
+  },
+  {
+   "block_id": "WF:36.2",
+   "quote": "Không yêu cầu giấy phép bán hàng, giấy ủy quyền bán hàng của nhà sản xuất",
+   "noi_dung": "Không yêu cầu giấy phép bán hàng, ủy quyền bán hàng, cam kết hỗ trợ kỹ thuật của nhà sản xuất/đại lý",
+   "nhom": "ho_so_nop",
+   "loai": "khong_bat_buoc",
    "do_tin_cay": 0.9
   },
   {
    "block_id": "WF:36.4",
    "quote": "Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày, kể từ ngày có thời điểm đóng thầu.",
-   "noi_dung": "Thời hạn hiệu lực E-HSDT ≥ 90 ngày kể từ thời điểm đóng thầu",
+   "noi_dung": "Hiệu lực E-HSDT: >= 90 ngày",
    "nhom": "ho_so_nop",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": null,
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "webform",
    "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "webform"
+   "thong_so": [
+    {
+     "tham_so": "Hiệu lực E-HSDT",
+     "toan_tu": ">=",
+     "gia_tri": "90",
+     "don_vi": "ngày",
+     "quote": "Thời hạn hiệu lực của E-HSDT là: ≥ 90 ngày, kể từ ngày có thời điểm đóng thầu.",
+     "bo_phan": "E-BDL",
+     "dieu_kien_do": "kể từ ngày có thời điểm đóng thầu"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.7",
    "quote": "- Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.",
-   "noi_dung": "Thời gian hiệu lực bảo đảm dự thầu ≥ 120 ngày",
+   "noi_dung": "Hiệu lực bảo đảm dự thầu: >= 120 ngày",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": null,
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
    "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "thong_so": [
+    {
+     "tham_so": "Hiệu lực bảo đảm dự thầu",
+     "toan_tu": ">=",
+     "gia_tri": "120",
+     "don_vi": "ngày",
+     "quote": "- Thời gian có hiệu lực của bảo đảm dự thầu: ≥ 120 ngày.",
+     "bo_phan": "E-BDL"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "1 PP2600520129 Phần 1 157.050.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 1: 157.050.000 VND",
+   "quote": "PP2600520129 Phần 1 157.050.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 1: >= 157.050.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 1",
+     "toan_tu": ">=",
+     "gia_tri": "157.050.000",
+     "don_vi": "VND",
+     "quote": "PP2600520129 Phần 1 157.050.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520129",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "2 PP2600520130 Phần 2 150.450.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 2: 150.450.000 VND",
+   "quote": "PP2600520130 Phần 2 150.450.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 2: >= 150.450.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 2",
+     "toan_tu": ">=",
+     "gia_tri": "150.450.000",
+     "don_vi": "VND",
+     "quote": "PP2600520130 Phần 2 150.450.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520130",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "3 PP2600520131 Phần 3 187.500.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 3: 187.500.000 VND",
+   "quote": "PP2600520131 Phần 3 187.500.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 3: >= 187.500.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 3",
+     "toan_tu": ">=",
+     "gia_tri": "187.500.000",
+     "don_vi": "VND",
+     "quote": "PP2600520131 Phần 3 187.500.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520131",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "4 PP2600520132 Phần 4 143.640.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 4: 143.640.000 VND",
+   "quote": "PP2600520132 Phần 4 143.640.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 4: >= 143.640.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 4",
+     "toan_tu": ">=",
+     "gia_tri": "143.640.000",
+     "don_vi": "VND",
+     "quote": "PP2600520132 Phần 4 143.640.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520132",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "5 PP2600520133 Phần 5 125.460.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 5: 125.460.000 VND",
+   "quote": "PP2600520133 Phần 5 125.460.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 5: >= 125.460.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 5",
+     "toan_tu": ">=",
+     "gia_tri": "125.460.000",
+     "don_vi": "VND",
+     "quote": "PP2600520133 Phần 5 125.460.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520133",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "6 PP2600520134 Phần 6 20.250.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 6: 20.250.000 VND",
+   "quote": "PP2600520134 Phần 6 20.250.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 6: >= 20.250.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 6",
+     "toan_tu": ">=",
+     "gia_tri": "20.250.000",
+     "don_vi": "VND",
+     "quote": "PP2600520134 Phần 6 20.250.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520134",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "7 PP2600520135 Phần 7 29.250.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 7: 29.250.000 VND",
+   "quote": "PP2600520135 Phần 7 29.250.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 7: >= 29.250.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 7",
+     "toan_tu": ">=",
+     "gia_tri": "29.250.000",
+     "don_vi": "VND",
+     "quote": "PP2600520135 Phần 7 29.250.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520135",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "8 PP2600520136 Phần 8 13.230.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 8: 13.230.000 VND",
+   "quote": "PP2600520136 Phần 8 13.230.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 8: >= 13.230.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 8",
+     "toan_tu": ">=",
+     "gia_tri": "13.230.000",
+     "don_vi": "VND",
+     "quote": "PP2600520136 Phần 8 13.230.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520136",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "9 PP2600520137 Phần 9 8.542.611",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 9: 8.542.611 VND",
+   "quote": "PP2600520137 Phần 9 8.542.611",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 9: >= 8.542.611 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 9",
+     "toan_tu": ">=",
+     "gia_tri": "8.542.611",
+     "don_vi": "VND",
+     "quote": "PP2600520137 Phần 9 8.542.611",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520137",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "10 PP2600520138 Phần 10 1.350.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 10: 1.350.000 VND",
+   "quote": "PP2600520138 Phần 10 1.350.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 10: >= 1.350.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 10",
+     "toan_tu": ">=",
+     "gia_tri": "1.350.000",
+     "don_vi": "VND",
+     "quote": "PP2600520138 Phần 10 1.350.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520138",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:36.8",
-   "quote": "11 PP2600520139 Phần 11 12.960.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 11: 12.960.000 VND",
+   "quote": "PP2600520139 Phần 11 12.960.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 11: >= 12.960.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 11",
+     "toan_tu": ">=",
+     "gia_tri": "12.960.000",
+     "don_vi": "VND",
+     "quote": "PP2600520139 Phần 11 12.960.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520139",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:37.1",
-   "quote": "12 PP2600520140 Phần 12 8.400.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 12: 8.400.000 VND",
+   "quote": "PP2600520140 Phần 12 8.400.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 12: >= 8.400.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 12",
+     "toan_tu": ">=",
+     "gia_tri": "8.400.000",
+     "don_vi": "VND",
+     "quote": "PP2600520140 Phần 12 8.400.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520140",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:37.1",
-   "quote": "13 PP2600520141 Phần 13 12.825.000",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 13: 12.825.000 VND",
+   "quote": "PP2600520141 Phần 13 12.825.000",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 13: >= 12.825.000 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 13",
+     "toan_tu": ">=",
+     "gia_tri": "12.825.000",
+     "don_vi": "VND",
+     "quote": "PP2600520141 Phần 13 12.825.000",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520141",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:37.1",
-   "quote": "14 PP2600520142 Phần 14 6.233.391",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 14: 6.233.391 VND",
+   "quote": "PP2600520142 Phần 14 6.233.391",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 14: >= 6.233.391 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 14",
+     "toan_tu": ">=",
+     "gia_tri": "6.233.391",
+     "don_vi": "VND",
+     "quote": "PP2600520142 Phần 14 6.233.391",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520142",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:37.1",
-   "quote": "15 PP2600520143 Phần 15 12.466.782",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 15: 12.466.782 VND",
+   "quote": "PP2600520143 Phần 15 12.466.782",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 15: >= 12.466.782 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 15",
+     "toan_tu": ">=",
+     "gia_tri": "12.466.782",
+     "don_vi": "VND",
+     "quote": "PP2600520143 Phần 15 12.466.782",
+     "bo_phan": "E-BDL"
+    }
+   ],
    "phan_lo": "PP2600520143",
-   "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:37.1",
-   "quote": "16 PP2600520144 Phần 16 916.500",
-   "noi_dung": "Giá trị bảo đảm dự thầu Phần 16: 916.500 VND",
+   "quote": "PP2600520144 Phần 16 916.500",
+   "noi_dung": "Giá trị bảo đảm dự thầu Phần 16: >= 916.500 VND",
    "nhom": "bao_dam_du_thau",
    "loai": "dieu_kien_loai_tru",
-   "phan_lo": "PP2600520144",
+   "hang_muc": null,
+   "nhom_phu": "E-BDL",
+   "hinh_thuc_nop": "scan",
    "do_tin_cay": 0.9,
-   "tang_checklist": "C_loai_thang",
-   "hinh_thuc_nop": "scan"
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm dự thầu Phần 16",
+     "toan_tu": ">=",
+     "gia_tri": "916.500",
+     "don_vi": "VND",
+     "quote": "PP2600520144 Phần 16 916.500",
+     "bo_phan": "E-BDL"
+    }
+   ],
+   "phan_lo": "PP2600520144",
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:37.1",
    "quote": "phải thực hiện biện pháp bảo đảm dự thầu với giá trị gấp 03 lần giá trị yêu cầu nêu trên trong thời hạn 02 năm",
-   "noi_dung": "Nhà thầu có tên trong danh sách vi phạm khoản 1 Điều 20 NĐ 214/2025 phải bảo đảm dự thầu gấp 03 lần (trong 02 năm)",
+   "noi_dung": "Nhà thầu có tên trong danh sách hành vi khoản 1 Điều 20 NĐ 214/2025: bảo đảm dự thầu gấp 03 lần trong 02 năm",
    "nhom": "bao_dam_du_thau",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "tang_checklist": "A_truoc_dong_thau"
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:37.3",
+   "quote": "Thời gian hoàn trả hoặc giải tỏa bảo đảm dự thầu đối với nhà thầu không được lựa chọn: 10 ngày",
+   "noi_dung": "Hoàn trả/giải tỏa bảo đảm dự thầu cho nhà thầu không được chọn: 10 ngày kể từ khi KQLCNT được phê duyệt",
+   "nhom": "bao_dam_du_thau",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9
+  },
+  {
+   "block_id": "WF:37.6",
+   "quote": "Ưu đãi đối với hàng hóa có xuất xứ Việt Nam có tỷ lệ chi phí sản xuất trong nước dưới 50%",
+   "noi_dung": "Ưu đãi hàng hóa xuất xứ Việt Nam theo tỷ lệ chi phí sản xuất trong nước (7,5% / 10% / 2,5%; 15% sản phẩm đổi mới sáng tạo)",
+   "nhom": "tieu_chuan_danh_gia",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.8
   },
   {
    "block_id": "WF:39.12",
    "quote": "- Đánh giá về năng lực và kinh nghiệm: Đạt/Không đạt.",
-   "noi_dung": "Đánh giá năng lực và kinh nghiệm: Đạt/Không đạt",
+   "noi_dung": "Đánh giá năng lực, kinh nghiệm: Đạt/Không đạt",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9
   },
   {
@@ -452,135 +650,51 @@
    "noi_dung": "Đánh giá kỹ thuật: Đạt/Không đạt",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9
   },
   {
    "block_id": "WF:39.14",
    "quote": "- Đánh giá về tài chính: Phương pháp giá thấp nhất.",
-   "noi_dung": "Đánh giá tài chính: phương pháp giá thấp nhất",
+   "noi_dung": "Đánh giá tài chính: phương pháp giá thấp nhất; so sánh trên giá dự thầu gồm toàn bộ thuế, phí",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9
   },
   {
-   "block_id": "WF:39.15",
-   "quote": "Việc so sánh, xếp hạng E-HSDT được xác định trên cơ sở giá dự thầu bao gồm toàn bộ thuế, phí, lệ phí (nếu có).",
-   "noi_dung": "Giá dự thầu so sánh, xếp hạng bao gồm toàn bộ thuế, phí, lệ phí",
+   "block_id": "WF:40.5",
+   "quote": "giá đề nghị trúng thầu của cả gói thầu không vượt giá gói thầu được duyệt mà không so sánh với ước tính chi phí của từng phần.",
+   "noi_dung": "Nhiều phần: giá đề nghị trúng thầu cả gói không vượt giá gói thầu, không so với ước tính từng phần",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:40.7",
-   "quote": "Tỷ lệ tăng khối lượng tối đa là: 0%.",
-   "noi_dung": "Tỷ lệ tăng khối lượng tối đa 0%",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "WF:40.8",
-   "quote": "Tỷ lệ giảm khối lượng tối đa là: 0%.",
-   "noi_dung": "Tỷ lệ giảm khối lượng tối đa 0%",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.8
   },
   {
    "block_id": "WF:40.10",
-   "quote": "- Tùy chọn mua thêm: Có áp dụng",
-   "noi_dung": "Có áp dụng tùy chọn mua thêm (khoảng 30% số lượng mỗi phần): chào giá phải tính cho tùy chọn mua thêm",
-   "nhom": "hop_dong",
+   "quote": "Tùy chọn mua thêm: Có áp dụng",
+   "noi_dung": "Tùy chọn mua thêm: có áp dụng (khoảng 30% khối lượng mỗi phần)",
+   "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.8
+   "do_tin_cay": 0.85
   }
  ],
  "co_phap_ly": [],
  "khong_phai_yeu_cau": [
-  "WF:33.1",
-  "WF:33.2",
-  "WF:33.3",
-  "WF:33.4",
   "WF:33.5",
-  "WF:33.6",
-  "WF:33.7",
-  "WF:33.8",
-  "WF:33.10",
   "WF:33.11",
   "WF:33.12",
   "WF:33.13",
   "WF:34.3",
-  "WF:34.4",
-  "WF:34.5",
-  "WF:34.6",
-  "WF:34.7",
   "WF:34.8",
   "WF:34.9",
-  "WF:34.10",
   "WF:34.11",
-  "WF:35.1",
   "WF:35.2",
-  "WF:35.3",
-  "WF:35.5",
-  "WF:35.6",
-  "WF:35.8",
-  "WF:35.9",
-  "WF:35.10",
-  "WF:35.11",
-  "WF:35.12",
-  "WF:35.13",
-  "WF:35.17",
-  "WF:35.19",
-  "WF:35.21",
-  "WF:36.1",
-  "WF:36.2",
-  "WF:36.3",
-  "WF:36.5",
-  "WF:36.6",
-  "WF:37.2",
-  "WF:37.3",
-  "WF:37.4",
-  "WF:37.5",
-  "WF:37.6",
-  "WF:38.1",
-  "WF:38.2",
+  "WF:35.22",
   "WF:38.3",
-  "WF:38.4",
-  "WF:38.5",
-  "WF:39.1",
-  "WF:39.2",
-  "WF:39.3",
-  "WF:39.4",
-  "WF:39.5",
-  "WF:39.6",
   "WF:39.7",
-  "WF:39.8",
   "WF:39.9",
-  "WF:39.10",
-  "WF:39.11",
-  "WF:39.16",
-  "WF:40.1",
-  "WF:40.2",
-  "WF:40.3",
   "WF:40.4",
-  "WF:40.5",
-  "WF:40.6",
-  "WF:40.9",
-  "WF:41.1",
-  "WF:41.2",
-  "WF:41.3",
-  "WF:41.4",
-  "WF:41.5",
-  "WF:41.6",
-  "WF:41.7",
-  "WF:41.8",
-  "WF:41.9",
+  "WF:40.7",
+  "WF:40.8",
   "WF:41.10"
  ]
 }

@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622367",
  "lo": "02_nang_luc_kinh_nghiem__2",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:58.3",
   "WF:58.4",
@@ -96,230 +96,491 @@
  "yeu_cau": [
   {
    "block_id": "WF:58.3",
-   "quote": "nhà thầu không có từ 02 hợp đồng trở lên (cung cấp hàng hóa, EPC, EP, PC, chìa khóa trao tay) không hoàn thành do lỗi của nhà thầu",
-   "noi_dung": "Nhà sản xuất: từ 01/01/2023 không có từ 02 hợp đồng không hoàn thành do lỗi",
+   "quote": "Từ ngày 01 tháng 01 năm 2023(2) đến thời điểm đóng thầu, nhà thầu không có từ 02 hợp đồng trở lên",
+   "noi_dung": "Nhà sản xuất: từ 01/01/2023 không có từ 02 hợp đồng trở lên không hoàn thành do lỗi nhà thầu (Mẫu số 07)",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:58.5",
+   "quote": "Đã thực hiện nghĩa vụ kê khai thuế, nộp thuế (4) của năm tài chính gần nhất so với thời điểm đóng thầu.",
+   "noi_dung": "Nhà sản xuất: đã thực hiện nghĩa vụ kê khai thuế, nộp thuế năm tài chính gần nhất",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:58.6",
    "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
-   "noi_dung": "Nhà sản xuất: tài sản ròng năm gần nhất dương",
+   "noi_dung": "Giá trị tài sản ròng năm tài chính gần nhất (nhà sản xuất): > 0 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
+   "hang_muc": null,
+   "nhom_phu": "Bảng số 02",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị tài sản ròng năm tài chính gần nhất (nhà sản xuất)",
+     "toan_tu": ">",
+     "gia_tri": "0",
+     "don_vi": "VND",
+     "quote": "Giá trị tài sản ròng của nhà thầu trong năm tài chính gần nhất so với thời điểm đóng thầu phải dương.",
+     "bo_phan": "Bảng số 02"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)"
   },
   {
-   "block_id": "WF:59.1",
-   "quote": "Nhà thầu cung cấp tài liệu chứng minh năng lực sản xuất hàng hóa thuộc gói thầu",
-   "noi_dung": "Nhà sản xuất: chứng minh năng lực sản xuất (công suất thiết kế hoặc sản lượng cao nhất) theo Bảng X (Mẫu 05B)",
+   "block_id": "WF:58.8",
+   "quote": "Doanh thu bình quân hằng năm (không bao gồm thuế VAT) của 3 (8) năm tài chính gần",
+   "noi_dung": "Nhà sản xuất: doanh thu bình quân 3 năm tài chính gần nhất tối thiểu theo Bảng X",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.85
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:59.2",
+   "quote": "+ Công suất thiết kế của nhà máy, dây chuyền sản xuất tối thiểu của 01 tháng hoặc tối thiểu của 01 năm theo quy định tại Bảng X.",
+   "noi_dung": "Nhà sản xuất: công suất thiết kế nhà máy/dây chuyền tối thiểu 01 tháng hoặc 01 năm theo Bảng X (Mẫu số 05B)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:59.4",
+   "quote": "+ Sản lượng sản xuất cao nhất của 01 tháng trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu hoặc sản lượng sản xuất cao nhất của 01 năm trong vòng 05 năm gần nhất tính đến thời điểm đóng thầu đạt tối thiểu theo quy định tại Bảng X.",
+   "noi_dung": "Nhà sản xuất: hoặc sản lượng sản xuất cao nhất 01 tháng/01 năm trong 05 năm đạt tối thiểu theo Bảng X",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:59.7",
-   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế",
-   "noi_dung": "Nhà sản xuất: chứng minh khả năng bảo hành, phụ tùng",
-   "nhom": "dich_vu_bao_hanh",
+   "quote": "Nhà thầu phải chứng minh khả năng thực hiện nghĩa vụ bảo hành, cung cấp phụ tùng thay thế hoặc cung cấp các dịch vụ sau bán hàng",
+   "noi_dung": "Nhà sản xuất: chứng minh khả năng bảo hành, cung cấp phụ tùng, dịch vụ sau bán hàng bằng cam kết hoặc hợp đồng nguyên tắc",
+   "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "do_tin_cay": 0.85
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "A_truoc_dong_thau"
+  },
+  {
+   "block_id": "WF:62.1",
+   "quote": "Trường hợp Hệ thống chưa trích xuất tự động thông tin về nghĩa vụ nộp thuế của nhà thầu thì nhà thầu nộp các tài liệu như sau:",
+   "noi_dung": "Nhà sản xuất, Hệ thống chưa trích xuất nghĩa vụ thuế: nộp tờ khai thuế và giấy nộp tiền có xác nhận hoặc xác nhận của cơ quan thuế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "doi_chieu",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:65.2",
+   "quote": "Nhà thầu có thể sử dụng các tài liệu như hóa đơn bán hàng, số lượng hàng tồn kho… để chứng minh sản lượng đã sản xuất trong 01 tháng hoặc 01 năm; sử dụng tài liệu chứng minh công suất thiết kế của nhà máy, dây chuyền sản xuất để chứng minh năng lực sản xuất.",
+   "noi_dung": "Tài liệu chứng minh năng lực sản xuất: hóa đơn bán hàng, số lượng hàng tồn kho, công suất thiết kế nhà máy/dây chuyền",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)",
+   "tai_lieu_yeu_cau": [
+    "Hóa đơn bán hàng",
+    "Số lượng hàng tồn kho",
+    "Tài liệu công suất thiết kế"
+   ]
+  },
+  {
+   "block_id": "WF:65.5",
+   "quote": "Trường hợp nhà thầu không bổ sung cam kết trong khoảng thời gian hợp lý theo yêu cầu của Chủ đầu tư",
+   "noi_dung": "Nhà sản xuất thiếu cam kết bảo hành được bổ sung; không bổ sung thì bị loại",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng số 02 (nhà thầu là nhà sản xuất)"
   },
   {
    "block_id": "WF:66.3",
-   "quote": "1 PP2600507468 Phần 1: Máy Xquang di động 1.100.000.00 0 1.571.428.57 1 Thiết bị y tế 550.000.000",
-   "noi_dung": "Phần 1: doanh thu bình quân ≥ 1.571.428.571 VND; HĐ tương tự thiết bị y tế ≥ 550.000.000 VND",
+   "quote": "1.571.428.57 1",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 1: >= 1.571.428.57 1 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": "PP2600507468",
-   "do_tin_cay": 0.8
+   "hang_muc": "Máy X-quang di động",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.85,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 1",
+     "toan_tu": ">=",
+     "gia_tri": "1.571.428.57 1",
+     "don_vi": "VND",
+     "quote": "1.571.428.57 1",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507468"
+  },
+  {
+   "block_id": "WF:66.3",
+   "quote": "1.571.428.57 1 Thiết bị y tế 550.000.000",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 1: co Thiết bị y tế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy X-quang di động",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 1",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "1.571.428.57 1 Thiết bị y tế 550.000.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507468"
   },
   {
    "block_id": "WF:66.3",
    "quote": "Thiết bị y tế 550.000.000",
-   "noi_dung": "Phần 1: quy mô hợp đồng tương tự ≥ 550.000.000 VND (thiết bị y tế)",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 1: >= 550.000.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": "PP2600507468",
-   "do_tin_cay": 0.9
+   "hang_muc": "Máy X-quang di động",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 1",
+     "toan_tu": ">=",
+     "gia_tri": "550.000.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 550.000.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507468"
+  },
+  {
+   "block_id": "WF:66.3",
+   "quote": "1,5 x (Số lượng yêu cầu của gói thầu x 30/150) sản phẩm/01 tháng",
+   "noi_dung": "Năng lực sản xuất Phần 1 (công suất thiết kế/tháng): >= 1,5 x (Số lượng yêu cầu của gói thầu x 30/150) sản phẩm/01 tháng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Máy X-quang di động",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.75,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 1 (công suất thiết kế/tháng)",
+     "toan_tu": ">=",
+     "gia_tri": "1,5 x (Số lượng yêu cầu của gói thầu x 30/150)",
+     "don_vi": "sản phẩm/01 tháng",
+     "quote": "1,5 x (Số lượng yêu cầu của gói thầu x 30/150) sản phẩm/01 tháng",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507468"
   },
   {
    "block_id": "WF:67.2",
-   "quote": "2 PP2600507469 Phần 2: Monitor theo dõi bệnh nhân 5 thông số 297.000.000 424.285.714 Thiết bị y tế 148.500.000",
-   "noi_dung": "Phần 2: doanh thu bình quân ≥ 424.285.714 VND",
+   "quote": "297.000.000 424.285.714",
+   "noi_dung": "Doanh thu bình quân hằng năm (không VAT) Phần 2: >= 424.285.714 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": "PP2600507469",
-   "do_tin_cay": 0.9
+   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Doanh thu bình quân hằng năm (không VAT) Phần 2",
+     "toan_tu": ">=",
+     "gia_tri": "424.285.714",
+     "don_vi": "VND",
+     "quote": "297.000.000 424.285.714",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507469"
+  },
+  {
+   "block_id": "WF:67.2",
+   "quote": "424.285.714 Thiết bị y tế 148.500.000",
+   "noi_dung": "Lĩnh vực hợp đồng tương tự Phần 2: co Thiết bị y tế",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Lĩnh vực hợp đồng tương tự Phần 2",
+     "toan_tu": "co",
+     "gia_tri": "Thiết bị y tế",
+     "don_vi": null,
+     "quote": "424.285.714 Thiết bị y tế 148.500.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507469"
   },
   {
    "block_id": "WF:67.2",
    "quote": "Thiết bị y tế 148.500.000",
-   "noi_dung": "Phần 2: quy mô hợp đồng tương tự ≥ 148.500.000 VND (thiết bị y tế)",
+   "noi_dung": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 2: >= 148.500.000 VND",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "C_loai_thang",
-   "phan_lo": "PP2600507469",
-   "do_tin_cay": 0.9
+   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Quy mô hợp đồng tương tự (nhà thầu thương mại) Phần 2",
+     "toan_tu": ">=",
+     "gia_tri": "148.500.000",
+     "don_vi": "VND",
+     "quote": "Thiết bị y tế 148.500.000",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507469"
+  },
+  {
+   "block_id": "WF:68.1",
+   "quote": "(Số lượng yêu cầu của gói thầu x 30/150) sản phẩm/01 tháng",
+   "noi_dung": "Năng lực sản xuất Phần 2 (công suất thiết kế/tháng): >= 1,5 x (Số lượng yêu cầu của gói thầu x 30/150) sản phẩm/01 tháng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": "Monitor theo dõi bệnh nhân 5 thông số",
+   "nhom_phu": "Bảng X",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.7,
+   "thong_so": [
+    {
+     "tham_so": "Năng lực sản xuất Phần 2 (công suất thiết kế/tháng)",
+     "toan_tu": ">=",
+     "gia_tri": "1,5 x (Số lượng yêu cầu của gói thầu x 30/150)",
+     "don_vi": "sản phẩm/01 tháng",
+     "quote": "(Số lượng yêu cầu của gói thầu x 30/150) sản phẩm/01 tháng",
+     "bo_phan": "Bảng X"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)",
+   "phan_lo": "PP2600507469"
+  },
+  {
+   "block_id": "WF:68.2",
+   "quote": "Sản lượng cao nhất của 01 năm trong vòng 05 năm nhất tính đến thời điểm đóng thầu đạt tối thiểu: 1,5 x (số lượng yêu cầu của gói thầu x 365/150).",
+   "noi_dung": "Năng lực sản xuất theo năm: sản lượng cao nhất 01 năm trong 05 năm ≥ 1,5 x (số lượng x 365/150)",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.75,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)"
   },
   {
    "block_id": "WF:69.4",
    "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về doanh thu căn cứ trên tổng giá trị doanh thu bình quân yêu cầu đối với các phần mà nhà thầu tham dự.",
-   "noi_dung": "Dự nhiều phần: doanh thu yêu cầu cộng dồn các phần",
+   "noi_dung": "Tham dự nhiều phần: doanh thu đánh giá theo tổng doanh thu yêu cầu các phần tham dự",
    "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)"
   },
   {
    "block_id": "WF:69.5",
-   "quote": "nhà thầu không phải đáp ứng tổng quy mô hợp đồng tương tự đối với các phần mà nhà thầu tham dự",
-   "noi_dung": "Hợp đồng tương tự đánh giá riêng từng phần, không cộng dồn",
+   "quote": "Trường hợp nhà thầu tham dự nhiều phần, việc đánh giá về hợp đồng tương tự tương ứng với từng phần mà nhà thầu tham dự",
+   "noi_dung": "Tham dự nhiều phần: hợp đồng tương tự đánh giá theo từng phần, không cộng tổng quy mô",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:71.2",
-   "quote": "Trường hợp E-HSMT yêu cầu về nhân sự chủ chốt thì nhà thầu phải chứng minh khả năng huy động các nhân sự chủ chốt đã đề xuất.",
-   "noi_dung": "Chứng minh khả năng huy động nhân sự chủ chốt",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:71.3",
-   "quote": "Nhà thầu phải cung cấp thông tin chi tiết về các nhân sự chủ chốt được đề xuất và hồ sơ kinh nghiệm của nhân sự theo các Mẫu số 06A, 06B, 06C Chương IV.",
-   "noi_dung": "Kê khai nhân sự chủ chốt theo Mẫu 06A, 06B, 06C",
-   "nhom": "nang_luc_kinh_nghiem",
-   "loai": "bat_buoc",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "tieu_chi_tong_quat": "Bảng X (năng lực tài chính, kinh nghiệm theo phần)"
   },
   {
    "block_id": "WF:72.1",
    "quote": "1 Cán bộ kỹ thuật 1 Tối thiểu 2 năm hoặc 1 Hợp đồng",
-   "noi_dung": "01 cán bộ kỹ thuật, kinh nghiệm ≥ 2 năm hoặc 1 hợp đồng tương tự",
+   "noi_dung": "Cán bộ kỹ thuật (số lượng): >= 1",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Nhân sự chủ chốt",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Cán bộ kỹ thuật (số lượng)",
+     "toan_tu": ">=",
+     "gia_tri": "1",
+     "don_vi": null,
+     "quote": "1 Cán bộ kỹ thuật 1 Tối thiểu 2 năm hoặc 1 Hợp đồng",
+     "bo_phan": "Nhân sự chủ chốt"
+    }
+   ],
    "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
+   "tieu_chi_tong_quat": "Bảng số 03 (nhân sự chủ chốt)"
+  },
+  {
+   "block_id": "WF:72.1",
+   "quote": "Tối thiểu 2 năm hoặc 1 Hợp đồng",
+   "noi_dung": "Kinh nghiệm cán bộ kỹ thuật: thuoc_danh_sach Tối thiểu 2 năm hoặc 1 Hợp đồng",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "dieu_kien_loai_tru",
+   "hang_muc": null,
+   "nhom_phu": "Nhân sự chủ chốt",
+   "hinh_thuc_nop": "webform",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Kinh nghiệm cán bộ kỹ thuật",
+     "toan_tu": "thuoc_danh_sach",
+     "gia_tri": "Tối thiểu 2 năm hoặc 1 Hợp đồng",
+     "don_vi": null,
+     "quote": "Tối thiểu 2 năm hoặc 1 Hợp đồng",
+     "bo_phan": "Nhân sự chủ chốt"
+    }
+   ],
+   "tang_checklist": "A_truoc_dong_thau",
+   "tieu_chi_tong_quat": "Bảng số 03 (nhân sự chủ chốt)"
   },
   {
    "block_id": "WF:72.1",
    "quote": "Tốt nghiệp Đại học trở lên chuyên ngành điện tử y sinh/ kỹ thuật y sinh/ điện tử -viễn thông/điện - điện tử hoặc các chuyên ngành khác liên quan.",
-   "noi_dung": "Cán bộ kỹ thuật tốt nghiệp đại học ngành điện tử y sinh/kỹ thuật y sinh/điện tử viễn thông/điện - điện tử",
+   "noi_dung": "Cán bộ kỹ thuật tốt nghiệp đại học trở lên ngành điện tử y sinh/kỹ thuật y sinh/điện tử viễn thông/điện - điện tử hoặc liên quan",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 03 (nhân sự chủ chốt)",
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:72.1",
    "quote": "Kèm theo bản sao công chứng Bằng tốt nghiệp và các chứng chỉ, chứng nhận có liên quan (nếu có)",
-   "noi_dung": "Kèm sao công chứng bằng, chứng chỉ, hợp đồng, nghiệm thu, quyết định bổ nhiệm của nhân sự",
+   "noi_dung": "Kèm bản sao công chứng bằng tốt nghiệp, chứng chỉ, hợp đồng, biên bản nghiệm thu, quyết định bổ nhiệm thể hiện tên nhân sự",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "bat_buoc",
-   "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "Bảng số 03 (nhân sự chủ chốt)",
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:72.2",
    "quote": "Nhân sự được đào tạo và có chứng nhận từ hãng đối với Máy X-quang di động.",
-   "noi_dung": "Nhân sự có chứng nhận đào tạo của hãng về máy X-quang di động",
+   "noi_dung": "Nhân sự được đào tạo và có chứng nhận từ hãng đối với Máy X-quang di động (scan bản gốc/sao chứng thực)",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "dieu_kien_loai_tru",
-   "tang_checklist": "A_truoc_dong_thau",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "Bảng số 03 (nhân sự chủ chốt)",
    "phan_lo": "PP2600507468",
-   "do_tin_cay": 0.9
+   "hang_muc": "Máy X-quang di động",
+   "tang_checklist": "A_truoc_dong_thau"
   },
   {
    "block_id": "WF:72.2",
-   "quote": "Trường hợp nhân sự không thuộc quản lý của nhà thầu thì cần cung cấp tà i liệu chứng minh khả năng huy động nhân sự của nhà thầu",
-   "noi_dung": "Nhân sự huy động ngoài: tài liệu chứng minh huy động (xác nhận/cam kết hỗ trợ của hãng/nhà phân phối)",
+   "quote": "(Trường hợp nhân sự không thuộc quản lý của nhà thầu thì cần cung cấp tà i liệu chứng minh khả năng huy động nhân sự của nhà thầu",
+   "noi_dung": "Nhân sự không thuộc quản lý nhà thầu: tài liệu chứng minh khả năng huy động (xác nhận/cam kết hỗ trợ của hãng/nhà phân phối)",
    "nhom": "nang_luc_kinh_nghiem",
    "loai": "bat_buoc",
-   "tang_checklist": "A_truoc_dong_thau",
-   "phan_lo": "PP2600507468",
-   "do_tin_cay": 0.85
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "Bảng số 03 (nhân sự chủ chốt)"
+  },
+  {
+   "block_id": "WF:71.3",
+   "quote": "Nhà thầu phải cung cấp thông tin chi tiết về các nhân sự chủ chốt được đề xuất và hồ sơ kinh nghiệm của nhân sự theo các Mẫu số 06A, 06B, 06C Chương IV.",
+   "noi_dung": "Thông tin nhân sự chủ chốt theo Mẫu 06A, 06B, 06C; chỉ được thay thế một lần mỗi vị trí",
+   "nhom": "nang_luc_kinh_nghiem",
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.9,
+   "hinh_thuc_nop": "webform",
+   "tieu_chi_tong_quat": "Bảng số 03 (nhân sự chủ chốt)",
+   "tang_checklist": "A_truoc_dong_thau"
   }
  ],
  "co_phap_ly": [
   {
    "block_id": "WF:72.2",
    "loai_co": "khac",
-   "quote": "Nhân sự được đào tạo và có chứng nhận từ hãng đối với Máy X-quang di động",
-   "giai_thich": "Yêu cầu nhân sự có chứng nhận của hãng và xác nhận hỗ trợ từ hãng/nhà phân phối: gắn năng lực với hãng, dấu hiệu hạn chế cạnh tranh; Mục 2.2 nói chỉ yêu cầu nhân sự với dịch vụ đặc thù.",
-   "de_xuat_lam_ro": "Đề nghị làm rõ chấp nhận chứng nhận đào tạo tương đương (không riêng của hãng) và lý do dịch vụ lắp đặt máy X-quang di động là đặc thù."
+   "quote": "Nhân sự được đào tạo và có chứng nhận từ hãng đối với Máy X-quang di động.",
+   "giai_thich": "Bảng số 03 đòi cán bộ kỹ thuật có chứng nhận đào tạo từ hãng đối với Máy X-quang di động: phụ thuộc hãng, có thể hạn chế nhà thầu không phải đại lý.",
+   "de_xuat_lam_ro": "Đề nghị làm rõ có chấp nhận chứng nhận đào tạo của nhà phân phối hoặc tổ chức khác thay cho chứng nhận của hãng không."
   }
  ],
  "khong_phai_yeu_cau": [
-  "WF:58.4",
-  "WF:58.5",
-  "WF:58.7",
-  "WF:58.8",
-  "WF:59.2",
-  "WF:59.4",
+  "WF:59.1",
   "WF:59.5",
-  "WF:59.6",
-  "WF:59.8",
-  "WF:59.9",
-  "WF:60.1",
+  "WF:61.2",
   "WF:61.3",
-  "WF:61.4",
-  "WF:61.5",
-  "WF:61.6",
   "WF:61.7",
+  "WF:61.8",
   "WF:61.9",
-  "WF:62.1",
-  "WF:62.2",
-  "WF:62.3",
   "WF:62.4",
-  "WF:62.5",
   "WF:62.6",
+  "WF:62.7",
   "WF:62.10",
   "WF:62.11",
-  "WF:63.1",
   "WF:63.2",
   "WF:63.3",
   "WF:63.4",
   "WF:63.5",
-  "WF:63.6",
-  "WF:63.7",
-  "WF:63.8",
-  "WF:63.9",
-  "WF:63.10",
   "WF:63.11",
-  "WF:63.12",
   "WF:64.1",
-  "WF:64.2",
   "WF:64.3",
   "WF:64.4",
   "WF:64.5",
   "WF:64.6",
-  "WF:64.8",
   "WF:64.9",
   "WF:64.10",
-  "WF:65.1",
-  "WF:65.2",
   "WF:65.3",
   "WF:65.4",
-  "WF:65.5",
   "WF:67.1",
-  "WF:68.1",
-  "WF:68.2",
   "WF:68.3",
-  "WF:69.1",
-  "WF:70.1",
   "WF:71.1",
-  "WF:71.5",
-  "WF:72.4",
-  "WF:72.5"
+  "WF:71.2",
+  "WF:71.5"
  ]
 }

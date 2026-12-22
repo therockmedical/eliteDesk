@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622133",
  "lo": "03_pham_vi_va_tieu_chuan__1",
- "phien_ban_prompt": "trich-yeu-cau/v2",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:72.1",
   "WF:72.2",
@@ -111,209 +111,161 @@
   {
    "block_id": "WF:72.3",
    "quote": "1 Máy siêu âm xách tay màu với 2 đầu dò Cái 1",
-   "noi_dung": "Cung cấp 01 cái máy siêu âm xách tay màu với 2 đầu dò",
+   "noi_dung": "Phạm vi cung cấp: Máy siêu âm xách tay màu với 2 đầu dò, 01 cái, mô tả theo Chương V",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò"
   },
   {
    "block_id": "WF:72.5",
-   "quote": "Chương V Sư đoàn 320/ Quân đoàn 34 150 ngày kể từ ngày hợp đồng có hiệu lực",
-   "noi_dung": "Địa điểm Sư đoàn 320/Quân đoàn 34; tiến độ cung cấp 150 ngày kể từ hợp đồng có hiệu lực",
+   "quote": "Sư đoàn 320/ Quân đoàn 34 150 ngày kể từ ngày hợp đồng có hiệu lực",
+   "noi_dung": "Địa điểm: Sư đoàn 320/Quân đoàn 34; tiến độ cung cấp 150 ngày kể từ ngày hợp đồng có hiệu lực",
    "nhom": "pham_vi_cung_cap",
    "loai": "bat_buoc",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "WF:74.1",
-   "quote": "Yêu cầu dịch vụ liên quan: Không",
-   "noi_dung": "Không có yêu cầu dịch vụ liên quan (Mẫu 01D)",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "WF:75.1",
-   "quote": "Có yêu cầu cụ thể về vật tư, phụ tùng thay thế: Không",
-   "noi_dung": "Không có yêu cầu cụ thể về vật tư, phụ tùng thay thế (Mẫu 01E)",
-   "nhom": "pham_vi_cung_cap",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M3:2",
-   "quote": "Sử dụng tiêu chí “Đạt”, “Không đạt” để xây dựng tiêu chuẩn đánh giá về kỹ thuật.",
-   "noi_dung": "Đánh giá kỹ thuật theo tiêu chí đạt/không đạt",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "thoi_diem_ap_dung": "150 ngày kể từ ngày hợp đồng có hiệu lực"
   },
   {
    "block_id": "M3:22",
    "quote": "Có các đặc tính, thông số kỹ thuật của hàng hóa, tiêu chuẩn sản xuất, tiêu chuẩn chế tạo và công nghệ hoàn toàn phù hợp đáp ứng yêu cầu của HSMT.",
-   "noi_dung": "Tiêu chí 1: đặc tính, thông số kỹ thuật đáp ứng hoàn toàn",
+   "noi_dung": "Đặc tính, thông số kỹ thuật, tiêu chuẩn sản xuất, chế tạo, công nghệ hoàn toàn đáp ứng HSMT; có ≥ 01 thông số không đáp ứng là Không đạt",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:24",
-   "quote": "Có ≥ 01 đặc tính, thông số kỹ thuật của hàng hóa, tiêu chuẩn sản xuất, tiêu chuẩn chế tạo và công nghệ không phù hợp",
-   "noi_dung": "Chỉ cần ≥ 01 thông số không đáp ứng là không đạt kỹ thuật",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "tieu_chi_tong_quat": "1. Đặc tính thông kỹ thuật của hàng hóa",
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:28",
    "quote": "Có kế hoạch và biện pháp tổ chức cung cấp, lắp đặt hàng hóa hợp lý, hiệu quả và phù hợp với tiến độ theo yêu cầu của E-HSMT.",
-   "noi_dung": "Tiêu chí 2: có kế hoạch, biện pháp tổ chức cung cấp, lắp đặt hợp lý",
+   "noi_dung": "Có kế hoạch và biện pháp tổ chức cung cấp, lắp đặt hàng hóa hợp lý, hiệu quả, phù hợp tiến độ",
    "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "2. Giải pháp kỹ thuật, biện pháp tổ chức cung cấp, lắp đặt hàng hóa",
    "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:34",
    "quote": "Có Bảng tiến độ cung cấp hàng hóa hợp lý, khả thi và phù hợp với đề xuất kỹ thuật và đáp ứng yêu cầu của E-HSMT.",
-   "noi_dung": "Tiêu chí 3: có bảng tiến độ cung cấp hàng hóa hợp lý, khả thi",
+   "noi_dung": "Có Bảng tiến độ cung cấp hàng hóa hợp lý, khả thi, phù hợp đề xuất kỹ thuật",
    "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "3. Tiến độ cung cấp hàng hóa",
    "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:40",
    "quote": "Thiết bị đáp ứng các điều kiện về môi trường làm việc nêu trong E-HSMT",
-   "noi_dung": "Tiêu chí 4: thiết bị đáp ứng điều kiện môi trường làm việc",
+   "noi_dung": "Thiết bị đáp ứng các điều kiện môi trường làm việc nêu trong E-HSMT",
    "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
-   "do_tin_cay": 0.9
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "tieu_chi_tong_quat": "4. Khả năng thích ứng về địa lý, môi trường",
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:46",
    "quote": "Nhà thầu phải có cam kết cung cấp Giấy chứng nhận an toàn bức xạ đối với các thiết bị có nguồn phát xạ ảnh hưởng tới môi trường cần (nếu có).",
-   "noi_dung": "Tiêu chí 5: cam kết cung cấp giấy chứng nhận an toàn bức xạ (nếu thiết bị có nguồn phát xạ)",
+   "noi_dung": "Cam kết cung cấp Giấy chứng nhận an toàn bức xạ đối với thiết bị có nguồn phát xạ (nếu có)",
    "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "5. Tác động đối với môi trường và biện pháp giải quyết",
    "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.85
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:52",
-   "quote": "Nhà thầu không để xảy ra các trường hợp: Có hợp đồng tương tự chậm tiến độ hoặc bỏ dở hợp đồng do lỗi của nhà thầu",
-   "noi_dung": "Tiêu chí 6: không có hợp đồng tương tự chậm tiến độ/bỏ dở, hàng kém chất lượng",
+   "quote": "Nhà thầu không để xảy ra các trường hợp: Có hợp đồng tương tự chậm tiến độ hoặc bỏ dở hợp đồng do lỗi của nhà thầu, hàng hóa đã cung cấp có chất lượng không đảm bảo trong quá trình sử dụng (Nhà thầu phải có cam kết, Chủ đầu tư sẽ xác minh khi cần thiết).",
+   "noi_dung": "Cam kết không có hợp đồng tương tự chậm tiến độ/bỏ dở do lỗi nhà thầu, hàng hóa đã cung cấp không kém chất lượng",
    "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
-   "do_tin_cay": 0.9
-  },
-  {
-   "block_id": "M3:52",
-   "quote": "(Nhà thầu phải có cam kết, Chủ đầu tư sẽ xác minh khi cần thiết)",
-   "noi_dung": "Tiêu chí 6: nộp cam kết về kết quả thực hiện hợp đồng và chất lượng hàng đã cung cấp",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "hinh_thuc_nop": "cam_ket",
+   "tieu_chi_tong_quat": "6. Kết quả thực hiện hợp đồng của nhà thầu, chất lượng hàng hóa đã sử dụng",
    "tang_checklist": "A_truoc_dong_thau",
-   "do_tin_cay": 0.9
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:58",
    "quote": "Có điều kiện thương mại, thời gian thực hiện, đào tạo, chuyển giao công nghệ hợp lý, khả thi, phù hợp với đề xuất về tiến độ cung cấp nêu trong E-HSMT.",
-   "noi_dung": "Tiêu chí 7: điều kiện thương mại, thời gian thực hiện, đào tạo, chuyển giao công nghệ hợp lý",
+   "noi_dung": "Điều kiện thương mại, thời gian thực hiện, đào tạo, chuyển giao công nghệ hợp lý, khả thi, phù hợp tiến độ",
    "nhom": "tieu_chuan_danh_gia",
-   "loai": "bat_buoc",
-   "loai_tieu_chi": "co_ban",
-   "do_tin_cay": 0.9
+   "loai": "dieu_kien_loai_tru",
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "hinh_thuc_nop": "scan",
+   "tieu_chi_tong_quat": "7. Các yếu tố về điều kiện thương mại, thời gian thực hiện, đào tạo, chuyển giao công nghệ",
+   "loai_tieu_chi": "co_ban"
   },
   {
    "block_id": "M3:62",
    "quote": "Kết luận: Nhà thầu được đánh giá là đạt yêu cầu về kỹ thuật khi tất cả các tiêu chuẩn được đánh giá là đạt.",
-   "noi_dung": "Đạt kỹ thuật khi tất cả tiêu chuẩn đều đạt",
+   "noi_dung": "Đạt kỹ thuật khi tất cả các tiêu chuẩn được đánh giá là đạt",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "dieu_kien_loai_tru",
-   "loai_tieu_chi": "co_ban",
-   "tang_checklist": "C_loai_thang",
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò",
+   "loai_tieu_chi": "co_ban"
   },
   {
-   "block_id": "M4:2",
-   "quote": "Phương pháp giá đánh giá:",
-   "noi_dung": "Phương pháp giá đánh giá",
+   "block_id": "M4:7",
+   "quote": "GĐG = G ± ΔG + ΔƯĐ",
+   "noi_dung": "Giá đánh giá GĐG = G ± ΔG + ΔƯĐ; xếp hạng theo giá đánh giá thấp nhất",
    "nhom": "tieu_chuan_danh_gia",
    "loai": "bat_buoc",
-   "loai_tieu_chi": "khong_ro",
-   "do_tin_cay": 0.85
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò"
   },
   {
-   "block_id": "M4:11",
-   "quote": "ΔG= - ΔGCL",
-   "noi_dung": "ΔG chỉ gồm ΔGCL (tính năng ưu việt, hệ số KCL tại Chương V)",
+   "block_id": "M4:14",
+   "quote": "ΔGCL = KCL x Gi",
+   "noi_dung": "ΔGCL = KCL x Gi, KCL là tổng hệ số K của các tính năng ưu việt quy định tại Chương V",
    "nhom": "tieu_chuan_danh_gia",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.8
-  },
-  {
-   "block_id": "M4:16",
-   "quote": "Các giá trị K1, K2, … Kn được quy định chi tiết tại Chương V",
-   "noi_dung": "Hệ số KCL lấy từ bảng tính năng ưu việt Chương V",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
-  },
-  {
-   "block_id": "M4:18",
-   "quote": "Bước 3. Xếp hạng nhà thầu: E-HSDT có giá đánh giá thấp nhất được xếp hạng thứ nhất.",
-   "noi_dung": "Xếp hạng theo giá đánh giá thấp nhất",
-   "nhom": "tieu_chuan_danh_gia",
-   "loai": "khong_bat_buoc",
-   "do_tin_cay": 0.85
+   "loai": "bat_buoc",
+   "do_tin_cay": 0.85,
+   "hang_muc": "Máy siêu âm xách tay màu với hai đầu dò"
   }
  ],
- "co_phap_ly": [
-  {
-   "block_id": "M3:46",
-   "loai_co": "khac",
-   "quote": "Nhà thầu phải có cam kết cung cấp Giấy chứng nhận an toàn bức xạ",
-   "giai_thich": "Tiêu chí an toàn bức xạ không áp dụng cho máy siêu âm (không có nguồn phát xạ ion hóa) nhưng vẫn là tiêu chí đạt/không đạt: nên vẫn nộp cam kết để tránh bị đánh giá không đạt.",
-   "de_xuat_lam_ro": "Đề nghị làm rõ tiêu chí 5 có áp dụng cho máy siêu âm không."
-  }
- ],
+ "co_phap_ly": [],
  "khong_phai_yeu_cau": [
   "WF:72.2",
+  "WF:72.4",
+  "WF:72.7",
+  "WF:72.8",
   "WF:72.10",
   "WF:73.2",
   "WF:73.3",
-  "WF:73.4",
   "WF:73.5",
   "M3:3",
-  "M3:5",
   "M3:6",
-  "M3:7",
-  "M3:11",
-  "M3:14",
-  "M3:26",
-  "M3:27",
+  "M3:24",
   "M3:30",
-  "M3:33",
   "M3:36",
   "M3:42",
   "M3:48",
   "M3:54",
-  "M3:57",
   "M3:60",
   "M3:64",
+  "M3:65",
   "M3:66",
-  "M4:10"
+  "M4:2",
+  "M4:5",
+  "M4:16"
  ]
 }

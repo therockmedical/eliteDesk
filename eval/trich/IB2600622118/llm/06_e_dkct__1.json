@@ -1,8 +1,8 @@
 {
  "ma_tbmt": "IB2600622118",
  "lo": "06_e_dkct__1",
- "phien_ban_prompt": "trich-yeu-cau/v7",
- "model": "claude-opus-5-5",
+ "phien_ban_prompt": "trich-yeu-cau/v8",
+ "model": "phien-claude-code",
  "khoi_da_doc": [
   "WF:142.1",
   "WF:142.2",
@@ -89,82 +89,176 @@
  ],
  "yeu_cau": [
   {
-   "block_id": "WF:144.5",
-   "quote": "Giá trị bảo đảm thực hiện hợp đồng: 3 % giá hợp đồng",
-   "noi_dung": "Bảo đảm thực hiện hợp đồng 3% giá hợp đồng",
+   "block_id": "WF:143.8",
+   "quote": "E-ĐKC 2.2 (i) Các tài liệu sau đây cũng là một phần của hợp đồng: 1.Văn bản hợp đồng, kèm theo các phụ lục hợp đồng;",
+   "noi_dung": "Tài liệu là một phần hợp đồng: văn bản hợp đồng và phụ lục, E-ĐKCT, biên bản hoàn thiện, E-ĐKC, QĐ phê duyệt KQLCNT, thư chấp thuận, E-HSDT, E-HSMT, tài liệu khác",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
-   "thoi_diem_ap_dung": "trước ký hợp đồng",
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:144.5",
+   "quote": "Giá trị bảo đảm thực hiện hợp đồng: 3 % giá hợp đồng",
+   "noi_dung": "Bảo đảm thực hiện hợp đồng 3% giá hợp đồng, hiệu lực đến khi bàn giao toàn bộ hàng hóa và ký biên bản nghiệm thu",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Giá trị bảo đảm thực hiện hợp đồng",
+     "toan_tu": "=",
+     "gia_tri": "3",
+     "don_vi": "% giá hợp đồng",
+     "quote": "Giá trị bảo đảm thực hiện hợp đồng: 3 % giá hợp đồng",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:144.5",
    "quote": "Bảo đảm thực hiện hợp đồng có hiệu lực kể từ ngày hợp đồng có hiệu lực cho đến: khi toàn bộ hàng hóa được bàn giao, hai bên ký biên bản nghiệm thu hàng hóa.",
-   "noi_dung": "Bảo đảm thực hiện hợp đồng có hiệu lực từ ngày hợp đồng có hiệu lực đến khi bàn giao toàn bộ hàng hóa, ký biên bản nghiệm thu",
+   "noi_dung": "Hiệu lực bảo đảm thực hiện hợp đồng: từ khi hợp đồng có hiệu lực đến khi bàn giao toàn bộ hàng hóa, ký biên bản nghiệm thu",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:144.7",
+   "quote": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng: trong vòng 10 ngày kể từ khi nhà thầu hoàn thành các nghĩa vụ hợp đồng.",
+   "noi_dung": "Hoàn trả bảo đảm thực hiện hợp đồng trong 10 ngày kể từ khi nhà thầu hoàn thành nghĩa vụ",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng",
+     "toan_tu": "<=",
+     "gia_tri": "10",
+     "don_vi": "ngày",
+     "quote": "Thời hạn hoàn trả bảo đảm thực hiện hợp đồng: trong vòng 10 ngày kể từ khi nhà thầu hoàn thành các nghĩa vụ hợp đồng.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT",
+     "dieu_kien_do": "kể từ khi nhà thầu hoàn thành các nghĩa vụ hợp đồng"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:144.11",
+   "quote": "Thời gian để tiến hành hòa giải: tối đa 30 ngày.",
+   "noi_dung": "Hòa giải tối đa 30 ngày",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời gian tiến hành hòa giải",
+     "toan_tu": "<=",
+     "gia_tri": "30",
+     "don_vi": "ngày",
+     "quote": "Thời gian để tiến hành hòa giải: tối đa 30 ngày.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:144.12",
+   "quote": "thì một trong hai bên có thể yêu cầu đưa việc tranh chấp ra Tòa án kinh tế Đắk Lắk giải quyết",
+   "noi_dung": "Tranh chấp không hòa giải được trong 30 ngày đưa ra Tòa án kinh tế Đắk Lắk; bên thua kiện chịu chi phí",
+   "nhom": "hop_dong",
+   "loai": "bat_buoc",
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:145.1",
-   "quote": "Phiếu báo lô, hạn dùng của thiết bị y tế cho từng lô hàng (Hoặc Số lô, hạn dùng có thể in kèm trên hóa đơn) và Phiếu xuất kho của Nhà thầu.",
-   "noi_dung": "Cung cấp phiếu báo lô, hạn dùng cho từng lô hàng (hoặc in trên hóa đơn) và phiếu xuất kho",
+   "quote": "Nhà thầu phải cung cấp các hóa đơn và chứng từ sau đây: Phiếu báo lô, hạn dùng của thiết bị y tế cho từng lô hàng",
+   "noi_dung": "Chứng từ giao hàng: phiếu báo lô, hạn dùng từng lô (hoặc in trên hóa đơn) và phiếu xuất kho",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
-   "thoi_diem_ap_dung": "khi giao hàng",
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:145.2",
-   "quote": "Chủ đầu tư phải nhận được các hóa đơn và chứng từ nêu trên trước khi hàng hóa đến địa điểm quy định, nếu không Nhà thầu sẽ phải chịu mọi chi phí phát sinh có liên quan.",
-   "noi_dung": "Chủ đầu tư phải nhận hóa đơn, chứng từ trước khi hàng đến; nếu không nhà thầu chịu mọi chi phí phát sinh",
+   "quote": "Chủ đầu tư phải nhận được các hóa đơn và chứng từ nêu trên trước khi hàng hóa đến địa điểm quy định",
+   "noi_dung": "Chủ đầu tư phải nhận hóa đơn, chứng từ trước khi hàng đến; nếu không nhà thầu chịu chi phí phát sinh",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
-   "thoi_diem_ap_dung": "khi giao hàng",
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:145.4",
    "quote": "Loại hợp đồng: Đơn giá cố định",
-   "noi_dung": "Loại hợp đồng: đơn giá cố định",
+   "noi_dung": "Loại hợp đồng đơn giá cố định; giá hợp đồng cố định",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:145.8",
+   "quote": "Điều chỉnh thuế: Được phép",
+   "noi_dung": "Điều chỉnh thuế được phép khi chính sách thuế thay đổi và nhà thầu xuất trình tài liệu số thuế phát sinh",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:145.10",
    "quote": "Tạm ứng: Không.",
    "noi_dung": "Không tạm ứng",
    "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:145.12",
-   "quote": "Thời hạn thanh toán trong vòng 90 ngày kể từ khi Nhà thầu xuất trình đầy đủ các chứng từ theo đúng quy định của pháp luật",
-   "noi_dung": "Thanh toán chuyển khoản, nhiều lần hoặc một lần; thời hạn thanh toán trong 90 ngày kể từ khi nhà thầu xuất trình đủ chứng từ",
-   "nhom": "hop_dong",
+   "quote": "Thời hạn thanh toán trong vòng 90 ngày",
+   "noi_dung": "Thanh toán chuyển khoản, nhiều lần hoặc một lần; trong 90 ngày kể từ khi nhà thầu xuất trình đủ chứng từ",
+   "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn thanh toán",
+     "toan_tu": "<=",
+     "gia_tri": "90",
+     "don_vi": "ngày",
+     "quote": "Thời hạn thanh toán trong vòng 90 ngày",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:146.5",
-   "quote": "- Hàng hóa được đóng gói theo đúng tiêu chuẩn của nhà sản xuất",
+   "quote": "Hàng hóa được đóng gói theo đúng tiêu chuẩn của nhà sản xuất",
    "noi_dung": "Đóng gói theo tiêu chuẩn nhà sản xuất, tránh hư hỏng khi vận chuyển",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
@@ -174,27 +268,24 @@
    "noi_dung": "Bao bì có tem nhãn: tên hàng, mã sản phẩm, hãng/nước sản xuất, nhà nhập khẩu hoặc nhà cung cấp",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:146.8",
+   "quote": "Nhà thầu có thể mua bảo hiểm thiết bị y tế cung cấp theo hợp đồng",
+   "noi_dung": "Nhà thầu có thể mua bảo hiểm hàng hóa",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:146.10",
-   "quote": "Nhà thầu phải vận chuyển hàng hóa đến địa điểm dự án.",
-   "noi_dung": "Nhà thầu vận chuyển hàng hóa đến địa điểm dự án",
+   "quote": "Theo hợp đồng, Nhà thầu phải vận chuyển hàng hóa đến địa điểm dự án.",
+   "noi_dung": "Nhà thầu vận chuyển hàng đến địa điểm dự án (Kho Dược, Bệnh viện Mắt Phú Yên), chi phí tính trong giá hợp đồng",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9,
-   "tang_checklist": "B_doi_chieu_ky_hd"
-  },
-  {
-   "block_id": "WF:146.11",
-   "quote": "Việc vận chuyển hàng hóa đến địa điểm dự án, bao gồm cả bảo hiểm và lưu kho theo quy định trong hợp đồng, do Nhà thầu thực hiện;",
-   "noi_dung": "Vận chuyển, bảo hiểm, lưu kho do nhà thầu thực hiện; chi phí tính trong giá hợp đồng",
-   "nhom": "hop_dong",
-   "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
@@ -204,38 +295,33 @@
    "noi_dung": "Dịch vụ: vận chuyển hàng hóa đến Kho Dược, Bệnh viện Mắt Phú Yên",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:147.1",
    "quote": "Nhà thầu phải kiểm tra, thử nghiệm trước khi đưa vào bàn giao sử dụng cho Chủ đầu tư.",
-   "noi_dung": "Nhà thầu phải kiểm tra, thử nghiệm trước khi bàn giao",
+   "noi_dung": "Nhà thầu kiểm tra, thử nghiệm trước khi bàn giao",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
-   "thoi_diem_ap_dung": "khi giao hàng",
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:147.2",
    "quote": "Mọi chi phí cho việc kiểm tra, thử nghiệm hàng hóa do nhà thầu chịu trách nhiệm.",
-   "noi_dung": "Kiểm tra, thử nghiệm khi CĐT nghi ngờ (có thể qua đơn vị giám định độc lập): nhà thầu chịu mọi chi phí",
+   "noi_dung": "Chi phí kiểm tra, thử nghiệm khi nghi ngờ do nhà thầu chịu",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:147.3",
    "quote": "nhà thầu phải thay thế hàng hóa khác đáp ứng yêu cầu",
-   "noi_dung": "Hàng không đạt kiểm tra phải thay thế; không thay được thì nhà thầu chịu chi phí phát sinh",
+   "noi_dung": "Hàng không đạt kiểm tra bị từ chối, nhà thầu phải thay thế",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
@@ -245,51 +331,112 @@
    "noi_dung": "Kiểm tra, thử nghiệm tại Bệnh viện Mắt Phú Yên",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
    "do_tin_cay": 0.9,
    "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:147.9",
-   "quote": "1%/ tuần cho đến khi nội dung công việc đó được thực hiện. Chủ đầu tư sẽ khấu trừ đến 8%.",
-   "noi_dung": "Phạt chậm giao hàng 1%/tuần, tối đa 8% giá hợp đồng; đạt mức tối đa có thể chấm dứt hợp đồng",
-   "nhom": "hop_dong",
+   "quote": "1%/ tuần cho đến khi nội dung công việc đó được thực hiện",
+   "noi_dung": "Phạt chậm giao hàng 1%/tuần, tối đa 8%",
+   "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Mức phạt chậm giao hàng",
+     "toan_tu": "=",
+     "gia_tri": "1",
+     "don_vi": "%/tuần",
+     "quote": "1%/ tuần cho đến khi nội dung công việc đó được thực hiện",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:147.9",
+   "quote": "Chủ đầu tư sẽ khấu trừ đến 8%.",
+   "noi_dung": "Mức phạt tối đa: <= 8 %",
+   "nhom": "dich_vu_bao_hanh",
+   "loai": "bat_buoc",
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Mức phạt tối đa",
+     "toan_tu": "<=",
+     "gia_tri": "8",
+     "don_vi": "%",
+     "quote": "Chủ đầu tư sẽ khấu trừ đến 8%.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:147.10",
-   "quote": "Bồi thường thiệt hại trên cơ sở toàn bộ thiệt hại thực tế.",
+   "quote": "2. Bồi thường thiệt hại: Áp dụng Bồi thường thiệt hại trên cơ sở toàn bộ thiệt hại thực tế.",
    "noi_dung": "Bồi thường thiệt hại trên cơ sở toàn bộ thiệt hại thực tế",
    "nhom": "hop_dong",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
+  },
+  {
+   "block_id": "WF:147.12",
+   "quote": "Thời hạn bảo hành là: Không yêu cầu.",
+   "noi_dung": "Thời hạn bảo hành: không yêu cầu",
+   "nhom": "hop_dong",
+   "loai": "khong_bat_buoc",
+   "do_tin_cay": 0.9,
+   "tang_checklist": "B_doi_chieu_ky_hd"
   },
   {
    "block_id": "WF:148.4",
    "quote": "Thời hạn sửa chữa, thay thế là: 03 ngày làm việc.",
-   "noi_dung": "Thời hạn sửa chữa, thay thế: 03 ngày làm việc",
-   "nhom": "hop_dong",
+   "noi_dung": "Thời hạn sửa chữa, thay thế: <= 03 ngày làm việc",
+   "nhom": "dich_vu_bao_hanh",
    "loai": "bat_buoc",
-   "phan_lo": null,
-   "do_tin_cay": 0.9
+   "hang_muc": null,
+   "nhom_phu": "E-ĐKCT",
+   "hinh_thuc_nop": "khong_nop",
+   "do_tin_cay": 0.9,
+   "thong_so": [
+    {
+     "tham_so": "Thời hạn sửa chữa, thay thế",
+     "toan_tu": "<=",
+     "gia_tri": "03",
+     "don_vi": "ngày làm việc",
+     "quote": "Thời hạn sửa chữa, thay thế là: 03 ngày làm việc.",
+     "nhom_yc": "dich_vu_bao_hanh",
+     "bo_phan": "E-ĐKCT"
+    }
+   ],
+   "tang_checklist": "B_doi_chieu_ky_hd"
   }
  ],
- "co_phap_ly": [
-  {
-   "block_id": "WF:148.4",
-   "quote": "Thời hạn sửa chữa, thay thế là: 03 ngày làm việc.",
-   "loai_co": "khac",
-   "giai_thich": "E-ĐKCT 23.5/23.6 ghi thời hạn sửa chữa, thay thế 03 ngày làm việc, trong khi Chương V (CV:38) và Mục 3 Chương III (M3:47) yêu cầu thu hồi, thay thế, đổi trả 1:1 trong 05 ngày làm việc: hai mốc khác nhau cho cùng việc thay thế hàng lỗi.",
-   "de_xuat_lam_ro": "Đề nghị làm rõ thời hạn thay thế hàng hóa lỗi áp dụng là 03 hay 05 ngày làm việc."
-  }
- ],
+ "co_phap_ly": [],
  "khong_phai_yeu_cau": [
-  "WF:144.12",
+  "WF:143.9",
+  "WF:143.10",
+  "WF:143.11",
+  "WF:143.12",
+  "WF:143.13",
+  "WF:143.14",
+  "WF:143.15",
+  "WF:143.16",
+  "WF:144.1",
+  "WF:144.2",
+  "WF:146.11",
+  "WF:146.12",
   "WF:147.7",
-  "WF:147.12",
   "WF:148.2",
   "WF:148.5"
  ]

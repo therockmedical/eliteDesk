@@ -74,6 +74,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 22/12/2026: **mốc cổng 1b mới** trên 12 HSMT (sau khi golden IB2600617857 thêm 2 cờ người dùng chốt, PR #106): 7 gói trích lại sạch bằng v9 (PR #105) + 5 gói v8 (467487, 596534, 607612, 622133, 622367; không chỉnh sau khi xem điểm): recall LLM 98,5%, sau hàng đợi 99,0%, loại trừ + cốt lõi 99,0%, thông số sai 6/532 = 1,1%, quote khớp 100%, cờ sai tối đa 2/HSMT → **đạt đủ**. Kết quả LLM v8 của 5 gói + IB2600622118 đưa vào `eval/trich/`.
 - 22/12/2026: trích lại độc lập 7 HSMT golden bằng prompt v9 (không mở golden trước khi trích xong). Cổng 1b trên 12 HSMT (7 gói v9 + 5 gói v8): recall LLM 98,5%, sau hàng đợi 99,0%, loại trừ + cốt lõi 99,0%, thông số sai 1,13%, quote khớp 100%, cờ thừa tối đa 3/HSMT (IB2600617857) → **chưa đạt** (ngưỡng 2). Mốc chính thức vẫn là kết quả v7 ngày 17/12/2026.
 - 18/12/2026: 0.8 xong (NĐ 98/2021 bản hợp nhất 2026, Luật 91/2025 tra qua `law_*`; TT 14/2023/TT-BYT hết hiệu lực, không nạp).
 - 17/12/2026: 1.7 xong (mọi cờ có căn cứ đã tra `law_*`).
