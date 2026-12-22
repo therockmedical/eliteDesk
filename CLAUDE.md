@@ -85,7 +85,7 @@ python -m mcp_server.server     # MCP server sidecar-doc (stdio)
 bid law "NĐ 214/2025" 79 3     # tra nguyên văn + trạng thái (cần submodule law-wiki)
 bid hsmt-import IB... --url ... # nhận E-HSMT vừa tải trên trình duyệt vào HSMT-HSDT/<IB>/
 bid msc-watchlist list          # chủ đầu tư theo dõi
-bid duyet-nhap HSMT-HSDT/IB...  # nhập quyết định cột I sheet Can_xem vào SQLite
+bid duyet-nhap HSMT-HSDT/IB... [--file <bảng đã điền>] --nguoi "..."  # nhập quyết định cột I sheet Can_xem vào SQLite
 bid sua-doi HSMT-HSDT/IB... --cu HSMT-HSDT/IB.../_ban_00  # HSMT sửa đổi: khối đổi + yêu cầu cần xem lại
 bid doi-chieu IB... --goc data   # bằng chứng đổi/mất → kết luận "cần kiểm lại"
 bid nang-luc-nhap data/bang-ke.xlsx  # nhập bảng kê năng lực (mẫu references/mau-bang-ke-nang-luc-tt79-4a.xlsx)

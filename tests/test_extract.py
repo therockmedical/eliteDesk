@@ -386,6 +386,14 @@ def test_duyet_hai_chieu_giu_quyet_dinh_va_nhap_sqlite(tmp_path):
 
     rows = sqlite3.connect(db).execute("SELECT dong_id, hanh_dong FROM nhat_ky WHERE bang='can_xem'").fetchall()
     assert sorted(h for _, h in rows) == ["hoi_cdt", "sai"] and all(d.count(":") >= 2 for d, _ in rows)
+    # Người duyệt điền vào bản sao tên khác: đọc từ đó và chép sang TSKT_SO_SANH.xlsx
+    ban = pkg / "_parsed/extract/TSKT-da-dien.xlsx"
+    wb = openpyxl.load_workbook(f)
+    wb["Can_xem"].cell(row=ma["pp"], column=9).value = "Đúng"
+    wb.save(ban)
+    r = duyet.nhap(pkg, db, "KD", ban)
+    assert r["ghi_moi"] == 1 and r["chep_sang_tskt"]["da_chep"] == 3 and not r["chep_sang_tskt"]["ma_khong_co"]
+    assert {q["ma"]: q["hanh_dong"] for q in duyet.doc_quyet_dinh(f)}["pp"] == "dung"
 
 
 @pytest.mark.parametrize("o,ky_vong", [

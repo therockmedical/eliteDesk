@@ -137,6 +137,8 @@ def main(argv: list[str] | None = None) -> int:
     sd.add_argument("--cu", required=True, help="Thư mục gói bản cũ (đã bid parse)")
     dn = sub.add_parser("duyet-nhap", help="Nhập quyết định ở cột I sheet Can_xem vào nhật ký SQLite")
     dn.add_argument("target", help="Thư mục gói (có _parsed/extract/TSKT_SO_SANH.xlsx)")
+    dn.add_argument("--file", help="Bảng đã điền đặt tên khác (đọc từ đó, chép quyết định sang TSKT_SO_SANH.xlsx)")
+    dn.add_argument("--nguoi", default="nguoi_duyet", help="Người duyệt")
     dn.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
     nn = sub.add_parser("nang-luc-nhap", help="Nhập bảng kê năng lực (mẫu TT 79 Mẫu 4A, Excel) vào kho SQLite")
     nn.add_argument("xlsx")
@@ -186,8 +188,9 @@ def main(argv: list[str] | None = None) -> int:
         from bid_core.extract.duyet import nhap
         from bid_core.muasamcong import db_mac_dinh
 
-        print(json.dumps(nhap(args.target, args.db or db_mac_dinh()), ensure_ascii=False, indent=1))
-        return 0
+        r = nhap(args.target, args.db or db_mac_dinh(), args.nguoi, args.file)
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if "loi" in r else 0
     if args.cmd in ("nang-luc-nhap", "nlkn"):
         from bid_core.muasamcong import db_mac_dinh
 
