@@ -191,6 +191,11 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
     gt = unicodedata.normalize("NFC", (gia_tri or "").strip())
     out: dict = {"trang_thai": None, "toan_tu": toan_tu, "min": None, "max": None, "danh_sach": None,
                  "don_vi": None, "dai_luong": None, "ghi_chu": []}
+    if re.search(r"nhiệt độ", unicodedata.normalize("NFC", tham_so or ""), re.IGNORECASE):
+        # "Nhiệt độ hoạt động tối đa: ≥ 30 độ" là °C, không phải góc (IB2600616183)
+        gt = re.sub(r"(?<=\d)(\s*)(?:độ|°|º)(?!\s*[CF]|\w)", r"\1°C", gt, flags=re.IGNORECASE)
+        if re.fullmatch(r"\s*(?:độ|°|º)\s*", unicodedata.normalize("NFC", don_vi or ""), re.IGNORECASE):
+            don_vi = "°C"
     # "1315 ±2%", "520 ~ 810 ±10mm": sai số cho phép không phải ngưỡng (người dùng chốt 11/12/2026) → tách ra
     sai_so = re.search(r"\s*(?:\(\s*)?(?:±|\+\s*/\s*-)\s*[≤<]?\s*\d+(?:[.,]\d+)?\s*(?:%|[^\d\s,;()]+)?\s*\)?\s*$", gt)
     if sai_so and re.search(r"\d", gt[:sai_so.start()]):

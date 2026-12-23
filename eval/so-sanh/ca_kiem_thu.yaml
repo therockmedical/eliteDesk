@@ -1,4 +1,5 @@
 # Bộ ca kiểm thử so thông số (plan 2.4). BẢN NHÁP do Claude soạn, chờ người dùng duyệt đáp án.
+# Ca có `duyet` là ca người dùng đã chốt (ngày).
 # Phía yêu cầu phỏng theo HSMT công khai; phía chào là giá trị giả định, không phải cấu hình chào thật.
 trang_thai: nhap
 ca:
@@ -22,7 +23,7 @@ ca:
   - {"id": "C16", "nhom": "Đổi đơn vị", "tham_so": "Tuổi thọ bóng", "toan_tu": ">=", "gia_tri": "50,000", "don_vi": "giờ", "chao": "50.000 giờ", "ket_qua": "dat", "vi_sao": "Cùng là năm mươi nghìn, chỉ khác kiểu viết số"}
   - {"id": "C17", "nhom": "Đổi đơn vị", "tham_so": "Độ phân giải", "toan_tu": "<=", "gia_tri": "0,1", "don_vi": "µA", "chao": "100 mV", "ket_qua": "can_lam_ro", "vi_sao": "Khác đại lượng (dòng điện và điện áp), không so được"}
   - {"id": "C18", "nhom": "Đổi đơn vị", "tham_so": "Dung lượng ổ cứng", "toan_tu": ">=", "gia_tri": "1", "don_vi": "TB", "chao": "512", "ket_qua": "can_lam_ro", "vi_sao": "Tài liệu không ghi đơn vị"}
-  - {"id": "C19", "nhom": "Đổi đơn vị", "tham_so": "Bảo hành", "toan_tu": ">=", "gia_tri": "12", "don_vi": "tháng", "chao": "365 ngày", "ket_qua": "can_lam_ro", "vi_sao": "Máy không tự đổi ngày ra tháng", "hoi": "Anh có coi 365 ngày là đủ 12 tháng không?"}
+  - {"id": "C19", "nhom": "Đổi đơn vị", "tham_so": "Bảo hành", "toan_tu": ">=", "gia_tri": "12", "don_vi": "tháng", "chao": "365 ngày", "ket_qua": "dat", "vi_sao": "365 ngày tính là 12 tháng", "duyet": "2026-12-23"}
   # Dải đo: máy phải phủ cả dải
   - {"id": "C20", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Tốc độ bơm", "toan_tu": "bao_phu", "gia_tri": "≤ 50 tới ≥ 600", "don_vi": "ml/phút", "chao": "20 - 650 ml/phút", "ket_qua": "dat", "vi_sao": "Phủ trọn 50–600"}
   - {"id": "C21", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Tốc độ bơm", "toan_tu": "bao_phu", "gia_tri": "≤ 50 tới ≥ 600", "don_vi": "ml/phút", "chao": "50 - 600 ml/phút", "ket_qua": "dat", "vi_sao": "Đúng bằng hai đầu"}
@@ -78,11 +79,15 @@ ca:
   - {"id": "C65", "nhom": "Điều kiện đo", "tham_so": "Công suất", "toan_tu": ">=", "gia_tri": "50", "don_vi": "kW", "dieu_kien_do": "0,1 s", "chao": "50 kW", "chao_dieu_kien_do": "0,1 s", "ket_qua": "dat", "vi_sao": "Cùng điều kiện 0,1 s"}
   - {"id": "C66", "nhom": "Điều kiện đo", "tham_so": "Công suất", "toan_tu": ">=", "gia_tri": "50", "don_vi": "kW", "dieu_kien_do": "0,1 s", "chao": "55 kW", "ket_qua": "can_lam_ro", "vi_sao": "Hãng không ghi điều kiện đo (spec: cần làm rõ)"}
   - {"id": "C67", "nhom": "Điều kiện đo", "tham_so": "Độ chính xác CO2", "toan_tu": "<=", "gia_tri": "±5", "don_vi": "%", "dieu_kien_do": "41 - 75 mmHg", "chao": "±4 %", "chao_dieu_kien_do": "0 - 40 mmHg", "ket_qua": "can_lam_ro", "vi_sao": "Hai điều kiện khác nhau"}
-  - {"id": "C68", "nhom": "Điều kiện đo", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "5 giờ", "chao_dieu_kien_do": "ở 25 mL/h", "ket_qua": "dat", "vi_sao": "HSMT không đặt điều kiện; máy ghi kèm điều kiện của hãng để người xem", "hoi": "HSMT không nêu điều kiện, hãng nêu: vẫn 'đạt' kèm ghi chú, hay 'cần làm rõ'?"}
+  - {"id": "C68", "nhom": "Điều kiện đo", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "5 giờ", "chao_dieu_kien_do": "ở 25 mL/h", "ket_qua": "dat", "vi_sao": "HSMT không đặt điều kiện; máy ghi kèm điều kiện của hãng để người xem", "duyet": "2026-12-23"}
   # Cách ghi của hãng chưa chắc chắn
   - {"id": "C69", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "≥ 5 giờ", "ket_qua": "dat", "vi_sao": "Ít nhất 5 giờ thì chắc chắn trên 4"}
   - {"id": "C70", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "≥ 3 giờ", "ket_qua": "can_lam_ro", "vi_sao": "Có thể trên 4, có thể không"}
-  - {"id": "C71", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "lên đến 5 giờ", "ket_qua": "can_lam_ro", "vi_sao": "'Lên đến' là mức cao nhất, không phải mức bảo đảm", "hoi": "Hãng ghi 'lên đến 5 giờ', HSMT cần ≥ 4 giờ: 'cần làm rõ' hay 'đạt'?"}
+  - {"id": "C71", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "lên đến 5 giờ", "ket_qua": "dat", "vi_sao": "Lấy mức 'lên đến' để so; 5 giờ lớn hơn 4 giờ", "duyet": "2026-12-23"}
   - {"id": "C72", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Điện áp bóng tối đa", "toan_tu": ">=", "gia_tri": "130", "don_vi": "kV", "chao": "tối đa 133 kV", "ket_qua": "dat", "vi_sao": "HSMT hỏi đúng mức tối đa"}
-  - {"id": "C73", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "90", "don_vi": "phút", "chao": "khoảng 90 phút", "ket_qua": "can_lam_ro", "vi_sao": "'Khoảng' đúng ngay ngưỡng, chưa chắc đủ", "hoi": "Hãng ghi 'khoảng 120 phút', HSMT cần ≥ 90 phút: vẫn 'cần làm rõ' như ca này, hay 'đạt'?"}
+  - {"id": "C73", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "90", "don_vi": "phút", "chao": "khoảng 90 phút", "ket_qua": "can_lam_ro", "vi_sao": "'Khoảng' đúng ngay ngưỡng, chưa chắc đủ", "hoi": "Hãng ghi 'khoảng 90 phút', đúng ngay ngưỡng ≥ 90 phút: 'cần làm rõ' hay 'đạt'?"}
   - {"id": "C74", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Độ sâu", "toan_tu": ">=", "gia_tri": "30", "don_vi": "cm", "chao": "", "ket_qua": "can_lam_ro", "vi_sao": "Chưa có giá trị chào: chưa có bằng chứng"}
+  - {"id": "C75", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "90", "don_vi": "phút", "chao": "khoảng 120 phút", "ket_qua": "dat", "vi_sao": "120 lớn hơn hẳn 90", "duyet": "2026-12-23"}
+  - {"id": "C76", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "lên đến 4 giờ", "ket_qua": "can_lam_ro", "vi_sao": "'Lên đến' đúng ngay ngưỡng, chưa chắc đủ"}
+  - {"id": "C77", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Bảo hành", "toan_tu": ">=", "gia_tri": "12", "don_vi": "tháng", "chao": "360 ngày", "ket_qua": "can_lam_ro", "vi_sao": "Chỉ chốt 365 ngày = 12 tháng; số ngày khác để người xét"}
+  - {"id": "C78", "nhom": "Đổi đơn vị", "tham_so": "Nhiệt độ hoạt động tối đa", "toan_tu": ">=", "gia_tri": "30", "don_vi": "độ", "chao": "40 °C", "ket_qua": "dat", "vi_sao": "Nhiệt độ ghi 'độ' là °C, không phải góc"}

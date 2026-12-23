@@ -74,6 +74,17 @@ def _khoang(tt: str, lo: float, hi: float) -> tuple:
             "<": (-VC, hi, False, True)}.get(tt, (lo, hi, False, False))
 
 
+def _ngay_ra_thang(a: dict, b: dict) -> None:
+    """Một bên ghi tháng/năm, bên kia ghi ngày: 365 ngày = 12 tháng (người dùng chốt 23/12/2026).
+    Chỉ đổi số ngày chia hết cho 365; số khác giữ nguyên để người xét."""
+    for x, y in ((a, b), (b, a)):
+        muc = [v for v in (x["min"], x["max"]) if v is not None]
+        if (x["dai_luong"], y["dai_luong"]) == ("thoi_gian", "thoi_han") and muc and not x["danh_sach"] and all(
+                v > 0 and v % (365 * 24) == 0 for v in muc):
+            x.update({k: x[k] / (365 * 24) * 12 for k in ("min", "max") if x[k] is not None},
+                     dai_luong="thoi_han", don_vi=y["don_vi"])
+
+
 def _cung_don_vi(a: dict, b: dict, dv_a: str | None, dv_b: str | None) -> str | None:
     """None nếu so được; ngược lại là lý do."""
     if a["dai_luong"] and b["dai_luong"]:
@@ -134,10 +145,22 @@ def _nhom(gt: str, tt: str) -> list[list[str]]:
     return nhom
 
 
+def _vuot_nguong(yc: dict, chao: dict, s: str) -> dict | None:
+    """Hãng ghi 'khoảng X' hay 'lên đến X', yêu cầu là mức tối thiểu: lấy X để so, X phải lớn hơn hẳn ngưỡng
+    (người dùng chốt 23/12/2026). Đúng ngay ngưỡng hoặc thấp hơn thì trả None."""
+    if yc["toan_tu"] not in (">=", ">"):
+        return None
+    nguong = re.sub(r"^\s*(?:≥|>=|>)\s*", "", str(yc["gia_tri"]))
+    kq = _so_mot({**yc, "toan_tu": ">", "gia_tri": nguong}, chao, s)
+    return kq if kq["ket_qua"] == DAT else None
+
+
 def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
     tt, gt_yc, dv_yc, dv_ch = yc["toan_tu"], str(yc["gia_tri"]), yc.get("don_vi"), chao.get("don_vi")
     s = gt_chao
     tt_ch = "="
+    if (m := _KHOANG.match(s) or _CAN_TREN.match(s)) and (kq := _vuot_nguong(yc, chao, s[m.end():])):
+        return _kq(DAT, f"{kq['ly_do']} (hãng ghi '{m[1]}')")
     if m := _KHOANG.match(s):
         return _kq(CAN_LAM_RO, f"hãng ghi '{m[1]}', không phải mức bảo đảm")
     if m := _TOI_DA.match(s):
@@ -149,11 +172,12 @@ def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
     if m := re.match(r"(≥|≤|>=|<=|>|<)\s*(?!.*(?:≥|≤|>|<))", s):
         s, tt_ch = s[m.end():], _DAU[m[1]]
     a = chuan_hoa(tt, gt_yc, dv_yc, yc.get("tham_so") or "")
-    b = chuan_hoa(tt_ch, s, dv_ch)
+    b = chuan_hoa(tt_ch, s, dv_ch, yc.get("tham_so") or "")
     tt = a["toan_tu"]
     doc_duoc = ("so", "danh_sach", "kich_thuoc", "khong_ro_don_vi")
     if a["trang_thai"] not in doc_duoc or b["trang_thai"] not in doc_duoc:
         return _kq(CAN_LAM_RO, "không đọc được thành số để so")
+    _ngay_ra_thang(a, b)
     if ly_do := _cung_don_vi(a, b, dv_yc, dv_ch):
         return _kq(CAN_LAM_RO, ly_do)
 
