@@ -92,6 +92,9 @@ bid nang-luc-nhap data/bang-ke.xlsx  # nhập bảng kê năng lực (mẫu refe
 bid nlkn HSMT-HSDT/IB... --phan PP...  # tự kiểm năng lực Bảng số 01 (ngưỡng đọc từ HSMT)
 bid cau-hinh-khoa IB... data/cau-hinh/<file>.xlsx --nguoi "..."  # khóa cấu hình chào đã duyệt (sheet CauHinh_Chao)
 bid cau-hinh-khoa - data/cau-hinh/chuan-hang/<model>.xlsx --chuan-hang --nguoi "..."  # cấu hình chuẩn hãng (1.19)
+bid doan nap data/medical-data   # nạp thư viện đoạn catalogue của các model chuẩn hãng (2.2)
+bid doan gan data/<file>.json    # gắn câu nguyên văn cho dòng không có mã (code kiểm khớp)
+bid doan tim "<mã model>" "<từ khóa>"  # tìm đoạn kèm file, trang, loại nguồn
 ```
 
 `eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).

@@ -27,7 +27,7 @@ def bid_status() -> dict:
     canh_bao = canh_bao_moi_truong()
     return {"version": __version__, "bid_home": str(bid_home()), "bid_home_dat": bool(os.environ.get(HOME_ENV)),
             "law_wiki": str(law_wiki_dir()), "canh_bao": canh_bao, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "hsmt_sua_doi", "cap_nhap_bang_ke", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "hsmt_sua_doi", "cap_nhap_bang_ke", "med_tim_doan", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -158,6 +158,23 @@ def cap_nhap_bang_ke(xlsx: str, db: str = "") -> dict:
     conn = connect(db or db_mac_dinh())
     try:
         return nhap(conn, xlsx)
+    finally:
+        conn.close()
+
+
+@mcp.tool()
+def med_tim_doan(ma_model: str, tu_khoa: str, db: str = "") -> dict:
+    """Tìm đoạn nguyên văn trong catalogue/HDSD/giấy tờ pháp lý của một model đã nạp thư viện (`bid doan nap`), kèm
+    file, trang, loại nguồn. `ma_model` = mã ở cấu hình chuẩn hãng; đoạn phải có đủ mọi từ khóa (dùng từ của ngôn
+    ngữ tài liệu, thường là tiếng Anh). Danh sách rỗng = chưa có bằng chứng, không viết thay. `cach_doc` = doc_anh
+    là câu chép từ trang ảnh, cần người xem."""
+    from bid_core.db import connect
+    from bid_core.doan_catalogue import tim
+    from bid_core.muasamcong import db_mac_dinh
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return {"doan": tim(conn, ma_model, tu_khoa)}
     finally:
         conn.close()
 
