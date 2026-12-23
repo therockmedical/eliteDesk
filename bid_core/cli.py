@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid sua-doi`, `bid status`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -155,6 +155,11 @@ def main(argv: list[str] | None = None) -> int:
     ck.add_argument("--nguoi", required=True, help="Người duyệt")
     ck.add_argument("--chuan-hang", action="store_true", help="Sheet CauHinh_ChuanHang, cột đầu là mã model (1.19)")
     ck.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    dt = sub.add_parser("doan", help="Thư viện đoạn catalogue (2.2): nạp, gắn câu nguyên văn, tìm, xuất bảng")
+    dt.add_argument("viec", choices=("nap", "gan", "tim", "bang"))
+    dt.add_argument("tham_so", nargs="+",
+                     help="nap <thư mục kho catalogue> | gan <file.json> | tim <mã model> <từ khóa> | bang <file.xlsx>")
+    dt.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
     dc = sub.add_parser("doi-chieu", help="Kiểm lại nhật ký đối chiếu: bằng chứng đổi/mất thì kết luận cần kiểm lại")
     dc.add_argument("ma_tbmt", help="Mã IB")
     dc.add_argument("--goc", default=".", help="Thư mục gốc của đường dẫn file bằng chứng (mặc định thư mục hiện tại)")
@@ -215,6 +220,25 @@ def main(argv: list[str] | None = None) -> int:
         conn.close()
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if "loi" in r else 0
+    if args.cmd == "doan":
+        from bid_core import doan_catalogue as dcat
+        from bid_core.muasamcong import db_mac_dinh
+
+        if (args.viec == "tim") != (len(args.tham_so) > 1):
+            p.error("doan tim cần <mã model> <từ khóa>; nap, gan, bang cần đúng một tham số")
+        conn = connect(args.db or db_mac_dinh())
+        if args.viec == "nap":
+            r = dcat.nap(conn, args.tham_so[0])
+        elif args.viec == "gan":
+            with open(args.tham_so[0], encoding="utf-8") as f:
+                r = dcat.gan(conn, json.load(f))
+        elif args.viec == "tim":
+            r = {"doan": dcat.tim(conn, args.tham_so[0], " ".join(args.tham_so[1:]))}
+        else:
+            r = dcat.xuat(conn, args.tham_so[0])
+        conn.close()
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r.get("loi") else 0
     if args.cmd == "doi-chieu":
         from bid_core.doi_chieu import hien_hanh, kiem_lai
         from bid_core.muasamcong import db_mac_dinh

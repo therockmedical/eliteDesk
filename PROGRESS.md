@@ -56,6 +56,13 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 1.18 | Cấu hình chào tối thiểu (2 phần của 1 HSMT mẫu) | ✅ | 18/12/2026: người dùng chốt coi cấu hình chào IB2600622367 (2 phần) là đạt và đủ tài liệu để đi tiếp (thử nghiệm; các điểm pin FPD, laptop, HL7, máy in còn ghi trong bản đánh giá gợi ý). `bid cau-hinh-khoa <IB> <xlsx> --nguoi` nhập sheet `CauHinh_Chao` vào `dong_cau_hinh` (cây máy chính → phụ kiện, bằng chứng JSON theo loại nguồn pháp lý/hãng/NCC, STT TSKT), khóa từng phần bằng sha256 + trigger chặn sửa; file đổi thì thành phiên bản mới, ghi nhật ký. Bảng nháp và CSDL ở `data/` trên máy (không commit) |
 | 1.19 | Thư viện cấu hình chuẩn hãng (3–5 model) | ✅ | 18/12/2026: 5 model (MobileDaRt MX9 40 dòng, RADspeed Pro 88, STERRAD 100NX 20, BSM-3562 60, Affiniti 70 76) dựng từ catalogue/spec hãng, mọi dòng có bằng chứng hãng; người dùng chốt chỗ lệch NCC ↔ hãng "đều lấy theo của hãng"; 12 chỗ tài liệu hãng tự lệch nhau ghi "cần hỏi hãng" (không tự chọn). Khóa phiên bản 1 bằng `bid cau-hinh-khoa - <xlsx> --chuan-hang` vào `data/bid.sqlite3` trên máy. Còn thiếu: ĐKLH/CO của BSM-3562 và Affiniti 70; xuất xứ Affiniti 70 để trống (FDA ghi nhà máy Mỹ và Trung Quốc) |
 
+## Giai đoạn 2
+
+| # | Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|---|
+| 2.1 | Số hóa 10–20 cấu hình chuẩn hãng | ✅ | 23/12/2026: thêm 10 model chọn ngẫu nhiên theo nhóm thiết bị (EPK-i8020c, Azurion 7 B20/12, ARIETTA 750VE, MS-8, TE-LF630, Evita V600, MP'DUO, Servo-c, O2deco, AX-4060; 366 dòng), người dùng cho đi tiếp, đã khóa `--chuan-hang` trong `data/bid.sqlite3` trên máy; tổng 15 model, 650 dòng. Chỗ tài liệu hãng tự lệch ghi "cần hỏi hãng". Còn thiếu: ĐKLH/CO của 10 model mới (phải có trước khi chào thật); danh mục giao kèm của MS-8, AX-4060, Evita V600 |
+| 2.2 | Thư viện đoạn catalogue | 🔄 | 23/12/2026: `bid_core/doan_catalogue.py`, `bid doan nap/gan/tim/bang`, MCP `med_tim_doan`. Nạp tài liệu hãng/pháp lý được dẫn trong cấu hình chuẩn hãng, tách đoạn kèm file, sha256, trang, loại nguồn, model; gắn dòng ↔ đoạn theo mã bằng code, dòng không có mã thì LLM/người chỉ câu nguyên văn và code kiểm khớp ≥ 0,95. 15 model: 35 tài liệu, 650 dòng; 581 dòng khớp lớp chữ, 69 dòng chép từ trang ảnh (`can_xem`), 0 dòng trống. Chờ người dùng xem 69 dòng |
+
 ## Đóng gói plugin (plan v1.5)
 
 | # | Hạng mục | Trạng thái | Ghi chú |
@@ -74,6 +81,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 23/12/2026: xong 2.1 (15 model chuẩn hãng đã khóa); 2.2 có code và đã chạy trên 15 model, chờ xem 69 dòng chép từ trang ảnh.
 - 22/12/2026: **mốc cổng 1b mới** trên 12 HSMT (sau khi golden IB2600617857 thêm 2 cờ người dùng chốt, PR #106): 7 gói trích lại sạch bằng v9 (PR #105) + 5 gói v8 (467487, 596534, 607612, 622133, 622367; không chỉnh sau khi xem điểm): recall LLM 98,5%, sau hàng đợi 99,0%, loại trừ + cốt lõi 99,0%, thông số sai 6/532 = 1,1%, quote khớp 100%, cờ sai tối đa 2/HSMT → **đạt đủ**. Kết quả LLM v8 của 5 gói + IB2600622118 đưa vào `eval/trich/`.
 - 22/12/2026: trích lại độc lập 7 HSMT golden bằng prompt v9 (không mở golden trước khi trích xong). Cổng 1b trên 12 HSMT (7 gói v9 + 5 gói v8): recall LLM 98,5%, sau hàng đợi 99,0%, loại trừ + cốt lõi 99,0%, thông số sai 1,13%, quote khớp 100%, cờ thừa tối đa 3/HSMT (IB2600617857) → **chưa đạt** (ngưỡng 2). Mốc chính thức vẫn là kết quả v7 ngày 17/12/2026.
 - 18/12/2026: 0.8 xong (NĐ 98/2021 bản hợp nhất 2026, Luật 91/2025 tra qua `law_*`; TT 14/2023/TT-BYT hết hiệu lực, không nạp).
