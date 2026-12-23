@@ -8,6 +8,7 @@ dependencies = [
   "pypdfium2>=4.30",
   "openpyxl>=3.1",
   "jsonschema>=4.22",
+  "pyyaml>=6",
 ]
 
 [project.optional-dependencies]
