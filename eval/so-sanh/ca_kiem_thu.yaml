@@ -1,5 +1,5 @@
 # Bộ ca kiểm thử so thông số (plan 2.4). BẢN NHÁP do Claude soạn, chờ người dùng duyệt đáp án.
-# Ca có `duyet` là ca người dùng đã chốt (ngày).
+# Ca có `duyet` là ca người dùng đã chốt (ngày); `canh_bao` là đạt nhưng phải kèm cảnh báo.
 # Phía yêu cầu phỏng theo HSMT công khai; phía chào là giá trị giả định, không phải cấu hình chào thật.
 trang_thai: nhap
 ca:
@@ -31,13 +31,13 @@ ca:
   - {"id": "C23", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Dải đo NIBP người lớn", "toan_tu": "bao_phu", "gia_tri": "≤ 10 đến ≥ 270", "don_vi": "mmHg", "chao": "10 - 260 mmHg", "ket_qua": "khong_dat", "vi_sao": "Thiếu đoạn 260–270"}
   - {"id": "C24", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Góc nâng lưng", "toan_tu": "bao_phu", "gia_tri": "0 đến ≥ 70º", "chao": "0 - 75°", "ket_qua": "dat", "vi_sao": "Phủ 0–70"}
   - {"id": "C25", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Điện nguồn", "toan_tu": "bao_phu", "gia_tri": "220-240", "don_vi": "V", "chao": "100 - 240 V", "ket_qua": "dat", "vi_sao": "Dải rộng hơn, phủ trọn"}
-  - {"id": "C26", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Điện nguồn", "toan_tu": "bao_phu", "gia_tri": "220-240", "don_vi": "V", "chao": "230 V", "ket_qua": "can_lam_ro", "vi_sao": "Tài liệu chỉ ghi một mức nằm trong dải", "hoi": "Nguồn 220–240 V mà máy ghi 230 V: để 'cần làm rõ' hay coi là đạt?"}
+  - {"id": "C26", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Điện nguồn", "toan_tu": "bao_phu", "gia_tri": "220-240", "don_vi": "V", "chao": "230 V", "ket_qua": "dat", "vi_sao": "Nguồn điện 230 V nằm trong 220–240 V", "duyet": "2026-12-23"}
   - {"id": "C27", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Dải đo Hb", "toan_tu": "bao_phu", "gia_tri": "0 đến ≥ 8", "don_vi": "%", "chao": "0 - 10 %", "ket_qua": "dat", "vi_sao": "Dải đo từ 0 đến ≥ 8% là bao phủ (chốt 11/12)"}
   # Giá trị phải nằm trong khoảng
   - {"id": "C28", "nhom": "Giá trị phải nằm trong khoảng", "tham_so": "Dung tích", "toan_tu": "trong_khoang", "gia_tri": "500 - 600", "don_vi": "lít", "chao": "550 lít", "ket_qua": "dat", "vi_sao": "550 nằm trong 500–600"}
   - {"id": "C29", "nhom": "Giá trị phải nằm trong khoảng", "tham_so": "Dung tích", "toan_tu": "trong_khoang", "gia_tri": "500 - 600", "don_vi": "lít", "chao": "620 lít", "ket_qua": "khong_dat", "vi_sao": "620 ngoài khoảng, dù lớn hơn"}
   - {"id": "C30", "nhom": "Giá trị phải nằm trong khoảng", "tham_so": "Độ dày", "toan_tu": "trong_khoang", "gia_tri": "1.0-1.2", "don_vi": "mm", "chao": "1,1 mm", "ket_qua": "dat", "vi_sao": "1,1 nằm trong khoảng"}
-  - {"id": "C31", "nhom": "Giá trị phải nằm trong khoảng", "tham_so": "Thời gian đông kết", "toan_tu": "trong_khoang", "gia_tri": "2-4", "don_vi": "phút", "chao": "3 - 5 phút", "ket_qua": "can_lam_ro", "vi_sao": "Khoảng của hãng chỉ giao một phần", "hoi": "Hãng ghi 3–5 phút, HSMT cần 2–4 phút: 'cần làm rõ' hay 'không đạt'?"}
+  - {"id": "C31", "nhom": "Giá trị phải nằm trong khoảng", "tham_so": "Thời gian đông kết", "toan_tu": "trong_khoang", "gia_tri": "2-4", "don_vi": "phút", "chao": "3 - 5 phút", "ket_qua": "khong_dat", "vi_sao": "Khoảng của hãng có đoạn 4–5 phút nằm ngoài", "duyet": "2026-12-23"}
   # Bằng, và sai số cho phép
   - {"id": "C32", "nhom": "Bằng, và sai số cho phép", "tham_so": "Dung dịch chứng", "toan_tu": "=", "gia_tri": "3", "don_vi": "mức", "chao": "3 mức", "ket_qua": "dat", "vi_sao": "Bằng nhau"}
   - {"id": "C33", "nhom": "Bằng, và sai số cho phép", "tham_so": "Chiều dài kẹp", "toan_tu": "=", "gia_tri": "160", "don_vi": "mm", "dieu_kien_do": "sai số ±5%", "chao": "165 mm", "ket_qua": "dat", "vi_sao": "±5% là 152–168 mm (chốt 11/12)"}
@@ -45,7 +45,7 @@ ca:
   - {"id": "C35", "nhom": "Bằng, và sai số cho phép", "tham_so": "Chiều dài", "toan_tu": "=", "gia_tri": "200 ±10mm", "don_vi": "mm", "chao": "192 mm", "ket_qua": "dat", "vi_sao": "Trong 190–210 mm"}
   - {"id": "C36", "nhom": "Bằng, và sai số cho phép", "tham_so": "Kích thước bàn (dài x rộng x cao)", "toan_tu": "=", "gia_tri": "1500 x 900 x 830", "don_vi": "mm", "dieu_kien_do": "sai số ±5%", "chao": "1500 x 880 x 850 mm", "ket_qua": "dat", "vi_sao": "Cả ba chiều trong ±5%"}
   - {"id": "C37", "nhom": "Bằng, và sai số cho phép", "tham_so": "Kích thước bàn (dài x rộng x cao)", "toan_tu": "=", "gia_tri": "1500 x 900 x 830", "don_vi": "mm", "dieu_kien_do": "sai số ±5%", "chao": "1500 x 800 x 830 mm", "ket_qua": "khong_dat", "vi_sao": "Chiều rộng 800 ngoài 855–945"}
-  - {"id": "C38", "nhom": "Bằng, và sai số cho phép", "tham_so": "Kích thước", "toan_tu": "=", "gia_tri": "14", "don_vi": "cm", "chao": "14,5 cm", "ket_qua": "khong_dat", "vi_sao": "HSMT không cho sai số", "hoi": "HSMT ghi '14 cm' không kèm sai số, hàng 14,5 cm: 'không đạt' hay 'cần làm rõ'?"}
+  - {"id": "C38", "nhom": "Bằng, và sai số cho phép", "tham_so": "Kích thước", "toan_tu": "=", "gia_tri": "14", "don_vi": "cm", "chao": "14,5 cm", "ket_qua": "dat", "vi_sao": "Kích thước không kèm sai số: đạt, phải kèm cảnh báo hai số lệch nhau", "canh_bao": true, "duyet": "2026-12-23"}
   - {"id": "C39", "nhom": "Bằng, và sai số cho phép", "tham_so": "Độ chính xác CO2", "toan_tu": "<=", "gia_tri": "±5", "don_vi": "%", "chao": "±3 %", "ket_qua": "dat", "vi_sao": "Sai số nhỏ hơn là tốt hơn"}
   # Kích thước, độ phân giải nhiều chiều
   - {"id": "C40", "nhom": "Kích thước, độ phân giải nhiều chiều", "tham_so": "Độ phân giải màn hình", "toan_tu": ">=", "gia_tri": "1920 x 1080", "don_vi": "pixel", "chao": "3840 x 2160 pixel", "ket_qua": "dat", "vi_sao": "Cả hai chiều đều lớn hơn"}
@@ -91,3 +91,5 @@ ca:
   - {"id": "C76", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Thời gian hoạt động của pin", "toan_tu": ">=", "gia_tri": "4", "don_vi": "giờ", "chao": "lên đến 4 giờ", "ket_qua": "can_lam_ro", "vi_sao": "'Lên đến' đúng ngay ngưỡng, chưa chắc đủ"}
   - {"id": "C77", "nhom": "Cách ghi của hãng chưa chắc chắn", "tham_so": "Bảo hành", "toan_tu": ">=", "gia_tri": "12", "don_vi": "tháng", "chao": "360 ngày", "ket_qua": "can_lam_ro", "vi_sao": "Chỉ chốt 365 ngày = 12 tháng; số ngày khác để người xét"}
   - {"id": "C78", "nhom": "Đổi đơn vị", "tham_so": "Nhiệt độ hoạt động tối đa", "toan_tu": ">=", "gia_tri": "30", "don_vi": "độ", "chao": "40 °C", "ket_qua": "dat", "vi_sao": "Nhiệt độ ghi 'độ' là °C, không phải góc"}
+  - {"id": "C79", "nhom": "Dải đo: máy phải phủ cả dải", "tham_so": "Tốc độ bơm", "toan_tu": "bao_phu", "gia_tri": "≤ 50 tới ≥ 600", "don_vi": "ml/phút", "chao": "300 ml/phút", "ket_qua": "can_lam_ro", "vi_sao": "Không phải nguồn điện: một mức trong dải chưa chứng minh phủ cả dải"}
+  - {"id": "C80", "nhom": "Bằng, và sai số cho phép", "tham_so": "Nguồn điện", "toan_tu": "=", "gia_tri": "220", "don_vi": "V", "chao": "110 V", "ket_qua": "khong_dat", "vi_sao": "Quy ước \"đạt kèm cảnh báo\" chỉ cho kích thước, dung tích, khối lượng"}

@@ -14,6 +14,7 @@ from bid_core.so_sanh import so_sanh
 def test_bo_ca_kiem_thu(ca, kq):
     assert kq["ket_qua"] == ca["ket_qua"], kq["ly_do"]
     assert kq["ly_do"]
+    assert ("canh_bao" in kq) == ca.get("canh_bao", False)
 
 
 def test_gia_tri_rat_nho_khong_lam_tron_ve_0():

@@ -2,6 +2,8 @@
 
 Kết quả: `dat` / `khong_dat` / `can_lam_ro`, luôn kèm lý do. Code chỉ kết luận khi giá trị chào nằm trọn trong hoặc
 trọn ngoài ngưỡng; giao một phần, khác đại lượng, thiếu đơn vị hay thiếu điều kiện đo đều là `can_lam_ro`.
+Ngoại lệ người dùng chốt 23/12/2026: xem `_vuot_nguong`, `_ngay_ra_thang`, `_NGUON_DIEN`, `_lech_kich_thuoc` và
+`trong_khoang` (dải của hãng lọt ra ngoài khoảng yêu cầu là `khong_dat`).
 Giá trị chữ chỉ được `dat` khi có đúng từ yêu cầu, không tự kết luận `khong_dat` ("tương đương" do người xét).
 """
 
@@ -21,6 +23,7 @@ _TUY_CHON = re.compile(r"(?<!\w)(tùy chọn|tuỳ chọn|option|optional)(?!\w)
 _CAN_TREN = re.compile(r"^(lên đến|lên tới|đến|tới|up to)\s+", re.IGNORECASE)
 _TOI_DA = re.compile(r"^(tối đa|max\.?|maximum)\s*:?\s*", re.IGNORECASE)
 _KHOANG = re.compile(r"^(khoảng|xấp xỉ|approx\.?|approximately|about|~|≈)\s*(?=\d)", re.IGNORECASE)
+_NGUON_DIEN = re.compile(r"(?<!\w)nguồn(?!\w)", re.IGNORECASE)
 _DAU = {"≥": ">=", ">=": ">=", "≤": "<=", "<=": "<=", ">": ">", "<": "<"}
 
 
@@ -72,6 +75,17 @@ def _khoang(tt: str, lo: float, hi: float) -> tuple:
     """Miền giá trị ứng với một mức kèm toán tử."""
     return {">=": (lo, VC, False, False), ">": (lo, VC, True, False), "<=": (-VC, hi, False, False),
             "<": (-VC, hi, False, True)}.get(tt, (lo, hi, False, False))
+
+
+def _lech_kich_thuoc(cap: list[tuple[float, float]], a: dict, b: dict) -> dict | None:
+    """HSMT ghi một kích thước, dung tích, khối lượng (`=`) không kèm sai số mà hãng ghi số khác: đạt, luôn kèm
+    cảnh báo, không đặt mức sai số. Đại lượng khác (220 V, 50 Hz, số lượng) không áp dụng. `cap`: (chào, yêu cầu)."""
+    if a["dai_luong"] not in ("chieu_dai", "the_tich", "khoi_luong") or not all(v for _, v in cap):
+        return None
+    lech = ", ".join(f"{(u - v) / v * 100:+.1f}%" for u, v in cap).replace(".", ",")
+    kq = _ket_luan(True, a, b)
+    return {**kq, "canh_bao": f"HSMT không cho sai số mà hãng ghi khác ({kq['ly_do']}; lệch {lech}): "
+                              "chủ đầu tư có thể chấm không đạt"}
 
 
 def _ngay_ra_thang(a: dict, b: dict) -> None:
@@ -192,6 +206,8 @@ def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
         for u, v in zip(x, y, strict=True):
             e = _bien(v, ss_yc, dv_yc) if tt == "=" else 0.0
             ket.append(_nam_trong((u, u, False, False), _khoang(tt, v - e, v + e)))
+        if tt == "=" and not ss_yc and not all(ket) and (kq := _lech_kich_thuoc(list(zip(x, y, strict=True)), a, b)):
+            return kq
         return _ket_luan(all(ket), a, b)
     if a["trang_thai"] == "danh_sach":
         if tt not in ("thuoc_danh_sach", "="):
@@ -215,11 +231,18 @@ def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
         lo, hi = lo + _bien(lo, ss_yc, dv_yc), hi - _bien(hi, ss_yc, dv_yc)
         if x_lo == x_hi and lo < hi:
             trong = _nam_trong((x_lo, x_hi, False, False), (lo, hi, False, False))
+            if trong and a["dai_luong"] == "dien_ap" and _NGUON_DIEN.search(_chu(yc.get("tham_so"))):
+                return _ket_luan(True, a, b)
             return _kq(CAN_LAM_RO, "hãng chỉ ghi một mức nằm trong dải") if trong else _ket_luan(False, a, b)
         return _ket_luan(_nam_trong((lo, hi, False, False), (x_lo, x_hi, False, False)) is True, a, b)
     y = _khoang(tt, lo - _bien(lo, ss_yc, dv_yc), hi + _bien(hi, ss_yc, dv_yc))
     x = _khoang(tt_ch, x_lo - _bien(x_lo, ss_ch, dv_ch), x_hi + _bien(x_hi, ss_ch, dv_ch))
     trong = _nam_trong(x, y)
+    if not trong and tt == tt_ch == "=" and not ss_yc and lo == hi and x_lo == x_hi and (
+            kq := _lech_kich_thuoc([(x_lo, lo)], a, b)):
+        return kq
+    if trong is None and tt == "trong_khoang" and tt_ch == "=" and not ss_ch:
+        return _ket_luan(False, a, b)
     if trong is None:
         return _kq(CAN_LAM_RO, "giá trị hãng ghi chỉ đạt một phần khoảng yêu cầu")
     return _ket_luan(trong, a, b)
@@ -231,7 +254,8 @@ def _ket_luan(dat: bool, a: dict, b: dict) -> dict:
 
 def so_sanh(yc: dict, chao: dict) -> dict:
     """So một thông số. `yc`: {tham_so, toan_tu, gia_tri, don_vi, dieu_kien_do} như dòng trích từ HSMT;
-    `chao`: {gia_tri, don_vi?, dieu_kien_do?} chép từ tài liệu. Trả {ket_qua, ly_do}."""
+    `chao`: {gia_tri, don_vi?, dieu_kien_do?} chép từ tài liệu. Trả {ket_qua, ly_do} và
+    `canh_bao` khi đạt nhưng người xét phải xem."""
     gt = _chu(chao.get("gia_tri"))
     if not gt:
         return _kq(CAN_LAM_RO, "chưa có bằng chứng")

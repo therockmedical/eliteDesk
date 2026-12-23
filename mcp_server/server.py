@@ -183,7 +183,8 @@ def med_tim_doan(ma_model: str, tu_khoa: str, db: str = "") -> dict:
 def med_so_sanh(cap: list[dict]) -> list[dict]:
     """So thông số chào với yêu cầu HSMT bằng code (LLM không tự so số). Mỗi phần tử: {"yc": {tham_so, toan_tu,
     gia_tri, don_vi, dieu_kien_do} như dòng trích, "chao": {gia_tri, don_vi?, dieu_kien_do?} chép nguyên văn từ tài
-    liệu của máy}. Trả {ket_qua: dat / khong_dat / can_lam_ro, ly_do} theo đúng thứ tự. Không có giá trị trong tài
+    liệu của máy}. Trả {ket_qua: dat / khong_dat / can_lam_ro, ly_do, canh_bao?} theo đúng thứ tự;
+    có canh_bao thì phải nêu cho người dùng. Không có giá trị trong tài
     liệu thì để gia_tri trống, không điền thay."""
     from bid_core.so_sanh import so_sanh
 
