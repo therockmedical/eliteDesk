@@ -244,7 +244,7 @@ def _gan_doc_anh(conn, d: dict, sha: str, trang: int, quote: str) -> None:
 
 
 def _bo_trinh_bay(s: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"[|*#:]+", " ", s)).strip()
+    return re.sub(r"\s+", " ", re.sub(r"[|*#:]+|-{3,}", " ", s)).strip()
 
 
 def _khop_ban_doc(quote: str, ban_doc: str) -> bool:
