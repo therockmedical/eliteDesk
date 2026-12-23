@@ -94,6 +94,7 @@ bid cau-hinh-khoa IB... data/cau-hinh/<file>.xlsx --nguoi "..."  # khóa cấu h
 bid cau-hinh-khoa - data/cau-hinh/chuan-hang/<model>.xlsx --chuan-hang --nguoi "..."  # cấu hình chuẩn hãng (1.19)
 bid doan nap data/medical-data   # nạp thư viện đoạn catalogue của các model chuẩn hãng (2.2)
 bid doan gan data/<file>.json    # gắn câu nguyên văn cho dòng không có mã (code kiểm khớp)
+bid doan doi-chieu data/ocr-trang-anh  # trang ảnh: so câu đã chép với bản đọc lại theo cách boc-tach-pdf
 bid doan tim "<mã model>" "<từ khóa>"  # tìm đoạn kèm file, trang, loại nguồn
 python eval/so_sanh.py           # chấm bộ ca so thông số (2.4)
 bid phu-thuoc IB... PP...        # kiểm cấu hình đã khóa theo luật phụ thuộc (2.3); chuẩn hãng: bid phu-thuoc - "<model>"

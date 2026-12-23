@@ -99,3 +99,24 @@ def test_tach_doan_khong_mat_chu():
     vb = "tu " * 400
     ds = dc.tach_doan(vb)
     assert max(map(len, ds)) <= dc.DAI_DOAN and " ".join(ds).split() == vb.split()
+
+
+def test_doi_chieu_trang_anh(kho, tmp_path):
+    conn, goc = kho
+    dc.nap(conn, goc)
+    doc = tmp_path / "doc"
+    doc.mkdir()
+    dong = {"ma_model": "X100", "ten": "Tem nhãn"}
+    dc.gan(conn, [{**dong, "quote": "Label set for monitor housing, order code LB-2819"}])
+    assert dc.doi_chieu_anh(conn, doc)["trang_chua_doc_lai"] == ["spec.pdf tr.2"]
+    ban = doc / "spec-tr2.md"
+    ban.write_text("| **Label set for monitor housing, order code**: | LB-2818 |", encoding="utf-8")
+    assert len(dc.doi_chieu_anh(conn, doc)["cau_lech"]) == 1  # khớp mờ nhưng sai một số của mã
+    assert _tt(conn)["Tem nhãn"] == dc.CAN_XEM
+    ban.write_text("| **Label set for monitor housing, order code**: | LB-2819 |", encoding="utf-8")
+    assert dc.doi_chieu_anh(conn, doc)["cau_khop"] == 1
+    assert _tt(conn)["Tem nhãn"] == dc.DOI_CHIEU
+    # sửa câu: hai câu mới thay câu cũ, phải đối chiếu lại
+    dc.gan(conn, [{**dong, "quote": "Label set"}, {**dong, "quote": "LB-2819"}])
+    x = next(d for d in dc.bang(conn) if d["ten"] == "Tem nhãn")
+    assert [q["quote"] for q in x["doan"]] == ["Label set", "LB-2819"] and x["trang_thai"] == dc.CAN_XEM
