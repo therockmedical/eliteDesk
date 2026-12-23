@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid sua-doi`, `bid status`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -160,6 +160,10 @@ def main(argv: list[str] | None = None) -> int:
     dt.add_argument("tham_so", nargs="+",
                      help="nap <thư mục kho catalogue> | gan <file.json> | tim <mã model> <từ khóa> | bang <file.xlsx>")
     dt.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    pt = sub.add_parser("phu-thuoc", help="Kiểm cấu hình đã khóa theo luật phụ thuộc thành phần (2.3)")
+    pt.add_argument("code", help="mã TBMT, hoặc '-' cho cấu hình chuẩn hãng")
+    pt.add_argument("phan", help="mã phần, hoặc mã model với '-'")
+    pt.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
     dc = sub.add_parser("doi-chieu", help="Kiểm lại nhật ký đối chiếu: bằng chứng đổi/mất thì kết luận cần kiểm lại")
     dc.add_argument("ma_tbmt", help="Mã IB")
     dc.add_argument("--goc", default=".", help="Thư mục gốc của đường dẫn file bằng chứng (mặc định thư mục hiện tại)")
@@ -239,6 +243,17 @@ def main(argv: list[str] | None = None) -> int:
         conn.close()
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r.get("loi") else 0
+    if args.cmd == "phu-thuoc":
+        from bid_core import phu_thuoc
+        from bid_core.muasamcong import db_mac_dinh
+
+        conn = connect(args.db or db_mac_dinh())
+        dong = phu_thuoc.cau_hinh(conn, None if args.code == "-" else args.code, args.phan)
+        conn.close()
+        if not dong:
+            p.error(f"không có cấu hình đã khóa cho {args.code} {args.phan}")
+        print(json.dumps(phu_thuoc.kiem(dong, phu_thuoc.doc_luat()), ensure_ascii=False, indent=1))
+        return 0
     if args.cmd == "doi-chieu":
         from bid_core.doi_chieu import hien_hanh, kiem_lai
         from bid_core.muasamcong import db_mac_dinh

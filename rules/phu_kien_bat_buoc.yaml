@@ -1,0 +1,685 @@
+# Luật phụ thuộc thành phần (plan 2.3, spec 3.4.1.3 bước 4): có món này thì phải có món kia.
+# BẢN NHÁP: nhóm nào `trang_thai: nhap` thì chưa được duyệt; `bid phu-thuoc` in kèm nhãn nháp.
+# nhan_dien: từ khóa trong tên máy chính để chọn nhóm. model: chỉ áp cho máy chính có chữ này (bỏ trống = cả nhóm).
+# khi: gặp một trong các từ khóa này thì áp luật (danh sách rỗng = luôn áp).
+# can: mỗi danh sách con là một món phải có, thỏa khi gặp một trong các từ khóa.
+# tru: dòng có từ này thì không tính là món phải có (ví dụ 'phổi giả cho dây thở' không phải dây thở).
+# muc: chan (thiếu là báo đỏ) / can_xem / tham_khao. can_cu: hang (có file, trang, quote) / de_xuat (suy luận nghiệp vụ,
+# chưa có tài liệu hãng làm căn cứ, người duyệt quyết).
+phien_ban: 1
+nhom:
+  - ma: SA
+    ten: "Máy siêu âm chẩn đoán"
+    trang_thai: nhap
+    nhan_dien: ["siêu âm"]
+    luat:
+      - id: SA-01
+        noi_dung: "Máy siêu âm phải có ít nhất 1 đầu dò; hãng không kèm sẵn, phải chọn khi chào"
+        khi: []
+        can: [["đầu dò"]]
+        muc: chan
+        can_cu: de_xuat
+      - id: SA-02
+        noi_dung: "RT-3D (4D) cần khối CW & 3D EU-9184"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-4", "RT-3D"]
+        can: [["EU-9184"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 2
+        quote: "Option: EU-9184, SOP-ARIETTA750-4"
+      - id: SA-03
+        noi_dung: "Đầu dò 4D VC35, VC41V cần phần mềm RT-3D và khối EU-9184"
+        model: "ARIETTA 750"
+        khi: ["VC35", "VC41V"]
+        can: [["SOP-ARIETTA750-4"], ["EU-9184"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 25
+        quote: "SOP-ARIETTA750-4 and EU-9184 are necessary"
+      - id: SA-04
+        noi_dung: "Đầu dò ma trận MXS1 cần phần mềm Cardiac 3D, khối EU-9207 và khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["MXS1"]
+        can: [["SOP-ARIETTA750-129"], ["EU-9207"], ["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 26
+        quote: "SOP-ARIETTA750-129, EU-9207 and PEU-LISENDO880 are necessary"
+      - id: SA-05
+        noi_dung: "Phần mềm Cardiac 3D cần khối EU-9207 và khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-129"]
+        can: [["EU-9207"], ["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 2
+        quote: "Option: SOP-ARIETTA750-129, EU-9207, PEU-LISENDO880"
+      - id: SA-06
+        noi_dung: "Phần mềm iEF cần Đo tim tự động, Cardiac 3D, khối EU-9207 và khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-120"]
+        can: [["SOP-ARIETTA750-74"], ["SOP-ARIETTA750-129"], ["EU-9207"], ["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 13
+        quote: "SOP-ARIETTA750-120, SOP-ARIETTA750-74, SOPARIETTA750-129, EU-9207, PEU-LISENDO880"
+      - id: SA-07
+        noi_dung: "Phần mềm EyeballEF cần khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-58"]
+        can: [["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 18
+        quote: "Option: SOP-ARIETTA750-58, PEU-LISENDO880"
+      - id: SA-08
+        noi_dung: "Phần mềm Stress Echo cần khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-15"]
+        can: [["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 17
+        quote: "Option: SOP-ARIETTA750-15, PEU-LISENDO880"
+      - id: SA-09
+        noi_dung: "Phần mềm eTRACKING cần khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-11"]
+        can: [["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 18
+        quote: "Option: SOP-ARIETTA750-11, PEU-LISENDO880"
+      - id: SA-10
+        noi_dung: "Phần mềm FMD cần khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-16"]
+        can: [["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 18
+        quote: "SOP-ARIETTA750-16(includes eTRACKING software), PEU-LISENDO880"
+      - id: SA-11
+        noi_dung: "Phần mềm Wave Intensity cần khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-34"]
+        can: [["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 18
+        quote: "SOP-ARIETTA750-34 (includes eTRACKING software), PEU-LISENDO880"
+      - id: SA-12
+        noi_dung: "Phần mềm TVF cần khối tín hiệu sinh lý"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-47"]
+        can: [["PEU-LISENDO880"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 11
+        quote: "Option: SOP-ARIETTA750-47, PEU-LISENDO880"
+      - id: SA-13
+        noi_dung: "Fusion CT/MR trực tiếp (RVS) cần khối cảm biến từ, bộ nối và giá đỡ"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-62"]
+        can: [["EU-9185B"], ["PM-AR850-H004"], ["EZU-RVF1*", "MP-FX-AVA-40*"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 15
+        quote: "Option: EU-9185B or later, EZU-RVF1*, PM-AR850-H004, SOP-ARIETTA750-62"
+      - id: SA-14
+        noi_dung: "Theo dõi kim (Needle Tracking) cần cảm biến EU-9197"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-84"]
+        can: [["EU-9197"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 15
+        quote: "Option: SOP-ARIETTA750-84, EU-9197"
+      - id: SA-15
+        noi_dung: "Theo dõi cử động (Body Motion Tracking) cần cảm biến EU-9197"
+        model: "ARIETTA 750"
+        khi: ["SOP-ARIETTA750-85"]
+        can: [["EU-9197"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 15
+        quote: "Option: SOP-ARIETTA750-85, EU-9197"
+      - id: SA-16
+        noi_dung: "Đầu dò CW độc lập UST-2265-2 cần khối EU-9184 và khối nối EU-9187B"
+        model: "ARIETTA 750"
+        khi: ["UST-2265-2"]
+        can: [["EU-9184"], ["EU-9187B"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 26
+        quote: "Independent probe connection unit EU-9184 and EU-9187B are necessary"
+      - id: SA-17
+        noi_dung: "Đầu dò EUP-L53L cần hộp nối JB-293"
+        model: "ARIETTA 750"
+        khi: ["EUP-L53L"]
+        can: [["JB-293"]]
+        muc: chan
+        can_cu: hang
+        file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
+        trang: 24
+        quote: "Junction Box JB-293 is necessary"
+  - ma: XQD
+    ten: "Máy X-quang di động"
+    trang_thai: nhap
+    nhan_dien: ["x-quang di động"]
+    luat:
+      - id: XQD-01
+        noi_dung: "Cấu hình MX9 gồm tấm nhận ảnh phẳng (FPD): phải ghi rõ ít nhất 1 tấm"
+        model: "MobileDaRt"
+        khi: []
+        can: [["tấm nhận ảnh", "FPD", "AeroDR3"]]
+        muc: chan
+        can_cu: hang
+        file: "PD504-037_MobileDaRt_MX9_Standard_version_k_type.pdf"
+        trang: 3
+        quote: "(6) Flat Panel Detector (FPD)"
+      - id: XQD-02
+        noi_dung: "Chụp chuỗi (Serial Radiography) chỉ dùng được với tấm 1417HD2 hoặc 1717HD2"
+        model: "MobileDaRt"
+        khi: ["Serial Radiography", "chụp chuỗi"]
+        can: [["1417HD2", "1717HD2"]]
+        muc: chan
+        can_cu: hang
+        file: "PD504-037_MobileDaRt_MX9_Standard_version_k_type.pdf"
+        trang: 2
+        quote: "(option; AeroDR3 1417HD2, AeroDR3 1717HD2 only)"
+      - id: XQD-03
+        noi_dung: "Tấm FPD không dây cần bộ sạc hoặc pin dự phòng"
+        khi: ["FPD", "tấm nhận ảnh"]
+        can: [["bộ sạc pin", "sạc pin", "pin dự phòng"]]
+        muc: can_xem
+        can_cu: de_xuat
+  - ma: XQC
+    ten: "Hệ thống X-quang kỹ thuật số cố định"
+    trang_thai: nhap
+    nhan_dien: ["hệ thống x-quang"]
+    luat:
+      - id: XQC-01
+        noi_dung: "Hệ gồm đủ 4 khối: tủ phát cao thế, bóng, collimator, giá đỡ bóng"
+        model: "RADspeed Pro"
+        khi: []
+        can: [["tủ phát cao thế", "máy phát cao thế"], ["bóng x-quang"], ["chuẩn trực", "collimator"], ["đỡ bóng"]]
+        muc: chan
+        can_cu: hang
+        file: "PD501-034A_RADspeed_Pro_SR5_Version_AeroDR.pdf"
+        trang: 3
+        quote: "consists of X-ray high-voltage generator, X-ray tube assembly, collimator, and X-ray tube support"
+      - id: XQC-02
+        noi_dung: "Hệ DR không phải thành phần của RADspeed Pro: phải chào thêm tấm nhận ảnh (hoặc ghi rõ dùng DR có sẵn)"
+        model: "RADspeed Pro"
+        khi: []
+        can: [["tấm nhận ảnh", "FPD"]]
+        muc: chan
+        can_cu: hang
+        file: "PD501-034A_RADspeed_Pro_SR5_Version_AeroDR.pdf"
+        trang: 2
+        quote: "The DR system is not a component of RADspeed Pro"
+      - id: XQC-03
+        noi_dung: "Phân tích X-quang động cần trạm phân tích riêng"
+        model: "RADspeed Pro"
+        khi: ["X-quang động", "dynamic digital radiography"]
+        can: [["DI-X1", "trạm phân tích"]]
+        muc: chan
+        can_cu: hang
+        file: "Catalog - RADspeed_Pro_SR5_SST.pdf"
+        trang: 7
+        quote: "A dedicated workstation is required for dynamic digital radiography analysis"
+      - id: XQC-04
+        noi_dung: "Cần ít nhất bàn chụp hoặc giá chụp phổi (hãng ghi 'if necessary', chọn theo HSMT)"
+        khi: []
+        can: [["bàn chụp", "giá chụp"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: XQC-05
+        noi_dung: "Có tấm nhận ảnh thì cần trạm điều khiển/xử lý ảnh"
+        khi: ["tấm nhận ảnh", "FPD"]
+        can: [["trạm điều khiển", "xử lý ảnh"]]
+        muc: chan
+        can_cu: de_xuat
+  - ma: DSA
+    ten: "Hệ thống chụp mạch số hóa (DSA)"
+    trang_thai: nhap
+    nhan_dien: ["chụp mạch", "DSA"]
+    luat:
+      - id: DSA-01
+        noi_dung: "Màn hình 32 inch phòng chụp cần boom của hãng thứ ba"
+        model: "Azurion"
+        khi: ["màn hình 32 inch"]
+        can: [["boom hãng thứ ba"]]
+        muc: chan
+        can_cu: hang
+        file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
+        trang: 12
+        quote: "32\" LCD ER (optional requires 3rd party boom)"
+      - id: DSA-02
+        noi_dung: "FlexVision Pro là tùy chọn của FlexVision XL, phải có FlexVision XL"
+        model: "Azurion"
+        khi: ["FlexVision Pro"]
+        can: [["FlexVision XL"]]
+        muc: chan
+        can_cu: hang
+        file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
+        trang: 6
+        quote: "FlexVision Pro is an option for the FlexVision XL"
+      - id: DSA-03
+        noi_dung: "Bàn có lắc (cradle) thì phải có bộ đỡ tay"
+        model: "Azurion"
+        khi: ["cradle"]
+        can: [["đỡ tay"]]
+        muc: chan
+        can_cu: hang
+        file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
+        trang: 5
+        quote: "Set of arm supports (if cradle option is chosen)"
+      - id: DSA-04
+        noi_dung: "Đệm Neuro chỉ dùng khi chọn mặt bàn Neuro"
+        model: "Azurion"
+        khi: ["đệm neuro"]
+        can: [["mặt bàn neuro"]]
+        muc: can_xem
+        can_cu: hang
+        file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
+        trang: 5
+        quote: "Neuro Mattress (if Neuro tabletop)"
+      - id: DSA-05
+        noi_dung: "Màn hình thứ hai cho FlexSpot cần có FlexSpot"
+        khi: ["màn hình thứ hai cho FlexSpot"]
+        can: [["FlexSpot phòng điều khiển"]]
+        muc: chan
+        can_cu: de_xuat
+      - id: DSA-06
+        noi_dung: "Cổng nối bơm tiêm thuốc cản quang chỉ có ích khi có máy bơm tiêm (chào kèm hoặc bệnh viện đã có)"
+        khi: ["kết nối bơm tiêm"]
+        can: [["máy bơm tiêm"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: DSA-07
+        noi_dung: "Phòng DSA cần tấm chắn tia (gắn bàn và treo trần)"
+        khi: []
+        can: [["tấm chắn tia"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: DSA-08
+        noi_dung: "DSA nên có bộ lưu điện"
+        khi: []
+        can: [["UPS", "lưu điện"]]
+        muc: tham_khao
+        can_cu: de_xuat
+  - ma: MT
+    ten: "Máy theo dõi bệnh nhân"
+    trang_thai: nhap
+    nhan_dien: ["máy theo dõi bệnh nhân", "monitor"]
+    luat:
+      - id: MT-01
+        noi_dung: "Hãng bắt buộc đặt 1 trong 4 bộ phụ kiện cùng máy chính: ghi mã bộ vào cấu hình"
+        model: "BSM-3562"
+        khi: []
+        can: [["Y212A", "Y212B", "Y213A", "Y213B", "YO-60IY1", "YO-60IY2", "YO-60AY1", "YO-60AY2"]]
+        muc: can_xem
+        can_cu: hang
+        file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
+        trang: 18
+        quote: "An accessory set must be ordered with main unit"
+      - id: MT-02
+        noi_dung: "Dây nguồn đặt riêng hoặc mua tại địa phương"
+        model: "BSM-3562"
+        khi: []
+        can: [["dây nguồn", "L936"]]
+        muc: chan
+        can_cu: hang
+        file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
+        trang: 18
+        quote: "Order power cord separately or purchase locally"
+      - id: MT-03
+        noi_dung: "Bộ mở rộng AA-372P/374P cần giao diện QI-374P"
+        model: "BSM-3562"
+        khi: ["AA-372P", "AA-374P"]
+        can: [["QI-374P"]]
+        muc: chan
+        can_cu: hang
+        file: "other-bsm-3000-series-catalog-10056-en.pdf"
+        trang: 8
+        quote: "To use optional AA-372P/374P,QI-374P, interface is required"
+      - id: MT-04
+        noi_dung: "Cáp QF/IF, khối đa khí GF, khối điện não AE-918P cần giao diện QI-372P hoặc QI-374P"
+        model: "BSM-3562"
+        khi: ["IF-912P", "GF-210R", "GF-220R", "AE-918P"]
+        can: [["QI-372P", "QI-374P"]]
+        muc: chan
+        can_cu: hang
+        file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
+        trang: 4
+        quote: "QI-372P or QI-374P is necessary for BSM-3500/3700"
+      - id: MT-05
+        noi_dung: "Bộ phát ZS-900P cần giá giữ DI-590P"
+        model: "BSM-3562"
+        khi: ["ZS-900P"]
+        can: [["DI-590P"]]
+        muc: chan
+        can_cu: hang
+        file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
+        trang: 4
+        quote: "DI-590P Holder required"
+      - id: MT-06
+        noi_dung: "Cáp nối SpO2 không gồm đầu đo: phải có ít nhất 1 đầu đo SpO2"
+        khi: []
+        can: [["đầu đo SpO2", "cảm biến SpO2"]]
+        muc: chan
+        can_cu: de_xuat
+      - id: MT-07
+        noi_dung: "Dây nối IBP cần đầu đo/bộ cảm biến huyết áp xâm lấn dùng một lần"
+        khi: ["dây nối IBP"]
+        can: [["đầu đo huyết áp xâm lấn", "transducer", "cảm biến huyết áp xâm lấn"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: MT-08
+        noi_dung: "Xe đẩy KC-600P cần bộ nối DI-370P"
+        khi: ["KC-600P"]
+        can: [["DI-370P"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: MT-09
+        noi_dung: "Có máy in thì cần giấy in"
+        khi: ["máy in nhiệt", "WS-371P"]
+        can: [["giấy in"]]
+        muc: tham_khao
+        can_cu: de_xuat
+  - ma: NS
+    ten: "Hệ thống nội soi ống mềm"
+    trang_thai: nhap
+    nhan_dien: ["nội soi"]
+    luat:
+      - id: NS-01
+        noi_dung: "Bộ xử lý chỉ dùng được khi nối ống nội soi: phải có ít nhất 1 ống tương thích"
+        model: "EPK-i8020c"
+        khi: []
+        can: [["ống nội soi", "ống soi"]]
+        muc: chan
+        can_cu: hang
+        file: "other-p225-r03-e-epk-i8020c-lock.pdf"
+        trang: 11
+        quote: "all require endoscope connection"
+      - id: NS-02
+        noi_dung: "Cần màn hình (chào kèm hoặc dùng màn hình sẵn có)"
+        model: "EPK-i8020c"
+        khi: []
+        can: [["màn hình HD", "màn hình 4K", "màn hình"]]
+        muc: chan
+        can_cu: hang
+        file: "other-p225-r03-e-epk-i8020c-lock.pdf"
+        trang: 11
+        quote: "intended to be used with PENTAX Medical endoscopes, monitors and other peripheral devices"
+      - id: NS-03
+        noi_dung: "Phần mềm lưu ảnh OS-I3 phải cài trên máy tính riêng"
+        model: "EPK-i8020c"
+        khi: ["OS-I3"]
+        can: [["máy tính"]]
+        muc: can_xem
+        can_cu: hang
+        file: "other-p225-r03-e-epk-i8020c-lock.pdf"
+        trang: 30
+        quote: "to computer with the image capture software installed"
+      - id: NS-04
+        noi_dung: "Dàn nội soi cần xe đẩy"
+        khi: []
+        can: [["xe đẩy"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: NS-05
+        noi_dung: "Dàn nội soi cần máy hút dịch (hoặc hệ hút trung tâm)"
+        khi: []
+        can: [["máy hút"]]
+        muc: can_xem
+        can_cu: de_xuat
+  - ma: BXL
+    ten: "Bộ xử lý hình ảnh cho ống soi dùng một lần"
+    trang_thai: nhap
+    nhan_dien: ["bộ xử lý hình ảnh y tế"]
+    luat:
+      - id: BXL-01
+        noi_dung: "Cần ít nhất 1 loại ống soi/đèn soi tương thích của hãng"
+        khi: []
+        can: [["ống soi", "đèn soi"]]
+        muc: chan
+        can_cu: de_xuat
+  - ma: TH
+    ten: "Máy thở"
+    trang_thai: nhap
+    nhan_dien: ["máy thở"]
+    luat:
+      - id: TH-01
+        noi_dung: "Cần nguồn khí nén: khối GS500 hoặc máy nén khí, trừ khi bệnh viện có khí nén trung tâm"
+        model: "Evita"
+        khi: []
+        can: [["GS500", "máy nén khí"]]
+        muc: can_xem
+        can_cu: hang
+        file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
+        trang: 28
+        quote: "GS500 supplies the device with compressed air"
+      - id: TH-02
+        noi_dung: "Đo CO2 cần cả cảm biến CO2 và cuvette"
+        model: "Evita"
+        khi: ["cảm biến CO2"]
+        can: [["cuvette"]]
+        muc: chan
+        can_cu: hang
+        file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
+        trang: 81
+        quote: "Insert the cuvette (2) into the patient port of the Y-piece"
+      - id: TH-03
+        noi_dung: "Thở sơ sinh cần cảm biến lưu lượng sơ sinh (kèm van thở ra sơ sinh)"
+        model: "Evita"
+        khi: ["sơ sinh"]
+        can: [["cảm biến lưu lượng sơ sinh"]]
+        muc: chan
+        can_cu: hang
+        file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
+        trang: 73
+        quote: "Neonatal expiratory valve, muffler, neonatal flow sensor"
+      - id: TH-04
+        noi_dung: "Giá G93140, G93111 cần bộ gá 8411074"
+        model: "Evita"
+        khi: ["G93140", "G93111"]
+        can: [["8411074"]]
+        muc: chan
+        can_cu: hang
+        file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
+        trang: 63
+        quote: "For use with the fixation set (8411074)"
+      - id: TH-05
+        noi_dung: "Liệu pháp High Flow cần bộ làm ẩm ấm"
+        model: "Servo-c"
+        khi: ["High Flow"]
+        can: [["làm ẩm"]]
+        muc: can_xem
+        can_cu: hang
+        file: "tech-83345-servo-c-product-brochure-en-nonus-digital-mx-8358-en.pdf"
+        trang: 5
+        quote: "precise flow of heated and humidified oxygen"
+      - id: TH-06
+        noi_dung: "Phải có dây thở phù hợp nhóm bệnh nhân"
+        khi: []
+        can: [["dây thở"]]
+        tru: ["phổi giả", "tay đỡ"]
+        muc: chan
+        can_cu: de_xuat
+      - id: TH-07
+        noi_dung: "Cần làm ẩm khí thở: máy làm ẩm hoặc phin HME"
+        khi: []
+        can: [["máy làm ẩm", "bộ làm ẩm", "HME"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: TH-08
+        noi_dung: "Máy thở cần xe đẩy hoặc đế đặt"
+        khi: []
+        can: [["xe đẩy", "đế đặt"]]
+        tru: ["giá đa năng", "giá có ray"]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: TH-09
+        noi_dung: "Nên có phổi giả để kiểm tra máy"
+        khi: []
+        can: [["phổi giả"]]
+        muc: tham_khao
+        can_cu: de_xuat
+  - ma: TK
+    ten: "Máy tiệt khuẩn nhiệt độ thấp plasma"
+    trang_thai: nhap
+    nhan_dien: ["tiệt khuẩn"]
+    luat:
+      - id: TK-01
+        noi_dung: "Hóa chất nằm trong băng cassette: phải có băng 10144 để chạy máy"
+        model: "STERRAD 100NX"
+        khi: []
+        can: [["10144", "cassette hydrogen peroxide", "băng hóa chất"]]
+        muc: chan
+        can_cu: hang
+        file: "03 Feb ĐƯ TA plasma 1 cửa.pdf"
+        trang: 3
+        quote: "Delivered in closed system in cassettes"
+      - id: TK-02
+        noi_dung: "Chỉ thị sinh học VELOCITY cần máy đọc VELOCITY"
+        model: "STERRAD 100NX"
+        khi: ["VELOCITY BI", "43210"]
+        can: [["VELOCITY Reader", "43220"]]
+        muc: chan
+        can_cu: hang
+        file: "03 Feb ĐƯ TA plasma 1 cửa.pdf"
+        trang: 23
+        quote: "when used with the STERRAD VELOCITY® Reader, required for PCD"
+      - id: TK-03
+        noi_dung: "Máy in, máy quét của máy đọc VELOCITY chỉ dùng khi có máy đọc"
+        khi: ["43221", "10308"]
+        can: [["VELOCITY Reader", "43220"]]
+        muc: chan
+        can_cu: de_xuat
+      - id: TK-04
+        noi_dung: "Cần túi/cuộn đóng gói Tyvek và chỉ thị hóa học"
+        khi: []
+        can: [["tyvek"], ["chỉ thị hóa học"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: TK-05
+        noi_dung: "Máy có máy in trong: cần giấy in nhiệt"
+        khi: ["máy in trong"]
+        can: [["giấy in"]]
+        muc: tham_khao
+        can_cu: de_xuat
+  - ma: OX
+    ten: "Buồng oxy cao áp"
+    trang_thai: nhap
+    nhan_dien: ["buồng oxy"]
+    luat:
+      - id: OX-01
+        noi_dung: "Phần mềm tự động hóa cần bộ PLC và máy tính"
+        model: "O2deco"
+        khi: ["phần mềm tự động hóa"]
+        can: [["PLC"]]
+        muc: chan
+        can_cu: hang
+        file: "O2 deco Catalog ENG.pdf"
+        trang: 13
+        quote: "System includes a PC (Personnel Computer) for working of automation software"
+      - id: OX-02
+        noi_dung: "Lắp đặt và đào tạo nằm trong phạm vi cung cấp của hãng: phải có trong bảng chào"
+        model: "O2deco"
+        khi: []
+        can: [["lắp đặt"], ["đào tạo"]]
+        muc: chan
+        can_cu: hang
+        file: "O2 deco Catalog ENG.pdf"
+        trang: 3
+        quote: "INSTALLATION 8- TRAINING"
+      - id: OX-03
+        noi_dung: "Cần nguồn oxy cho hệ BIBS (bồn, dàn chai hoặc oxy trung tâm); danh mục hãng chỉ có nguồn khí nén"
+        khi: []
+        can: [["nguồn oxy", "bồn oxy", "dàn chai oxy", "oxy trung tâm"]]
+        muc: can_xem
+        can_cu: de_xuat
+  - ma: BR
+    ten: "Bồn rửa tay phẫu thuật"
+    trang_thai: nhap
+    nhan_dien: ["bồn rửa"]
+    luat:
+      - id: BR-01
+        noi_dung: "Chỉnh chế độ xả cần điều khiển từ xa; mục 'Provided with' của hãng không ghi"
+        model: "MP'DUO"
+        khi: []
+        can: [["điều khiển từ xa"]]
+        muc: can_xem
+        can_cu: hang
+        file: "other-catalogue-mp-duo.pdf"
+        trang: 1
+        quote: "easily editable with a remote control"
+      - id: BR-02
+        noi_dung: "Rửa tay phẫu thuật cần nước đã lọc: lọc đầu vòi hoặc hệ lọc nước của bệnh viện"
+        khi: []
+        can: [["lọc"]]
+        muc: can_xem
+        can_cu: de_xuat
+  - ma: BT
+    ten: "Bơm truyền dịch"
+    trang_thai: nhap
+    nhan_dien: ["bơm truyền dịch"]
+    luat:
+      - id: BT-01
+        noi_dung: "Bơm TE-LF630 dùng dây truyền nhãn hiệu TERUMO: cần kèm hoặc báo trước loại dây"
+        model: "TE-LF630"
+        khi: []
+        can: [["dây truyền"]]
+        muc: can_xem
+        can_cu: hang
+        file: "other-1-te-lf630-vn-vi.pdf"
+        trang: 4
+        quote: "Nhãn hiệu bộ dây truyền dịch TERUMO"
+      - id: BT-02
+        noi_dung: "Mỗi bơm cần kẹp cọc truyền hoặc hệ giá đỡ"
+        khi: []
+        can: [["kẹp cọc", "giá đỡ"]]
+        muc: can_xem
+        can_cu: de_xuat
+  - ma: NT
+    ten: "Máy phân tích nước tiểu"
+    trang_thai: nhap
+    nhan_dien: ["phân tích nước tiểu"]
+    luat:
+      - id: NT-01
+        noi_dung: "Phải có que thử đúng loại máy (Uriflet S 11UA hoặc AUTION Sticks với AX-4060)"
+        khi: []
+        can: [["que thử"]]
+        muc: chan
+        can_cu: de_xuat
+      - id: NT-02
+        noi_dung: "Cần dung dịch rửa và mẫu chuẩn/kiểm tra (QC)"
+        khi: []
+        can: [["dung dịch rửa"], ["QC", "mẫu chuẩn", "dung dịch kiểm tra"]]
+        muc: can_xem
+        can_cu: de_xuat
+      - id: NT-03
+        noi_dung: "Có máy in tích hợp: cần giấy in"
+        khi: ["máy in"]
+        can: [["giấy in"]]
+        muc: tham_khao
+        can_cu: de_xuat

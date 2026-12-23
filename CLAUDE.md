@@ -95,6 +95,7 @@ bid cau-hinh-khoa - data/cau-hinh/chuan-hang/<model>.xlsx --chuan-hang --nguoi "
 bid doan nap data/medical-data   # nạp thư viện đoạn catalogue của các model chuẩn hãng (2.2)
 bid doan gan data/<file>.json    # gắn câu nguyên văn cho dòng không có mã (code kiểm khớp)
 bid doan tim "<mã model>" "<từ khóa>"  # tìm đoạn kèm file, trang, loại nguồn
+bid phu-thuoc IB... PP...        # kiểm cấu hình đã khóa theo luật phụ thuộc (2.3); chuẩn hãng: bid phu-thuoc - "<model>"
 ```
 
 `eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).
