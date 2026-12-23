@@ -46,9 +46,9 @@ _BANG: dict[str, tuple[str, dict[str, float]]] = {
     "diem_anh": ("pixel", {"pixel": 1, "pixels": 1, "px": 1, "điểmảnh": 1, "megapixel": 1e6, "mp": 1e6}),
     "do_phan_giai_in": ("dpi", {"dpi": 1}),
     "khung_hinh": ("fps", {"fps": 1, "hình/giây": 1, "khunghình/giây": 1, "ảnh/giây": 1}),
-    "am_luong": ("dB", {"db": 1, "dba": 1}),
+    "am_luong": ("dB", {"db": 1, "dba": 1, "db(a)": 1}),
     "lieu_chieu": ("mGy", {"µgy": 1e-3, "ugy": 1e-3, "mgy": 1, "gy": 1e3}),
-    "do_cap": ("độ", {"°": 1}),
+    "do_cap": ("độ", {"°": 1, "º": 1, "độ": 1}),
     "tu_truong": ("T", {"t": 1, "tesla": 1, "mt": 1e-3}),
     # vật tư tiêu hao (IB2600617857)
     "do_roi": ("lux", {"lux": 1, "lx": 1}),
@@ -74,7 +74,7 @@ for _dl, (_chuan, _m) in _BANG.items():
 
 
 def _khoa(s: str) -> str:
-    s = unicodedata.normalize("NFC", s).lower().replace(" ", "").replace("μ", "µ")
+    s = unicodedata.normalize("NFC", s).lower().replace(" ", "").replace("μ", "µ").replace("(a)", "a")
     s = re.sub(r"\((?:w/w|v/v|w/v|kl/kl|tt/tt)\)", "", s)  # "% (w/w)" là phần trăm khối lượng
     return s.strip(".,;:()")
 
@@ -172,7 +172,7 @@ def _quy(v: float, dv: str | None, mac_dinh: tuple | None) -> tuple[float, str |
 
 
 def _gon(x: float) -> float:
-    r = round(x, 6)
+    r = float(f"{x:.12g}")  # chữ số có nghĩa: 0,1 nm (1e-7 mm) không bị làm tròn về 0
     return int(r) if r == int(r) else r
 
 
@@ -191,6 +191,11 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
     gt = unicodedata.normalize("NFC", (gia_tri or "").strip())
     out: dict = {"trang_thai": None, "toan_tu": toan_tu, "min": None, "max": None, "danh_sach": None,
                  "don_vi": None, "dai_luong": None, "ghi_chu": []}
+    if re.search(r"nhiệt độ", unicodedata.normalize("NFC", tham_so or ""), re.IGNORECASE):
+        # "Nhiệt độ hoạt động tối đa: ≥ 30 độ" là °C, không phải góc (IB2600616183)
+        gt = re.sub(r"(?<=\d)(\s*)(?:độ|°|º)(?!\s*[CF]|\w)", r"\1°C", gt, flags=re.IGNORECASE)
+        if re.fullmatch(r"\s*(?:độ|°|º)\s*", unicodedata.normalize("NFC", don_vi or ""), re.IGNORECASE):
+            don_vi = "°C"
     # "1315 ±2%", "520 ~ 810 ±10mm": sai số cho phép không phải ngưỡng (người dùng chốt 11/12/2026) → tách ra
     sai_so = re.search(r"\s*(?:\(\s*)?(?:±|\+\s*/\s*-)\s*[≤<]?\s*\d+(?:[.,]\d+)?\s*(?:%|[^\d\s,;()]+)?\s*\)?\s*$", gt)
     if sai_so and re.search(r"\d", gt[:sai_so.start()]):

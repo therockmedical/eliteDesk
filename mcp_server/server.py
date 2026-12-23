@@ -27,7 +27,7 @@ def bid_status() -> dict:
     canh_bao = canh_bao_moi_truong()
     return {"version": __version__, "bid_home": str(bid_home()), "bid_home_dat": bool(os.environ.get(HOME_ENV)),
             "law_wiki": str(law_wiki_dir()), "canh_bao": canh_bao, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "hsmt_sua_doi", "cap_nhap_bang_ke", "med_tim_doan", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "hsmt_sua_doi", "cap_nhap_bang_ke", "med_tim_doan", "med_so_sanh", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -177,6 +177,18 @@ def med_tim_doan(ma_model: str, tu_khoa: str, db: str = "") -> dict:
         return {"doan": tim(conn, ma_model, tu_khoa)}
     finally:
         conn.close()
+
+
+@mcp.tool()
+def med_so_sanh(cap: list[dict]) -> list[dict]:
+    """So thông số chào với yêu cầu HSMT bằng code (LLM không tự so số). Mỗi phần tử: {"yc": {tham_so, toan_tu,
+    gia_tri, don_vi, dieu_kien_do} như dòng trích, "chao": {gia_tri, don_vi?, dieu_kien_do?} chép nguyên văn từ tài
+    liệu của máy}. Trả {ket_qua: dat / khong_dat / can_lam_ro, ly_do, canh_bao?} theo đúng thứ tự;
+    có canh_bao thì phải nêu cho người dùng. Không có giá trị trong tài
+    liệu thì để gia_tri trống, không điền thay."""
+    from bid_core.so_sanh import so_sanh
+
+    return [so_sanh(c["yc"], c["chao"]) for c in cap]
 
 
 @mcp.tool()

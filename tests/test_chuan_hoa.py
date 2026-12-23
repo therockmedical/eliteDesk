@@ -216,3 +216,12 @@ def test_don_vi_G_la_co_kim():
     c = chuan_hoa("co", "27G, 30G", "G", "Cỡ kim")
     assert c["danh_sach"] == [27, 30] and c["dai_luong"] == "dem"
     assert chuan_hoa("co", "500", "g", "Khối lượng")["dai_luong"] == "khoi_luong"
+
+
+def test_nhiet_do_ghi_do_la_do_c():
+    ten = "Nhiệt độ hoạt động tối đa"
+    c = chuan_hoa(">=", "30", "độ C", ten)
+    assert chuan_hoa(">=", "30", "độ", ten) == c
+    assert chuan_hoa(">=", "30 độ", None, ten) == c
+    assert chuan_hoa(">=", "30 độ C", None, ten)["don_vi"] == "°C"
+    assert chuan_hoa(">=", "30", "độ", "Góc quay")["don_vi"] == "độ"

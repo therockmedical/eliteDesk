@@ -240,7 +240,7 @@ Rủi ro tiến độ: 1.17–1.19 làm 1b nặng thêm khoảng 2 tuần công;
 | 2.1 | Số hóa đủ 10–20 cấu hình chuẩn hãng vào `dong_cau_hinh` giai đoạn `chuan_hang` (tiếp nối 1.19), kèm ngày cập nhật và phiên bản model | 1.19 | Các cấu hình "đã xác nhận với catalogue hiện hành" ✅ 23/12/2026: 15 model đã khóa (5 của 1.19 + 10 mới) |
 | 2.2 | Thư viện đoạn catalogue tái sử dụng: mỗi đoạn có file, trang, model, loại nguồn | 2.1 | Mỗi thông số ở 2.1 có đoạn bằng chứng hoặc "chưa có bằng chứng" 🔄 23/12/2026: `bid doan`; 650 dòng cấu hình của 15 model đều có đoạn, 69 dòng chép từ trang ảnh chờ người xem |
 | 2.3 | Luật phụ thuộc thành phần `phu_kien_bat_buoc.yaml` | 2.1 | Bạn duyệt từng nhóm 🔄 23/12/2026: bản nháp 13 nhóm, 72 luật; chờ duyệt |
-| 2.4 | `compare_config`: so thông số theo toán tử và điều kiện đo | 1.6, 2.1 | Đúng 100% trên bộ ca kiểm thử của bạn |
+| 2.4 | `compare_config`: so thông số theo toán tử và điều kiện đo | 1.6, 2.1 | Đúng 100% trên bộ ca kiểm thử của bạn 🔄 23/12/2026: đúng 80/80 ca nháp do Claude soạn; chờ bạn duyệt đáp án |
 | 2.5 | `build_config` chế độ B đầy đủ (nâng cấp từ 1.18) | 2.3, 2.4, 1.18 | Dựng tự động được cấu hình chào cho một gói thật, bạn chỉ sửa ngoại lệ |
 | 2.6 | Bảng đáp ứng đầy đủ: giá trị chào và bằng chứng từ 2.2; không có thì "chưa có bằng chứng"; dòng chỉ có báo giá ghi "bằng chứng chưa đủ" | 2.2, 2.5 | Không còn ô bằng chứng trống mà không có trạng thái |
 | 2.7 | `check_registration`: phân loại A/B/C/D, số lưu hành đúng model, chủ sở hữu, hiệu lực theo ngày đóng thầu; cờ công khai giá. Nếu 0.8 chưa xong thì chạy chế độ "cờ cần kiểm tay" | 0.8 | Kiểm đúng trên các model ở 2.1 |
