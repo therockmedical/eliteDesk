@@ -4,7 +4,8 @@ Nguồn là các tài liệu hãng/pháp lý được dẫn ở cột Bằng ch�
 `<tên file> tr.N (hãng)`. `nap` tìm file trong kho catalogue, tách từng trang thành đoạn (file, sha256, trang, loại
 nguồn, model) và gắn dòng cấu hình với đoạn có đúng model/mã hàng của dòng đó. Dòng không có mã, hoặc mã không nằm
 trên trang được dẫn, thì gắn bằng `gan`: người hoặc LLM chỉ ra câu nguyên văn, code kiểm khớp (≥ 0,95) trên đúng
-trang; không khớp thì không gắn. Trang không có lớp chữ: đoạn chép từ ảnh luôn ở trạng thái `can_xem`.
+trang; không khớp thì không gắn. Trang không có lớp chữ: đoạn chép từ ảnh ở trạng thái `can_xem`; `doi_chieu_anh` so
+nó với một lần đọc ảnh thứ hai (theo cách của `boc-tach-pdf`), khớp thì ghi "đã đối chiếu", không bao giờ thành "có".
 
 Báo giá, bảng tự soạn (NCC) không vào thư viện. Dòng không có đoạn nào thì là "chưa có bằng chứng", không ai viết thay.
 """
@@ -35,12 +36,17 @@ CREATE TABLE IF NOT EXISTS kho_doan_dong (       -- đoạn nào chứng minh d�
   dong_id TEXT NOT NULL REFERENCES dong_cau_hinh, doan_id TEXT NOT NULL REFERENCES kho_doan,
   quote TEXT NOT NULL, cach_gan TEXT NOT NULL CHECK (cach_gan IN ('ma','quote')),
   trang_thai TEXT NOT NULL CHECK (trang_thai IN ('khop','can_xem')), PRIMARY KEY (dong_id, doan_id));
+CREATE TABLE IF NOT EXISTS kho_doan_doi_chieu (  -- đoạn chép từ ảnh khớp với lần đọc thứ hai
+  doan_id TEXT PRIMARY KEY REFERENCES kho_doan, ban_doc_sha256 TEXT NOT NULL,
+  luc TEXT NOT NULL DEFAULT (datetime('now')));
 """
 TRANG_ANH_DUOI = 100  # trang có ít hơn ngần này chữ/số: coi là trang ảnh (lớp chữ chỉ có chân trang)
 DAI_DOAN = 500  # catalogue thường không có dòng trống: đoạn dài hơn thì cắt ở ranh giới từ
 _BC_RE = re.compile(r"^(?P<file>.+?\.pdf)(?:\s+tr\.(?P<trang>\d+))?(?:\s*\(.*\))?$", re.IGNORECASE)
-CO, CAN_XEM, CHUA_DU, CHUA_CO = "co", "can_xem", "chua_du", "chua_co_bang_chung"
-NHAN = {CO: "Có đoạn bằng chứng", CAN_XEM: "Cần xem (đoạn chép từ trang ảnh)",
+CO, DOI_CHIEU, CAN_XEM = "co", "da_doi_chieu", "can_xem"
+CHUA_DU, CHUA_CO = "chua_du", "chua_co_bang_chung"
+NHAN = {CO: "Có đoạn bằng chứng", DOI_CHIEU: "Đã đối chiếu (trang ảnh, hai lần đọc khớp)",
+        CAN_XEM: "Cần xem (đoạn chép từ trang ảnh)",
         CHUA_DU: "Bằng chứng chưa đủ (chỉ có tài liệu NCC)", CHUA_CO: "chưa có bằng chứng"}
 
 
@@ -171,9 +177,11 @@ def gan(conn, ds: list[dict]) -> dict:
 
     `file`/`trang` bỏ trống thì thử mọi trang được dẫn ở cột Bằng chứng của dòng. Câu phải khớp lớp chữ của trang;
     không khớp mà có đúng một trang ảnh thì lưu câu thành đoạn `doc_anh` của trang đó, trạng thái `can_xem`.
+    Câu chép từ ảnh thay các câu cũ của dòng trên cùng trang; một dòng cần nhiều câu thì ghi trong cùng một lần gọi.
     """
     conn.executescript(DDL)
     da_gan, loi = 0, []
+    da_thay: set = set()
     with conn:
         for g in ds:
             nhan = f"{g['ma_model']} | {g['ten']}"
@@ -194,6 +202,10 @@ def gan(conn, ds: list[dict]) -> dict:
             if any(_gan_lop_chu(conn, d, *x, quote) for x in noi_sha):
                 da_gan += 1
             elif len(anh) == 1:
+                if (khoa := (d["id"], *anh[0])) not in da_thay:
+                    da_thay.add(khoa)
+                    conn.execute("DELETE FROM kho_doan_dong WHERE dong_id=? AND trang_thai='can_xem' AND doan_id IN"
+                                 " (SELECT id FROM kho_doan WHERE sha256=? AND trang=?)", khoa)
                 _gan_doc_anh(conn, d, *anh[0], quote)
                 da_gan += 1
             elif anh:
@@ -231,18 +243,62 @@ def _gan_doc_anh(conn, d: dict, sha: str, trang: int, quote: str) -> None:
     conn.execute("INSERT OR REPLACE INTO kho_doan_dong VALUES (?,?,?,'quote','can_xem')", (d["id"], doan_id, quote))
 
 
+def _bo_trinh_bay(s: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[|*#:]+", " ", s)).strip()
+
+
+def _khop_ban_doc(quote: str, ban_doc: str) -> bool:
+    """Khớp ≥ 0,95 và mọi từ có chữ số (mã hàng, con số) phải nguyên vẹn trong chỗ khớp."""
+    q, t = _bo_trinh_bay(quote), _bo_trinh_bay(ban_doc)
+    tt, _, a, b = match_text(q, t)
+    if tt == KHONG_KHOP:
+        return False
+    tu = lambda s: {w.strip(".,;()/") for w in norm(s).split() if any(c.isdigit() for c in w)}
+    cuoi = t.find(" ", b)
+    return tu(q) <= tu(t[a:cuoi if cuoi >= 0 else len(t)])
+
+
+def doi_chieu_anh(conn, thu_muc: str | Path) -> dict:
+    """So câu chép từ trang ảnh với lần đọc thứ hai, mỗi trang một file `<tên file>-tr<N>.md` trong `thu_muc`.
+
+    Chạy lại thì xét lại từ đầu các trang có bản đọc. Trả số dòng khớp và các dòng lệch để người xem."""
+    conn.executescript(DDL)
+    ban_doc = {_nfc(p.name).lower(): p for p in Path(thu_muc).glob("*.md")}
+    khop, lech, thieu = 0, [], set()
+    with conn:
+        for doan_id, vb, file, trang in conn.execute(
+                "SELECT DISTINCT o.id, o.van_ban, t.file, o.trang FROM kho_doan o JOIN kho_tai_lieu t USING (sha256)"
+                " JOIN kho_doan_dong l ON l.doan_id=o.id WHERE o.cach_doc='doc_anh'").fetchall():
+            ten = file.rsplit("/", 1)[-1]
+            p = next((ban_doc[k] for g in (ten, ten[:-4]) if (k := f"{g}-tr{trang}.md".lower()) in ban_doc), None)
+            if p is None:
+                thieu.add(f"{ten} tr.{trang}")
+                continue
+            conn.execute("DELETE FROM kho_doan_doi_chieu WHERE doan_id=?", (doan_id,))
+            if _khop_ban_doc(vb, p.read_text(encoding="utf-8")):
+                conn.execute("INSERT INTO kho_doan_doi_chieu (doan_id, ban_doc_sha256) VALUES (?,?)",
+                             (doan_id, sha256_file(p)))
+                khop += 1
+            else:
+                lech.append({"file": ten, "trang": trang, "quote": vb})
+    return {"cau_khop": khop, "cau_lech": lech, "trang_chua_doc_lai": sorted(thieu)}
+
+
 def bang(conn, ma_model: str | None = None) -> list[dict]:
     """Mỗi dòng cấu hình kèm trạng thái bằng chứng và các đoạn đã gắn."""
     conn.executescript(DDL)
     out = []
     for d in _dong(conn, ma_model):
-        doan = [dict(zip(("quote", "trang_thai", "van_ban", "trang", "file", "loai_nguon"), r, strict=True))
+        doan = [dict(zip(("quote", "trang_thai", "van_ban", "trang", "file", "loai_nguon", "doi_chieu"), r, strict=True))
                 for r in conn.execute(
-                    "SELECT l.quote, l.trang_thai, o.van_ban, o.trang, t.file, t.loai_nguon FROM kho_doan_dong l"
-                    " JOIN kho_doan o ON o.id=l.doan_id JOIN kho_tai_lieu t USING (sha256) WHERE l.dong_id=?"
+                    "SELECT l.quote, l.trang_thai, o.van_ban, o.trang, t.file, t.loai_nguon, c.doan_id IS NOT NULL"
+                    " FROM kho_doan_dong l JOIN kho_doan o ON o.id=l.doan_id JOIN kho_tai_lieu t USING (sha256)"
+                    " LEFT JOIN kho_doan_doi_chieu c ON c.doan_id=o.id WHERE l.dong_id=?"
                     " ORDER BY t.loai_nguon DESC, o.trang, o.stt", (d["id"],))]
         if any(x["trang_thai"] == "khop" for x in doan):
             tt = CO
+        elif doan and all(x["doi_chieu"] for x in doan):
+            tt = DOI_CHIEU
         elif doan:
             tt = CAN_XEM
         elif d["bang_chung"] and all(b["loai_nguon"] == "ncc_tu_soan" for b in d["bang_chung"]):
@@ -256,7 +312,7 @@ def bang(conn, ma_model: str | None = None) -> list[dict]:
 def tong_hop(conn) -> dict[str, dict[str, int]]:
     kq: dict[str, dict[str, int]] = {}
     for d in bang(conn):
-        m = kq.setdefault(d["ma_model"], {"so_dong": 0, CO: 0, CAN_XEM: 0, CHUA_DU: 0, CHUA_CO: 0})
+        m = kq.setdefault(d["ma_model"], {"so_dong": 0, **dict.fromkeys(NHAN, 0)})
         m["so_dong"] += 1
         m[d["trang_thai"]] += 1
     return kq
@@ -300,9 +356,9 @@ def xuat(conn, xlsx: str | Path) -> dict:
             w2.append([d["ma_model"], d["ten"], d["model"], d["ma_hang"], NHAN[d["trang_thai"]], x.get("quote"),
                        x.get("van_ban"), x.get("file", "").rsplit("/", 1)[-1], x.get("trang"),
                        {"hang": "hãng", "phap_ly": "pháp lý"}.get(x.get("loai_nguon"))])
-            if d["trang_thai"] != CO:
+            if d["trang_thai"] not in (CO, DOI_CHIEU):
                 w2.cell(w2.max_row, 5).fill = PatternFill("solid", fgColor="FFF2CC")
-    for s, rong in ((ws, (26, 10, 20, 32, 40, 20)), (w2, (22, 40, 24, 18, 22, 40, 70, 40, 8, 12))):
+    for s, rong in ((ws, (26, 10, 20, 32, 32, 40, 20)), (w2, (22, 40, 24, 18, 22, 40, 70, 40, 8, 12))):
         for i, r in enumerate(rong):
             s.column_dimensions["ABCDEFGHIJ"[i]].width = r
         for c in s[1]:
