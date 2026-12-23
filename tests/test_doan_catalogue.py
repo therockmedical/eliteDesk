@@ -113,7 +113,7 @@ def test_doi_chieu_trang_anh(kho, tmp_path):
     ban.write_text("| **Label set for monitor housing, order code**: | LB-2818 |", encoding="utf-8")
     assert len(dc.doi_chieu_anh(conn, doc)["cau_lech"]) == 1  # khớp mờ nhưng sai một số của mã
     assert _tt(conn)["Tem nhãn"] == dc.CAN_XEM
-    ban.write_text("| **Label set for monitor housing, order code**: | LB-2819 |", encoding="utf-8")
+    ban.write_text("| **Label set for monitor housing,** |\n| :--- | --- |\n| order code: | LB-2819 |", encoding="utf-8")
     assert dc.doi_chieu_anh(conn, doc)["cau_khop"] == 1
     assert _tt(conn)["Tem nhãn"] == dc.DOI_CHIEU
     # sửa câu: hai câu mới thay câu cũ, phải đối chiếu lại
