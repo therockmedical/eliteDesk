@@ -63,6 +63,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 2.1 | Số hóa 10–20 cấu hình chuẩn hãng | ✅ | 23/12/2026: thêm 10 model chọn ngẫu nhiên theo nhóm thiết bị (EPK-i8020c, Azurion 7 B20/12, ARIETTA 750VE, MS-8, TE-LF630, Evita V600, MP'DUO, Servo-c, O2deco, AX-4060; 366 dòng), người dùng cho đi tiếp, đã khóa `--chuan-hang` trong `data/bid.sqlite3` trên máy; tổng 15 model, 650 dòng. Chỗ tài liệu hãng tự lệch ghi "cần hỏi hãng". Còn thiếu: ĐKLH/CO của 10 model mới (phải có trước khi chào thật); danh mục giao kèm của MS-8, AX-4060, Evita V600 |
 | 2.2 | Thư viện đoạn catalogue | 🔄 | 23/12/2026: `bid_core/doan_catalogue.py`, `bid doan nap/gan/tim/bang`, MCP `med_tim_doan`. Nạp tài liệu hãng/pháp lý được dẫn trong cấu hình chuẩn hãng, tách đoạn kèm file, sha256, trang, loại nguồn, model; gắn dòng ↔ đoạn theo mã bằng code, dòng không có mã thì LLM/người chỉ câu nguyên văn và code kiểm khớp ≥ 0,95. 15 model: 35 tài liệu, 650 dòng; 581 dòng khớp lớp chữ, 69 dòng chép từ trang ảnh (`can_xem`), 0 dòng trống. Chờ người dùng xem 69 dòng |
 | 2.3 | Luật phụ thuộc thành phần | 🔄 | 23/12/2026: `rules/phu_kien_bat_buoc.yaml` bản nháp 13 nhóm, 72 luật (44 có căn cứ tài liệu hãng kèm file, trang, câu nguyên văn đã kiểm bằng code; 28 là đề xuất nghiệp vụ chưa có căn cứ hãng), mọi nhóm `trang_thai: nhap`. `bid phu-thuoc <IB hoặc -> <phần hoặc model>` (`bid_core/phu_thuoc.py`) báo món thiếu, không tự thêm vào cấu hình. Chờ người dùng duyệt từng nhóm |
+| 2.4 | So thông số theo toán tử, điều kiện đo | 🔄 | 23/12/2026: `bid_core/so_sanh.py`, MCP `med_so_sanh`: `dat` / `khong_dat` / `can_lam_ro` kèm lý do; chỉ kết luận khi giá trị chào nằm trọn trong hoặc trọn ngoài ngưỡng, khác đại lượng, thiếu đơn vị hay thiếu điều kiện đo thì `can_lam_ro`. Bộ ca `eval/so-sanh/ca_kiem_thu.yaml` (74 ca, đáp án nháp do Claude soạn), chấm bằng `python eval/so_sanh.py`: 74/74. **Chưa tính là đạt** cho đến khi người dùng duyệt đáp án. Sửa kèm `chuan_hoa`: giá trị rất nhỏ (0,1 nm, 1,5 ms) trước đây bị làm tròn về 0; thêm đơn vị `dB(A)`, `º`, `độ` |
 
 ## Đóng gói plugin (plan v1.5)
 
@@ -82,6 +83,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 23/12/2026: 2.4 có code và bộ ca nháp 74 ca, chờ người dùng duyệt đáp án.
 - 23/12/2026: 2.3 có bản nháp luật phụ thuộc (13 nhóm), chờ duyệt.
 - 23/12/2026: xong 2.1 (15 model chuẩn hãng đã khóa); 2.2 có code và đã chạy trên 15 model, chờ xem 69 dòng chép từ trang ảnh.
 - 22/12/2026: **mốc cổng 1b mới** trên 12 HSMT (sau khi golden IB2600617857 thêm 2 cờ người dùng chốt, PR #106): 7 gói trích lại sạch bằng v9 (PR #105) + 5 gói v8 (467487, 596534, 607612, 622133, 622367; không chỉnh sau khi xem điểm): recall LLM 98,5%, sau hàng đợi 99,0%, loại trừ + cốt lõi 99,0%, thông số sai 6/532 = 1,1%, quote khớp 100%, cờ sai tối đa 2/HSMT → **đạt đủ**. Kết quả LLM v8 của 5 gói + IB2600622118 đưa vào `eval/trich/`.
