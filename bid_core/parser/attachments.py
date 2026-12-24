@@ -100,10 +100,12 @@ def extract_attachments(pkg_dir: Path, extract_root: Path) -> tuple[list[Path], 
                     f"Không giải nén được file nén lồng: {arc.name} (cài WinRAR/7-Zip hoặc giải nén thủ công)"
                 )
 
+    goc = extract_root.resolve()
     files = [
         f
         for f in sorted(extract_root.rglob("*"), key=lambda p: unicodedata.normalize("NFC", p.as_posix()))
-        if f.is_file() and not f.name.startswith("~$") and f.suffix.lower() not in ARCHIVE_EXTS
+        if f.is_file() and f.resolve().is_relative_to(goc)  # .rar/.7z có thể chứa link trỏ ra ngoài
+        and not f.name.startswith("~$") and f.suffix.lower() not in ARCHIVE_EXTS
     ]
     return files, warnings
 

@@ -207,6 +207,77 @@ def test_block_id_cuoi_dung_khoi_chua_diem_ket_thuc():
     assert r.khop and r.block_id_cuoi == "CV:2"
 
 
+@pytest.mark.parametrize("quote, text, ky_vong", [
+    # khớp mờ không được tha sai con số
+    ("Màn hình cảm ứng màu kích thước tối thiểu 12 inch, độ phân giải cao",
+     "Màn hình cảm ứng màu kích thước tối thiểu 15 inch, độ phân giải cao, có tay cầm và pin dự phòng", False),
+    ("Bảo hành 12 tháng", "Bảo hành 1 tháng kể từ ngày nghiệm thu", False),
+    ("Bảo hành 12 tháng", "Bảo hành 1 tháng", False),
+    ("Bảo hành 1 tháng", "Bảo hành 12 tháng", False),
+    ("Bảo hành: ≥12 tháng kể từ ngày nghiệm thu", "- Bảo hành: ≥ 12 tháng kể từ ngày nghiệm thu hàng hóa", True),
+    # quote ngắn lệch một ký tự, đoạn khớp mở đầu sau dấu ngoặc
+    ("Dải đo từ 0 đến", "(Dải đo: từ 0 đến 300 mmHg) theo tiêu chuẩn của hãng sản xuất", True),
+])
+def test_khop_mo_giu_dung_con_so(quote, text, ky_vong):
+    from bid_core.extract.quote import KHONG_KHOP, match_text
+
+    assert (match_text(quote, text)[0] != KHONG_KHOP) is ky_vong
+
+
+def test_vi_tri_khop_tren_chuoi_nfd():
+    import unicodedata
+
+    from bid_core.extract.quote import match_text
+
+    nfd = unicodedata.normalize("NFD", "Độ phân giải của màn hình độ nét cao")
+    for q in ("màn hình", "hình độ"):
+        _, _, a, b = match_text(q, nfd)
+        assert unicodedata.normalize("NFC", nfd[a:b]) == q
+
+
+def test_trich_luat_sai_so_ngay_khong_khop():
+    from bid_core.law.tra_cuu import NGUONG_QUOTE, similarity
+
+    luat = "Thời gian chuẩn bị hồ sơ dự thầu tối thiểu là 18 ngày, kể từ ngày đầu tiên hồ sơ mời thầu được phát hành."
+    assert similarity("Thời gian chuẩn bị hồ sơ dự thầu tối thiểu là 18 ngày kể từ ngày đầu tiên", luat) >= NGUONG_QUOTE
+    assert similarity("Thời gian chuẩn bị hồ sơ dự thầu tối thiểu là 10 ngày, kể từ ngày đầu tiên", luat) < NGUONG_QUOTE
+
+
+def test_18_2_cung_dong_voi_noi_dung():
+    from bid_core.parser.egp import extract_lots
+
+    duoi = "PP2600000001 Máy thở 1.000.000\nE-CDNT 18.4 Hoàn trả\nPP2600000008 mã ở mục khác"
+    cung_dong = "E-CDNT 10.1 nhắc PP2600000009\nE-CDNT 18.2 Giá trị bảo đảm dự thầu:\n" + duoi
+    assert [x["code"] for x in extract_lots([cung_dong], (0, 0))] == ["PP2600000001"]
+    # "E-CDNT 18.2" chỉ là câu dẫn chiếu, bảng nằm chỗ khác: vẫn đọc cả chương như trước
+    dan_chieu = "E-CDNT 18.2 áp dụng theo bảng dưới\nE-CDNT 18.4 Hoàn trả\nPP2600000001 Máy thở 1.000.000"
+    assert [x["code"] for x in extract_lots([dan_chieu], (0, 0))] == ["PP2600000001"]
+
+
+def test_link_trong_file_nen_tro_ra_ngoai_bi_bo(tmp_path, monkeypatch):
+    import zipfile
+
+    from bid_core.parser import attachments
+
+    (tmp_path / "ngoai.docx").write_bytes(b"x")
+    goi = tmp_path / "goi"
+    goi.mkdir()
+    with zipfile.ZipFile(goi / "File_IB.zip", "w") as z:
+        z.writestr("long.rar", b"x")
+
+    def gia_giai_nen(arc, dest):
+        (dest / "trong.docx").write_bytes(b"x")
+        (dest / "link.docx").symlink_to(tmp_path / "ngoai.docx")
+        return True
+
+    monkeypatch.setattr(attachments, "_extract_other", gia_giai_nen)
+    try:
+        files, _ = attachments.extract_attachments(goi, tmp_path / "ra")
+    except OSError:
+        pytest.skip("Windows chưa bật quyền tạo symlink")
+    assert [f.name for f in files] == ["trong.docx"]
+
+
 def test_ten_mat_hang_rong_khong_loi():
     import re
 

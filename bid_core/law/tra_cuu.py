@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections import Counter
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 
@@ -256,7 +257,12 @@ def _norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
+def _cac_so(s: str) -> Counter:
+    return Counter(re.findall(r"\d+(?:[.,]\d+)*", s))
+
+
 def similarity(quote: str, text: str) -> float:
+    """Điểm của đoạn giống nhất, chỉ xét đoạn có đủ các con số trong quote ("05 ngày" không khớp "03 ngày")."""
     q, t = _norm(quote), _norm(text)
     if not q:
         return 0.0
@@ -264,11 +270,13 @@ def similarity(quote: str, text: str) -> float:
         return 1.0
     qw, tw = q.split(" "), t.split(" ")
     n = len(qw)
+    so = _cac_so(q)
     best = 0.0
     for size in range(max(1, n - 2), n + 3):
         for i in range(max(1, len(tw) - size + 1)):
-            sm = SequenceMatcher(None, q, " ".join(tw[i:i + size]), autojunk=False)
-            if sm.real_quick_ratio() > best and sm.quick_ratio() > best:  # cận trên: bỏ cửa sổ không thể hơn
+            doan = " ".join(tw[i:i + size])
+            sm = SequenceMatcher(None, q, doan, autojunk=False)
+            if sm.real_quick_ratio() > best and sm.quick_ratio() > best and so <= _cac_so(doan):  # cận trên: bỏ cửa sổ không thể hơn
                 best = max(best, sm.ratio())
     return best
 
