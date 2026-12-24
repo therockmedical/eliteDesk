@@ -5,6 +5,8 @@ from pathlib import Path
 
 import pytest
 
+from bid_core.paths import law_wiki_dir
+
 ROOT = Path(__file__).resolve().parents[1]
 THU_MUC = ROOT / "references" / "luat-y-te"
 
@@ -36,7 +38,7 @@ def test_bo_so_chu_thich_dinh_chu():
 
 @pytest.fixture
 def tra():
-    if not (ROOT / "vendor/law-wiki-bidding-v2/wiki").is_dir():
+    if not (law_wiki_dir() / "wiki").is_dir():
         pytest.skip("chưa có submodule law-wiki")
     from bid_core.law.tra_cuu import get_article
 

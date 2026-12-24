@@ -5,7 +5,7 @@ description: Đọc trọn một E-HSMT thiết bị y tế bằng một lệnh:
 
 # hsmt-analyze
 
-Gọi: `/hsmt-analyze <mã IB hoặc HSMT-HSDT/<IB>>`. Quy tắc bắt buộc ở `CLAUDE.md`; cách trích từng lô ở
+Gọi: `/bid-assistant:hsmt-analyze <mã IB hoặc HSMT-HSDT/<IB>>`. Quy tắc bắt buộc ở `CLAUDE.md`; cách trích từng lô ở
 `references/trich-yeu-cau.md` (đọc trước khi trích). Mọi đầu ra là bản dự thảo.
 
 Dùng MCP `sidecar-doc` nếu có (`hsmt_*`), không thì CLI `bid` tương ứng. Đường dẫn `references/...`, `eval/...` tính từ

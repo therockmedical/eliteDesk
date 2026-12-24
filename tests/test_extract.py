@@ -12,6 +12,7 @@ from bid_core.extract.cham import _so, cham
 from bid_core.extract.co import tra_can_cu
 from bid_core.extract.goi import load_goi
 from bid_core.extract.quote import KHONG_KHOP, KHOP, KHOP_MO, match_text, verify_quote
+from bid_core.paths import law_wiki_dir
 
 ROOT = Path(__file__).resolve().parents[1]
 P1 = "PP2600507468"
@@ -223,7 +224,7 @@ def test_do_phu_dong_tskt_llm_xep_khong_phai_yeu_cau(tmp_path):
 
 
 def test_can_cu_tra_law_wiki():
-    if not (ROOT / "vendor/law-wiki-bidding-v2/wiki").is_dir():
+    if not (law_wiki_dir() / "wiki").is_dir():
         pytest.skip("chưa có submodule law-wiki")
     cc = tra_can_cu("nhan_hieu")
     assert cc and all(x["da_doi_chieu"] for x in cc)
@@ -234,7 +235,7 @@ def test_can_cu_tra_law_wiki():
 
 def test_co_khac_co_can_cu(tmp_path):
     """Cờ LLM loại "khac" luôn có căn cứ đã kiểm (Mục 7.2 E-CDNT; địa bàn → hạn chế cạnh tranh)."""
-    if not (ROOT / "vendor/law-wiki-bidding-v2/wiki").is_dir():
+    if not (law_wiki_dir() / "wiki").is_dir():
         pytest.skip("chưa có submodule law-wiki")
     from bid_core.extract.co import lap_co
 
