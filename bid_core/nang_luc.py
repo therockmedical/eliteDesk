@@ -1,6 +1,6 @@
 """Kho năng lực tối thiểu (hạng mục 1.9): nhập bảng kê năng lực theo mẫu TT 79 Mẫu 4A vào SQLite.
 
-Đầu vào là file Excel theo mẫu `bid-ai/mau-bieu/Mau-bang-ke-nang-luc-nha-thau-TT79-4A.xlsx` (bảng tự soạn của nhà
+Đầu vào là file Excel theo mẫu `references/mau-bang-ke-nang-luc-tt79-4a.xlsx` (bảng tự soạn của nhà
 thầu, nên trong nhật ký đối chiếu là nguồn `ncc_tu_soan`: bằng chứng chưa đủ cho tới khi có bản scan pháp lý).
 Đọc 3 sheet cần cho rules engine: 05A (hợp đồng tương tự), 07 (hợp đồng không hoàn thành), 08 (tài chính).
 Không đọc sheet nhân sự (06: dữ liệu cá nhân). Mỗi lần nhập là một bản chụp theo sha256 file; bản mới nhất là hiện hành.

@@ -28,11 +28,11 @@ Khi spec và plan lệch nhau: plan quyết định thứ tự làm, spec quyế
 - **Lõi Python thuần** (`bid_core/`): parser, trích xuất, so sánh cấu hình, rules engine, exporter. Chạy được bằng CLI và pytest, không cần Claude Code.
 - **MCP server `sidecar-doc`** (`mcp_server/`): wrapper mỏng bọc lõi thành các nhóm công cụ `msc_*`, `law_*`, `hsmt_*`, `cap_*`, `med_*`, `rules_*`, `export_*`.
 - **Plugin Claude Code** `bid-assistant` (từ plan v1.5): skill `muasamcong`, `hsmt-analyze`, `tskt-dap-ung`, `hsdt-draft`, `hsdt-review`, `bid-pdca` (`SKILL.md` ngắn; chi tiết ở `references/`; script sinh file ở `scripts/`) + MCP `sidecar-doc`. Dữ liệu ở thư mục làm việc (`BID_HOME`), không nằm trong plugin; `msc` không đưa vào plugin.
-- **Nguồn ngoài** (submodule trong `vendor/`, ghim commit):
-  - `phongsun01/msc`: chỉ để tham khảo, **không chạy** (02/12/2026): script tra cứu/lấy token của nó lách chặn bot của cổng. Tra cứu muasamcong đi qua trình duyệt trên trang công khai (`references/tra-cuu-muasamcong.md`).
-  - `phongsun01/law-wiki-bidding-v2`: nguồn luật có trạng thái hiệu lực (ghim commit `815241c`, v2.4.2).
+- **Nguồn ngoài:**
+  - `phongsun01/msc` (riêng tư, commit `3f695c2`): chỉ để tham khảo, **không chạy** (02/12/2026), không còn là submodule (24/12/2026): script tra cứu/lấy token của nó lách chặn bot của cổng. Tra cứu muasamcong đi qua trình duyệt trên trang công khai (`references/tra-cuu-muasamcong.md`).
+  - `phongsun01/law-wiki-bidding-v2`: submodule ở `vendor/`, nguồn luật có trạng thái hiệu lực (ghim commit `815241c`, v2.4.2).
     Văn bản dưới luật trong law-wiki cố ý không tách theo Điều: `bid_core/law/` tách lúc chạy (chỉ mục trong eliteDesk), không ghi gì vào law-wiki, không gửi phần tách ngược lên.
-  - Ghim: `vendor/msc` ở `3f695c2`, `vendor/law-wiki-bidding-v2` ở `815241c`. Clone: `git clone --recurse-submodules`; cập nhật ghim là một commit riêng, kèm chạy lại golden set.
+  - Clone: `git clone --recurse-submodules`; cập nhật ghim law-wiki là một commit riêng, kèm chạy lại golden set.
 - **Lưu trữ:** SQLite (gói thầu, kho năng lực, cấu hình, nhật ký đối chiếu).
 - **LightRAG:** chỉ cho tri thức nền, **hoãn đến giai đoạn 2** và chỉ dùng nếu phép thử truy xuất thắng FTS5 + embedding.
 - Sau lõi: artifact trực quan; sau cùng app Tauri `eliteDesk` (chỉ khi qua cổng 3).
@@ -69,10 +69,10 @@ Rút từ 4 nguyên tắc của `multica-ai/andrej-karpathy-skills` (chỉ chép
 
 ## Đo và kiểm thử
 
-- Golden set ở `eval/golden/` phải có trước khi viết bước trích xuất. `eval/run.py` so kết quả với nhãn và ghi điểm theo commit.
+- Golden set ở `project-docs/golden/` phải có trước khi viết bước trích xuất. `eval/run.py` so kết quả với nhãn và ghi điểm theo commit.
 - Chạy lại golden set mỗi lần sửa prompt, schema, luật, model, hoặc khi law-wiki có văn bản mới.
 - Ghim model và phiên bản prompt; log token và chi phí cho từng HSMT.
-- Cổng MVP (cuối 1b): xem bảng cổng trong plan v1.1. Mọi trường hợp sót yêu cầu bắt buộc đều phân tích nguyên nhân.
+- Cổng MVP (cuối 1b): xem bảng cổng trong plan v1.5. Mọi trường hợp sót yêu cầu bắt buộc đều phân tích nguyên nhân.
 
 ## Lệnh
 
@@ -102,7 +102,7 @@ bid chao chuan-bi HSMT-HSDT/IB... PP... "<model>"  # phiếu việc dựng cấu
 bid chao dung HSMT-HSDT/IB... <đề xuất.json>  # cấu hình chào + bảng đáp ứng bản nháp (2.6); cách điền: skills/tskt-dap-ung
 ```
 
-`eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).
+Chấm golden: `python eval/run.py HSMT-HSDT/<IB> --golden project-docs/golden/<IB>-gan-nhan.xlsx`, bảng cổng: `python eval/cong.py`. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `project-docs/golden/` golden set, `eval/trich/` kết quả trích đã lưu, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).
 
 ## Câu hỏi còn mở (đừng tự giả định khác)
 

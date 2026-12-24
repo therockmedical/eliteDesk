@@ -4,16 +4,30 @@ on:
   pull_request:
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-latest, python: "3.11"}
+          - {os: ubuntu-latest, python: "3.12"}
+          - {os: windows-latest, python: "3.12"}  # máy người dùng là Windows
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
         with:
-          submodules: false  # msc là repo riêng tư, CI không có quyền clone
+          submodules: false
       - name: Lấy law-wiki (công khai) cho test tra luật
         run: git submodule update --init vendor/law-wiki-bidding-v2
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
       - run: pip install -e ".[dev,mcp]"
       - run: ruff check .
       - run: pytest -q
+  uv-lock:  # plugin chạy MCP bằng `uv run --frozen`, nên uv.lock phải khớp pyproject.toml
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pipx run uv lock --check
