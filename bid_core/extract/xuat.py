@@ -224,7 +224,8 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
                  "Đánh giá (Đạt / Chấp nhận được / Không đạt) & Ghi chú", "block_id", "Kiểm quote",
                  "Giá trị chuẩn hóa (code)"],
                 [6, 15, 26, 16, 20, 30, 10, 22, 9, 46, 30, 34, 26, 10, 11, 20])
-    for i, r in enumerate(_dong_tskt(goi, kq), 1):
+    dong = _dong_tskt(goi, kq)
+    for i, r in enumerate(dong, 1):
         ws.append([i, r["ma_phan"], r["ten_phan"], r["nhom"], r["nhom_phu"], r["tham_so"], r["toan_tu"],
                    r["gia_tri"], r["don_vi"], r["nguyen_van"], r["nguon"], "", "", r["block_id"], r["kiem"],
                    r["chuan_hoa"]])
@@ -233,7 +234,7 @@ def xuat_tskt_so_sanh(goi: GoiDaParse, kq: dict, co: list[dict], path: Path) -> 
         ws.add_data_validation(dv)
         dv.add(f"M2:M{ws.max_row}")
     _finish(ws)
-    review = {r["block_id"] for r in _dong_tskt(goi, kq) if r["yc"]["needs_review"] or r["kiem"] == "khong_khop"}
+    review = {r["block_id"] for r in dong if r["yc"]["needs_review"] or r["kiem"] == "khong_khop"}
     for row in ws.iter_rows(min_row=2):
         if row[13].value in review:
             for c in row:

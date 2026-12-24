@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from contextlib import closing
 from pathlib import Path
 
 from bid_core import __version__
@@ -42,7 +43,7 @@ def _cmd_parse(args) -> int:
                 print(f"{t.name}: không có PDF")
                 continue
             pages = read_pdf_pages(pdf)
-            meta = parse_cover_metadata(pages[0])
+            meta = parse_cover_metadata(pages[0] if pages else "")
             secs = detect_sections(pages)
             found = extract_lots(pages, secs["chuong_2_ebdl"]) if "chuong_2_ebdl" in secs else []
             print(f"{t.name} | {meta.get('etbmt')} | {len(pages)} trang | {len(found)} phần/lô")
@@ -209,25 +210,24 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd in ("nang-luc-nhap", "nlkn"):
         from bid_core.muasamcong import db_mac_dinh
 
-        conn = connect(args.db or db_mac_dinh())
-        if args.cmd == "nang-luc-nhap":
-            from bid_core.nang_luc import nhap as nhap_nl
+        with closing(connect(args.db or db_mac_dinh())) as conn:
+            if args.cmd == "nang-luc-nhap":
+                from bid_core.nang_luc import nhap as nhap_nl
 
-            r = nhap_nl(conn, args.xlsx)
-        else:
-            from bid_core.rules_nlkn import chay
+                r = nhap_nl(conn, args.xlsx)
+            else:
+                from bid_core.rules_nlkn import chay
 
-            r = chay(args.target, conn, [x.strip() for x in args.phan.split(",") if x.strip()], args.ghi, args.ghi_de)
-        conn.close()
+                r = chay(args.target, conn, [x.strip() for x in args.phan.split(",") if x.strip()], args.ghi,
+                         args.ghi_de)
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if "loi" in r else 0
     if args.cmd == "cau-hinh-khoa":
         from bid_core.cau_hinh import khoa
         from bid_core.muasamcong import db_mac_dinh
 
-        conn = connect(args.db or db_mac_dinh())
-        r = khoa(conn, args.ma_tbmt, args.xlsx, args.nguoi, "chuan_hang" if args.chuan_hang else "chao")
-        conn.close()
+        with closing(connect(args.db or db_mac_dinh())) as conn:
+            r = khoa(conn, args.ma_tbmt, args.xlsx, args.nguoi, "chuan_hang" if args.chuan_hang else "chao")
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if "loi" in r else 0
     if args.cmd == "doan":
@@ -236,28 +236,26 @@ def main(argv: list[str] | None = None) -> int:
 
         if (args.viec == "tim") != (len(args.tham_so) > 1):
             p.error("doan tim cần <mã model> <từ khóa>; nap, gan, doi-chieu, bang cần đúng một tham số")
-        conn = connect(args.db or db_mac_dinh())
-        if args.viec == "nap":
-            r = dcat.nap(conn, args.tham_so[0])
-        elif args.viec == "gan":
-            with open(args.tham_so[0], encoding="utf-8") as f:
-                r = dcat.gan(conn, json.load(f))
-        elif args.viec == "doi-chieu":
-            r = dcat.doi_chieu_anh(conn, args.tham_so[0])
-        elif args.viec == "tim":
-            r = {"doan": dcat.tim(conn, args.tham_so[0], " ".join(args.tham_so[1:]))}
-        else:
-            r = dcat.xuat(conn, args.tham_so[0])
-        conn.close()
+        with closing(connect(args.db or db_mac_dinh())) as conn:
+            if args.viec == "nap":
+                r = dcat.nap(conn, args.tham_so[0])
+            elif args.viec == "gan":
+                with open(args.tham_so[0], encoding="utf-8") as f:
+                    r = dcat.gan(conn, json.load(f))
+            elif args.viec == "doi-chieu":
+                r = dcat.doi_chieu_anh(conn, args.tham_so[0])
+            elif args.viec == "tim":
+                r = {"doan": dcat.tim(conn, args.tham_so[0], " ".join(args.tham_so[1:]))}
+            else:
+                r = dcat.xuat(conn, args.tham_so[0])
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r.get("loi") else 0
     if args.cmd == "phu-thuoc":
         from bid_core import phu_thuoc
         from bid_core.muasamcong import db_mac_dinh
 
-        conn = connect(args.db or db_mac_dinh())
-        dong = phu_thuoc.cau_hinh(conn, None if args.code == "-" else args.code, args.phan)
-        conn.close()
+        with closing(connect(args.db or db_mac_dinh())) as conn:
+            dong = phu_thuoc.cau_hinh(conn, None if args.code == "-" else args.code, args.phan)
         if not dong:
             p.error(f"không có cấu hình đã khóa cho {args.code} {args.phan}")
         print(json.dumps(phu_thuoc.kiem(dong, phu_thuoc.doc_luat()), ensure_ascii=False, indent=1))
@@ -268,20 +266,18 @@ def main(argv: list[str] | None = None) -> int:
 
         if len(args.tham_so) != (2 if args.viec == "chuan-bi" else 1):
             p.error("chao chuan-bi cần <mã phần> <mã model>; chao dung cần <đề xuất.json>")
-        conn = connect(args.db or db_mac_dinh())
         ham = dap_ung.chuan_bi_goi if args.viec == "chuan-bi" else dap_ung.dung_goi
-        r = ham(conn, args.target, *args.tham_so, ra=args.ra)
-        conn.close()
+        with closing(connect(args.db or db_mac_dinh())) as conn:
+            r = ham(conn, args.target, *args.tham_so, ra=args.ra)
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r["loi"] else 0
     if args.cmd == "doi-chieu":
         from bid_core.doi_chieu import hien_hanh, kiem_lai
         from bid_core.muasamcong import db_mac_dinh
 
-        conn = connect(args.db or db_mac_dinh())
-        r = kiem_lai(conn, args.ma_tbmt, args.goc)
-        r["so_tieu_chi"] = len(hien_hanh(conn, args.ma_tbmt))
-        conn.close()
+        with closing(connect(args.db or db_mac_dinh())) as conn:
+            r = kiem_lai(conn, args.ma_tbmt, args.goc)
+            r["so_tieu_chi"] = len(hien_hanh(conn, args.ma_tbmt))
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r["can_kiem_lai_moi"] or r["dang_cho_kiem_lai"] else 0
     if args.cmd == "law":

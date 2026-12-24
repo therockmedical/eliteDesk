@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import re
 from functools import lru_cache
+from pathlib import Path
 
 from bid_core.law.corpus import VAN_BAN, clean, law_wiki_dir, load_kho
 
@@ -19,10 +20,10 @@ _DONG_MUC = re.compile(r"^\|\s*(\d+)\.\s*([^|]+?)\s*\|\s*(.*?)\s*\|\s*$")
 
 
 @lru_cache(maxsize=4)
-def _muc_cua(mau: str) -> dict[str, dict]:
+def _muc_cua(mau: str, goc: Path) -> dict[str, dict]:
     """{số mục: {tieu_de, dong, noi_dung, tieu_muc: {"18.8": nguyên văn}}} từ bảng Chương I."""
     rel = MAU[mau]
-    lines = (law_wiki_dir() / rel).read_text(encoding="utf-8-sig").splitlines()
+    lines = (goc / rel).read_text(encoding="utf-8-sig").splitlines()
     out: dict[str, dict] = {}
     trong = False
     for i, ln in enumerate(lines, start=1):
@@ -55,7 +56,7 @@ def get_muc(mau: str, muc: str | int, tieu_muc: str | int | None = None) -> dict
     if mau not in MAU:
         return {**res, "trang_thai": "khong_co", "nguyen_van": None,
                 "canh_bao": res["canh_bao"] + [f"Chưa nạp Mẫu số {mau}."]}
-    m = _muc_cua(mau).get(muc)
+    m = _muc_cua(mau, law_wiki_dir()).get(muc)
     nv = None
     if m:
         nv = m["noi_dung"] if tieu_muc is None else m["tieu_muc"].get(f"{muc}.{tieu_muc}")

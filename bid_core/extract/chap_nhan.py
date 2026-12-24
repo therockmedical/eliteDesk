@@ -12,6 +12,7 @@ bảng tiêu chí tổng quát khác thì người duyệt đối chiếu lại.
 from __future__ import annotations
 
 import json
+from contextlib import closing
 from pathlib import Path
 
 from .goi import parsed_dir_of
@@ -23,11 +24,10 @@ KHONG_AP_DUNG = "không áp dụng"
 def _doc_bang(path: Path) -> list[dict]:
     import openpyxl
 
-    wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
-    if "TSKT_SoSanh" not in wb.sheetnames:
-        raise ValueError(f"{path.name} không có sheet TSKT_SoSanh")
-    rows = list(wb["TSKT_SoSanh"].iter_rows(values_only=True))
-    wb.close()
+    with closing(openpyxl.load_workbook(path, read_only=True, data_only=True)) as wb:
+        if "TSKT_SoSanh" not in wb.sheetnames:
+            raise ValueError(f"{path.name} không có sheet TSKT_SoSanh")
+        rows = list(wb["TSKT_SoSanh"].iter_rows(values_only=True))
     hdr = [str(h or "") for h in rows[0]]
     ci = {k: next(i for i, h in enumerate(hdr) if h.startswith(k))
           for k in ("STT", "Mã phần", "Nhóm yêu cầu", "Tên thông số", "Đánh giá", "block_id")}

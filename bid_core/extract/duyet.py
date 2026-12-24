@@ -11,6 +11,8 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import unicodedata
+from contextlib import closing
 from datetime import datetime
 from pathlib import Path
 
@@ -39,7 +41,7 @@ def ma_dong(loai: str, **k) -> str:
 
 def phan_tich(o: str) -> tuple[str, str]:
     """Ô quyết định → (hành động, nội dung). Gõ tự do không theo quy ước → ("khac", nguyên văn)."""
-    s = re.sub(r"\s+", " ", str(o)).strip()
+    s = re.sub(r"\s+", " ", unicodedata.normalize("NFC", str(o))).strip()
     for rx, hd in _HANH_DONG:
         m = rx.match(s)
         if m:
@@ -54,11 +56,12 @@ def doc_quyet_dinh(xlsx: str | Path) -> list[dict]:
     p = Path(xlsx)
     if not p.exists():
         return []
-    wb = load_workbook(p, read_only=True, data_only=True)
-    if "Can_xem" not in wb.sheetnames:
-        return []
+    with closing(load_workbook(p, read_only=True, data_only=True)) as wb:
+        if "Can_xem" not in wb.sheetnames:
+            return []
+        rows = list(wb["Can_xem"].iter_rows(min_row=DONG_DAU, values_only=True))
     out = []
-    for r in wb["Can_xem"].iter_rows(min_row=DONG_DAU, values_only=True):
+    for r in rows:
         if len(r) < COT_MA or not r[COT_MA - 1]:
             continue
         o = r[COT_QUYET_DINH - 1]
@@ -67,7 +70,6 @@ def doc_quyet_dinh(xlsx: str | Path) -> list[dict]:
         hd, nd = phan_tich(o)
         out.append({"ma": str(r[COT_MA - 1]), "o": str(o).strip(), "hanh_dong": hd, "noi_dung": nd,
                     "loai_viec": r[1], "noi_dung_dong": r[3]})
-    wb.close()
     return out
 
 
@@ -110,9 +112,8 @@ def nhap(pkg_dir: str | Path, db: str | Path, nguoi: str = "nguoi_duyet", file: 
         return {"loi": f"Không thấy {nguon}"}
     qd = doc_quyet_dinh(nguon)
     chep = chep_sang(qd, goc) if nguon.resolve() != goc.resolve() and goc.exists() else None
-    conn = connect(db)
     moi = trung = 0
-    with conn:
+    with closing(connect(db)) as conn, conn:
         for q in qd:
             dong_id = f"{goi.ma_tbmt}:{q['ma']}"
             cuoi = conn.execute("SELECT hanh_dong, gia_tri_moi FROM nhat_ky WHERE bang='can_xem' AND dong_id=? "
@@ -124,7 +125,6 @@ def nhap(pkg_dir: str | Path, db: str | Path, nguoi: str = "nguoi_duyet", file: 
                          "VALUES ('can_xem', ?, ?, ?, ?, ?, ?)",
                          (dong_id, q["hanh_dong"], q["noi_dung_dong"], q["noi_dung"], q["o"], nguoi))
             moi += 1
-    conn.close()
     (ed / "quyet_dinh.json").write_text(json.dumps(
         {"ma_tbmt": goi.ma_tbmt, "luc": datetime.now().astimezone().isoformat(timespec="seconds"), "quyet_dinh": qd},
         ensure_ascii=False, indent=1), encoding="utf-8")

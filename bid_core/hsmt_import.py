@@ -13,7 +13,6 @@ ghi đè im lặng (file khác nội dung được giữ cả hai và gắn cờ
 
 from __future__ import annotations
 
-import hashlib
 import json
 import os
 import re
@@ -23,6 +22,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from bid_core.parser.document import sha256_file
 from bid_core.paths import bid_home
 
 IB_RE = re.compile(r"^IB\d{8,}$")
@@ -54,14 +54,6 @@ def hsmt_root() -> Path:
 def downloads_dir() -> Path:
     env = os.environ.get(DOWNLOADS_ENV)
     return Path(env) if env else Path.home() / "Downloads"
-
-
-def sha256_file(path: Path) -> str:
-    h = hashlib.sha256()
-    with path.open("rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
 
 
 def pdf_ib(path: Path) -> tuple[bool, str, int]:
@@ -184,9 +176,11 @@ def hsmt_import(
         warns.append(f"Đã có E-HSMT_{ib}.pdf khác nội dung: lưu bản mới thành {dest.name} (có thể HSMT sửa đổi)")
 
     # Excel phạm vi cung cấp: chỉ nhận file tải sát thời điểm của PDF (±30 phút), không kiểm được mã IB bên trong.
+    # `src` là một file PDF thì PDF không bị giới hạn tuổi, Excel đi kèm cũng vậy.
     pdf_mtime = pdf.stat().st_mtime
+    thu_muc, tuoi = (src_path, max_age_h) if src_path.is_dir() else (pdf.parent, float("inf"))
     xls = [
-        p for p in _candidates(src_path if src_path.is_dir() else pdf.parent, {".xlsx", ".xls"}, max_age_h)
+        p for p in _candidates(thu_muc, {".xlsx", ".xls"}, tuoi)
         if abs(p.stat().st_mtime - pdf_mtime) <= 1800
     ]
     # Cổng đặt tên file Excel kèm mã IB ("Mẫu số 02B. ..._IB….xlsx"): ưu tiên file có đúng mã, bỏ file của gói khác.
@@ -197,22 +191,20 @@ def hsmt_import(
     xls = [p for p in xls if _ib_in_name(p) in ("", ib)]
     xls.sort(key=lambda p: _ib_in_name(p) != ib)
     needs_review = False
-    if xls:
-        x = xls[0]
-        kind = excel_kind(x)
-        if kind:
+    if not xls:
+        warns.append("Chưa có Excel phạm vi cung cấp (nút 'Xuất Excel')")
+    for x in xls:
+        if kind := excel_kind(x):
             d, s, e = _store(x, dest_dir, f"Pham_vi_cung_cap_{ib}.{kind}")
             files.append({"loai": "pham_vi_xlsx", "ten": d.name, "nguon": x.name, "bytes": x.stat().st_size,
                           "sha256": s, "da_co": e})
             if _ib_in_name(x) != ib:
                 warns.append("Excel phạm vi cung cấp được ghép theo thời điểm tải, tên file không có mã IB: cần xem")
                 needs_review = True
-        else:
-            warns.append(f"Bỏ qua {x.name}: không phải Excel hợp lệ")
-        if len(xls) > 1 and _ib_in_name(x) != ib:
-            warns.append(f"Có {len(xls)} file Excel tải cùng lúc; đã chọn {x.name}")
-    else:
-        warns.append("Chưa có Excel phạm vi cung cấp (nút 'Xuất Excel')")
+                if len(xls) > 1:
+                    warns.append(f"Có {len(xls)} file Excel tải cùng lúc; đã chọn {x.name}")
+            break
+        warns.append(f"Bỏ qua {x.name}: không phải Excel hợp lệ")
 
     manifest_path = dest_dir / "manifest.json"
     manifest = {"ma_tbmt": ib, "lan_tai": []}
@@ -220,7 +212,9 @@ def hsmt_import(
         try:
             manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
-            warns.append("manifest.json cũ hỏng: tạo lại")
+            bak = manifest_path.with_suffix(f".hong-{datetime.now(_VN_TZ):%Y%m%d%H%M%S}.json")
+            manifest_path.rename(bak)
+            warns.append(f"manifest.json cũ hỏng, đã đổi tên thành {bak.name}")
     manifest.setdefault("lan_tai", []).append({"tai_luc": tai_luc, "url": url or None, "files": files})
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
 
