@@ -1,7 +1,8 @@
-# Bộ ca kiểm thử so thông số (plan 2.4). BẢN NHÁP do Claude soạn, chờ người dùng duyệt đáp án.
+# Bộ ca kiểm thử so thông số (plan 2.4). Claude soạn, người dùng duyệt đủ 80 ca ngày 24/12/2026.
+# Ca thêm sau phải có người dùng duyệt (`duyet`).
 # Ca có `duyet` là ca người dùng đã chốt (ngày); `canh_bao` là đạt nhưng phải kèm cảnh báo.
 # Phía yêu cầu phỏng theo HSMT công khai; phía chào là giá trị giả định, không phải cấu hình chào thật.
-trang_thai: nhap
+trang_thai: da_duyet
 ca:
   # Ngưỡng tối thiểu, tối đa
   - {"id": "C01", "nhom": "Ngưỡng tối thiểu, tối đa", "tham_so": "Điện áp bóng tối đa", "toan_tu": ">=", "gia_tri": "80", "don_vi": "kV", "chao": "133 kV", "ket_qua": "dat", "vi_sao": "133 lớn hơn 80", "duyet": "2026-12-24"}
@@ -19,7 +20,7 @@ ca:
   - {"id": "C12", "nhom": "Đổi đơn vị", "tham_so": "Bảo hành", "toan_tu": ">=", "gia_tri": "12", "don_vi": "tháng", "chao": "1 năm", "ket_qua": "dat", "vi_sao": "1 năm bằng 12 tháng", "duyet": "2026-12-24"}
   - {"id": "C13", "nhom": "Đổi đơn vị", "tham_so": "Tốc độ hút nước", "toan_tu": "<=", "gia_tri": "5", "don_vi": "giây", "chao": "4000 ms", "ket_qua": "dat", "vi_sao": "4000 ms bằng 4 giây", "duyet": "2026-12-24"}
   - {"id": "C14", "nhom": "Đổi đơn vị", "tham_so": "Độ chính xác bước sóng", "toan_tu": "<=", "gia_tri": "0,1", "don_vi": "nm", "chao": "0,4 nm", "ket_qua": "khong_dat", "vi_sao": "0,4 lớn hơn 0,1; giá trị rất nhỏ vẫn phải so đúng", "duyet": "2026-12-24"}
-  - {"id": "C15", "nhom": "Đổi đơn vị", "tham_so": "Kích thước màn hình", "toan_tu": ">=", "gia_tri": "19", "don_vi": "inch", "chao": "48 cm", "ket_qua": "khong_dat", "vi_sao": "19 inch là 48,26 cm, 48 cm nhỏ hơn"}
+  - {"id": "C15", "nhom": "Đổi đơn vị", "tham_so": "Kích thước màn hình", "toan_tu": ">=", "gia_tri": "19", "don_vi": "inch", "chao": "48 cm", "ket_qua": "khong_dat", "vi_sao": "19 inch là 48,26 cm, 48 cm nhỏ hơn", "duyet": "2026-12-24"}
   - {"id": "C16", "nhom": "Đổi đơn vị", "tham_so": "Tuổi thọ bóng", "toan_tu": ">=", "gia_tri": "50,000", "don_vi": "giờ", "chao": "50.000 giờ", "ket_qua": "dat", "vi_sao": "Cùng là năm mươi nghìn, chỉ khác kiểu viết số", "duyet": "2026-12-24"}
   - {"id": "C17", "nhom": "Đổi đơn vị", "tham_so": "Độ phân giải", "toan_tu": "<=", "gia_tri": "0,1", "don_vi": "µA", "chao": "100 mV", "ket_qua": "can_lam_ro", "vi_sao": "Khác đại lượng (dòng điện và điện áp), không so được", "duyet": "2026-12-24"}
   - {"id": "C18", "nhom": "Đổi đơn vị", "tham_so": "Dung lượng ổ cứng", "toan_tu": ">=", "gia_tri": "1", "don_vi": "TB", "chao": "512", "ket_qua": "can_lam_ro", "vi_sao": "Tài liệu không ghi đơn vị", "duyet": "2026-12-24"}
@@ -58,11 +59,11 @@ ca:
   - {"id": "C46", "nhom": "Danh sách và 'hoặc'", "tham_so": "Tiêu chuẩn chất lượng", "toan_tu": "thuoc_danh_sach", "gia_tri": "FDA hoặc CE", "chao": "PMDA", "ket_qua": "can_lam_ro", "vi_sao": "Không có trong danh sách; người xét, máy không tự kết luận chữ", "duyet": "2026-12-24"}
   - {"id": "C47", "nhom": "Danh sách và 'hoặc'", "tham_so": "Màn hình hiển thị", "toan_tu": "thuoc_danh_sach", "gia_tri": "LCD hoặc tương đương", "chao": "OLED", "ket_qua": "can_lam_ro", "vi_sao": "'Tương đương' phải do người xét", "duyet": "2026-12-24"}
   - {"id": "C48", "nhom": "Danh sách và 'hoặc'", "tham_so": "Tốc độ quét", "toan_tu": "thuoc_danh_sach", "gia_tri": "25, 50", "don_vi": "mm/s", "chao": "12,5; 25; 50 mm/s", "ket_qua": "dat", "vi_sao": "Có đủ cả 25 và 50", "duyet": "2026-12-24"}
-  - {"id": "C49", "nhom": "Danh sách và 'hoặc'", "tham_so": "Tốc độ quét", "toan_tu": "thuoc_danh_sach", "gia_tri": "25, 50", "don_vi": "mm/s", "chao": "25 mm/s", "ket_qua": "khong_dat", "vi_sao": "HSMT liệt kê cả hai, máy thiếu 50"}
+  - {"id": "C49", "nhom": "Danh sách và 'hoặc'", "tham_so": "Tốc độ quét", "toan_tu": "thuoc_danh_sach", "gia_tri": "25, 50", "don_vi": "mm/s", "chao": "25 mm/s", "ket_qua": "khong_dat", "vi_sao": "HSMT liệt kê cả hai, máy thiếu 50", "duyet": "2026-12-24"}
   - {"id": "C50", "nhom": "Danh sách và 'hoặc'", "tham_so": "Độ chính xác nhịp thở", "toan_tu": "<=", "gia_tri": "≤ 2 nhịp/phút hoặc 1%", "chao": "±1 nhịp/phút", "ket_qua": "dat", "vi_sao": "Đạt một trong hai ngưỡng", "duyet": "2026-12-24"}
   - {"id": "C51", "nhom": "Danh sách và 'hoặc'", "tham_so": "Dòng/áp ra", "toan_tu": "bao_phu", "gia_tri": "0,1–25 mA hoặc 0,1–17 V", "chao": "0,1 - 20 V", "ket_qua": "dat", "vi_sao": "Phủ phương án điện áp (chốt 16/12: hai phương án ngang nhau)", "duyet": "2026-12-24"}
   - {"id": "C52", "nhom": "Danh sách và 'hoặc'", "tham_so": "Tốc độ quét", "toan_tu": "thuoc_danh_sach", "gia_tri": "25 hoặc 50", "don_vi": "mm/s", "chao": "50 mm/s", "ket_qua": "dat", "vi_sao": "'Hoặc': có một mức là đủ", "duyet": "2026-12-24"}
-  - {"id": "C53", "nhom": "Danh sách và 'hoặc'", "tham_so": "Tốc độ quét", "toan_tu": "thuoc_danh_sach", "gia_tri": "25 mm/s hoặc 50 mm/s", "chao": "10 mm/s", "ket_qua": "khong_dat", "vi_sao": "Không có mức nào"}
+  - {"id": "C53", "nhom": "Danh sách và 'hoặc'", "tham_so": "Tốc độ quét", "toan_tu": "thuoc_danh_sach", "gia_tri": "25 mm/s hoặc 50 mm/s", "chao": "10 mm/s", "ket_qua": "khong_dat", "vi_sao": "Không có mức nào", "duyet": "2026-12-24"}
   - {"id": "C54", "nhom": "Danh sách và 'hoặc'", "tham_so": "Vật liệu thân bình", "toan_tu": "thuoc_danh_sach", "gia_tri": "inox SUS304/316L", "chao": "Inox SUS304", "ket_qua": "dat", "vi_sao": "Dấu '/' đọc là 'hoặc' (chốt 22/12)", "duyet": "2026-12-24"}
   # Có / không có tính năng
   - {"id": "C55", "nhom": "Có / không có tính năng", "tham_so": "Vật liệu", "toan_tu": "co", "gia_tri": "Thép không gỉ", "chao": "Thép không gỉ, dùng trong y tế", "ket_qua": "dat", "vi_sao": "Chữ 'không' ở đây thuộc tên vật liệu", "duyet": "2026-12-24"}
