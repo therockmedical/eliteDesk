@@ -16,7 +16,7 @@ mcp = FastMCP("sidecar-doc")
 
 
 @mcp.tool()
-def bid_status() -> dict:
+async def bid_status() -> dict:
     """Trạng thái lõi bid-assistant: phiên bản, thư mục dữ liệu (BID_HOME), law-wiki, công cụ đã có.
     Gọi đầu tiên khi chạy từ plugin: `bid_home_dat = false` nghĩa là dữ liệu đang ghi vào thư mục plugin
     (mất khi cập nhật), phải đặt biến môi trường BID_HOME."""
@@ -26,9 +26,8 @@ def bid_status() -> dict:
 
     canh_bao = canh_bao_moi_truong()
     return {"version": __version__, "bid_home": str(bid_home()), "bid_home_dat": bool(os.environ.get(HOME_ENV)),
-            "law_wiki": str(law_wiki_dir()), "canh_bao": canh_bao, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "hsmt_sua_doi", "cap_nhap_bang_ke", "med_tim_doan", "med_so_sanh", "med_chao_chuan_bi", "med_chao_dung", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
-    ]}
+            "law_wiki": str(law_wiki_dir()), "canh_bao": canh_bao,
+            "tools": [t.name for t in await mcp.list_tools()]}
 
 
 @mcp.tool()
@@ -63,7 +62,7 @@ def law_get_mau(mau: str, muc: str, tieu_muc: str | None = None) -> dict:
 
 
 @mcp.tool()
-def msc_luu_tra_cuu(loai: str, ma: str, du_lieu: dict, url: str) -> dict:
+def msc_luu_tra_cuu(loai: str, ma: str, du_lieu: dict | list, url: str) -> dict:
     """Lưu kết quả vừa đọc trên trang muasamcong (qua trình duyệt người dùng đã đăng nhập) kèm URL + thời điểm.
     loai: tbmt | bien_ban_mo_thau | kqlcnt (ma = IB…), khlcnt (ma = PL…), gia (ma = từ khóa).
     Chỉ ghi đúng những gì đọc được trên trang; ô trống ghi "chưa có". Quy trình: references/tra-cuu-muasamcong.md."""

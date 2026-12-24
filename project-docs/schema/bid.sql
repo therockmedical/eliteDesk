@@ -124,6 +124,8 @@ CREATE TABLE dong_cau_hinh (       -- spec 3.4.1.5; một cây cấu hình cho m
 );
 CREATE TRIGGER cau_hinh_da_khoa BEFORE UPDATE ON dong_cau_hinh WHEN OLD.khoa_luc IS NOT NULL
 BEGIN SELECT RAISE(ABORT,'cau hinh da khoa: tao phien ban moi'); END;
+CREATE TRIGGER cau_hinh_khong_xoa BEFORE DELETE ON dong_cau_hinh WHEN OLD.khoa_luc IS NOT NULL
+BEGIN SELECT RAISE(ABORT,'cau hinh da khoa: khong duoc xoa'); END;
 
 CREATE TABLE nhat_ky (              -- chỉ ghi thêm (1.11, 1.16)
   id INTEGER PRIMARY KEY, bang TEXT NOT NULL, dong_id TEXT NOT NULL,

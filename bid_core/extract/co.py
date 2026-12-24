@@ -50,7 +50,7 @@ NHAN_HIEU = [
     "Roche", "Abbott", "Beckman", "Sysmex", "Horiba", "Getinge", "Maquet", "Hamilton", "Datex", "Ohmeda",
     "Spacelabs", "Welch Allyn", "Omron", "PiCCO", "Picco", "Pulsion", "Intel", "AMD", "Windows", "Win dow",
     "Microsoft", "Dell", "Lenovo", "HP", "Apple", "NVIDIA", "Varex", "Trixell", "Vieworks", "DRTECH", "Rayence",
-    "Sedecal", "Carestream", "Bard", "Vygon", "Arrow", "Teleflex", "Smiths", "Zoll", "Schiller", "Cardinal",
+    "Sedecal", "Bard", "Vygon", "Arrow", "Teleflex", "Smiths", "Zoll", "Schiller", "Cardinal",
 ]
 # Tên viết hoa toàn bộ (HP, AMD, GE...) so đúng hoa thường; tên khác không phân biệt hoa thường ("intel").
 _NHAN_HIEU_RE = re.compile(
@@ -144,7 +144,7 @@ _XX_GHI_CHU = ("Được nêu theo nhóm nước, nhưng nếu không gồm Vi�
 
 def _co_tat_dinh(goi: GoiDaParse) -> list[dict]:
     out: list[dict] = []
-    ky_thuat = [b for c in CHUNK_KY_THUAT for b in goi.chunks.get(c, [])]
+    ky_thuat = [b for c in sorted(CHUNK_KY_THUAT) for b in goi.chunks.get(c, [])]
     for bid in ky_thuat:
         t = goi.khoi[bid].van_ban
         hits = sorted({m.group(1) for m in _NHAN_HIEU_RE.finditer(t)})

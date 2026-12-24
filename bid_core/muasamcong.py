@@ -94,8 +94,8 @@ def msc_luu_tra_cuu(loai: str, ma: str, du_lieu: dict | list, url: str) -> Resul
     tool = "msc_luu_tra_cuu"
     if loai not in LOAI:
         return _bad(tool, f"loai phải thuộc {', '.join(LOAI)}")
-    host = urlparse(url or "").hostname or ""
-    if host not in ALLOWED_HOSTS:
+    u = urlparse(url or "")
+    if u.scheme not in ("https", "http") or u.hostname not in ALLOWED_HOSTS:
         return _bad(tool, f"url phải là trang muasamcong ({', '.join(ALLOWED_HOSTS)}), nhận {url!r}")
     if not du_lieu:
         return _bad(tool, "du_lieu trống: không lưu bản ghi rỗng")

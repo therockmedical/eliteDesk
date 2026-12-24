@@ -17,6 +17,7 @@ from bid_core.parser.document import sha256_file
 
 BANG = "doi_chieu"
 LOAI_NGUON = ("phap_ly", "hang", "ncc_tu_soan")  # thứ tự ưu tiên (CLAUDE.md quy tắc 9)
+_MO_TA = {"mat_file": "mất file", "doi_noi_dung": "đổi nội dung", "ngoai_thu_muc_goc": "nằm ngoài thư mục gốc"}
 GHI, CAN_KIEM_LAI = "ghi", "can_kiem_lai"
 
 
@@ -26,6 +27,12 @@ def _trang_thai_bang_chung(bc: list[dict]) -> str:
     if all(b["loai_nguon"] == "ncc_tu_soan" for b in bc):
         return "chua_du"  # chỉ có báo giá / bảng tự soạn
     return "co"
+
+
+def _duong_dan(goc: Path, file: str) -> Path | None:
+    """File bằng chứng trong `goc`; None nếu đường dẫn (tuyệt đối, `..`, link) trỏ ra ngoài."""
+    p = (goc / file).resolve()
+    return p if p.is_relative_to(goc.resolve()) else None
 
 
 def ghi(conn, ma_tbmt: str, tieu_chi: str, ket_qua: str, bang_chung: list[dict] | None = None, *,
@@ -39,7 +46,11 @@ def ghi(conn, ma_tbmt: str, tieu_chi: str, ket_qua: str, bang_chung: list[dict] 
     for b in bang_chung or []:
         if b.get("loai_nguon") not in LOAI_NGUON:
             raise ValueError(f"loai_nguon phải thuộc {LOAI_NGUON}: {b}")
-        p = goc / b["file"]
+        if b.get("url") and not b.get("ngay_tai"):
+            raise ValueError(f"Bằng chứng tải từ mạng phải có ngay_tai kèm url: {b['file']}")
+        p = _duong_dan(goc, b["file"])
+        if p is None:
+            raise ValueError(f"File bằng chứng nằm ngoài thư mục gốc {goc}: {b['file']}")
         if not p.is_file():
             raise FileNotFoundError(f"Không thấy file bằng chứng: {p}")
         bc.append({**b, "sha256": sha256_file(p)})
@@ -64,9 +75,9 @@ def _cuoi(conn, dong_id: str):
 def hien_hanh(conn, ma_tbmt: str) -> list[dict]:
     """Kết luận hiện hành (bản ghi mới nhất) của từng tiêu chí trong gói."""
     rows = conn.execute(
-        "SELECT dong_id, gia_tri_moi, luc, nguoi FROM nhat_ky n WHERE bang=? AND dong_id LIKE ? AND id = "
+        "SELECT dong_id, gia_tri_moi, luc, nguoi FROM nhat_ky n WHERE bang=?1 AND substr(dong_id, 1, length(?2)) = ?2 AND id = "
         "(SELECT MAX(id) FROM nhat_ky WHERE bang=n.bang AND dong_id=n.dong_id) ORDER BY dong_id",
-        (BANG, f"{ma_tbmt}:%")).fetchall()
+        (BANG, f"{ma_tbmt}:")).fetchall()
     return [{"tieu_chi": d.split(":", 1)[1], **json.loads(g), "luc": luc, "nguoi": ng} for d, g, luc, ng in rows]
 
 
@@ -80,8 +91,10 @@ def kiem_lai(conn, ma_tbmt: str, goc: str | Path = ".", nguoi: str = "code") -> 
             continue
         thay_doi = []
         for b in kl["bang_chung"]:
-            p = goc / b["file"]
-            if not p.is_file():
+            p = _duong_dan(goc, b["file"])
+            if p is None:
+                thay_doi.append({"file": b["file"], "loai": "ngoai_thu_muc_goc"})
+            elif not p.is_file():
                 thay_doi.append({"file": b["file"], "loai": "mat_file"})
             elif sha256_file(p) != b["sha256"]:
                 thay_doi.append({"file": b["file"], "loai": "doi_noi_dung"})
@@ -90,8 +103,7 @@ def kiem_lai(conn, ma_tbmt: str, goc: str | Path = ".", nguoi: str = "code") -> 
         dong_id = f"{ma_tbmt}:{kl['tieu_chi']}"
         cu = _cuoi(conn, dong_id)
         ban_ghi = {**json.loads(cu["gia_tri_moi"]), "trang_thai": CAN_KIEM_LAI, "thay_doi": thay_doi}
-        ly_do = "; ".join(f"{t['file']}: {'mất file' if t['loai'] == 'mat_file' else 'đổi nội dung'}"
-                          for t in thay_doi)
+        ly_do = "; ".join(f"{t['file']}: {_MO_TA[t['loai']]}" for t in thay_doi)
         with conn:
             conn.execute("INSERT INTO nhat_ky (bang, dong_id, hanh_dong, gia_tri_cu, gia_tri_moi, ly_do, nguoi) "
                          "VALUES (?, ?, ?, ?, ?, ?, ?)",
