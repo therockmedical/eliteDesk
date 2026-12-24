@@ -30,3 +30,6 @@ project-docs/*.zip
 project-docs/tai-hsmt-skill/
 # Kết quả chấm golden set: chỉ để local (có tên model của phiên chạy)
 eval/results/*.json
+
+# Bản msc riêng tư người dùng để tham khảo trên máy (không còn là submodule)
+/vendor/msc/

@@ -19,17 +19,15 @@ import re
 import shutil
 import time
 from dataclasses import asdict, dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 from pathlib import Path
 
+from bid_core.muasamcong import _VN_TZ, IB_RE, _now
+from bid_core.muasamcong import _hsmt_root as hsmt_root
 from bid_core.parser.document import sha256_file
-from bid_core.paths import bid_home
 
-IB_RE = re.compile(r"^IB\d{8,}$")
-HSMT_ENV = "BID_HSMT_DIR"
 DOWNLOADS_ENV = "BID_DOWNLOADS_DIR"
 DEFAULT_MAX_AGE_H = 24
-_VN_TZ = timezone(timedelta(hours=7))
 _OLE_MAGIC = bytes.fromhex("D0CF11E0A1B11AE1")  # .xls (Excel 97–2003)
 
 
@@ -45,10 +43,6 @@ class ImportResult:
 
     def to_dict(self) -> dict:
         return asdict(self)
-
-
-def hsmt_root() -> Path:
-    return Path(os.environ.get(HSMT_ENV) or bid_home() / "HSMT-HSDT")
 
 
 def downloads_dir() -> Path:
@@ -121,10 +115,6 @@ def _store(src: Path, dest_dir: Path, name: str) -> tuple[Path, str, bool]:
             return dest, sha, True
     shutil.copy2(src, dest)
     return dest, sha, False
-
-
-def _now() -> str:
-    return datetime.now(_VN_TZ).isoformat(timespec="seconds")
 
 
 def hsmt_import(

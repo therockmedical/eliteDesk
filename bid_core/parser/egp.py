@@ -130,6 +130,9 @@ def extract_lots(pages: list[str], c2_range: tuple[int, int]) -> list[dict[str, 
     m = re.search(
         r"^E-CDNT\s+18\.2\s*$(.*?)^(?:E-CDNT\s+18\.4|E-CDNT\s+28\.4|\Z)", text, flags=re.DOTALL | re.MULTILINE
     )
+    if not m:  # nội dung nằm cùng dòng với "E-CDNT 18.2"; đoạn không có mã phần thì chỉ là câu dẫn chiếu
+        m = re.search(r"^E-CDNT\s+18\.2\b(.*?)^(?:E-CDNT\s+18\.4|E-CDNT\s+28\.4|\Z)", text, flags=re.DOTALL | re.MULTILINE)
+        m = m if m and LOT_CODE_RE.search(m.group(1)) else None
     block = m.group(1) if m else text
     lines = [ln.strip() for ln in block.split("\n") if ln.strip()]
     lots: list[dict[str, str]] = []
