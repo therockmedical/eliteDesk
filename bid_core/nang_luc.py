@@ -12,6 +12,7 @@ import re
 from datetime import date, datetime
 from pathlib import Path
 
+from bid_core.extract.chuan_hoa import doc_so
 from bid_core.parser.document import sha256_file
 
 SQL = """
@@ -40,28 +41,34 @@ def _ngay(v) -> str | None:
         return None
     if isinstance(v, (datetime, date)):
         return v.strftime("%Y-%m-%d")
+    if m := re.search(r"(?<!\d)(\d{4})-(\d{2})-(\d{2})(?!\d)", str(v)):  # ISO, có thể kèm giờ
+        return m.group(0)
     m = re.search(r"(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})", str(v))
     return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}" if m else None
 
 
 def _so(v) -> float | None:
+    """Số tiền, tỷ giá: '1.234.567' → 1234567; '26,500' cũng là phân nghìn (tiền VND không có ba số lẻ)."""
     if v in (None, ""):
         return None
     if isinstance(v, (int, float)):
         return float(v)
     s = re.sub(r"[^\d,.-]", "", str(v))
-    s = s.replace(".", "").replace(",", ".") if re.search(r"\d\.\d{3}", s) else s.replace(",", "")
-    try:
-        return float(s)
-    except ValueError:
-        return None
+    return doc_so(s.replace(",", "") if re.fullmatch(r"[1-9]\d{0,2}(?:,\d{3})+", s) else s)
 
 
 def _ty_le(v) -> float | None:
-    x = _so(v)
+    """'40', '40,5%' hoặc 0,4 → tỷ lệ 0–1. Chữ số lẻ theo kiểu Việt Nam (dấu phẩy)."""
+    s = str(v if v is not None else "")
+    x = float(v) if isinstance(v, (int, float)) else doc_so(re.sub(r"[^\d,.-]", "", s))
     if x is None:
         return None
-    return x / 100 if x > 1 else x  # "40", "40%" hoặc 0,4
+    return x / 100 if x > 1 or "%" in s else x
+
+
+def _nam(v) -> int | None:
+    m = re.search(r"(?<!\d)(?:19|20)\d{2}(?!\d)", str(v or ""))
+    return int(m.group()) if m else None
 
 
 def doc_bang_ke(xlsx: str | Path) -> dict:
@@ -80,13 +87,13 @@ def doc_bang_ke(xlsx: str | Path) -> dict:
         hop_dong.append({
             "stt": None if r[0] is None else str(r[0]), "ten": r[1], "ngay_ky": _ngay(r[2]),
             "ngay_hoan_thanh": _ngay(r[3]), "gia_tri_vnd": gia, "ty_le_lien_danh": tl,
-            "gia_tri_xet": None if gia is None else gia * (tl or 1),  # liên danh/phụ: chỉ phần đảm nhận
+            "gia_tri_xet": None if gia is None else gia * (1 if tl is None else tl),  # liên danh/phụ: chỉ phần đảm nhận
             "vai_tro": r[7], "chu_dau_tu": r[12], "chung_loai": r[15], "ma_hs": None if r[16] is None else str(r[16]),
             "chung_tu": r[20], "tu_danh_gia": r[21]})
     ws = wb["07_HD_khong_HT"]
     khai = ws["C4"].value
-    hd_khong_ht = [{"nam": int(_so(r[1])) if _so(r[1]) else None, "mo_ta": r[3], "chu_dau_tu": r[4], "nguyen_nhan": r[6]}
-                   for r in ws.iter_rows(min_row=6, max_row=10, values_only=True) if r[1] or r[3]]
+    hd_khong_ht = [{"nam": _nam(r[1]), "mo_ta": r[3], "chu_dau_tu": r[4], "nguyen_nhan": r[6]}
+                   for r in ws.iter_rows(min_row=6, values_only=True) if r[1] or r[3]]
     ws = wb["08_Tai_chinh"]
     tai_chinh = []
     for c in "BCD":

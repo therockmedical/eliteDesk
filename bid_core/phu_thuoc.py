@@ -27,7 +27,9 @@ def _nfc(s: str) -> str:
 
 
 def _co(tu_khoa: list[str], van_ban: str) -> bool:
-    return any(re.search(r"(?<!\w)" + re.escape(_nfc(t)) + r"(?!\w)", van_ban) for t in tu_khoa)
+    """Từ khóa kết thúc bằng `*` khớp mọi hậu tố của mã: 'EZU-RVF1*' nhận 'EZU-RVF1A'."""
+    return any(re.search(r"(?<!\w)" + re.escape(_nfc(t.rstrip("*"))) + (r"[\w-]*" if t.endswith("*") else "")
+                         + r"(?!\w)", van_ban) for t in tu_khoa)
 
 
 def cau_hinh(conn, ma_tbmt: str | None, ma_phan: str) -> list[tuple[bool, str]]:

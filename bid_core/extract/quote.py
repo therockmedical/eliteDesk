@@ -91,8 +91,9 @@ def _fuzzy(q: str, t: str) -> tuple[float, int, int]:
     for s in starts:
         for size in (n - max(2, n // 20), n, n + max(2, n // 20)):
             e = min(len(t), s + size)
-            r = SequenceMatcher(None, q, t[s:e], autojunk=False).ratio()
-            if r > best[0]:
+            sm = SequenceMatcher(None, q, t[s:e], autojunk=False)
+            # hai cận trên rẻ hơn ratio(): bỏ cửa sổ không thể hơn điểm đang có, kết quả không đổi
+            if sm.real_quick_ratio() > best[0] and sm.quick_ratio() > best[0] and (r := sm.ratio()) > best[0]:
                 best = (r, s, e)
         if best[0] == 1.0:
             break
@@ -122,16 +123,19 @@ def verify_quote(quote: str, block_id: str, doc_blocks: list, pos: dict[str, int
         return KetQuaQuote(KHONG_KHOP, 0.0)
     best = KetQuaQuote(KHONG_KHOP, 0.0)
     joined = ""
+    het: list[int] = []  # vị trí kết thúc của từng khối trong chuỗi nối
     for k in range(SO_KHOI_NOI_TIEP + 1):
         if i + k >= len(doc_blocks):
             break
         joined = doc_blocks[i].van_ban if k == 0 else joined + " " + doc_blocks[i + k].van_ban
+        het.append(len(joined))
         st, sc, a, b = match_text(quote, joined)
         if st != KHONG_KHOP and k and (a or 0) >= len(doc_blocks[i].van_ban):
             st = KHONG_KHOP  # quote phải bắt đầu trong khối block_id, chỉ được kéo sang khối sau
         if st != KHONG_KHOP:
             # khớp trọn trong khối đầu thì không ghi block_id_cuoi
-            cuoi = doc_blocks[i + k].block_id if k and (b or 0) > len(doc_blocks[i].van_ban) else None
+            j = next(n for n, h in enumerate(het) if (b or 0) <= h)
+            cuoi = doc_blocks[i + j].block_id if j else None
             res = KetQuaQuote(st, sc, a, b, cuoi)
             if st == KHOP:
                 return res

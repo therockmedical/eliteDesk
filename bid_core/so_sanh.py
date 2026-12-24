@@ -13,7 +13,7 @@ import math
 import re
 import unicodedata
 
-from bid_core.extract.chuan_hoa import _khoa, chuan_hoa, doc_so, hien_thi, tra_don_vi
+from bid_core.extract.chuan_hoa import _cap_so_don_vi, _khoa, chuan_hoa, doc_so, hien_thi, tra_don_vi
 
 DAT, KHONG_DAT, CAN_LAM_RO = "dat", "khong_dat", "can_lam_ro"
 VC = math.inf
@@ -49,13 +49,21 @@ def _sai_so(s: str) -> tuple[float, str | None] | None:
     return (doc_so(m[1]), m[2]) if m else None
 
 
-def _bien(v: float, ss: tuple[float, str | None] | None, don_vi: str | None) -> float:
-    """Độ rộng sai số quanh `v`, theo đơn vị chuẩn."""
+def _quy_sai_so(ss: tuple[float, str | None] | None, don_vi: str | None, x: dict) -> tuple | None | bool:
+    """Sai số về đơn vị chuẩn của giá trị `x`; False nếu không biết sai số theo đơn vị nào ("2 m ±10")."""
+    if ss is None or ss[1] == "%" or x["dai_luong"] is None:
+        return ss
+    t = tra_don_vi(ss[1]) or tra_don_vi(don_vi)  # "±10 khi tải": chữ sau số không phải đơn vị
+    if t and (t[0] == x["dai_luong"] or (t[0], x["dai_luong"]) == ("do_cap", "nhiet_do")):
+        return ss[0] * t[2], None
+    return False
+
+
+def _bien(v: float, ss: tuple[float, str | None] | None) -> float:
+    """Độ rộng sai số (đã qua `_quy_sai_so`) quanh `v`."""
     if ss is None:
         return 0.0
-    if ss[1] == "%":
-        return abs(v) * ss[0] / 100
-    return chuan_hoa("=", str(ss[0]), ss[1] or don_vi)["max"] or 0.0
+    return abs(v) * ss[0] / 100 if ss[1] == "%" else ss[0]
 
 
 def _nam_trong(x: tuple, y: tuple) -> bool | None:
@@ -137,7 +145,7 @@ def _so_chu(yc: dict, chao: str) -> dict:
     thay = [t for ds in nhom for t in ds if _co_tu(t, chao)]
     con_lai = chao
     for t in thay:
-        con_lai = con_lai.replace(t, " ")
+        con_lai = re.sub(r"(?<!\w)" + re.escape(t) + r"(?!\w)", " ", con_lai)
     if _PHU_DINH.search(con_lai):  # "chưa có CE"; "thép không gỉ" thì chữ "không" nằm trong từ yêu cầu
         return _kq(CAN_LAM_RO, "câu của hãng có ý phủ định")
     thieu = [" hoặc ".join(ds) for ds in nhom if not any(t in thay for t in ds)]
@@ -169,6 +177,18 @@ def _vuot_nguong(yc: dict, chao: dict, s: str) -> dict | None:
     return kq if kq["ket_qua"] == DAT else None
 
 
+def _tach_hoac(yc: dict, gt: str) -> list[dict]:
+    """'≤ 2 nhịp/phút hoặc 1%' → hai yêu cầu. Nhánh không ghi dấu thì theo nhánh trước; nhánh không ghi đơn vị thì
+    theo cột đơn vị."""
+    out, tt = [], yc["toan_tu"]
+    for p in re.split(r"\s+hoặc\s+", gt):
+        if m := re.match(r"\s*(≥|≤|>=|<=|>|<)\s*", p):
+            tt, p = _DAU[m[1]], p[m.end():]
+        out.append({**yc, "toan_tu": tt, "gia_tri": p,
+                    "don_vi": None if any(c[1] for c in _cap_so_don_vi(p)) else yc.get("don_vi")})
+    return out
+
+
 def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
     tt, gt_yc, dv_yc, dv_ch = yc["toan_tu"], str(yc["gia_tri"]), yc.get("don_vi"), chao.get("don_vi")
     s = gt_chao
@@ -198,13 +218,16 @@ def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
     # sai số cho phép: trong giá trị ("200 ±10mm") hoặc ở điều kiện đo ("sai số ±5%"); "±5" đứng một mình là mức
     ss_yc = (_sai_so(gt_yc) if re.match(r"\s*\d", gt_yc) else None) or _sai_so(_chu(yc.get("dieu_kien_do")))
     ss_ch = _sai_so(s) if re.match(r"\s*\d", s) else None
+    ss_yc, ss_ch = _quy_sai_so(ss_yc, dv_yc, a), _quy_sai_so(ss_ch, dv_ch, b)
+    if ss_yc is False or ss_ch is False:
+        return _kq(CAN_LAM_RO, "không rõ đơn vị của sai số")
     if a["trang_thai"] == "kich_thuoc" or b["trang_thai"] == "kich_thuoc":
         x, y = b["danh_sach"] or [], a["danh_sach"] or []
         if len(x) != len(y):
             return _kq(CAN_LAM_RO, "hai bên ghi số chiều khác nhau")
         ket = []
         for u, v in zip(x, y, strict=True):
-            e = _bien(v, ss_yc, dv_yc) if tt == "=" else 0.0
+            e = _bien(v, ss_yc) if tt == "=" else 0.0
             ket.append(_nam_trong((u, u, False, False), _khoang(tt, v - e, v + e)))
         if tt == "=" and not ss_yc and not all(ket) and (kq := _lech_kich_thuoc(list(zip(x, y, strict=True)), a, b)):
             return kq
@@ -216,7 +239,7 @@ def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
         if co is None:
             return _kq(CAN_LAM_RO, "hãng ghi một dải, chưa rõ có đúng các mức yêu cầu")
         thieu = [v for v in a["danh_sach"] if not any(math.isclose(v, u, rel_tol=1e-7) for u in co)]
-        mot = re.search(r"\shoặc\s|\d\s*/\s*\d", gt_yc)
+        mot = re.search(r"\shoặc\s|\d\s*/\s*\d", gt_yc, re.IGNORECASE)
         return _ket_luan(len(thieu) < len(a["danh_sach"]) if mot else not thieu, a, b)
     if b["trang_thai"] == "danh_sach" or b["danh_sach"] or a["danh_sach"]:
         return _kq(CAN_LAM_RO, "hãng ghi nhiều giá trị, cần chọn đúng giá trị để so")
@@ -228,15 +251,21 @@ def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
     if tt == "bao_phu":
         if tt_ch != "=":
             return _kq(CAN_LAM_RO, "hãng chỉ ghi một đầu của dải")
-        lo, hi = lo + _bien(lo, ss_yc, dv_yc), hi - _bien(hi, ss_yc, dv_yc)
+        lo, hi = lo + _bien(lo, ss_yc), hi - _bien(hi, ss_yc)
         if x_lo == x_hi and lo < hi:
             trong = _nam_trong((x_lo, x_hi, False, False), (lo, hi, False, False))
             if trong and a["dai_luong"] == "dien_ap" and _NGUON_DIEN.search(_chu(yc.get("tham_so"))):
                 return _ket_luan(True, a, b)
             return _kq(CAN_LAM_RO, "hãng chỉ ghi một mức nằm trong dải") if trong else _ket_luan(False, a, b)
-        return _ket_luan(_nam_trong((lo, hi, False, False), (x_lo, x_hi, False, False)) is True, a, b)
-    y = _khoang(tt, lo - _bien(lo, ss_yc, dv_yc), hi + _bien(hi, ss_yc, dv_yc))
-    x = _khoang(tt_ch, x_lo - _bien(x_lo, ss_ch, dv_ch), x_hi + _bien(x_hi, ss_ch, dv_ch))
+        # sai số của hãng có thể nới hoặc thu hẹp dải: chỉ kết luận khi hai cách hiểu cho cùng kết quả
+        e_lo, e_hi = _bien(x_lo, ss_ch), _bien(x_hi, ss_ch)
+        phu = {_nam_trong((lo, hi, False, False), (x_lo - k * e_lo, x_hi + k * e_hi, False, False)) is True
+               for k in (1, -1)}
+        if len(phu) > 1:
+            return _kq(CAN_LAM_RO, "phủ được dải yêu cầu hay không tùy cách hiểu sai số hãng ghi")
+        return _ket_luan(phu.pop(), a, b)
+    y = _khoang(tt, lo - _bien(lo, ss_yc), hi + _bien(hi, ss_yc))
+    x = _khoang(tt_ch, x_lo - _bien(x_lo, ss_ch), x_hi + _bien(x_hi, ss_ch))
     trong = _nam_trong(x, y)
     if not trong and tt == tt_ch == "=" and not ss_yc and lo == hi and x_lo == x_hi and (
             kq := _lech_kich_thuoc([(x_lo, lo)], a, b)):
@@ -269,8 +298,7 @@ def so_sanh(yc: dict, chao: dict) -> dict:
         kq = _so_chu(yc, gt)
     elif c["trang_thai"] == "hoac":
         # hai phương án ngang nhau: đạt một là đạt; không phương án nào đạt mà còn chỗ chưa rõ thì cần làm rõ
-        phan = [_so_mot({**yc, "gia_tri": re.sub(r"^\s*[≥≤<>]\s*", "", p), "don_vi": None}, chao, _gon(chao["gia_tri"]))
-                for p in re.split(r"\s+hoặc\s+", gt_yc)]
+        phan = [_so_mot(nhanh, chao, _gon(chao["gia_tri"])) for nhanh in _tach_hoac(yc, gt_yc)]
         kq = next(p for k in (DAT, CAN_LAM_RO, KHONG_DAT) for p in phan if p["ket_qua"] == k)
     else:
         kq = _so_mot(yc, chao, _gon(chao["gia_tri"]))
