@@ -228,7 +228,7 @@ def _co_kiem_toan(goi: GoiDaParse) -> list[dict]:
         thieu = [x for x, ok in (("chứng nhận bảo hiểm bảo lãnh", "chứng nhận bảo hiểm bảo lãnh" in t),
                                  ("cam kết khi từ chối thương thảo hợp đồng (mục 5)", "thương thảo hợp đồng" in t))
                  if not ok]
-        if thieu and not deu_nho:  # BĐDT < 50 triệu: không nộp thư bảo lãnh, cờ bao_dam_du_thau đã nhắc (16/12)
+        if thieu and not deu_nho:  # BĐDT < 50 triệu: không nộp thư bảo lãnh (16/12)
             out.append(_co("mau_04_thieu_tt134", CAN_XEM, goi, m04[0].block_id,
                            m04[0].van_ban,
                            f"Mẫu số 04A trong E-HSMT chưa cập nhật theo TT 134/2026, thiếu: {'; '.join(thieu)}.",

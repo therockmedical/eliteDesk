@@ -1,7 +1,8 @@
 """Kiểm `quote` bằng code (hạng mục 1.3): chuẩn hóa, khớp chính xác hoặc khớp mờ ≥ 0,95, trả offset.
 
 `quote` có thể kéo sang vài khối liền sau trong cùng tài liệu (PDF ngắt dòng, ô bảng DOCX): khi đó
-trả thêm `block_id_cuoi`. Không khớp thì tìm thử trong cả tài liệu để gợi ý khối đúng, nhưng dòng vẫn
+trả thêm `block_id_cuoi`. Khớp mờ chỉ tha sai khác về chữ, dấu câu: mọi con số trong quote phải có đúng trong đoạn
+khớp ("12 inch" không khớp "15 inch"). Không khớp thì tìm thử trong cả tài liệu để gợi ý khối đúng, nhưng dòng vẫn
 `khong_khop` (bắt buộc `needs_review`).
 """
 
@@ -9,6 +10,7 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from collections import Counter
 from dataclasses import dataclass
 from difflib import SequenceMatcher
 
@@ -25,13 +27,19 @@ _TRANS = str.maketrans({
 })
 
 
+def _ky_tu_nfc(s: str):
+    """(vị trí trong chuỗi gốc, ký tự NFC). Chuỗi NFD có dấu tách rời: ký tự ghép lấy vị trí chữ cái gốc."""
+    if unicodedata.is_normalized("NFC", s):
+        return enumerate(s)
+    return ((m.start(), c) for m in re.finditer(r"(?s).[\u0300-\u036f]*", s) for c in unicodedata.normalize("NFC", m[0]))
+
+
 def norm_map(s: str) -> tuple[str, list[int]]:
     """Chuỗi chuẩn hóa (NFC, gộp khoảng trắng, chữ thường, ký tự đồng nghĩa) + bản đồ vị trí về chuỗi gốc."""
-    s = unicodedata.normalize("NFC", s)
     out: list[str] = []
     idx: list[int] = []
     prev_space = True
-    for i, ch in enumerate(s):
+    for i, ch in _ky_tu_nfc(s):
         t = ch.translate(_TRANS)
         for c in t:
             if c.isspace():
@@ -85,11 +93,11 @@ def _fuzzy(q: str, t: str) -> tuple[float, int, int]:
         return 0.0, 0, 0
     if len(t) <= len(q) * 1.1:
         return SequenceMatcher(None, q, t, autojunk=False).ratio(), 0, len(t)
-    starts = [0] + [m.end() for m in re.finditer(" ", t)]
+    starts = [0] + [m.end() for m in re.finditer(r"[ (\[\-:/;,.+]", t)]
     best = (0.0, 0, 0)
     n = len(q)
     for s in starts:
-        for size in (n - max(2, n // 20), n, n + max(2, n // 20)):
+        for size in (n, n - 1, n + 1, n - max(2, n // 20), n + max(2, n // 20)):
             e = min(len(t), s + size)
             sm = SequenceMatcher(None, q, t[s:e], autojunk=False)
             # hai cận trên rẻ hơn ratio(): bỏ cửa sổ không thể hơn điểm đang có, kết quả không đổi
@@ -100,6 +108,21 @@ def _fuzzy(q: str, t: str) -> tuple[float, int, int]:
     return best
 
 
+def _cuoi(text: str, i: int) -> int:
+    """Vị trí ngay sau ký tự thứ i, gồm cả các dấu tách rời của nó (chuỗi NFD)."""
+    i += 1
+    while i < len(text) and unicodedata.combining(text[i]):
+        i += 1
+    return i
+
+
+def _du_so(q: str, t: str, s: int, e: int) -> bool:
+    """Mọi con số của q có trong t[s:e], sau khi mở đoạn ra trọn từ để không cắt đôi một con số."""
+    s, cuoi = t.rfind(" ", 0, s) + 1, t.find(" ", e)
+    so = lambda x: Counter(re.findall(r"\d+(?:[.,]\d+)*", x))
+    return so(q) <= so(t[s:cuoi if cuoi >= 0 else len(t)])
+
+
 def match_text(quote: str, text: str) -> tuple[str, float, int | None, int | None]:
     """So `quote` với một văn bản. Trả (trạng thái, điểm, offset đầu, offset cuối) theo văn bản gốc."""
     q = norm(quote)
@@ -108,10 +131,10 @@ def match_text(quote: str, text: str) -> tuple[str, float, int | None, int | Non
         return KHONG_KHOP, 0.0, None, None
     pos = t.find(q)
     if pos >= 0:
-        return KHOP, 1.0, idx[pos], idx[pos + len(q) - 1] + 1
+        return KHOP, 1.0, idx[pos], _cuoi(text, idx[pos + len(q) - 1])
     score, s, e = _fuzzy(q, t)
-    if score >= NGUONG_KHOP_MO and e > s:
-        return KHOP_MO, score, idx[s], idx[e - 1] + 1
+    if score >= NGUONG_KHOP_MO and e > s and _du_so(q, t, s, e):
+        return KHOP_MO, score, idx[s], _cuoi(text, idx[e - 1])
     return KHONG_KHOP, score, None, None
 
 

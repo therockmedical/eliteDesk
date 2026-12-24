@@ -85,6 +85,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 24/12/2026: sửa nốt các mục còn lại của bản review ngoài: khớp mờ `quote` (HSMT và luật) đòi đủ đúng các con số ("12 inch" không còn khớp "15 inch"), nhận quote ngắn lệch một ký tự và đoạn mở đầu sau dấu ngoặc; E-CDNT 18.2 cùng dòng với nội dung; bỏ link trỏ ra ngoài trong file nén. 80/80 ca so thông số và điểm golden 12 gói không đổi.
 - 24/12/2026: sửa theo bản review ngoài, phần đóng gói: phiên bản 0.2.4 thống nhất ở mọi nơi, MCP chạy `uv run --frozen`, CI thêm Python 3.11, Windows và kiểm `uv.lock`; bỏ submodule `vendor/msc`; test kiểm kết quả trích đã lưu theo schema.
 - 24/12/2026: sửa theo bản review ngoài, phần an toàn dữ liệu: cấu hình đã khóa không xóa được, quay lại bản cũ tạo phiên bản mới, mỗi lần khóa kèm bảng khác biệt; file bằng chứng phải nằm trong thư mục gốc, có `url` thì phải có `ngay_tai`; đóng kết nối SQLite và file Excel kể cả khi lỗi.
 - 24/12/2026: sửa theo bản review ngoài, phần tính toán và trích xuất (tỷ lệ liên danh kiểu "40,5%", hợp đồng không hoàn thành thiếu năm, khoảng "40kV-110kV", hai ngưỡng nối bằng "hoặc", sai số không rõ đơn vị, từ khóa `*` của luật phụ kiện, PDF scan có chân trang e-GP, khoản luật đứng trước chỗ chèn bị báo nhầm là bị sửa, so HSMT sửa đổi khi thêm file). 80/80 ca so thông số và điểm golden 12 gói không đổi.
