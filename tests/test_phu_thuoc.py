@@ -25,6 +25,14 @@ def test_chi_ap_dung_nhom_va_model():
     assert kiem(_dong(chinh="máy siêu âm | | "), NHOM) == {"nhom": [], "da_ap": 0, "thieu": []}
 
 
+def test_mon_mua_ngoai_va_mon_chi_hang_co():
+    nhom = [{**NHOM[0], "luat": [{**NHOM[0]["luat"][0], "muc": "bo_sung"}, {**NHOM[0]["luat"][1], "chi_hang": True}]}]
+    a, b = kiem(_dong("cảm biến co2 | | "), nhom)["thieu"]
+    assert a["muc"] == "bo_sung" and "mua bổ sung" in a["luu_y"]
+    assert b["muc"] == "chan" and "cài theo hãng" in b["luu_y"]
+    assert "luu_y" not in kiem(_dong(), NHOM)["thieu"][0]
+
+
 def test_file_luat_hop_le():
     nhom = doc_luat()
     luat = [lu for g in nhom for lu in g["luat"]]
@@ -32,7 +40,8 @@ def test_file_luat_hop_le():
     for g in nhom:
         assert g["trang_thai"] in ("nhap", "da_duyet") and g["nhan_dien"]
     for lu in luat:
-        assert lu["muc"] in ("chan", "can_xem", "tham_khao") and lu["can"] and all(lu["can"])
+        assert lu["muc"] in ("chan", "can_xem", "bo_sung") and lu["can"] and all(lu["can"])
+        assert not (lu["muc"] == "bo_sung" and lu.get("chi_hang"))
         if lu["can_cu"] == "hang":
             assert lu["file"] and lu["trang"] and lu["quote"]
         else:

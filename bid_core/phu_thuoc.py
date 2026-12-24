@@ -2,6 +2,7 @@
 
 Luật ở `rules/phu_kien_bat_buoc.yaml`. So khớp theo từ khóa trên tên, model và mã hàng của từng dòng (không phân biệt
 hoa thường, đúng ranh giới từ). Chỉ báo thiếu và gợi ý, không tự thêm dòng vào cấu hình; người duyệt chốt.
+Kết quả là lưu ý về cấu hình, không phải kết luận đạt/không đạt theo HSMT.
 """
 
 from __future__ import annotations
@@ -10,6 +11,8 @@ import re
 import unicodedata
 from pathlib import Path
 
+LUU_Y_BO_SUNG = "mua ngoài được, không cần có trong catalogue: thêm vào danh sách mua bổ sung"
+LUU_Y_CHI_HANG = "chỉ hãng máy có: HSMT đòi đích danh món này thì xem có bị cài theo hãng không"
 LUAT = Path(__file__).resolve().parent.parent / "rules" / "phu_kien_bat_buoc.yaml"
 
 
@@ -56,4 +59,6 @@ def kiem(dong: list[tuple[bool, str]], nhom: list[dict]) -> dict:
             if thieu:
                 kq["thieu"].append({"id": lu["id"], "muc": lu["muc"], "noi_dung": lu["noi_dung"], "can_mot_trong": thieu,
                                     "can_cu": f"{lu['file']} tr.{lu['trang']}" if lu["can_cu"] == "hang" else "đề xuất"})
+                if luu_y := LUU_Y_BO_SUNG if lu["muc"] == "bo_sung" else LUU_Y_CHI_HANG if lu.get("chi_hang") else None:
+                    kq["thieu"][-1]["luu_y"] = luu_y
     return kq
