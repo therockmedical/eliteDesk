@@ -30,7 +30,10 @@ def muc1_hop_le(goi: GoiDaParse) -> list[dict]:
             trong = bool(_MUC1.search(t))
             continue
         if _HET_MUC1.match(t):
-            break
+            if out:
+                break
+            trong = False  # mới là dòng mục lục, tìm tiếp Mục 1 thật
+            continue
         if _KHOAN.match(t):
             out.append({"block_id": k.block_id, "quote": t, "noi_dung": t})
         elif out and not re.match(r"^\d+\s+\D", t):  # đoạn nối tiếp khoản trước (bỏ chú thích chân trang "1 Trường hợp...")

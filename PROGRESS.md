@@ -1,6 +1,6 @@
 # Tiến độ — AI hỗ trợ đấu thầu thiết bị y tế
 
-Cập nhật: 17/12/2026. Theo plan v1.5 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.5.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
+Cập nhật: 24/12/2026. Theo plan v1.5 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.5.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
 
 Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa bắt đầu · ⏸ hoãn
 
@@ -85,6 +85,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 24/12/2026: sửa theo bản review ngoài, phần tính toán và trích xuất (tỷ lệ liên danh kiểu "40,5%", hợp đồng không hoàn thành thiếu năm, khoảng "40kV-110kV", hai ngưỡng nối bằng "hoặc", sai số không rõ đơn vị, từ khóa `*` của luật phụ kiện, PDF scan có chân trang e-GP, khoản luật đứng trước chỗ chèn bị báo nhầm là bị sửa, so HSMT sửa đổi khi thêm file). 80/80 ca so thông số và điểm golden 12 gói không đổi.
 - 24/12/2026: 2.3 đạt: người dùng duyệt 13 nhóm luật phụ kiện, đã áp 12 chỗ sửa.
 - 24/12/2026: 2.4 đạt: người dùng duyệt đủ 80 ca, máy đúng 80/80.
 - 24/12/2026: 2.5, 2.6 có code, đã chạy thử trên 2 phần của IB2600622367; `so_sanh` coi máy dùng được 100–240 V là đạt nguồn 220 V.

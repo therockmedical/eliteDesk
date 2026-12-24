@@ -70,8 +70,8 @@ def read_pdf_pages(path: Path) -> list[str]:
 
 
 def pages_without_text(pages: list[str]) -> list[int]:
-    """Số trang (từ 1) không có lớp chữ."""
-    return [i + 1 for i, t in enumerate(pages) if _count_alnum(t) < MIN_CHARS_PER_PAGE]
+    """Số trang (từ 1) không có lớp chữ. Chân trang e-GP đóng lên bản scan không tính là chữ."""
+    return [i + 1 for i, t in enumerate(pages) if _count_alnum(clean_page_text(t)) < MIN_CHARS_PER_PAGE]
 
 
 def needs_ocr(pages: list[str]) -> bool:

@@ -96,7 +96,6 @@ def tra_don_vi(don_vi: str | None) -> tuple[str, str, float] | None:
 
 # số: -12,5 | 2.500 | 1.5 | 0,1 ; phần nghìn chỉ khi nhóm đầu khác 0
 _SO = r"[-−]?\d+(?:[.,]\d+)*"
-_TOKEN = re.compile(rf"(?P<so>{_SO})\s*(?P<dv>[^\d\s,;≥≤<>=~÷–\-+()]+(?:/[^\d\s,;()]+)?)?")
 _TEN_DON_VI = sorted(_ALIAS, key=len, reverse=True)
 
 
@@ -148,8 +147,9 @@ def _cap_so_don_vi(text: str) -> list[tuple[float, str | None, int, int]]:
     for m in re.finditer(_SO, text):
         a = m.start()
         so = m.group(0)
-        # "40-110": dấu trừ là gạch nối khoảng, không phải số âm
-        if so.startswith(("-", "−")) and a > 0 and text[:a].rstrip()[-1:].isdigit():
+        # "40-110", "40kV-110kV", "10%-90%": dấu trừ sau số (kèm đơn vị) là gạch nối khoảng, không phải số âm
+        if so.startswith(("-", "−")) and a > 0 and (text[:a].rstrip()[-1:].isdigit()
+                                                    or (out and not text[out[-1][3]:a].strip())):
             so, a = so[1:], a + 1
         elif a > 0 and (text[a - 1].isalnum() or text[a - 1] in "._/"):
             continue  # số dính chữ: "SpO2", "H2O", "DA4"
@@ -197,10 +197,12 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
         if re.fullmatch(r"\s*(?:độ|°|º)\s*", unicodedata.normalize("NFC", don_vi or ""), re.IGNORECASE):
             don_vi = "°C"
     # "1315 ±2%", "520 ~ 810 ±10mm": sai số cho phép không phải ngưỡng (người dùng chốt 11/12/2026) → tách ra
-    sai_so = re.search(r"\s*(?:\(\s*)?(?:±|\+\s*/\s*-)\s*[≤<]?\s*\d+(?:[.,]\d+)?\s*(?:%|[^\d\s,;()]+)?\s*\)?\s*$", gt)
+    # (có thể còn chữ phía sau: "200 ± 10 khi tải")
+    sai_so = re.search(r"\s*(?:\(\s*)?(?:±|\+\s*/\s*-)\s*[≤<]?\s*\d+(?:[.,]\d+)?\s*(?:%|[^\d\s,;()]+)?\s*\)?\s*"
+                       r"(?=\D*$)", gt)
     if sai_so and re.search(r"\d", gt[:sai_so.start()]):
         out["ghi_chu"].append(f"sai số cho phép '{sai_so.group().strip()}' (không tính vào ngưỡng)")
-        gt = gt[:sai_so.start()].strip()
+        gt = f"{gt[:sai_so.start()]} {gt[sai_so.end():]}".strip()
     # "60 000" (khoảng trắng phân nghìn) → "60000"; "1500x1500", "140 × 180" → "1500 x 1500" (IB2600467487)
     gt = re.sub(r"(?<![\d.,])\d{1,3}(?: \d{3})+(?![\d.,])", lambda m: m.group().replace(" ", ""), gt)
     gt = re.sub(r"(\d)\s*[x×]\s*(?=\d)", r"\1 x ", gt)
@@ -219,7 +221,7 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
         return out
     if toan_tu in ("=", "thuoc_danh_sach") and not cap:
         # giá trị chữ: "CsI hoặc tương đương", "Halogen hoặc LED" → so bằng chữ, người duyệt xét "tương đương"
-        ds = [p.strip() for p in re.split(r"\s+hoặc\s+|[;/]|,\s+", gt) if p.strip()]
+        ds = [p.strip() for p in re.split(r"\s+hoặc\s+|[;/]|,\s+", gt, flags=re.IGNORECASE) if p.strip()]
         out["trang_thai"] = "chu"
         out["danh_sach"] = [p for p in ds if not re.fullmatch(r"(?:các\s+)?(?:loại\s+)?tương đương", p, re.IGNORECASE)]
         if len(out["danh_sach"]) < len(ds):
@@ -241,13 +243,21 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
         quy.append((*_quy(v, dv, md), dv, a, b))
     dai_luong = {q[1] for q in quy if q[1]}
     nhieu_nguong = len(re.findall(r"[≥≤<>]", gt)) > 1
-    if re.search(r"\s+hoặc\s+", gt) and (len(dai_luong) > 1 or (nhieu_nguong and toan_tu == "thuoc_danh_sach")):
+    if re.search(r"\s+hoặc\s+", gt, re.IGNORECASE) and (len(dai_luong) > 1 or (nhieu_nguong and toan_tu == "thuoc_danh_sach")):
         # "≤ 2 nhịp/phút hoặc 1%": hai ngưỡng thay thế nhau, máy chào đạt một trong hai
         out["trang_thai"] = "hoac"
         out["danh_sach"] = [f"{_gon(q[0])} {q[2]}" if q[2] else str(_gon(q[0])) for q in quy]
         out["ghi_chu"].append("hai ngưỡng nối bằng 'hoặc': đạt một trong hai")
         return out
-    if len(dai_luong) > 1 and not dai_luong <= _HOP_THOI_GIAN:
+    if dai_luong == _HOP_THOI_GIAN:
+        # "30 ngày đến 12 tháng": chỉ đổi số ngày chia hết cho 365 (365 ngày = 12 tháng, người dùng chốt 23/12/2026)
+        if any(q[1] == "thoi_gian" and q[0] % (365 * 24) for q in quy):
+            out["trang_thai"] = "khong_doc_duoc"
+            out["ghi_chu"].append("giá trị trộn ngày/giờ với tháng/năm, không quy đổi chính xác được")
+            return out
+        quy = [(q[0] / (365 * 24) * 12, "thoi_han", "tháng", *q[3:]) if q[1] == "thoi_gian" else q for q in quy]
+        dai_luong = {"thoi_han"}
+    if len(dai_luong) > 1:
         out["trang_thai"] = "can_tach"
         out["ghi_chu"].append(f"giá trị có nhiều đại lượng ({', '.join(sorted(dai_luong))}): tách thành hai yêu cầu")
         return out
@@ -261,8 +271,6 @@ def chuan_hoa(toan_tu: str, gia_tri: str, don_vi: str | None, tham_so: str = "")
 
     dl = next((q[1] for q in quy if q[1]), None)
     chuan = next((q[2] for q in quy if q[2]), None)
-    if dl == "thoi_han" or (dl == "thoi_gian" and "thoi_han" in dai_luong):
-        chuan = "tháng"
     out["dai_luong"], out["don_vi"] = dl, chuan
     so = [_gon(q[0]) for q in quy]
 
@@ -312,8 +320,7 @@ def quy_doi(gia_tri: str, don_vi: str | None = None) -> tuple[float | None, str 
 
 def hien_thi(c: dict) -> str:
     """Chuỗi ngắn cho bảng Excel: '≥ 5.5 h', '40–110 kV (phủ)', '[25, 50] mm/s'."""
-    dv = f" {c['don_vi']}" if c.get("don_vi") and c["dai_luong"] != "dem" else (
-        f" {c['don_vi']}" if c.get("don_vi") else "")
+    dv = f" {c['don_vi']}" if c.get("don_vi") else ""
     tt = c["trang_thai"]
     if tt == "so":
         if c["min"] is not None and c["max"] is not None and c["min"] != c["max"]:

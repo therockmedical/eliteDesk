@@ -21,15 +21,35 @@ def _chuan(s: str) -> str:
     return re.sub(r"\s+", "", unicodedata.normalize("NFC", s))
 
 
+def _ghep_tai_lieu(cu: GoiDaParse, moi: GoiDaParse) -> list[tuple[str | None, str | None]]:
+    """Cặp mã tài liệu (cũ, mới). Mã CV, F1... đánh theo thứ tự tên file nên thêm một file đính kèm là lệch: ghép
+    theo tên file trước, phần còn lại mới ghép theo mã."""
+    con_cu, con_moi = list(cu.theo_tai_lieu), list(moi.theo_tai_lieu)
+    cap: list[tuple[str | None, str | None]] = []
+
+    def _ghep(khoa_cu, khoa_moi) -> None:
+        for c in list(con_cu):
+            m = next((x for x in con_moi if khoa_moi(x) == khoa_cu(c)), None)
+            if m:
+                cap.append((c, m))
+                con_cu.remove(c)
+                con_moi.remove(m)
+
+    _ghep(lambda x: cu.theo_tai_lieu[x][0].file, lambda x: moi.theo_tai_lieu[x][0].file)
+    _ghep(str, str)
+    return cap + [(c, None) for c in con_cu] + [(None, m) for m in con_moi]
+
+
 def so_sanh(cu: GoiDaParse, moi: GoiDaParse) -> dict:
     """Dóng khối hai bản theo từng tài liệu. Trả các khối đổi / thêm / bớt và ánh xạ id cũ → id mới."""
     doi: list[dict] = []
     them: list[dict] = []
     bot: list[dict] = []
     anh_xa: dict[str, str] = {}
-    for tl in list(dict.fromkeys([*cu.theo_tai_lieu, *moi.theo_tai_lieu])):
-        a = cu.theo_tai_lieu.get(tl, [])
-        b = moi.theo_tai_lieu.get(tl, [])
+    for tl_cu, tl_moi in _ghep_tai_lieu(cu, moi):
+        tl = tl_moi or tl_cu
+        a = cu.theo_tai_lieu.get(tl_cu, [])
+        b = moi.theo_tai_lieu.get(tl_moi, [])
         sm = SequenceMatcher(None, [_chuan(k.van_ban) for k in a], [_chuan(k.van_ban) for k in b], autojunk=False)
         for tag, i1, i2, j1, j2 in sm.get_opcodes():
             if tag == "equal":
@@ -100,12 +120,16 @@ def chay(goi_moi: str | Path, goi_cu: str | Path) -> dict:
     moi, cu = load_goi(goi_moi), load_goi(goi_cu)
     ss = so_sanh(cu, moi)
     yc: list[dict] = []
-    khoi_them_chua_trich: list[str] = []
+    khoi_them_chua_trich = [d["block_id_moi"] for d in ss["them"]]  # bản mới chưa trích: mọi khối thêm
     for ben, goi, d in (("moi", moi, goi_moi), ("cu", cu, goi_cu)):
         kq = _doc_ket_qua(Path(d))
         if kq is None:
             continue
-        yc += danh_dau(goi, kq, ss, ben)
+        dau = danh_dau(goi, kq, ss, ben)
+        if ben == "cu":  # bỏ yêu cầu mà bản mới đã có yêu cầu chạm cùng khối, để không đếm hai lần
+            da_co = {t["block_id"] for y in yc for t in y["thay_doi"]}
+            dau = [y for y in dau if any(t["block_id_moi"] not in da_co for t in y["thay_doi"])]
+        yc += dau
         if ben == "moi":
             phu = {b for y in kq.get("yeu_cau", []) for b in _khoi_cua_yc(goi, y)}
             khoi_them_chua_trich = [d["block_id_moi"] for d in ss["them"] if d["block_id_moi"] not in phu]

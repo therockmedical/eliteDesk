@@ -18,7 +18,8 @@ NGUONG_QUOTE = 0.95
 
 _QUOTED = re.compile(r"\"[^\"]*\"|“[^”]*”")
 _DIEU_REF = re.compile(r"Điều\s+(\d+[a-zđ]?)")
-_KHOAN_REF = re.compile(r"khoản\s+(\d+[a-zđ]?)")
+# "khoản 3", "các khoản 1, 2 và 3"; "vào sau khoản 5" chỉ là vị trí chèn, khoản 5 không bị sửa
+_KHOAN_REF = re.compile(r"(?<!\w)(sau\s+)?khoản\s+(\d+[a-zđ]?(?:\s*(?:,|và)\s*(?:khoản\s+)?\d+[a-zđ]?(?!\w))*)", re.IGNORECASE)
 
 
 @dataclass
@@ -37,16 +38,20 @@ def _intro(s: str) -> str:
     return _QUOTED.sub("", s)
 
 
+def _cac_khoan(s: str) -> list[str]:
+    return [so for m in _KHOAN_REF.finditer(s) if not m[1] for so in re.findall(r"\d+[a-zđ]?", m[2])]
+
+
 def _parse_amendment(vb_id: str, d: Dieu, dich: str) -> list[SuaDoi]:
     title = _QUOTED.sub("", d.tieu_de)
     title_targets = _DIEU_REF.findall(title)
     if title_targets:  # Điều sửa một Điều cụ thể (NĐ 349 Điều 1–18, 20–26)
         target = title_targets[-1]
-        khoan_dich = set(_KHOAN_REF.findall(title))
+        khoan_dich = set(_cac_khoan(title))
         khoan_nguon: dict[str, tuple[str, ...]] = {}
         for k in d.khoan.values():
             first = _intro(k.lines[0]) if k.lines else ""
-            ks = tuple(_KHOAN_REF.findall(first))
+            ks = tuple(_cac_khoan(first))
             if ks:
                 khoan_nguon[k.so] = ks
                 khoan_dich.update(ks)
@@ -61,7 +66,7 @@ def _parse_amendment(vb_id: str, d: Dieu, dich: str) -> list[SuaDoi]:
             if not targets:
                 continue
             t = targets[-1]
-            ks = set(_KHOAN_REF.findall(seg))
+            ks = set(_cac_khoan(seg))
             found.setdefault(t, set()).update(ks)
             src.setdefault(t, {}).setdefault(k.so, set()).update(ks)
     return [
@@ -260,10 +265,11 @@ def similarity(quote: str, text: str) -> float:
     qw, tw = q.split(" "), t.split(" ")
     n = len(qw)
     best = 0.0
-    for size in {max(1, n - 2), n, n + 2}:
+    for size in range(max(1, n - 2), n + 3):
         for i in range(max(1, len(tw) - size + 1)):
-            r = SequenceMatcher(None, q, " ".join(tw[i:i + size]), autojunk=False).ratio()
-            best = max(best, r)
+            sm = SequenceMatcher(None, q, " ".join(tw[i:i + size]), autojunk=False)
+            if sm.real_quick_ratio() > best and sm.quick_ratio() > best:  # cận trên: bỏ cửa sổ không thể hơn
+                best = max(best, sm.ratio())
     return best
 
 

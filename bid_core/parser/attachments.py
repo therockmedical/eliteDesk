@@ -84,7 +84,7 @@ def extract_attachments(pkg_dir: Path, extract_root: Path) -> tuple[list[Path], 
         nested = sorted(p for p in extract_root.rglob("*") if p.suffix.lower() in ARCHIVE_EXTS and p not in done)
         for arc in nested:
             done.add(arc)
-            sub = arc.with_name(arc.stem)
+            sub = _unique_target(arc.parent, arc.stem)  # a.zip và a.rar cạnh nhau không ghi đè nhau
             sub.mkdir(parents=True, exist_ok=True)
             ok = False
             if arc.suffix.lower() == ".zip":

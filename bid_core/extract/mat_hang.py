@@ -42,6 +42,8 @@ def _bo_lap(ten: str) -> str:
 def _mau_tu_dau(ten: str) -> str:
     """Regex cho từ đầu của tên (bỏ "Phần n."), chịu được khoảng trắng chèn giữa chữ của PDF ("Đ èn")."""
     goc = _TIEN_TO_PHAN.sub("", ten).split() or ten.split()
+    if not goc:
+        return r"(?!)"  # tên rỗng sau khi cắt ĐVT + KL: không khớp chỗ nào
     return r"\s?".join(re.escape(c) for c in goc[0])
 
 

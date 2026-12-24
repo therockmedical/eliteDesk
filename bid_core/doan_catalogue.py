@@ -144,6 +144,9 @@ def nap(conn, goc: str | Path) -> dict:
                     rel = p.relative_to(goc).as_posix()
                     if conn.execute("SELECT 1 FROM kho_tai_lieu WHERE file=? AND sha256<>?", (rel, sha)).fetchone():
                         loi.append(f"{ten}: nội dung khác bản đã nạp, xem lại các dòng đang dẫn file này")
+                        # bản cũ không còn trên đĩa: `tim` chỉ tra bản hiện tại (đoạn và liên kết cũ vẫn giữ)
+                        conn.execute("DELETE FROM kho_tai_lieu_model WHERE sha256 IN"
+                                     " (SELECT sha256 FROM kho_tai_lieu WHERE file=? AND sha256<>?)", (rel, sha))
                     sha_cua[ten] = sha
                     if not conn.execute("SELECT 1 FROM kho_tai_lieu WHERE sha256=?", (sha,)).fetchone():
                         pages = read_pdf_pages(p)
@@ -254,8 +257,8 @@ def _khop_ban_doc(quote: str, ban_doc: str) -> bool:
     if tt == KHONG_KHOP:
         return False
     tu = lambda s: {w.strip(".,;()/") for w in norm(s).split() if any(c.isdigit() for c in w)}
-    cuoi = t.find(" ", b)
-    return tu(q) <= tu(t[a:cuoi if cuoi >= 0 else len(t)])
+    dau, cuoi = t.rfind(" ", 0, a) + 1, t.find(" ", b)  # mở ra trọn từ: "100 mm" không khớp vào "2100 mm"
+    return tu(q) <= tu(t[dau:cuoi if cuoi >= 0 else len(t)])
 
 
 def doi_chieu_anh(conn, thu_muc: str | Path) -> dict:

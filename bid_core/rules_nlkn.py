@@ -8,6 +8,7 @@ gợi ý: 5 tiêu chí cố định của mẫu, chưa cần ngôn ngữ luật 
 
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 CAN_CU = [{"van_ban": "TT 79/2025/TT-BTC", "mau": "4A", "muc": "Chương III Mục 2.1 Bảng số 01"}]
@@ -31,11 +32,19 @@ def _khong_ht(ng, kho) -> dict:
     if not khai and not kho["hd_khong_ht"]:
         return _kq("1", "Lịch sử không hoàn thành hợp đồng", "thieu_du_lieu",
                    "Mẫu 07 chưa chọn kê khai, chưa có dòng nào", n)
-    if khai.startswith("Có từ 02") or len(dem) >= n["toi_da_duoi"]:
-        return _kq("1", "Lịch sử không hoàn thành hợp đồng", "khong_dat",
-                   f"{len(dem)} hợp đồng không hoàn thành từ {n['tu_nam']} (ngưỡng: dưới {n['toi_da_duoi']})", n, dem)
-    return _kq("1", "Lịch sử không hoàn thành hợp đồng", "dat",
-               f"{len(dem)} hợp đồng không hoàn thành từ {n['tu_nam']} (ngưỡng: dưới {n['toi_da_duoi']})", n, dem)
+    m = re.match(r"có từ\s+(\d+)", khai, re.IGNORECASE)
+    khai_tu = int(m[1]) if m else 0  # "Có từ 02 HĐ trở lên không hoàn thành..."
+    thieu_nam = [h for h in kho["hd_khong_ht"] if not h.get("nam")]
+    ct = f"{len(dem)} hợp đồng không hoàn thành từ {n['tu_nam']} (ngưỡng: dưới {n['toi_da_duoi']})"
+    if thieu_nam:
+        ct += f"; {len(thieu_nam)} dòng Mẫu 07 không đọc được năm"
+    if khai_tu >= n["toi_da_duoi"] or len(dem) >= n["toi_da_duoi"]:
+        kq = "khong_dat"
+    elif len(dem) + len(thieu_nam) >= n["toi_da_duoi"] or len(dem) < khai_tu:  # chưa đủ để kết luận
+        kq = "thieu_du_lieu"
+    else:
+        kq = "dat"
+    return _kq("1", "Lịch sử không hoàn thành hợp đồng", kq, ct, n, dem + thieu_nam)
 
 
 def _tai_san_rong(kho) -> dict:
@@ -116,7 +125,7 @@ def _hop_dong(ng, kho, phan_ma, quy_mo_ng, ngay_moc: str | None = None) -> dict:
 def danh_gia(ng: dict, kho: dict, phan: list[str] | None = None, ngay_moc: str | None = None) -> list[dict]:
     """Đánh giá 5 tiêu chí Bảng số 01. `phan` = mã phần dự thầu (gói nhiều phần dùng Bảng X). `ngay_moc`
     (YYYY-MM-DD, thường là ngày phát hành E-HSMT): HĐ hoàn thành sau mốc này không tự tính là đạt."""
-    phan = phan or []
+    phan = list(dict.fromkeys(phan or []))  # ghi trùng mã phần thì không cộng ngưỡng hai lần
     out = [_khong_ht(ng, kho),
            _kq("2", "Thực hiện nghĩa vụ kê khai, nộp thuế", "can_xem", "Cam kết trong đơn dự thầu; code không kiểm"),
            _tai_san_rong(kho), _doanh_thu(ng, kho, phan)]
@@ -140,6 +149,7 @@ def chay(pkg_dir: str | Path, conn, phan: list[str] | None = None, ghi_nhat_ky: 
          ghi_de: str | None = None) -> dict:
     """Đọc ngưỡng từ gói đã parse + bảng kê hiện hành trong SQLite → đánh giá; tuỳ chọn ghi nhật ký đối chiếu."""
     from bid_core import doi_chieu, nang_luc
+    from bid_core.muasamcong import _data_root
 
     from .extract.goi import load_goi
     from .extract.nguong_nlkn import nguong
@@ -150,20 +160,21 @@ def chay(pkg_dir: str | Path, conn, phan: list[str] | None = None, ghi_nhat_ky: 
     if kho is None:
         return {"ma_tbmt": goi.ma_tbmt, "loi": "Chưa nhập bảng kê năng lực (bid nang-luc-nhap <file.xlsx>)",
                 "nguong": ng}
-    ph = str((goi.summary.get("meta") or {}).get("ngay_phat_hanh") or "")
-    d = ph.split("/")
-    ngay_moc = f"{d[2]}-{int(d[1]):02d}-{int(d[0]):02d}" if len(d) == 3 and all(x.isdigit() for x in d) else None
+    ngay_moc = nang_luc._ngay((goi.summary.get("meta") or {}).get("ngay_phat_hanh"))
     kq = danh_gia(ng, kho, phan, ngay_moc)
     if ghi_nhat_ky:
-        f = Path(kho["file"])
-        bc = [{"file": f.name, "loai_nguon": "ncc_tu_soan"}] if f.is_file() else []
+        f = Path(kho["file"]).resolve()
+        goc = _data_root().resolve()  # `bid doi-chieu --goc data` kiểm lại theo đường dẫn này
+        if not f.is_relative_to(goc):
+            goc = f.parent
+        bc = [{"file": f.relative_to(goc).as_posix(), "loai_nguon": "ncc_tu_soan"}] if f.is_file() else []
         for k in kq:
             nguon = k["nguong"] if isinstance(k["nguong"], list) else [k["nguong"]] if k["nguong"] else []
             doi_chieu.ghi(conn, goi.ma_tbmt, f"nlkn:{k['tieu_chi']}", k["ket_qua"], bc,
                           yeu_cau={"ten": k["ten"], "nguon": [{"block_id": n["block_id"], "quote": n["quote"]}
                                                               for n in nguon]},
                           can_cu=CAN_CU, giai_thich=k["chi_tiet"] + (f". {k['luu_y']}" if k["luu_y"] else ""),
-                          goc=f.parent)
+                          goc=goc)
     dem: dict[str, int] = {}
     for k in kq:
         dem[k["ket_qua"]] = dem.get(k["ket_qua"], 0) + 1
