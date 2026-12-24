@@ -321,14 +321,19 @@ def tim_mau_dap_ung(goi: GoiDaParse) -> dict | None:
     return None
 
 
-def xuat_mau_hsmt(goi: GoiDaParse, kq: dict, mau: dict, out_dir: Path) -> list[Path]:
-    """Mỗi phần/lô một file theo bố cục mẫu của HSMT; cột E-HSMT điền nguyên văn, cột E-HSDT để trống."""
+def xuat_mau_hsmt(goi: GoiDaParse, kq: dict, mau: dict, out_dir: Path,
+                  dien: dict[str, tuple[str, str]] | None = None, chi_phan: str = "") -> list[Path]:
+    """Mỗi phần/lô một file theo bố cục mẫu của HSMT; cột E-HSMT điền nguyên văn, cột E-HSDT để trống.
+
+    `dien` {block_id: (giá trị chào, bằng chứng)} (từ `dap_ung.dien_mau`) thì điền hai cột E-HSDT của `chi_phan`."""
     ten = _ten_phan(goi)
     phans = [x.get("code") for x in goi.phan_lo] or [""]
     paths = []
     slug = (re.sub(r"\W+", "", mau["ten_mau"].replace("Mẫu số", "Mau")) if mau["ten_mau"].startswith("Mẫu số")
             else "Bang_dap_ung")
     for ma in phans:
+        if chi_phan and ma != chi_phan:
+            continue
         yc_phan = [y for y in kq["yeu_cau"] if y["nhom"] in NHOM_KY_THUAT
                    and (not ma or y.get("phan_lo") == ma)
                    and y.get("chunk") in ("04_chuong_v_yeu_cau_chung", "05_chuong_v_tskt")]
@@ -369,7 +374,7 @@ def xuat_mau_hsmt(goi: GoiDaParse, kq: dict, mau: dict, out_dir: Path) -> list[P
             for bid, ys in theo_khoi.items():
                 stt += 1
                 k = goi.khoi.get(bid)
-                ws.append([stt, k.van_ban if k else ys[0]["quote"], "", ""])
+                ws.append([stt, k.van_ban if k else ys[0]["quote"], *(dien or {}).get(bid, ("", ""))])
                 c = ws.cell(row=ws.max_row, column=2)
                 review = any(y["needs_review"] for y in ys)
                 c.comment = Comment(f"{', '.join(y['id'] for y in ys)} | {bid} | {ys[0].get('nguon', '')}"

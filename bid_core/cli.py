@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid sua-doi`, `bid status`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid chao`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -164,6 +164,12 @@ def main(argv: list[str] | None = None) -> int:
     pt.add_argument("code", help="mã TBMT, hoặc '-' cho cấu hình chuẩn hãng")
     pt.add_argument("phan", help="mã phần, hoặc mã model với '-'")
     pt.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    ch = sub.add_parser("chao", help="Dựng cấu hình chào (2.5) và bảng đáp ứng (2.6) bản nháp cho một phần")
+    ch.add_argument("viec", choices=("chuan-bi", "dung"))
+    ch.add_argument("target", help="Thư mục gói (có _parsed/extract/ket_qua.json)")
+    ch.add_argument("tham_so", nargs="+", help="chuan-bi: <mã phần> <mã model> | dung: <đề xuất.json>")
+    ch.add_argument("--ra", help="Thư mục ghi (mặc định data/cau-hinh/<IB>)")
+    ch.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
     dc = sub.add_parser("doi-chieu", help="Kiểm lại nhật ký đối chiếu: bằng chứng đổi/mất thì kết luận cần kiểm lại")
     dc.add_argument("ma_tbmt", help="Mã IB")
     dc.add_argument("--goc", default=".", help="Thư mục gốc của đường dẫn file bằng chứng (mặc định thư mục hiện tại)")
@@ -256,6 +262,18 @@ def main(argv: list[str] | None = None) -> int:
             p.error(f"không có cấu hình đã khóa cho {args.code} {args.phan}")
         print(json.dumps(phu_thuoc.kiem(dong, phu_thuoc.doc_luat()), ensure_ascii=False, indent=1))
         return 0
+    if args.cmd == "chao":
+        from bid_core import dap_ung
+        from bid_core.muasamcong import db_mac_dinh
+
+        if len(args.tham_so) != (2 if args.viec == "chuan-bi" else 1):
+            p.error("chao chuan-bi cần <mã phần> <mã model>; chao dung cần <đề xuất.json>")
+        conn = connect(args.db or db_mac_dinh())
+        ham = dap_ung.chuan_bi_goi if args.viec == "chuan-bi" else dap_ung.dung_goi
+        r = ham(conn, args.target, *args.tham_so, ra=args.ra)
+        conn.close()
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r["loi"] else 0
     if args.cmd == "doi-chieu":
         from bid_core.doi_chieu import hien_hanh, kiem_lai
         from bid_core.muasamcong import db_mac_dinh

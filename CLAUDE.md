@@ -98,6 +98,8 @@ bid doan doi-chieu data/ocr-trang-anh  # trang ảnh: so câu đã chép với b
 bid doan tim "<mã model>" "<từ khóa>"  # tìm đoạn kèm file, trang, loại nguồn
 python eval/so_sanh.py           # chấm bộ ca so thông số (2.4)
 bid phu-thuoc IB... PP...        # kiểm cấu hình đã khóa theo luật phụ thuộc (2.3); chuẩn hãng: bid phu-thuoc - "<model>"
+bid chao chuan-bi HSMT-HSDT/IB... PP... "<model>"  # phiếu việc dựng cấu hình chào (2.5)
+bid chao dung HSMT-HSDT/IB... <đề xuất.json>  # cấu hình chào + bảng đáp ứng bản nháp (2.6); cách điền: skills/tskt-dap-ung
 ```
 
 `eval/run.py` sẽ thêm ở hạng mục 0.10/1.13. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `eval/golden/` golden set, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).

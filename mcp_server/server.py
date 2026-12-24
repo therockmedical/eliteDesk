@@ -27,7 +27,7 @@ def bid_status() -> dict:
     canh_bao = canh_bao_moi_truong()
     return {"version": __version__, "bid_home": str(bid_home()), "bid_home_dat": bool(os.environ.get(HOME_ENV)),
             "law_wiki": str(law_wiki_dir()), "canh_bao": canh_bao, "tools": [
-        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "hsmt_sua_doi", "cap_nhap_bang_ke", "med_tim_doan", "med_so_sanh", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
+        "bid_status", "hsmt_parse", "hsmt_extract_prepare", "hsmt_extract_save", "hsmt_extract_check", "hsmt_kiem_chap_nhan", "hsmt_duyet_nhap", "hsmt_sua_doi", "cap_nhap_bang_ke", "med_tim_doan", "med_so_sanh", "med_chao_chuan_bi", "med_chao_dung", "rules_nlkn", "rules_doi_chieu_ghi", "rules_doi_chieu_kiem", "law_get_article", "law_check_status", "law_verify_quote", "law_get_mau", "msc_luu_tra_cuu", "msc_watchlist", "msc_hsmt_import",
     ]}
 
 
@@ -189,6 +189,36 @@ def med_so_sanh(cap: list[dict]) -> list[dict]:
     from bid_core.so_sanh import so_sanh
 
     return [so_sanh(c["yc"], c["chao"]) for c in cap]
+
+
+@mcp.tool()
+def med_chao_chuan_bi(pkg_dir: str, phan: str, ma_model: str, ra: str = "", db: str = "") -> dict:
+    """Lập phiếu việc dựng cấu hình chào: yêu cầu của phần + cấu hình chuẩn hãng của model. Đọc file `phieu` trả về rồi
+    điền đề xuất theo skill `tskt-dap-ung`."""
+    from bid_core.dap_ung import chuan_bi_goi
+    from bid_core.db import connect
+    from bid_core.muasamcong import db_mac_dinh
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return chuan_bi_goi(conn, pkg_dir, phan, ma_model, ra or None)
+    finally:
+        conn.close()
+
+
+@mcp.tool()
+def med_chao_dung(pkg_dir: str, de_xuat: str, ra: str = "", db: str = "") -> dict:
+    """Đề xuất (đường dẫn file JSON) → cấu hình chào và bảng đáp ứng BẢN NHÁP. Code kiểm câu trích, số, đơn vị rồi mới so
+    ngưỡng; có `loi` thì sửa đề xuất và chạy lại. Không khóa cấu hình: người duyệt chốt rồi mới `bid cau-hinh-khoa`."""
+    from bid_core.dap_ung import dung_goi
+    from bid_core.db import connect
+    from bid_core.muasamcong import db_mac_dinh
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return dung_goi(conn, pkg_dir, de_xuat, ra or None)
+    finally:
+        conn.close()
 
 
 @mcp.tool()
