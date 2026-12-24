@@ -243,6 +243,9 @@ def _so_mot(yc: dict, chao: dict, gt_chao: str) -> dict:
         return kq
     if trong is None and tt == "trong_khoang" and tt_ch == "=" and not ss_ch:
         return _ket_luan(False, a, b)
+    if trong is None and tt == tt_ch == "=" and lo == hi and a["dai_luong"] == "dien_ap" and _NGUON_DIEN.search(
+            _chu(yc.get("tham_so"))):
+        return _ket_luan(True, a, b)  # HSMT cần 220 V, máy dùng được 100–240 V
     if trong is None:
         return _kq(CAN_LAM_RO, "giá trị hãng ghi chỉ đạt một phần khoảng yêu cầu")
     return _ket_luan(trong, a, b)

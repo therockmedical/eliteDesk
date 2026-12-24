@@ -34,5 +34,5 @@ def test_plugin_manifest():
     market = json.loads((root / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
     assert plugin["name"] == market["plugins"][0]["name"] == "bid-assistant"
     assert "sidecar-doc" in plugin["mcpServers"]
-    for skill in ("bid-assistant", "hsmt-analyze"):
+    for skill in ("bid-assistant", "hsmt-analyze", "tskt-dap-ung"):
         assert (root / "skills" / skill / "SKILL.md").is_file()
