@@ -4,9 +4,12 @@
 # khi: gặp một trong các từ khóa này thì áp luật (danh sách rỗng = luôn áp).
 # can: mỗi danh sách con là một món phải có, thỏa khi gặp một trong các từ khóa.
 # tru: dòng có từ này thì không tính là món phải có (ví dụ 'phổi giả cho dây thở' không phải dây thở).
-# muc: chan (thiếu là báo đỏ) / can_xem / tham_khao. can_cu: hang (có file, trang, quote) / de_xuat (suy luận nghiệp vụ,
+# muc: chan (thiếu là máy không chạy hoặc không đúng cấu hình) / can_xem / bo_sung. can_cu: hang (có file, trang, quote) / de_xuat (suy luận nghiệp vụ,
 # chưa có tài liệu hãng làm căn cứ, người duyệt quyết).
-phien_ban: 1
+# bo_sung: món mua ngoài được, không cần có trong catalogue của hãng; thiếu thì lưu ý mua thêm, không phải không đạt
+# (người dùng chốt 24/12/2026).
+# chi_hang: món chỉ hãng máy có. HSMT đòi đích danh món này thì có thể là cài theo hãng, cần xem.
+phien_ban: 2
 nhom:
   - ma: SA
     ten: "Máy siêu âm chẩn đoán"
@@ -25,6 +28,7 @@ nhom:
         khi: ["SOP-ARIETTA750-4", "RT-3D"]
         can: [["EU-9184"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 2
@@ -35,6 +39,7 @@ nhom:
         khi: ["VC35", "VC41V"]
         can: [["SOP-ARIETTA750-4"], ["EU-9184"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 25
@@ -45,6 +50,7 @@ nhom:
         khi: ["MXS1"]
         can: [["SOP-ARIETTA750-129"], ["EU-9207"], ["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 26
@@ -55,6 +61,7 @@ nhom:
         khi: ["SOP-ARIETTA750-129"]
         can: [["EU-9207"], ["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 2
@@ -65,6 +72,7 @@ nhom:
         khi: ["SOP-ARIETTA750-120"]
         can: [["SOP-ARIETTA750-74"], ["SOP-ARIETTA750-129"], ["EU-9207"], ["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 13
@@ -75,6 +83,7 @@ nhom:
         khi: ["SOP-ARIETTA750-58"]
         can: [["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 18
@@ -85,6 +94,7 @@ nhom:
         khi: ["SOP-ARIETTA750-15"]
         can: [["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 17
@@ -95,6 +105,7 @@ nhom:
         khi: ["SOP-ARIETTA750-11"]
         can: [["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 18
@@ -105,6 +116,7 @@ nhom:
         khi: ["SOP-ARIETTA750-16"]
         can: [["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 18
@@ -115,6 +127,7 @@ nhom:
         khi: ["SOP-ARIETTA750-34"]
         can: [["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 18
@@ -125,6 +138,7 @@ nhom:
         khi: ["SOP-ARIETTA750-47"]
         can: [["PEU-LISENDO880"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 11
@@ -135,6 +149,7 @@ nhom:
         khi: ["SOP-ARIETTA750-62"]
         can: [["EU-9185B"], ["PM-AR850-H004"], ["EZU-RVF1*", "MP-FX-AVA-40*"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 15
@@ -145,6 +160,7 @@ nhom:
         khi: ["SOP-ARIETTA750-84"]
         can: [["EU-9197"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 15
@@ -155,6 +171,7 @@ nhom:
         khi: ["SOP-ARIETTA750-85"]
         can: [["EU-9197"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 15
@@ -165,6 +182,7 @@ nhom:
         khi: ["UST-2265-2"]
         can: [["EU-9184"], ["EU-9187B"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 26
@@ -175,6 +193,7 @@ nhom:
         khi: ["EUP-L53L"]
         can: [["JB-293"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-ppg-arietta750ve-specifications-v50-e01.pdf"
         trang: 24
@@ -200,6 +219,7 @@ nhom:
         khi: ["Serial Radiography", "chụp chuỗi"]
         can: [["1417HD2", "1717HD2"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "PD504-037_MobileDaRt_MX9_Standard_version_k_type.pdf"
         trang: 2
@@ -209,6 +229,7 @@ nhom:
         khi: ["FPD", "tấm nhận ảnh"]
         can: [["bộ sạc pin", "sạc pin", "pin dự phòng"]]
         muc: can_xem
+        chi_hang: true
         can_cu: de_xuat
   - ma: XQC
     ten: "Hệ thống X-quang kỹ thuật số cố định"
@@ -241,6 +262,7 @@ nhom:
         khi: ["X-quang động", "dynamic digital radiography"]
         can: [["DI-X1", "trạm phân tích"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "Catalog - RADspeed_Pro_SR5_SST.pdf"
         trang: 7
@@ -267,7 +289,7 @@ nhom:
         model: "Azurion"
         khi: ["màn hình 32 inch"]
         can: [["boom hãng thứ ba"]]
-        muc: chan
+        muc: bo_sung
         can_cu: hang
         file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
         trang: 12
@@ -278,6 +300,7 @@ nhom:
         khi: ["FlexVision Pro"]
         can: [["FlexVision XL"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
         trang: 6
@@ -288,6 +311,7 @@ nhom:
         khi: ["cradle"]
         can: [["đỡ tay"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
         trang: 5
@@ -298,6 +322,7 @@ nhom:
         khi: ["đệm neuro"]
         can: [["mặt bàn neuro"]]
         muc: can_xem
+        chi_hang: true
         can_cu: hang
         file: "other-3-azurion-7-b20-12-specs-en-highlight-en.pdf"
         trang: 5
@@ -307,24 +332,25 @@ nhom:
         khi: ["màn hình thứ hai cho FlexSpot"]
         can: [["FlexSpot phòng điều khiển"]]
         muc: chan
+        chi_hang: true
         can_cu: de_xuat
       - id: DSA-06
         noi_dung: "Cổng nối bơm tiêm thuốc cản quang chỉ có ích khi có máy bơm tiêm (chào kèm hoặc bệnh viện đã có)"
         khi: ["kết nối bơm tiêm"]
         can: [["máy bơm tiêm"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
       - id: DSA-07
         noi_dung: "Phòng DSA cần tấm chắn tia (gắn bàn và treo trần)"
         khi: []
         can: [["tấm chắn tia"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
       - id: DSA-08
         noi_dung: "DSA nên có bộ lưu điện"
         khi: []
         can: [["UPS", "lưu điện"]]
-        muc: tham_khao
+        muc: bo_sung
         can_cu: de_xuat
   - ma: MT
     ten: "Máy theo dõi bệnh nhân"
@@ -337,6 +363,7 @@ nhom:
         khi: []
         can: [["Y212A", "Y212B", "Y213A", "Y213B", "YO-60IY1", "YO-60IY2", "YO-60AY1", "YO-60AY2"]]
         muc: can_xem
+        chi_hang: true
         can_cu: hang
         file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
         trang: 18
@@ -346,7 +373,7 @@ nhom:
         model: "BSM-3562"
         khi: []
         can: [["dây nguồn", "L936"]]
-        muc: chan
+        muc: bo_sung
         can_cu: hang
         file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
         trang: 18
@@ -357,6 +384,7 @@ nhom:
         khi: ["AA-372P", "AA-374P"]
         can: [["QI-374P"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-bsm-3000-series-catalog-10056-en.pdf"
         trang: 8
@@ -367,6 +395,7 @@ nhom:
         khi: ["IF-912P", "GF-210R", "GF-220R", "AE-918P"]
         can: [["QI-372P", "QI-374P"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
         trang: 4
@@ -377,6 +406,7 @@ nhom:
         khi: ["ZS-900P"]
         can: [["DI-590P"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
         trang: 4
@@ -385,25 +415,29 @@ nhom:
         noi_dung: "Cáp nối SpO2 không gồm đầu đo: phải có ít nhất 1 đầu đo SpO2"
         khi: []
         can: [["đầu đo SpO2", "cảm biến SpO2"]]
-        muc: chan
+        muc: bo_sung
         can_cu: de_xuat
       - id: MT-07
         noi_dung: "Dây nối IBP cần đầu đo/bộ cảm biến huyết áp xâm lấn dùng một lần"
         khi: ["dây nối IBP"]
         can: [["đầu đo huyết áp xâm lấn", "transducer", "cảm biến huyết áp xâm lấn"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
       - id: MT-08
         noi_dung: "Xe đẩy KC-600P cần bộ nối DI-370P"
         khi: ["KC-600P"]
         can: [["DI-370P"]]
         muc: can_xem
-        can_cu: de_xuat
+        chi_hang: true
+        can_cu: hang
+        file: "other-bsm-3000-series-technical-data-ver-07-41-en.pdf"
+        trang: 19
+        quote: "Cart, KC-600P Adaptor for cart, DI-370P"
       - id: MT-09
         noi_dung: "Có máy in thì cần giấy in"
         khi: ["máy in nhiệt", "WS-371P"]
         can: [["giấy in"]]
-        muc: tham_khao
+        muc: bo_sung
         can_cu: de_xuat
   - ma: NS
     ten: "Hệ thống nội soi ống mềm"
@@ -416,6 +450,7 @@ nhom:
         khi: []
         can: [["ống nội soi", "ống soi"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-p225-r03-e-epk-i8020c-lock.pdf"
         trang: 11
@@ -425,7 +460,7 @@ nhom:
         model: "EPK-i8020c"
         khi: []
         can: [["màn hình HD", "màn hình 4K", "màn hình"]]
-        muc: chan
+        muc: bo_sung
         can_cu: hang
         file: "other-p225-r03-e-epk-i8020c-lock.pdf"
         trang: 11
@@ -435,7 +470,7 @@ nhom:
         model: "EPK-i8020c"
         khi: ["OS-I3"]
         can: [["máy tính"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: hang
         file: "other-p225-r03-e-epk-i8020c-lock.pdf"
         trang: 30
@@ -444,13 +479,13 @@ nhom:
         noi_dung: "Dàn nội soi cần xe đẩy"
         khi: []
         can: [["xe đẩy"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
       - id: NS-05
         noi_dung: "Dàn nội soi cần máy hút dịch (hoặc hệ hút trung tâm)"
         khi: []
         can: [["máy hút"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
   - ma: BXL
     ten: "Bộ xử lý hình ảnh cho ống soi dùng một lần"
@@ -462,6 +497,7 @@ nhom:
         khi: []
         can: [["ống soi", "đèn soi"]]
         muc: chan
+        chi_hang: true
         can_cu: de_xuat
   - ma: TH
     ten: "Máy thở"
@@ -473,7 +509,7 @@ nhom:
         model: "Evita"
         khi: []
         can: [["GS500", "máy nén khí"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: hang
         file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
         trang: 28
@@ -484,6 +520,7 @@ nhom:
         khi: ["cảm biến CO2"]
         can: [["cuvette"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
         trang: 81
@@ -494,6 +531,7 @@ nhom:
         khi: ["sơ sinh"]
         can: [["cảm biến lưu lượng sơ sinh"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
         trang: 73
@@ -504,6 +542,7 @@ nhom:
         khi: ["G93140", "G93111"]
         can: [["8411074"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "other-9055601-04-ifu-evita-v800-v600-sw1-n-en.pdf"
         trang: 63
@@ -513,7 +552,7 @@ nhom:
         model: "Servo-c"
         khi: ["High Flow"]
         can: [["làm ẩm"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: hang
         file: "tech-83345-servo-c-product-brochure-en-nonus-digital-mx-8358-en.pdf"
         trang: 5
@@ -523,26 +562,26 @@ nhom:
         khi: []
         can: [["dây thở"]]
         tru: ["phổi giả", "tay đỡ"]
-        muc: chan
+        muc: bo_sung
         can_cu: de_xuat
       - id: TH-07
         noi_dung: "Cần làm ẩm khí thở: máy làm ẩm hoặc phin HME"
         khi: []
         can: [["máy làm ẩm", "bộ làm ẩm", "HME"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
       - id: TH-08
         noi_dung: "Máy thở cần xe đẩy hoặc đế đặt"
         khi: []
         can: [["xe đẩy", "đế đặt"]]
         tru: ["giá đa năng", "giá có ray"]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
       - id: TH-09
         noi_dung: "Nên có phổi giả để kiểm tra máy"
         khi: []
         can: [["phổi giả"]]
-        muc: tham_khao
+        muc: bo_sung
         can_cu: de_xuat
   - ma: TK
     ten: "Máy tiệt khuẩn nhiệt độ thấp plasma"
@@ -555,6 +594,7 @@ nhom:
         khi: []
         can: [["10144", "cassette hydrogen peroxide", "băng hóa chất"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "03 Feb ĐƯ TA plasma 1 cửa.pdf"
         trang: 3
@@ -565,6 +605,7 @@ nhom:
         khi: ["VELOCITY BI", "43210"]
         can: [["VELOCITY Reader", "43220"]]
         muc: chan
+        chi_hang: true
         can_cu: hang
         file: "03 Feb ĐƯ TA plasma 1 cửa.pdf"
         trang: 23
@@ -574,18 +615,19 @@ nhom:
         khi: ["43221", "10308"]
         can: [["VELOCITY Reader", "43220"]]
         muc: chan
+        chi_hang: true
         can_cu: de_xuat
       - id: TK-04
         noi_dung: "Cần túi/cuộn đóng gói Tyvek và chỉ thị hóa học"
         khi: []
         can: [["tyvek"], ["chỉ thị hóa học"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
       - id: TK-05
         noi_dung: "Máy có máy in trong: cần giấy in nhiệt"
         khi: ["máy in trong"]
         can: [["giấy in"]]
-        muc: tham_khao
+        muc: bo_sung
         can_cu: de_xuat
   - ma: OX
     ten: "Buồng oxy cao áp"
@@ -616,7 +658,7 @@ nhom:
         noi_dung: "Cần nguồn oxy cho hệ BIBS (bồn, dàn chai hoặc oxy trung tâm); danh mục hãng chỉ có nguồn khí nén"
         khi: []
         can: [["nguồn oxy", "bồn oxy", "dàn chai oxy", "oxy trung tâm"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
   - ma: BR
     ten: "Bồn rửa tay phẫu thuật"
@@ -629,6 +671,7 @@ nhom:
         khi: []
         can: [["điều khiển từ xa"]]
         muc: can_xem
+        chi_hang: true
         can_cu: hang
         file: "other-catalogue-mp-duo.pdf"
         trang: 1
@@ -637,7 +680,7 @@ nhom:
         noi_dung: "Rửa tay phẫu thuật cần nước đã lọc: lọc đầu vòi hoặc hệ lọc nước của bệnh viện"
         khi: []
         can: [["lọc"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
   - ma: BT
     ten: "Bơm truyền dịch"
@@ -650,6 +693,7 @@ nhom:
         khi: []
         can: [["dây truyền"]]
         muc: can_xem
+        chi_hang: true
         can_cu: hang
         file: "other-1-te-lf630-vn-vi.pdf"
         trang: 4
@@ -658,7 +702,7 @@ nhom:
         noi_dung: "Mỗi bơm cần kẹp cọc truyền hoặc hệ giá đỡ"
         khi: []
         can: [["kẹp cọc", "giá đỡ"]]
-        muc: can_xem
+        muc: bo_sung
         can_cu: de_xuat
   - ma: NT
     ten: "Máy phân tích nước tiểu"
@@ -670,6 +714,7 @@ nhom:
         khi: []
         can: [["que thử"]]
         muc: chan
+        chi_hang: true
         can_cu: de_xuat
       - id: NT-02
         noi_dung: "Cần dung dịch rửa và mẫu chuẩn/kiểm tra (QC)"
@@ -681,5 +726,5 @@ nhom:
         noi_dung: "Có máy in tích hợp: cần giấy in"
         khi: ["máy in"]
         can: [["giấy in"]]
-        muc: tham_khao
+        muc: bo_sung
         can_cu: de_xuat
