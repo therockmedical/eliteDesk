@@ -122,6 +122,15 @@ def test_mau_cua_hsmt(goi, kh):
     assert not any(r[0] == "Yêu cầu YC-3.2" and "120" in " ".join(r) for r in b)
 
 
+def test_diem_chan_so_luu_hanh_vao_viec_phai_xong(goi, kh):
+    from bid_core import luu_hanh
+
+    k, d = kh
+    luu_hanh.lap_phieu([d / "chao.json"], d / "luu-hanh.json")
+    k["luu_hanh"] = "luu-hanh.json"
+    assert "Số lưu hành, P1 Máy thử: Số lưu hành: chưa có bằng chứng" in _lap(goi, kh)["chua_duoc_nop"]
+
+
 def test_yeu_cau_bi_bo_quen(goi, kh):
     kh[0]["khong_ap_dung"] = []
     r = _lap(goi, kh)

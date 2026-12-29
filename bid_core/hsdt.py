@@ -286,7 +286,7 @@ def _xuat_bang(kh, goi, kq, chao, kho, mt, bs, giay, goi_r, chan, dich: Path) ->
 def lap(goi_dir: str | Path, ke_hoach: str | Path, ra: str | Path | None = None, conn=None) -> dict:
     """Kế hoạch hồ sơ → bảng tổng hợp, các mẫu của HSMT, thuyết minh nháp và thư mục gói nộp. Đường dẫn trong kế hoạch
     tính từ thư mục chứa file kế hoạch, `ra` mặc định cũng là thư mục đó. Trả tóm tắt; có `loi` thì không ghi gì."""
-    from bid_core import hsdt_word
+    from bid_core import hsdt_word, luu_hanh
 
     goi, ke_hoach = load_goi(goi_dir), Path(ke_hoach)
     ra = Path(ra) if ra else ke_hoach.parent
@@ -298,6 +298,9 @@ def lap(goi_dir: str | Path, ke_hoach: str | Path, ra: str | Path | None = None,
     if sai := [f"file cấu hình của {p} là của {c['ma_tbmt']} {c['ma_phan']}" for p, c in chao.items()
                if (c["ma_tbmt"], c["ma_phan"]) != (kq["ma_tbmt"], p)]:
         return {"loi": sai}
+    lh = luu_hanh.kiem(ke_hoach.parent / kh["luu_hanh"]) if kh.get("luu_hanh") else {"loi": [], "mon": []}
+    if lh["loi"]:
+        return {"loi": lh["loi"]}
     ra.mkdir(parents=True, exist_ok=True)
     if kh.get("boc_tach"):
         kh["boc_tach"] = ke_hoach.parent / kh["boc_tach"]
@@ -321,6 +324,7 @@ def lap(goi_dir: str | Path, ke_hoach: str | Path, ra: str | Path | None = None,
               if t.get("han", "Trước đóng thầu") == "Trước đóng thầu"),
             *(f"{p}: {n} thông số kỹ thuật còn việc phải xử lý" for p, c in chao.items()
               if (n := sum(d["viec"] not in ("xong", "cam_ket") for d in c["dap_ung"]))),
+            *(f"Số lưu hành, {m['ma']} {m['ten']}: {c['noi_dung']}" for m in lh["mon"] for c in m["co"] if c["muc"] == "chan"),
             *(f"{k}: {'; '.join(x)}" for k, x in goi_nop.kiem(ra / "goi-nop")["word_can_sua"].items())]
     if not kh.get("toi_da_mb"):
         chan.append("Chưa kiểm giới hạn dung lượng file của muasamcong: xem trên trang nộp thầu")

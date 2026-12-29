@@ -232,6 +232,33 @@ def cap_boc_tach(nguon: list[str], ra: str = "") -> dict:
 
 
 @mcp.tool()
+def med_luu_hanh_chuan_bi(phieu: str, chao: list[str]) -> dict:
+    """Lập phiếu trống kiểm số lưu hành từ các file *-chao-nhap.json. Điền phiếu từ giấy tờ đã bóc tách theo
+    references/so-luu-hanh-uu-dai.md rồi gọi med_luu_hanh_kiem. Không ghi đè phiếu đã có."""
+    from bid_core.luu_hanh import lap_phieu
+
+    return lap_phieu(chao, phieu)
+
+
+@mcp.tool()
+def med_luu_hanh_kiem(phieu: str, pkg_dir: str = "") -> dict:
+    """Kiểm phân loại A/B/C/D, số lưu hành, model, chủ sở hữu, hiệu lực ở ngày đóng thầu theo phiếu đã điền. Kết quả là cờ
+    kèm Điều, khoản NĐ 98/2021, không phải kết luận. `pkg_dir`: liệt kê thêm yêu cầu của HSMT về giấy lưu hành."""
+    from bid_core.luu_hanh import kiem
+
+    return kiem(phieu, pkg_dir or None)
+
+
+@mcp.tool()
+def rules_uu_dai(phieu: str, pkg_dir: str = "") -> dict:
+    """Tính ưu đãi hàng Việt Nam (Điều 5, 6 NĐ 214/2025), ΔG và xếp hạng từ phiếu JSON. Code tính, LLM không tự tính.
+    Giá dự thầu là thông tin mật: chỉ dùng số người dùng đưa; không thì để người dùng tự gõ vào sheet Thu_gia."""
+    from bid_core.uu_dai import chay
+
+    return chay(phieu, pkg_dir or None)
+
+
+@mcp.tool()
 def msc_hsdt_prepare(pkg_dir: str, ke_hoach: str, ra: str = "", db: str = "") -> dict:
     """Lập E-HSDT BẢN NHÁP từ kế hoạch hồ sơ (đường dẫn JSON, cách viết: skill hsdt-draft): bảng tài liệu cần bổ sung, ma
     trận yêu cầu → bằng chứng, dữ liệu webform, mẫu của HSMT, thuyết minh và thư mục gói nộp đã kiểm kèm sha256.

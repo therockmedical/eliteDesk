@@ -101,6 +101,8 @@ bid phu-thuoc IB... PP...        # kiểm cấu hình đã khóa theo luật ph�
 bid chao chuan-bi HSMT-HSDT/IB... PP... "<model>"  # phiếu việc dựng cấu hình chào (2.5)
 bid chao dung HSMT-HSDT/IB... <đề xuất.json>  # cấu hình chào + bảng đáp ứng bản nháp (2.6); cách điền: skills/tskt-dap-ung
 bid boc-tach data/ho-so/<thư mục>  # giấy tờ PDF, ảnh scan → chữ từng trang ở data/boc-tach (bước 2 của hsdt-draft)
+bid luu-hanh chuan-bi <phiếu.json> <chao-nhap.json>...  # phiếu kiểm số lưu hành (2.7), rồi: bid luu-hanh kiem <phiếu.json> --goi HSMT-HSDT/IB...
+bid uu-dai tinh <phiếu.json> --goi HSMT-HSDT/IB...  # ưu đãi hàng Việt Nam, ΔG, xếp hạng (2.8); bang-gia <file.xlsx>: người dùng tự gõ giá
 bid hsdt lap HSMT-HSDT/IB... data/hsdt/IB.../ke-hoach.json  # E-HSDT nháp + gói nộp (GĐ3): skills/hsdt-draft
 bid hsdt kiem data/hsdt/IB.../goi-nop  # kiểm lại gói ngay trước khi người dùng tự nộp
 ```
