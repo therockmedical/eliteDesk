@@ -14,19 +14,28 @@ công ty hay tài liệu hãng chưa đủ thì **vẫn làm tiếp**: để tr�
 1. **Đọc HSMT** (từ `_parsed/blocks.jsonl`): E-CDNT 10.8 và phần hướng dẫn trình bày hồ sơ ở Chương III (danh mục, cách chia
    thư mục, cách đặt tên file), các mẫu riêng của chủ đầu tư ở Chương V, webform ở Chương IV. Đọc `ket_qua.json` để lấy mã
    yêu cầu.
-2. **Đọc từng giấy tờ đang có** trước khi khai: đúng tên máy, đúng phiên bản chào, còn hiệu lực, đủ trang. Hồ sơ nhân sự là
-   dữ liệu cá nhân: không đọc vào phiên khi chưa ẩn danh, không ghi tên người vào kế hoạch.
+2. **Bóc tách và đọc từng giấy tờ đang có** trước khi khai:
+   - Chạy `cap_boc_tach` / `bid boc-tach <file hoặc thư mục>...`. Trang có lớp chữ được lấy sẵn vào `tr-<N>.md`. Trang scan
+     thành ảnh trong `can_doc`: mở từng ảnh, chép vào `tr-<N>.md` cùng thư mục. Chép nguyên văn cả số, dấu, bảng (bảng
+     Markdown); chỗ mờ ghi `[Không đọc được]`, không đoán; chữ ký, con dấu chỉ ghi `[có chữ ký]`, `[có dấu]`. Chạy lại lệnh
+     đến khi `con_phai_doc` bằng 0. Gặp `[ký hiệu?]` (≤, °, µ... mà file không cho đọc ra) thì xem lại trang gốc.
+   - Kiểm: đúng tên máy, đúng phiên bản chào, còn hiệu lực, đủ trang. Thông tin quan trọng (số giấy, ngày cấp, ngày hết hạn,
+     chủ sở hữu, chủng loại) khai vào `trich` của file để code kiểm lại câu.
+   - **Hồ sơ nhân sự** (bằng cấp, CCCD, lý lịch) là dữ liệu cá nhân: để riêng thư mục, không bóc chung, không mở vào phiên khi
+     chưa ẩn danh, không ghi tên người vào kế hoạch.
 3. **Viết kế hoạch** `data/hsdt/<IB>/ke-hoach.json`. Mọi đường dẫn tính từ thư mục chứa file này:
 
    ```json
-   {"ma_tbmt": "", "toi_da_mb": null,
+   {"ma_tbmt": "", "toi_da_mb": null, "boc_tach": "../../boc-tach",
     "nha_thau": {"<tiêu đề cột trong mẫu kê khai của HSMT>": "<giá trị người dùng cung cấp>"},
     "phan": {"<mã phần>": {"chao": "../../cau-hinh/<IB>/<IB>-<phần>-chao-nhap.json",
                             "mau_10b": {"nhan_hieu": "", "nam_san_xuat": "", "can_xem": ""}}},
     "tai_lieu": [
       {"ma": "I.3", "ten": "", "loai": "tu_cach_hop_le", "thu_muc": "Phan I - Nang luc/3. ...", "phan": "<bỏ nếu cả gói>",
        "yeu_cau": ["YC-0008"], "nguoi_cap": "", "con_thieu": "", "gia_dinh": "", "han": "Trước đóng thầu",
-       "file": [{"nguon": "../../ho-so/...pdf", "ten_nop": "<bỏ nếu giữ tên>"}], "ban_nhap": false},
+       "file": [{"nguon": "../../ho-so/...pdf", "ten_nop": "<bỏ nếu giữ tên>",
+                 "trich": [{"truong": "Số lưu hành", "gia_tri": "", "trang": 1, "quote": "<câu nguyên văn>"}]}],
+       "ban_nhap": false},
       {"ma": "W.12", "ten": "Mẫu 12.1", "loai": "don_va_gia", "thu_muc": "", "yeu_cau": [], "webform": true}],
     "webform": [{"mau": "02A", "o": "Hiệu lực E-HSDT", "gia_tri": "150 ngày", "block_id": "WF:38.5", "ghi_chu": ""}],
     "khong_ap_dung": [{"yeu_cau": ["YC-0042"], "ly_do": ""}],
@@ -38,6 +47,8 @@ công ty hay tài liệu hãng chưa đủ thì **vẫn làm tiếp**: để tr�
      214/2025. HSMT có quy định riêng (giấy phép bán hàng, cam kết bảo hành) thì thêm `"lam_ro": {"noi_dung", "block_id"}`.
    - `file` bỏ trống khi chưa có. **Không khai file không tồn tại, không thay bằng file của máy khác.** `con_thieu`: thiếu gì,
      vì sao file đang có chưa đủ. Người dùng bảo "coi như đủ" thì ghi vào `gia_dinh` kèm ngày; trạng thái vẫn là còn thiếu.
+   - `trich`: code so câu với bản bóc tách, ghi ở sheet `Thong_tin_giay_to`. Trang scan khớp vẫn là "người kiểm lại", vì
+     bản chữ do chính phiên này chép.
    - `mau`: file code tự sinh. Mẫu trong file Word của HSMT: `{"tu": "<block_id đầu>", "den": "<block_id cuối>",
      "dang": "xlsx" hoặc "docx", "ten": "Mau 21A"}`. Thuyết minh của một phần: `{"dang": "thuyet_minh", "ten": ""}`.
    - Tên file catalogue phải trùng tên mà bảng đáp ứng dẫn; code báo tên nào chưa có trong gói.

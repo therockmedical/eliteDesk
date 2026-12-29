@@ -5,7 +5,7 @@ from docx import Document
 from openpyxl import load_workbook
 from reportlab.pdfgen import canvas
 
-from bid_core import goi_nop, hsdt
+from bid_core import boc_tach, goi_nop, hsdt
 
 BLOCKS = [("CV", "Mở đầu chương", {}), ("CV", "Mẫu số 9A", {}), ("CV", "Kê khai nhà thầu", {}),
           ("CV", "STT", {"bang": 1, "hang": 1, "cot": 1}), ("CV", "Mã số thuế", {"bang": 1, "hang": 1, "cot": 2}),
@@ -48,6 +48,7 @@ def kh(tmp_path):
     d.mkdir(parents=True)
     c = canvas.Canvas(str(d / "spec.pdf"))
     c.drawString(40, 700, "Operating time 120 minutes")
+    c.drawString(40, 600, "Specifications of the test unit X1")
     c.save()
     may = {"ten": "Máy thử", "model": "X1", "hang": "H", "xuat_xu": "Đức", "so_luong": 1.0, "don_vi": "bộ",
            "may_chinh": True, "vai_tro": "máy chính", "bang_chung": ["spec.pdf tr.1 (hãng)"]}
@@ -170,3 +171,19 @@ def test_goi_nop_khong_xoa_file_nguoi_dung(tmp_path):
     khac.mkdir()
     (khac / "x.txt").write_text("x")
     assert goi_nop.lap(muc, khac)["loi"] and (khac / "x.txt").exists()
+
+
+def test_thong_tin_giay_to_kiem_cau_trich(goi, kh):
+    k, d = kh
+    boc_tach.boc([d / "spec.pdf"], d / "boc")
+    k["boc_tach"] = "boc"
+    cau = {"truong": "Thời gian chạy", "gia_tri": "120", "trang": 1, "quote": "Operating time 120 minutes"}
+    f = k["tai_lieu"][3]["file"][0]
+    f["trich"] = [cau, {**cau, "gia_tri": "150", "quote": "Operating time 150 minutes"}]
+    r = _lap(goi, kh)
+    assert [x["Kiểm câu trích"] for x in _bang(r["tong_hop"], "Thong_tin_giay_to")] == [
+        boc_tach.KET_QUA[boc_tach.KHOP], boc_tach.KET_QUA[boc_tach.LECH]]
+    f["trich"] = [{**cau, "gia_tri": "130"}]
+    assert "130" in str(_lap(goi, kh)["loi"])
+    f["trich"], k["tai_lieu"][3]["loai"] = [cau], "nhan_su"
+    assert "nhân sự" in str(_lap(goi, kh)["loi"])

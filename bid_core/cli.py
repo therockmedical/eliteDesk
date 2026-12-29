@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid chao`, `bid hsdt`, `bid sua-doi`, `bid status`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid chao`, `bid boc-tach`, `bid hsdt`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -171,6 +171,9 @@ def main(argv: list[str] | None = None) -> int:
     ch.add_argument("tham_so", nargs="+", help="chuan-bi: <mã phần> <mã model> | dung: <đề xuất.json>")
     ch.add_argument("--ra", help="Thư mục ghi (mặc định data/cau-hinh/<IB>)")
     ch.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    bt = sub.add_parser("boc-tach", help="Bóc giấy tờ PDF, ảnh scan thành chữ từng trang; trang ảnh kết xuất PNG để đọc")
+    bt.add_argument("nguon", nargs="+", help="File PDF/PNG/JPG hoặc thư mục")
+    bt.add_argument("--ra", help="Thư mục ghi (mặc định data/boc-tach)")
     hs = sub.add_parser("hsdt", help="Lập E-HSDT bản nháp và gói nộp (giai đoạn 3); không upload, không ký")
     hs.add_argument("viec", choices=("lap", "kiem"))
     hs.add_argument("target", help="lap: thư mục gói (có _parsed/extract/ket_qua.json) | kiem: thư mục goi-nop")
@@ -275,6 +278,13 @@ def main(argv: list[str] | None = None) -> int:
         ham = dap_ung.chuan_bi_goi if args.viec == "chuan-bi" else dap_ung.dung_goi
         with closing(connect(args.db or db_mac_dinh())) as conn:
             r = ham(conn, args.target, *args.tham_so, ra=args.ra)
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r["loi"] else 0
+    if args.cmd == "boc-tach":
+        from bid_core.boc_tach import boc
+        from bid_core.paths import bid_home
+
+        r = boc(args.nguon, args.ra or bid_home() / "data" / "boc-tach")
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r["loi"] else 0
     if args.cmd == "hsdt":

@@ -12,8 +12,8 @@ import json
 import re
 from pathlib import Path
 
+from bid_core import boc_tach, goi_nop, nang_luc
 from bid_core import dap_ung as du
-from bid_core import goi_nop, nang_luc
 from bid_core.extract.checklist import tang_cua
 from bid_core.extract.goi import GoiDaParse, load_goi
 
@@ -56,6 +56,13 @@ def kiem_ke_hoach(kh: dict, goi: GoiDaParse, kq: dict) -> list[str]:
             loi.append(f"{t['ma']}: loại {t['loai']} không có trong bảng làm rõ, cần `lam_ro` kèm block_id")
         if t.get("lam_ro") and t["lam_ro"].get("block_id") not in goi.khoi:
             loi.append(f"{t['ma']}: `lam_ro` thiếu block_id có trong HSMT")
+        trich = [x for f in t.get("file", []) for x in f.get("trich", [])]
+        if trich and t["loai"] == "nhan_su":
+            loi.append(f"{t['ma']}: hồ sơ nhân sự là dữ liệu cá nhân, không đưa `trich` vào kế hoạch")
+        if trich and not kh.get("boc_tach"):
+            loi.append(f"{t['ma']}: có `trich` mà kế hoạch chưa ghi thư mục `boc_tach`")
+        loi += [f"{t['ma']}: số {', '.join(la)} của '{x['truong']}' không có trong câu trích" for x in trich
+                if (la := du._so_la(x["gia_tri"], x["quote"]) or boc_tach.ngay_la(x["gia_tri"], x["quote"]))]
         if t.get("phan") and t["phan"] not in kh.get("phan", {}):
             loi.append(f"{t['ma']}: phần {t['phan']} không có trong `phan`")
     loi += [f"khong_ap_dung {', '.join(x['yeu_cau'])}: chưa ghi lý do" for x in kh.get("khong_ap_dung", [])
@@ -141,6 +148,13 @@ def can_bo_sung(kh: dict) -> list[dict]:
     return sorted(hang, key=lambda t: (bac.get(_lam_ro(t)[0], 2), list(TRANG_THAI).index(trang_thai(t))))
 
 
+def thong_tin_giay_to(kh: dict) -> list[dict]:
+    """Thông tin chép từ giấy tờ (số giấy, ngày, model...), mỗi dòng kèm kết quả kiểm câu trích với bản bóc tách."""
+    return [{"ma": t["ma"], "file": Path(f["nguon"]).name, **x,
+             "ket_qua": boc_tach.kiem_trich(f["nguon"], kh["boc_tach"], x["trang"], x["quote"])}
+            for t in kh["tai_lieu"] for f in t.get("file", []) if Path(f["nguon"]).is_file() for x in f.get("trich", [])]
+
+
 def cau_hinh_da_khoa(chao: dict[str, dict]) -> list[str]:
     """Phần nào chưa khóa cấu hình, hoặc bản khóa khác bản đang chào."""
     out = []
@@ -213,7 +227,7 @@ def _webform(wb, kh: dict, goi: GoiDaParse, chao: dict, kho: dict | None) -> Non
 # ---------------------------------------------------------------- lập cả bộ
 
 
-def _xuat_bang(kh, goi, kq, chao, kho, mt, bs, goi_r, chan, dich: Path) -> None:
+def _xuat_bang(kh, goi, kq, chao, kho, mt, bs, giay, goi_r, chan, dich: Path) -> None:
     from openpyxl import Workbook
 
     wb = Workbook()
@@ -242,6 +256,12 @@ def _xuat_bang(kh, goi, kq, chao, kho, mt, bs, goi_r, chan, dich: Path) -> None:
         ("Căn cứ", 24), ("Nguồn trong E-HSMT", 34)),
         [([m["id"], m["phan"], m["tang"], m["noi_dung"], m["quote"], m["tai_lieu"], m["trang_thai"], m["bang_chung"],
            m["gia_dinh"], m["lam_ro"], m["can_cu"], m["nguon"]], m["mau"]) for m in mt])
+    mau = {boc_tach.KHOP: _MAU_TT[CO], boc_tach.DOC_ANH: _MAU_TT[CAN_XEM]}
+    du._ve_bang(wb.create_sheet("Thong_tin_giay_to"), (
+        ("Mã", 8), ("File", 44), ("Trang", 8), ("Thông tin", 26), ("Giá trị", 40), ("Câu trong giấy tờ", 60),
+        ("Kiểm câu trích", 32), ("Người kiểm xác nhận", 24)),
+        [([g["ma"], g["file"], g["trang"], g["truong"], g["gia_tri"], g["quote"], boc_tach.KET_QUA[g["ket_qua"]], ""],
+          mau.get(g["ket_qua"], _MAU_TT[THIEU])) for g in giay])
     _webform(wb, kh, goi, chao, kho)
     theo_ma: dict[str, list[dict]] = {}
     for f in goi_r["file"]:
@@ -279,6 +299,8 @@ def lap(goi_dir: str | Path, ke_hoach: str | Path, ra: str | Path | None = None,
                if (c["ma_tbmt"], c["ma_phan"]) != (kq["ma_tbmt"], p)]:
         return {"loi": sai}
     ra.mkdir(parents=True, exist_ok=True)
+    if kh.get("boc_tach"):
+        kh["boc_tach"] = ke_hoach.parent / kh["boc_tach"]
     muc = []
     for t in kh["tai_lieu"]:
         t["file"] = [{"nguon": str(ke_hoach.parent / f["nguon"]), **{k: v for k, v in f.items() if k != "nguon"}}
@@ -290,8 +312,11 @@ def lap(goi_dir: str | Path, ke_hoach: str | Path, ra: str | Path | None = None,
     goi_r = goi_nop.lap(muc, ra / "goi-nop", kh.get("toi_da_mb"))
     mt, chua = ma_tran(kh, kq, chao)
     bs = can_bo_sung(kh)
+    giay = thong_tin_giay_to(kh)
     dem = {TRANG_THAI[k]: n for k in TRANG_THAI if (n := sum(trang_thai(t) == k for t in kh["tai_lieu"]))}
     chan = [*goi_r["loi"], *cau_hinh_da_khoa(chao), *tham_chieu_thieu(chao, {Path(f["duong_dan"]).name for f in goi_r["file"]}), *(f"{y}: chưa xếp vào tài liệu nào" for y in chua),
+            *(f"{g['ma']}: '{g['truong']}' ({g['file']} tr.{g['trang']}): {boc_tach.KET_QUA[g['ket_qua']]}" for g in giay
+              if g["ket_qua"] != boc_tach.KHOP),
             *(f"{t['ma']} {t['ten']}: {TRANG_THAI[trang_thai(t)].lower()}" for t in bs
               if t.get("han", "Trước đóng thầu") == "Trước đóng thầu"),
             *(f"{p}: {n} thông số kỹ thuật còn việc phải xử lý" for p, c in chao.items()
@@ -299,6 +324,6 @@ def lap(goi_dir: str | Path, ke_hoach: str | Path, ra: str | Path | None = None,
     if not kh.get("toi_da_mb"):
         chan.append("Chưa kiểm giới hạn dung lượng file của muasamcong: xem trên trang nộp thầu")
     f = ra / f"{kq['ma_tbmt']}-HSDT-tong-hop.xlsx"
-    _xuat_bang(kh, goi, kq, chao, nang_luc.hien_hanh(conn) if conn else None, mt, bs, goi_r, chan, f)
+    _xuat_bang(kh, goi, kq, chao, nang_luc.hien_hanh(conn) if conn else None, mt, bs, giay, goi_r, chan, f)
     return {"tong_hop": str(f), "goi_nop": str(ra / "goi-nop"), "so_yeu_cau": len(mt), "chua_xep": chua,
             "tai_lieu": dem, "so_file": len(goi_r["file"]), "chua_duoc_nop": chan, "loi": []}

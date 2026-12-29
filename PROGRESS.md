@@ -73,7 +73,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 | # | Hạng mục | Trạng thái | Ghi chú |
 |---|---|---|---|
-| 3.1 | Kho năng lực đầy đủ | ⏳ | Chờ hồ sơ công ty (đăng ký kinh doanh, báo cáo tài chính, hợp đồng, nhân sự). Bảng kê 1.9 đã nối vào dữ liệu webform 05A, 07, 08. Đọc hồ sơ scan: chờ phần bóc tách PDF |
+| 3.1 | Kho năng lực đầy đủ | ⏳ | Chờ hồ sơ công ty (đăng ký kinh doanh, báo cáo tài chính, hợp đồng, nhân sự). Bảng kê 1.9 đã nối vào dữ liệu webform 05A, 07, 08. 29/12/2026: bóc tách giấy tờ `bid boc-tach` (`bid_core/boc_tach.py`), MCP `cap_boc_tach`, nối vào bước 2 của skill `hsdt-draft`: trang có lớp chữ lấy bằng code, trang scan kết xuất ảnh để phiên Claude Code đọc, câu trích kiểm lại bằng code (sheet `Thong_tin_giay_to`). Học cách làm của `boc-tach-pdf` (xlvp), không chép mã vì chưa có giấy phép |
 | 3.2 | Yêu cầu → bằng chứng, báo cáo khoảng trống | 🔄 | 29/12/2026: `bid_core/hsdt.py`: mọi yêu cầu phải thuộc một tài liệu, dòng webform hoặc nêu lý do không áp dụng; cột "Khắc phục được qua làm rõ?" theo Điều 30 NĐ 214/2025 hoặc quy định riêng của HSMT; giả định "coi như đủ" ghi cột riêng, trạng thái vẫn là còn thiếu. Chạy thử IB2600622367: không yêu cầu nào chưa xếp. Còn gợi ý hợp đồng tương tự (cần 3.1) |
 | 3.3 | Dữ liệu webform, danh mục file, thuyết minh kỹ thuật | 🔄 | 29/12/2026: sheet `WF_*` (số lấy từ HSMT được kiểm có trong khối dẫn), mẫu riêng của HSMT chép từ file Word gốc, thuyết minh chỉ dùng thông số có câu trích (`bid_core/hsdt_word.py`). Còn soát định dạng Word |
 | 3.4 | Skill `hsdt-draft` | 🔄 | 29/12/2026: `skills/hsdt-draft`, ma trận nằm trong Excel tổng hợp; chưa làm bản artifact |
@@ -98,6 +98,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Nhật ký
 
+- 29/12/2026: thêm bóc tách PDF, ảnh scan cho việc lập HSDT theo yêu cầu người dùng (0.2.7).
 - 29/12/2026: người dùng cho sang giai đoạn 3 (lập HSDT) trong lúc chờ tài liệu hãng; có `bid hsdt`, skill `hsdt-draft`, thử trên IB2600622367. 2.7, 2.8, 2.10 làm sau.
 - 24/12/2026: sửa nốt các mục còn lại của bản review ngoài: khớp mờ `quote` (HSMT và luật) đòi đủ đúng các con số ("12 inch" không còn khớp "15 inch"), nhận quote ngắn lệch một ký tự và đoạn mở đầu sau dấu ngoặc; E-CDNT 18.2 cùng dòng với nội dung; bỏ link trỏ ra ngoài trong file nén. 80/80 ca so thông số và điểm golden 12 gói không đổi. Phiên bản 0.2.5; `vendor/msc` vào `.gitignore`.
 - 24/12/2026: sửa theo bản review ngoài, phần đóng gói: phiên bản 0.2.4 thống nhất ở mọi nơi, MCP chạy `uv run --frozen`, CI thêm Python 3.11, Windows và kiểm `uv.lock`; bỏ submodule `vendor/msc`; test kiểm kết quả trích đã lưu theo schema.
