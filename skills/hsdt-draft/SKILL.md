@@ -23,10 +23,14 @@ công ty hay tài liệu hãng chưa đủ thì **vẫn làm tiếp**: để tr�
      chủ sở hữu, chủng loại) khai vào `trich` của file để code kiểm lại câu.
    - **Hồ sơ nhân sự** (bằng cấp, CCCD, lý lịch) là dữ liệu cá nhân: để riêng thư mục, không bóc chung, không mở vào phiên khi
      chưa ẩn danh, không ghi tên người vào kế hoạch.
+   - **Số lưu hành:** `med_luu_hanh_chuan_bi` / `bid luu-hanh chuan-bi data/phap-ly/<IB>-so-luu-hanh.json <chao-nhap.json>...`,
+     điền phiếu theo `references/so-luu-hanh-uu-dai.md`, rồi `med_luu_hanh_kiem` / `bid luu-hanh kiem`. Khai phiếu vào
+     `luu_hanh` của kế hoạch: điểm chặn tự vào `chua_duoc_nop`.
 3. **Viết kế hoạch** `data/hsdt/<IB>/ke-hoach.json`. Mọi đường dẫn tính từ thư mục chứa file này:
 
    ```json
    {"ma_tbmt": "", "toi_da_mb": null, "boc_tach": "../../boc-tach",
+    "luu_hanh": "<phiếu số lưu hành, bỏ nếu chưa có>",
     "nha_thau": {"<tiêu đề cột trong mẫu kê khai của HSMT>": "<giá trị người dùng cung cấp>"},
     "phan": {"<mã phần>": {"chao": "../../cau-hinh/<IB>/<IB>-<phần>-chao-nhap.json",
                             "mau_10b": {"nhan_hieu": "", "nam_san_xuat": "", "can_xem": ""}}},
@@ -63,6 +67,8 @@ công ty hay tài liệu hãng chưa đủ thì **vẫn làm tiếp**: để tr�
    File Word: chỗ phải điền tô vàng, `(*)` là câu của hãng còn chờ duyệt. Code soát từng file (chỗ trống, dấu nháp, Track
    Changes, chú thích, khổ giấy, phông) và ghi vào `chua_duoc_nop`. Thông số chưa đủ bằng chứng chỉ ở sheet
    `Thong_so_can_xu_ly`, không viết vào thuyết minh.
+   Ưu đãi và ΔG: `rules_uu_dai` / `bid uu-dai` (cách điền ở cùng tài liệu). Giá là thông tin mật: người dùng không muốn
+   đưa giá thì xuất `bid uu-dai bang-gia <file.xlsx>` để họ tự gõ.
 5. **Báo người dùng** theo sheet `Can_bo_sung`: việc không sửa được sau đóng thầu nói trước, rồi tới giấy xin hãng, rồi giấy
    của công ty. Nêu riêng chỗ có nguy cơ không đạt. Dẫn `chua_duoc_nop`, không nói hồ sơ đã sẵn sàng khi danh sách còn dòng.
 6. **Trước khi nộp:** người dùng thay bản nháp bằng bản đã ký, chạy lại bước 4, rồi `msc_hsdt_kiem` / `bid hsdt kiem

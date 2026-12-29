@@ -365,10 +365,10 @@ Mỗi yêu cầu kỹ thuật trong HSMT là một dòng trong bảng đáp ứn
 - **Dự thảo cần theo dõi (không dùng làm căn cứ):** dự thảo thông tư của Bộ Y tế năm 2026 (chưa có số, ngày trong bản đã đọc; chưa rõ đã ban hành) có điều khoản thử nghiệm an toàn và tính năng kỹ thuật đối với thiết bị mua sắm sau 30/6/2027, và với mua sắm trước 01/7/2027 thì hoàn tất thử nghiệm trước 01/01/2028.
 
 **Các kiểm tra theo từng thiết bị chào:**
-- **Phân loại theo mức độ rủi ro (Điều 4 NĐ 98/2021, chưa đối chiếu nguyên văn):** loại A (rủi ro thấp), B (trung bình thấp), C (trung bình cao), D (rủi ro cao).
-- **Số lưu hành (Điều 21 NĐ 98/2021, chưa đối chiếu nguyên văn):** loại A, B dùng số công bố tiêu chuẩn áp dụng; loại C, D dùng số giấy chứng nhận đăng ký lưu hành. Số lưu hành có giá trị không thời hạn, trừ trường hợp cấp khẩn cấp. Với số lưu hành cấp theo chế độ cũ (ví dụ thiết bị chẩn đoán in vitro cấp 2014–2019), kiểm tra mốc chuyển tiếp theo NĐ 04/2025 (mốc 30/6/2025 đã qua, theo bản tóm tắt).
+- **Phân loại theo mức độ rủi ro (Điều 4 NĐ 98/2021, đã đối chiếu nguyên văn 29/12/2026):** loại A (rủi ro thấp), B (trung bình thấp), C (trung bình cao), D (rủi ro cao).
+- **Số lưu hành (Điều 21 NĐ 98/2021, đã đối chiếu nguyên văn 29/12/2026):** loại A, B dùng số công bố tiêu chuẩn áp dụng; loại C, D dùng số giấy chứng nhận đăng ký lưu hành. Số lưu hành có giá trị không thời hạn, trừ trường hợp cấp khẩn cấp. Với số lưu hành cấp theo chế độ cũ (ví dụ thiết bị chẩn đoán in vitro cấp 2014–2019), kiểm tra mốc chuyển tiếp ở Điều 76 (nhiều loại giấy cũ hết giá trị 30/6/2025).
 - Loại phân loại có khớp số lưu hành không; số lưu hành có đúng model, đúng chủ sở hữu không; còn hiệu lực không.
-- **Công khai giá thiết bị y tế** (NĐ 98/2021 đã sửa đổi, chưa đối chiếu nguyên văn): model chào đã công khai giá trên Cổng thông tin của Bộ Y tế chưa; giá chào so với giá công khai. Chỉ gắn cờ.
+- **Giá thiết bị y tế** (Điều 44, 45 NĐ 98/2021, đã đối chiếu nguyên văn 29/12/2026): niêm yết giá và kê khai giá theo pháp luật về giá, thay cho "công khai giá". Giá chào so với giá niêm yết. Chỉ gắn cờ.
 - **Các mục khác (ghi vào checklist theo từng gói, không mặc định có hay không):** giấy phép nhập khẩu (không đặt mặc định bắt buộc; điều kiện áp dụng phải tra nguyên văn), chứng nhận chất lượng, hướng dẫn sử dụng, bảo hành và bảo trì, đào tạo sử dụng, kiểm định/hiệu chuẩn đối với thiết bị đo và thiết bị bức xạ theo pháp luật chuyên ngành.
 
 **Điều khoản Luật Đấu thầu và NĐ 214/2025 liên quan riêng đến thiết bị y tế (đã thấy trong law-wiki, cần đọc nguyên văn trước khi áp dụng):**

@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid chao`, `bid boc-tach`, `bid hsdt`, `bid sua-doi`, `bid status`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid chao`, `bid boc-tach`, `bid luu-hanh`, `bid uu-dai`, `bid hsdt`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -174,6 +174,16 @@ def main(argv: list[str] | None = None) -> int:
     bt = sub.add_parser("boc-tach", help="Bóc giấy tờ PDF, ảnh scan thành chữ từng trang; trang ảnh kết xuất PNG để đọc")
     bt.add_argument("nguon", nargs="+", help="File PDF/PNG/JPG hoặc thư mục")
     bt.add_argument("--ra", help="Thư mục ghi (mặc định data/boc-tach)")
+    lh = sub.add_parser("luu-hanh", help="Kiểm phân loại, số lưu hành của hàng chào (2.7); cách điền: references/so-luu-hanh-uu-dai.md")
+    lh.add_argument("viec", choices=("chuan-bi", "kiem"))
+    lh.add_argument("file", nargs="+", help="chuan-bi: <phiếu ghi ra.json> <chao-nhap.json>... | kiem: <phiếu.json>")
+    lh.add_argument("--chuan-hang", action="store_true", help="chuan-bi: lấy cấu hình chuẩn hãng trong CSDL")
+    lh.add_argument("--goi", help="kiem: thư mục gói, để liệt kê yêu cầu của HSMT về giấy lưu hành")
+    lh.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    ud = sub.add_parser("uu-dai", help="Tính ưu đãi hàng Việt Nam, ΔG, xếp hạng (2.8); cách điền: references/so-luu-hanh-uu-dai.md")
+    ud.add_argument("viec", choices=("tinh", "bang-gia"))
+    ud.add_argument("file", help="tinh: <phiếu.json> | bang-gia: <file.xlsx> trống để tự gõ giá trong Excel")
+    ud.add_argument("--goi", help="tinh: thư mục gói, để đối chiếu phương pháp, mức ưu đãi và ΔG với HSMT")
     hs = sub.add_parser("hsdt", help="Lập E-HSDT bản nháp và gói nộp (giai đoạn 3); không upload, không ký")
     hs.add_argument("viec", choices=("lap", "kiem"))
     hs.add_argument("target", help="lap: thư mục gói (có _parsed/extract/ket_qua.json) | kiem: thư mục goi-nop")
@@ -285,6 +295,25 @@ def main(argv: list[str] | None = None) -> int:
         from bid_core.paths import bid_home
 
         r = boc(args.nguon, args.ra or bid_home() / "data" / "boc-tach")
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r["loi"] else 0
+    if args.cmd == "luu-hanh":
+        from bid_core import luu_hanh
+        from bid_core.muasamcong import db_mac_dinh
+
+        if args.viec == "kiem":
+            r = luu_hanh.kiem(args.file[0], args.goi)
+        elif args.chuan_hang:
+            with closing(connect(args.db or db_mac_dinh())) as conn:
+                r = luu_hanh.lap_phieu(args.file[1:], args.file[0], conn)
+        else:
+            r = luu_hanh.lap_phieu(args.file[1:], args.file[0])
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r["loi"] else 0
+    if args.cmd == "uu-dai":
+        from bid_core import uu_dai
+
+        r = uu_dai.chay(args.file, args.goi) if args.viec == "tinh" else {"loi": [], "file": uu_dai.mau_thu_gia(args.file)}
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r["loi"] else 0
     if args.cmd == "hsdt":
