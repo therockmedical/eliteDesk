@@ -221,6 +221,17 @@ def med_chao_dung(pkg_dir: str, de_xuat: str, ra: str = "", db: str = "") -> dic
 
 
 @mcp.tool()
+def cap_boc_tach(nguon: list[str], ra: str = "") -> dict:
+    """Bóc giấy tờ PDF/PNG/JPG (file hoặc thư mục) thành chữ từng trang vào data/boc-tach. Trang ảnh được kết xuất PNG:
+    đọc ảnh trong `can_doc`, chép nguyên văn vào `tr-<N>.md` cùng thư mục, gọi lại để biết còn trang nào. Không trả nội
+    dung. Hồ sơ nhân sự là dữ liệu cá nhân: không mở ảnh hay file chữ của chúng khi chưa ẩn danh."""
+    from bid_core.boc_tach import boc
+    from bid_core.paths import bid_home
+
+    return boc(nguon, ra or bid_home() / "data" / "boc-tach")
+
+
+@mcp.tool()
 def msc_hsdt_prepare(pkg_dir: str, ke_hoach: str, ra: str = "", db: str = "") -> dict:
     """Lập E-HSDT BẢN NHÁP từ kế hoạch hồ sơ (đường dẫn JSON, cách viết: skill hsdt-draft): bảng tài liệu cần bổ sung, ma
     trận yêu cầu → bằng chứng, dữ liệu webform, mẫu của HSMT, thuyết minh và thư mục gói nộp đã kiểm kèm sha256.

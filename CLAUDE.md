@@ -100,6 +100,7 @@ python eval/so_sanh.py           # chấm bộ ca so thông số (2.4)
 bid phu-thuoc IB... PP...        # kiểm cấu hình đã khóa theo luật phụ thuộc (2.3); chuẩn hãng: bid phu-thuoc - "<model>"
 bid chao chuan-bi HSMT-HSDT/IB... PP... "<model>"  # phiếu việc dựng cấu hình chào (2.5)
 bid chao dung HSMT-HSDT/IB... <đề xuất.json>  # cấu hình chào + bảng đáp ứng bản nháp (2.6); cách điền: skills/tskt-dap-ung
+bid boc-tach data/ho-so/<thư mục>  # giấy tờ PDF, ảnh scan → chữ từng trang ở data/boc-tach (bước 2 của hsdt-draft)
 bid hsdt lap HSMT-HSDT/IB... data/hsdt/IB.../ke-hoach.json  # E-HSDT nháp + gói nộp (GĐ3): skills/hsdt-draft
 bid hsdt kiem data/hsdt/IB.../goi-nop  # kiểm lại gói ngay trước khi người dùng tự nộp
 ```

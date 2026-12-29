@@ -45,11 +45,12 @@ wheels = [
 
 [[package]]
 name = "bid-assistant"
-version = "0.2.6"
+version = "0.2.7"
 source = { editable = "." }
 dependencies = [
     { name = "jsonschema" },
     { name = "openpyxl" },
+    { name = "pillow" },
     { name = "pypdfium2" },
     { name = "python-docx" },
     { name = "pyyaml" },
@@ -70,6 +71,7 @@ requires-dist = [
     { name = "jsonschema", specifier = ">=4.22" },
     { name = "mcp", marker = "extra == 'mcp'", specifier = ">=1.9,<2" },
     { name = "openpyxl", specifier = ">=3.1" },
+    { name = "pillow", specifier = ">=10" },
     { name = "pypdfium2", specifier = ">=4.30" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8" },
     { name = "python-docx", specifier = ">=1.1" },
