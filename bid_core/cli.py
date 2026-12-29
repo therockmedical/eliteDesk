@@ -1,4 +1,4 @@
-"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid chao`, `bid sua-doi`, `bid status`,
+"""CLI: `bid init-db`, `bid parse`, `bid parse-file`, `bid extract-*`, `bid msc-watchlist`, `bid hsmt-import`, `bid duyet-nhap`, `bid doi-chieu`, `bid nang-luc-nhap`, `bid nlkn`, `bid cau-hinh-khoa`, `bid doan`, `bid phu-thuoc`, `bid chao`, `bid hsdt`, `bid sua-doi`, `bid status`,
 `bid law`, `bid law-index`."""
 
 from __future__ import annotations
@@ -171,6 +171,12 @@ def main(argv: list[str] | None = None) -> int:
     ch.add_argument("tham_so", nargs="+", help="chuan-bi: <mã phần> <mã model> | dung: <đề xuất.json>")
     ch.add_argument("--ra", help="Thư mục ghi (mặc định data/cau-hinh/<IB>)")
     ch.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
+    hs = sub.add_parser("hsdt", help="Lập E-HSDT bản nháp và gói nộp (giai đoạn 3); không upload, không ký")
+    hs.add_argument("viec", choices=("lap", "kiem"))
+    hs.add_argument("target", help="lap: thư mục gói (có _parsed/extract/ket_qua.json) | kiem: thư mục goi-nop")
+    hs.add_argument("ke_hoach", nargs="?", help="lap: file kế hoạch hồ sơ JSON (cách viết: skills/hsdt-draft)")
+    hs.add_argument("--ra", help="Thư mục ghi (mặc định: thư mục chứa file kế hoạch)")
+    hs.add_argument("--db", help="CSDL SQLite (mặc định $BID_DB hoặc data/bid.sqlite3)")
     dc = sub.add_parser("doi-chieu", help="Kiểm lại nhật ký đối chiếu: bằng chứng đổi/mất thì kết luận cần kiểm lại")
     dc.add_argument("ma_tbmt", help="Mã IB")
     dc.add_argument("--goc", default=".", help="Thư mục gốc của đường dẫn file bằng chứng (mặc định thư mục hiện tại)")
@@ -269,6 +275,20 @@ def main(argv: list[str] | None = None) -> int:
         ham = dap_ung.chuan_bi_goi if args.viec == "chuan-bi" else dap_ung.dung_goi
         with closing(connect(args.db or db_mac_dinh())) as conn:
             r = ham(conn, args.target, *args.tham_so, ra=args.ra)
+        print(json.dumps(r, ensure_ascii=False, indent=1))
+        return 1 if r["loi"] else 0
+    if args.cmd == "hsdt":
+        from bid_core import goi_nop, hsdt
+        from bid_core.muasamcong import db_mac_dinh
+
+        if args.viec == "kiem":
+            r = goi_nop.kiem(args.target)
+            print(json.dumps(r, ensure_ascii=False, indent=1))
+            return 1 if r["mat"] or r["file_la"] or r["doi"] or r["ban_nhap"] else 0
+        if not args.ke_hoach:
+            p.error("hsdt lap cần <thư mục gói> <kế hoạch.json>")
+        with closing(connect(args.db or db_mac_dinh())) as conn:
+            r = hsdt.lap(args.target, args.ke_hoach, args.ra, conn)
         print(json.dumps(r, ensure_ascii=False, indent=1))
         return 1 if r["loi"] else 0
     if args.cmd == "doi-chieu":

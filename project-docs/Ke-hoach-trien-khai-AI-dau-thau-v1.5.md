@@ -2,6 +2,8 @@
 
 07/12/2026 · @KIEN DAO
 
+> v1.5.1 (29/12/2026): người dùng cho **bắt đầu giai đoạn 3 (lập HSDT)** trước khi xong 2.7, 2.8, 2.10; ba mục này làm sau. Thiếu hồ sơ thì vẫn lập bản nháp, để trống chỗ thiếu và gom vào danh sách cần bổ sung. Trạng thái từng mục ở `PROGRESS.md`.
+>
 > v1.5 (07/12/2026): **đóng gói hệ thống thành plugin Claude Code `bid-assistant`** (mục mới "Đóng gói thành plugin Claude Code"). Skill cho quy trình: `muasamcong`, `hsmt-analyze`, `tskt-dap-ung` (lập bảng thông số kỹ thuật đáp ứng, thay `tbyt-config`), `hsdt-draft` (lập HSDT), `hsdt-review` (soát HSDT), `bid-pdca`; skill dùng script Python đi kèm để sinh xlsx/docx. MCP `sidecar-doc` làm cầu nối dữ liệu: tra luật nguyên văn (law-wiki), HSMT, kho catalogue thiết bị (`med_*`, mới), kho năng lực, xuất file. Dữ liệu không nằm trong plugin (`BID_HOME`). `msc` không đưa vào plugin; xlvp không đóng gói, chỉ là công cụ phụ cho OCR hồ sơ năng lực và soát DOCX. Thêm hạng mục P.1–P.5 chen vào 1b, không đổi cổng. Giữ các chốt: không API key, không tự upload, không tự nộp, không tự ký. Đổi tên file `-v1.4.md` → `-v1.5.md`.
 >
 > v1.4, cập nhật 03/12/2026: thay mục "Hiện trạng" bằng **Checklist tiến độ** (theo giai đoạn, đánh dấu đã xong / đang làm / chờ bạn / chưa làm); cập nhật trạng thái sau PR #14–#17: trích yêu cầu chạy thật trên 2 HSMT (IB2600622367, IB2600622133), golden IB2600622367 đã duyệt. **Bỏ bước baseline làm tay có bấm giờ (0.12)**: mốc so sánh dùng số bạn đưa, mỗi gói đọc HSMT + làm HSDT mất khoảng 3–5 ngày (giai đoạn 3 cần giảm ≥ 50%, tức còn khoảng 1,5–2,5 ngày).

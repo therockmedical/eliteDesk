@@ -1,6 +1,6 @@
 # Tiến độ — AI hỗ trợ đấu thầu thiết bị y tế
 
-Cập nhật: 24/12/2026. Theo plan v1.5 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.5.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
+Cập nhật: 29/12/2026. Theo plan v1.5 (`project-docs/Ke-hoach-trien-khai-AI-dau-thau-v1.5.md`). Mỗi lần xong hoặc bắt đầu một hạng mục thì sửa file này trong cùng PR.
 
 Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa bắt đầu · ⏸ hoãn
 
@@ -12,7 +12,7 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 1a. MVP | 21/12/2026 – 24/01/2027 | 1 HSMT thật → bảng yêu cầu + `quote` + bảng đáp ứng nháp | ⬜ |
 | 1b. Hoàn thiện GĐ1 | 25/01 – 21/02/2027 | Cổng GĐ1 trên 10 HSMT | 🔄 cổng đo đạt 17/12/2026 trên 12 HSMT; còn hạng mục chờ đầu vào |
 | 2. Cấu hình chào + rà soát | 22/02 – 18/04/2027 | Dùng thật trên 2 gói | ⬜ |
-| 3. Lập HSDT | 19/04 – 30/05/2027 | Giảm ≥ 50% so với mốc 3–5 ngày/gói (đọc HSMT + làm HSDT) | ⬜ |
+| 3. Lập HSDT | 19/04 – 30/05/2027 | Giảm ≥ 50% so với mốc 3–5 ngày/gói (đọc HSMT + làm HSDT) | 🔄 từ 29/12/2026 |
 | 5. App `eliteDesk` | Từ 31/05/2027, chỉ khi qua cổng 3 | — | ⏸ |
 
 ## Giai đoạn 0
@@ -66,6 +66,18 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 | 2.4 | So thông số theo toán tử, điều kiện đo | ✅ | 23/12/2026: `bid_core/so_sanh.py`, MCP `med_so_sanh`: `dat` / `khong_dat` / `can_lam_ro` kèm lý do; chỉ kết luận khi giá trị chào nằm trọn trong hoặc trọn ngoài ngưỡng, khác đại lượng, thiếu đơn vị hay thiếu điều kiện đo thì `can_lam_ro`. Bộ ca `eval/so-sanh/ca_kiem_thu.yaml` (80 ca do Claude soạn, người dùng duyệt đủ đáp án 24/12/2026), chấm bằng `python eval/so_sanh.py`: 80/80. Đã chốt 23/12: 365 ngày = 12 tháng; hãng ghi "lên đến X"/"khoảng X" thì lấy X so với mức tối thiểu, X vượt hẳn ngưỡng là đạt; HSMT không nêu điều kiện đo mà hãng nêu thì vẫn đạt kèm ghi chú; nguồn điện một mức nằm trong dải là đạt; dải của hãng lọt ra ngoài khoảng yêu cầu là không đạt; kích thước (dung tích, khối lượng) không kèm sai số mà hãng ghi khác thì đạt kèm cảnh báo. Đã chốt 24/12: ≥ 19 inch mà hãng ghi 48 cm là không đạt (không bù làm tròn); HSMT liệt kê nhiều mức số mà tài liệu hãng thiếu mức là không đạt. Sửa kèm `chuan_hoa`: giá trị rất nhỏ (0,1 nm, 1,5 ms) trước đây bị làm tròn về 0; thêm đơn vị `dB(A)`, `º`, `độ` (ở dòng nhiệt độ là °C). Chấm lại 12 golden trên máy: vẫn đạt cổng 1b |
 | 2.5 | `build_config` chế độ B đầy đủ | ✅ | 24/12/2026: `bid_core/cau_hinh_chao.py`, `bid chao chuan-bi/dung`, MCP `med_chao_chuan_bi`, `med_chao_dung`, skill `tskt-dap-ung`. Phiên Claude Code đề xuất dòng chuẩn hãng ↔ yêu cầu; code lấy số lượng từ HSMT, bắt xét đủ mọi dòng chuẩn hãng, áp luật phụ thuộc, so với bản khóa cũ. Món mua ngoài là việc bổ sung, món phụ thuộc máy được cảnh báo riêng. Chạy thử 2 phần IB2600622367; 29/12 người dùng đã xử lý ngoại lệ, phần thiếu tài liệu hãng tạm coi là đủ (giả định, phải xin trước khi nộp thật) |
 | 2.6 | Bảng đáp ứng đầy đủ | ✅ | 24/12/2026: `bid_core/dap_ung.py`: mỗi yêu cầu một dòng, câu trích và số trong giá trị chào kiểm bằng code rồi mới so ngưỡng; xuất xlsx (sheet `Can_xem` chỉ gồm ngoại lệ, `CauHinh_Chao` khóa được), json và mẫu bảng đáp ứng của HSMT đã điền. 2 phần IB2600622367: 151/151 dòng có trạng thái bằng chứng. Khớp qua bản dịch thì để người xác nhận |
+| 2.7, 2.8, 2.10 | Kiểm số lưu hành; ưu đãi hàng trong nước; rà soát HSDT | ⬜ | 29/12/2026: người dùng cho chuyển sang giai đoạn 3 trước, làm sau. Chưa có code. 2.7 không còn vướng 0.8 (đã có nguyên văn NĐ 98); 2.8 căn cứ Điều 5, 6 NĐ 214/2025 |
+| 2.9, 2.11 | Đo trên HSDT mẫu, dùng thật 2 gói | ⏳ | Chờ người dùng có đủ dữ liệu HSDT |
+
+## Giai đoạn 3
+
+| # | Hạng mục | Trạng thái | Ghi chú |
+|---|---|---|---|
+| 3.1 | Kho năng lực đầy đủ | ⏳ | Chờ hồ sơ công ty (đăng ký kinh doanh, báo cáo tài chính, hợp đồng, nhân sự). Bảng kê 1.9 đã nối vào dữ liệu webform 05A, 07, 08. Đọc hồ sơ scan: chờ phần bóc tách PDF |
+| 3.2 | Yêu cầu → bằng chứng, báo cáo khoảng trống | 🔄 | 29/12/2026: `bid_core/hsdt.py`: mọi yêu cầu phải thuộc một tài liệu, dòng webform hoặc nêu lý do không áp dụng; cột "Khắc phục được qua làm rõ?" theo Điều 30 NĐ 214/2025 hoặc quy định riêng của HSMT; giả định "coi như đủ" ghi cột riêng, trạng thái vẫn là còn thiếu. Chạy thử IB2600622367: không yêu cầu nào chưa xếp. Còn gợi ý hợp đồng tương tự (cần 3.1) |
+| 3.3 | Dữ liệu webform, danh mục file, thuyết minh kỹ thuật | 🔄 | 29/12/2026: sheet `WF_*` (số lấy từ HSMT được kiểm có trong khối dẫn), mẫu riêng của HSMT chép từ file Word gốc, thuyết minh chỉ dùng thông số có câu trích (`bid_core/hsdt_word.py`). Còn soát định dạng Word |
+| 3.4 | Skill `hsdt-draft` | 🔄 | 29/12/2026: `skills/hsdt-draft`, ma trận nằm trong Excel tổng hợp; chưa làm bản artifact |
+| 3.5 | `msc_hsdt_prepare`: gói nộp đã kiểm, không upload | 🔄 | 29/12/2026: `bid_core/goi_nop.py`, `bid hsdt lap/kiem`: kiểm loại file, MIME, mở được, có chữ ký số trong PDF chưa (không xác thực chữ ký), sha256, tên file trùng tên bảng đáp ứng dẫn, cấu hình đã khóa chưa. Giới hạn dung lượng của cổng chưa có số, chỉ kiểm khi người dùng đưa |
 
 ## Đóng gói plugin (plan v1.5)
 
@@ -79,12 +91,14 @@ Ký hiệu: ✅ xong · 🔄 đang làm · ⏳ chờ người dùng · ⬜ chưa
 
 ## Chờ người dùng
 
+- Hồ sơ công ty và tài liệu hãng cho IB2600622367 (sheet `Can_bo_sung` của bảng tổng hợp HSDT, không để trong repo).
 - Bảng kê năng lực theo mẫu `references/mau-bang-ke-nang-luc-tt79-4a.xlsx` (1.9, 1.10).
 - Chặn cổng 1234 trên Windows Firewall. (API key: hoãn đến khi build ứng dụng.)
 - Duyệt bảng cấu hình chào (1.18); bổ sung giấy tờ pháp lý còn thiếu (ghi trong file nháp).
 
 ## Nhật ký
 
+- 29/12/2026: người dùng cho sang giai đoạn 3 (lập HSDT) trong lúc chờ tài liệu hãng; có `bid hsdt`, skill `hsdt-draft`, thử trên IB2600622367. 2.7, 2.8, 2.10 làm sau.
 - 24/12/2026: sửa nốt các mục còn lại của bản review ngoài: khớp mờ `quote` (HSMT và luật) đòi đủ đúng các con số ("12 inch" không còn khớp "15 inch"), nhận quote ngắn lệch một ký tự và đoạn mở đầu sau dấu ngoặc; E-CDNT 18.2 cùng dòng với nội dung; bỏ link trỏ ra ngoài trong file nén. 80/80 ca so thông số và điểm golden 12 gói không đổi. Phiên bản 0.2.5; `vendor/msc` vào `.gitignore`.
 - 24/12/2026: sửa theo bản review ngoài, phần đóng gói: phiên bản 0.2.4 thống nhất ở mọi nơi, MCP chạy `uv run --frozen`, CI thêm Python 3.11, Windows và kiểm `uv.lock`; bỏ submodule `vendor/msc`; test kiểm kết quả trích đã lưu theo schema.
 - 24/12/2026: sửa theo bản review ngoài, phần an toàn dữ liệu: cấu hình đã khóa không xóa được, quay lại bản cũ tạo phiên bản mới, mỗi lần khóa kèm bảng khác biệt; file bằng chứng phải nằm trong thư mục gốc, có `url` thì phải có `ngay_tai`; đóng kết nối SQLite và file Excel kể cả khi lỗi.

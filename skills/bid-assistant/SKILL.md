@@ -18,3 +18,4 @@ Việc cần LLM (đọc HSMT, trích yêu cầu) chạy ngay trong phiên Claud
 - Trích yêu cầu HSMT thành checklist, bảng thông số, cờ và bảng đáp ứng nháp: `references/trich-yeu-cau.md` (`hsmt_parse` → `hsmt_extract_prepare` → đọc từng lô, `hsmt_extract_save` → `hsmt_extract_check`).
 - Đọc trọn một HSMT bằng một lệnh: skill `hsmt-analyze` (`skills/hsmt-analyze/SKILL.md`), kết quả có trang tóm tắt `TOM_TAT.html`.
 - Dựng cấu hình chào và bảng đáp ứng cho một phần: skill `tskt-dap-ung` (`skills/tskt-dap-ung/SKILL.md`).
+- Lập HSDT bản nháp, danh sách tài liệu còn thiếu và gói nộp: skill `hsdt-draft` (`skills/hsdt-draft/SKILL.md`).

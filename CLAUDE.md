@@ -100,6 +100,8 @@ python eval/so_sanh.py           # chấm bộ ca so thông số (2.4)
 bid phu-thuoc IB... PP...        # kiểm cấu hình đã khóa theo luật phụ thuộc (2.3); chuẩn hãng: bid phu-thuoc - "<model>"
 bid chao chuan-bi HSMT-HSDT/IB... PP... "<model>"  # phiếu việc dựng cấu hình chào (2.5)
 bid chao dung HSMT-HSDT/IB... <đề xuất.json>  # cấu hình chào + bảng đáp ứng bản nháp (2.6); cách điền: skills/tskt-dap-ung
+bid hsdt lap HSMT-HSDT/IB... data/hsdt/IB.../ke-hoach.json  # E-HSDT nháp + gói nộp (GĐ3): skills/hsdt-draft
+bid hsdt kiem data/hsdt/IB.../goi-nop  # kiểm lại gói ngay trước khi người dùng tự nộp
 ```
 
 Chấm golden: `python eval/run.py HSMT-HSDT/<IB> --golden project-docs/golden/<IB>-gan-nhan.xlsx`, bảng cổng: `python eval/cong.py`. Cấu trúc: `bid_core/` lõi, `mcp_server/` wrapper MCP, `references/` schema JSON, `rules/` bộ luật YAML, `project-docs/golden/` golden set, `eval/trich/` kết quả trích đã lưu, `data/` dữ liệu nội bộ (không commit). HSMT mẫu để ở `HSMT-HSDT/` (không commit).
