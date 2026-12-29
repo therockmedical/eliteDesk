@@ -221,6 +221,30 @@ def med_chao_dung(pkg_dir: str, de_xuat: str, ra: str = "", db: str = "") -> dic
 
 
 @mcp.tool()
+def msc_hsdt_prepare(pkg_dir: str, ke_hoach: str, ra: str = "", db: str = "") -> dict:
+    """Lập E-HSDT BẢN NHÁP từ kế hoạch hồ sơ (đường dẫn JSON, cách viết: skill hsdt-draft): bảng tài liệu cần bổ sung, ma
+    trận yêu cầu → bằng chứng, dữ liệu webform, mẫu của HSMT, thuyết minh và thư mục gói nộp đã kiểm kèm sha256.
+    KHÔNG upload, KHÔNG ký số, không gọi cổng muasamcong. `chua_duoc_nop` = việc phải xong trước khi người dùng nộp."""
+    from bid_core.db import connect
+    from bid_core.hsdt import lap
+    from bid_core.muasamcong import db_mac_dinh
+
+    conn = connect(db or db_mac_dinh())
+    try:
+        return lap(pkg_dir, ke_hoach, ra or None, conn)
+    finally:
+        conn.close()
+
+
+@mcp.tool()
+def msc_hsdt_kiem(goi_nop_dir: str) -> dict:
+    """Kiểm lại thư mục goi-nop ngay trước khi người dùng tự nộp: file đổi, mất, thêm lạ, còn là bản nháp."""
+    from bid_core.goi_nop import kiem
+
+    return kiem(goi_nop_dir)
+
+
+@mcp.tool()
 def rules_nlkn(pkg_dir: str, phan: list[str] | None = None, ghi: bool = False, ghi_de: str = "", db: str = "") -> dict:
     """Tự kiểm năng lực, kinh nghiệm theo Bảng số 01 Chương III: ngưỡng đọc từ HSMT bằng code (kèm block_id +
     quote), số liệu từ kho năng lực. Kết quả từng tiêu chí: dat / khong_dat / thieu_du_lieu / can_xem. `phan` = mã
