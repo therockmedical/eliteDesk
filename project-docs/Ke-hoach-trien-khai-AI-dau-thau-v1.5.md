@@ -241,7 +241,7 @@ Rủi ro tiến độ: 1.17–1.19 làm 1b nặng thêm khoảng 2 tuần công;
 | 2.2 | Thư viện đoạn catalogue tái sử dụng: mỗi đoạn có file, trang, model, loại nguồn | 2.1 | Mỗi thông số ở 2.1 có đoạn bằng chứng hoặc "chưa có bằng chứng" ✅ 23/12/2026: `bid doan`; 650 dòng cấu hình của 15 model đều có đoạn, 69 dòng chép từ trang ảnh đã đối chiếu 24/12 |
 | 2.3 | Luật phụ thuộc thành phần `phu_kien_bat_buoc.yaml` | 2.1 | Bạn duyệt từng nhóm ✅ 24/12/2026: duyệt cả 13 nhóm, 74 luật |
 | 2.4 | `compare_config`: so thông số theo toán tử và điều kiện đo | 1.6, 2.1 | Đúng 100% trên bộ ca kiểm thử của bạn ✅ 24/12/2026: đúng 80/80 ca, bạn đã duyệt đáp án |
-| 2.5 | `build_config` chế độ B đầy đủ (nâng cấp từ 1.18) | 2.3, 2.4, 1.18 | Dựng tự động được cấu hình chào cho một gói thật, bạn chỉ sửa ngoại lệ 🔄 24/12/2026: `bid chao`, chạy thử 2 phần IB2600622367, chờ bạn xem ngoại lệ |
+| 2.5 | `build_config` chế độ B đầy đủ (nâng cấp từ 1.18) | 2.3, 2.4, 1.18 | Dựng tự động được cấu hình chào cho một gói thật, bạn chỉ sửa ngoại lệ ✅ 29/12/2026: `bid chao`, chạy thử 2 phần IB2600622367, bạn đã xử lý ngoại lệ (tài liệu hãng còn thiếu tạm coi là đủ) |
 | 2.6 | Bảng đáp ứng đầy đủ: giá trị chào và bằng chứng từ 2.2; không có thì "chưa có bằng chứng"; dòng chỉ có báo giá ghi "bằng chứng chưa đủ" | 2.2, 2.5 | Không còn ô bằng chứng trống mà không có trạng thái ✅ 24/12/2026: 151/151 dòng của 2 phần IB2600622367 |
 | 2.7 | `check_registration`: phân loại A/B/C/D, số lưu hành đúng model, chủ sở hữu, hiệu lực theo ngày đóng thầu; cờ công khai giá. Nếu 0.8 chưa xong thì chạy chế độ "cờ cần kiểm tay" | 0.8 | Kiểm đúng trên các model ở 2.1 |
 | 2.8 | Luật ưu đãi (Điều 5–10 NĐ 214/2025); ΔG khi HSMT dùng giá đánh giá | 1.5 | Tính đúng trên 3 ví dụ của bạn |
