@@ -320,7 +320,8 @@ def lap(goi_dir: str | Path, ke_hoach: str | Path, ra: str | Path | None = None,
             *(f"{t['ma']} {t['ten']}: {TRANG_THAI[trang_thai(t)].lower()}" for t in bs
               if t.get("han", "Trước đóng thầu") == "Trước đóng thầu"),
             *(f"{p}: {n} thông số kỹ thuật còn việc phải xử lý" for p, c in chao.items()
-              if (n := sum(d["viec"] not in ("xong", "cam_ket") for d in c["dap_ung"])))]
+              if (n := sum(d["viec"] not in ("xong", "cam_ket") for d in c["dap_ung"]))),
+            *(f"{k}: {'; '.join(x)}" for k, x in goi_nop.kiem(ra / "goi-nop")["word_can_sua"].items())]
     if not kh.get("toi_da_mb"):
         chan.append("Chưa kiểm giới hạn dung lượng file của muasamcong: xem trên trang nộp thầu")
     f = ra / f"{kq['ma_tbmt']}-HSDT-tong-hop.xlsx"

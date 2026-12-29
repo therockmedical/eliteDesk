@@ -249,7 +249,8 @@ def msc_hsdt_prepare(pkg_dir: str, ke_hoach: str, ra: str = "", db: str = "") ->
 
 @mcp.tool()
 def msc_hsdt_kiem(goi_nop_dir: str) -> dict:
-    """Kiểm lại thư mục goi-nop ngay trước khi người dùng tự nộp: file đổi, mất, thêm lạ, còn là bản nháp."""
+    """Kiểm lại thư mục goi-nop ngay trước khi người dùng tự nộp: file đổi, mất, thêm lạ, còn là bản nháp, file Word
+    còn chỗ trống, dấu nháp, chú thích, sai khổ giấy (`word_can_sua`)."""
     from bid_core.goi_nop import kiem
 
     return kiem(goi_nop_dir)

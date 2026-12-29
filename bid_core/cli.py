@@ -294,7 +294,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.viec == "kiem":
             r = goi_nop.kiem(args.target)
             print(json.dumps(r, ensure_ascii=False, indent=1))
-            return 1 if r["mat"] or r["file_la"] or r["doi"] or r["ban_nhap"] else 0
+            return 1 if r["mat"] or r["file_la"] or r["doi"] or r["ban_nhap"] or r["word_can_sua"] else 0
         if not args.ke_hoach:
             p.error("hsdt lap cần <thư mục gói> <kế hoạch.json>")
         with closing(connect(args.db or db_mac_dinh())) as conn:
