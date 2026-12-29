@@ -13,6 +13,7 @@ import shutil
 from pathlib import Path
 
 from bid_core.parser.document import sha256_file
+from bid_core.soat_word import soat
 
 MANIFEST = "goi-nop.json"
 _TEN_CAM = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
@@ -123,11 +124,19 @@ def lap(muc: list[dict], ra: str | Path, toi_da_mb: float | None = None) -> dict
     return r
 
 
+def _word_can_sua(p: Path) -> list[str]:
+    try:
+        return soat(p)
+    except Exception as e:  # noqa: BLE001 - file người dùng thay vào có thể hỏng kiểu bất kỳ
+        return [f"không mở được: {type(e).__name__}"]
+
+
 def kiem(ra: str | Path) -> dict:
-    """Kiểm lại gói ngay trước khi nộp: file đổi, file mất, file lạ so với manifest."""
+    """Kiểm lại gói ngay trước khi nộp: file đổi, file mất, file lạ so với manifest, file Word còn chỗ phải sửa."""
     ra = Path(ra)
     cu = {f["duong_dan"]: f for f in json.loads((ra / MANIFEST).read_text(encoding="utf-8"))["file"]}
     co = {p.relative_to(ra).as_posix(): p for p in ra.rglob("*") if p.is_file() and p.name != MANIFEST}
     return {"so_file": len(cu), "mat": sorted(set(cu) - set(co)), "file_la": sorted(set(co) - set(cu)),
             "doi": sorted(k for k in cu.keys() & co.keys() if sha256_file(co[k]) != cu[k]["sha256"]),
-            "ban_nhap": sorted(k for k, f in cu.items() if f["ban_nhap"])}
+            "ban_nhap": sorted(k for k, f in cu.items() if f["ban_nhap"]),
+            "word_can_sua": {k: x for k, p in sorted(co.items()) if p.suffix.lower() == ".docx" and (x := _word_can_sua(p))}}

@@ -116,8 +116,10 @@ def test_mau_cua_hsmt(goi, kh):
     assert chu == ["Mẫu số 9B", "Chúng tôi cam kết giao hàng."]
     tm = Document(str(mau / "Thuyet minh.docx"))
     b = [[c.text for c in r.cells] for t in tm.tables for r in t.rows]
-    assert ["yêu cầu YC-3.1", "120 phút", "spec.pdf tr.1"] in b
-    assert not any(r[0] == "yêu cầu YC-3.2" and "120" in " ".join(r) for r in b)
+    assert ["Yêu cầu YC-3.1", "120 phút", "TL1 tr.1"] in b
+    chu = [p.text for p in tm.paragraphs]
+    assert "TL1: spec.pdf" in chu and not any("NỘI BỘ" in x for x in chu)
+    assert not any(r[0] == "Yêu cầu YC-3.2" and "120" in " ".join(r) for r in b)
 
 
 def test_yeu_cau_bi_bo_quen(goi, kh):

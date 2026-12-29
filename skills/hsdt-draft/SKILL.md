@@ -60,7 +60,10 @@ công ty hay tài liệu hãng chưa đủ thì **vẫn làm tiếp**: để tr�
 4. **Chạy** `msc_hsdt_prepare` / `bid hsdt lap HSMT-HSDT/<IB> data/hsdt/<IB>/ke-hoach.json`. Có `loi` thì sửa kế hoạch, chạy
    lại; `chua_xep` phải rỗng. Ghi ra `<IB>-HSDT-tong-hop.xlsx`, `mau/`, `goi-nop/`. Có tài liệu mới thì thêm vào kế hoạch rồi
    chạy lại, không sửa tay trong `goi-nop/` (code sẽ dừng để khỏi ghi đè).
+   File Word: chỗ phải điền tô vàng, `(*)` là câu của hãng còn chờ duyệt. Code soát từng file (chỗ trống, dấu nháp, Track
+   Changes, chú thích, khổ giấy, phông) và ghi vào `chua_duoc_nop`. Thông số chưa đủ bằng chứng chỉ ở sheet
+   `Thong_so_can_xu_ly`, không viết vào thuyết minh.
 5. **Báo người dùng** theo sheet `Can_bo_sung`: việc không sửa được sau đóng thầu nói trước, rồi tới giấy xin hãng, rồi giấy
    của công ty. Nêu riêng chỗ có nguy cơ không đạt. Dẫn `chua_duoc_nop`, không nói hồ sơ đã sẵn sàng khi danh sách còn dòng.
 6. **Trước khi nộp:** người dùng thay bản nháp bằng bản đã ký, chạy lại bước 4, rồi `msc_hsdt_kiem` / `bid hsdt kiem
-   data/hsdt/<IB>/goi-nop`. Sạch thì người dùng tự tải lên và ký.
+   data/hsdt/<IB>/goi-nop` (`word_can_sua` phải rỗng). Sạch thì người dùng tự tải lên và ký.
