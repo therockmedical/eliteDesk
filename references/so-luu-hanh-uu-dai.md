@@ -14,7 +14,9 @@ Phiếu để ở `data/phap-ly/` (không commit). Mọi đường dẫn trong p
      rời thì `quote` là danh sách câu; nhiều chủng loại, mã, nước thì ô là danh sách. Ô không có trên giấy thì để trống.
    - `luu_hanh.loai_giay`: `cong_bo` (loại A, B), `dklh` (loại C, D), `gpnk` (giấy phép nhập khẩu), `phan_loai_cd` (bản phân
      loại C, D cấp theo quy định cũ, dùng thay giấy phép), `dang_ky_ivd` (số đăng ký lưu hành sinh phẩm chẩn đoán).
-   - `tra_cuu_cong`: người dùng tự tra trên cổng của Bộ Y tế bằng trình duyệt của mình, ghi ngày, địa chỉ trang, `ket_qua` là
+   - `tra_cuu_cong`: tra ở <https://vimda.moh.gov.vn/web/guest/van-ban-cong-bo> (trang công khai, không đăng nhập): gõ số vào ô tìm, xem cột
+     Trạng thái. Chưa có số thì tìm nâng cao theo tên doanh nghiệp, tên thiết bị, rồi mở phụ lục giấy xem đúng model. Đi qua
+     trình duyệt, nhịp người dùng; gặp chặn hay CAPTCHA thì để người dùng tự tra. Ghi ngày, địa chỉ trang, `ket_qua` là
      `con_hieu_luc` hoặc `thu_hoi`. Chưa tra thì để trống.
 3. `bid luu-hanh kiem <phiếu> [--goi HSMT-HSDT/<IB>]` ghi file Excel cạnh phiếu: `Tong_hop`, `Chi_tiet` (căn cứ từng cờ),
    `HSMT_yeu_cau` (HSMT đòi giấy gì).
